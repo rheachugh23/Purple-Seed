@@ -5,7 +5,7 @@
 **Format:** 1080×1920, 9:16, 30 fps, ≤30 s
 **Chip:** 3D (official renders only; no 2D Chip in this piece)
 **Territory:** 2. Poor gift giving, told through the reluctant class rep
-**Status:** script v3, awaiting approval
+**Status:** script v3.2 approved; VO in progress
 
 ## Files
 - `script.md`: VO, scene-by-scene script, Higgs shot list
@@ -16,9 +16,16 @@
 - Preheader: "Sort your class gift from home…"
 - Hero: "The thoughtful yet easy class gift" / "So easy you can do it from home"
 - Body: "This one's for the class reps out there." · "Make your teacher feel seen with a Gift Card picked just for them." · "Simply set up a class Pot, split it for the teacher and TA at the end." · "Then choose a Gift Card you know they'd love. Print out the messages with the Gift Card link with it. Simple." · "Giving you both time back this Christmas."
-- "There's a gift for everyone": over 100 Gift Cards; ideas for the bookworm (Waterstones), the keen gardener (National Garden Gift), the creative one (Hobbycraft). "…without the trips to the shops - unless you want to!" · "Ready for Christmas."
+- "There's a gift for everyone": over 100 Gift Cards; ideas for the bookworm (Waterstones), the keen gardener (image alt text: "The National Gift Garden"), the creative one (Hobbycraft). "…without the trips to the shops - unless you want to!" · "Ready for Christmas."
 - CTA: CREATE A POT
 
 ## Open questions
-- Emailer says "over 100 Gift Cards"; the website says the e-gift swaps for "60+ big-name gift cards". Which number is right for the reel?
-- Can the partner Gift Card art (Waterstones, National Garden Gift, Hobbycraft) be used on social? If not, the cards stay generic.
+None.
+
+## Decisions
+- Gift Card count: use the emailer's "over 100".
+- Partner Gift Card visuals: show them as the emailer does.
+- VO: female (most class reps are mums), recorded in ElevenLabs.
+
+## Waiting on
+- Original image files from the emailer: Chip on the sofa with the Christmas Pot on screen, Chip in a Santa hat holding 3 gift cards, and the Waterstones / garden / Hobbycraft card images. img-cache.net is blocked in the build environment.

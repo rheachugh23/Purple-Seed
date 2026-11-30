@@ -13,6 +13,10 @@
 - Looked at: review beat sheet, all seven seam strips, then the three fixed seams again.
 - Sound was measured (levels of the music bed), not heard. Music is ducked to 0.3 under VO, dips to 0.04 from 10.85–12.45 s for the mug beat, returns at 0.36 and lifts to 0.6 for the ending.
 
+## Render and master
+- `hyperframes render --quality delivery`: 1080x1920, 30 fps, 29.5 s, H.264 + AAC. One non-blocking 404 in the render log; frames sampled from the MP4 at 10 points show every font, image, clip and the logo correctly.
+- Raw mix measured -20.8 LUFS, true peak -2.4 dBFS. Mastered after render with ffmpeg two-pass `loudnorm` (I=-14, TP=-1, LRA=9, video stream copied): -14.0 LUFS, peak -0.8 dBFS. Repeat this step after any re-render.
+
 ## Weakest shots
 - s3 0:09–0:11: the bottom half is empty while the gift drops; the clip carries the motion, but a small "And after all that…" line could fill it.
 - s5a: the phone is a still render; a live Pot-total counter on the screen would make "Everyone chips in" land harder.

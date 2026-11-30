@@ -3796,5 +3796,16 @@
         "attribution": "unversioned"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "1e71f1dc-dd14-48c8-a594-a819a71965cc",
+      "completedAt": 1796059419947,
+      "output": "/home/user/Purple-Seed/collection-pot/assets/2026-12-teacher-gift-reel/export/teacher-gift-reel_1080x1920_draft1.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
 }

@@ -1,47 +1,52 @@
-# Teacher gift reel: script v2
+# Teacher gift reel: script v3
 
-**Territory:** 2. Poor gift giving
-**Idea:** every Christmas, teachers drown in mugs and candles. This year, the class gives one thoughtful gift they'll *actually* love.
+**Territory:** 2. Poor gift giving, told through the class rep
+**Idea:** nobody wants to organise the teacher's Christmas gift, but someone has to. After all the chasing, the teacher still gets another mug. This year, sort it from home: thoughtful for her, easy for you.
 **Runtime:** 29.5 s · **Format:** 1080×1920 (9:16), 30 fps · **Chip:** 3D only (official renders, never AI-generated)
 
-`[HF]` = HyperFrames (motion graphics, type, Chip compositing, Pot backgrounds). `[Higgs]` = generated clay-style footage: props and empty rooms only, no people, no Chip, no logos, no readable text. Higgs footage always sits inside a Pot-shaped window. Render numbers refer to `brand/mascot-3d/renders/`. "Miss Carter" is a made-up teacher (brand tone uses made-up names, like Aunt Su); she is never shown.
+No faces, so we feel the class rep through their world: the group chat, the kitchen table at night, coins in book bags, the late dash to the shops. The VO talks to the rep in second person, like the organiser's best friend. Chip only looks puzzled or unhappy during the old way (allowed by the guidelines), and is relaxed from the turn onwards.
+
+`[HF]` = HyperFrames (motion graphics, type, chat UI, Chip compositing, Pot backgrounds). `[Higgs]` = generated clay-style footage: props and empty rooms only, no people, no Chip, no logos, no readable text. Higgs footage always sits inside a Pot-shaped window. Render numbers refer to `brand/mascot-3d/renders/`. "Miss Carter" is a made-up teacher; she is never shown.
 
 | Time stamp | Visual | On screen text | Audio/VO |
 |---|---|---|---|
-| 0:00–0:04.5 | **[Higgs + HF]** Gold background, white Pot-snow falling. A big Pot-shaped window shows a clay teacher's desk on the last day of term, snow outside the classroom window. Gifts drop onto it one after another and pile up: mugs, candles, chocolate boxes, gift bags. Chip with gold question marks (`6`) watches from the bottom right, puzzled. | Miss Carter's Christmas haul: · 19 mugs · 12 candles · 1 very full desk (counters tick up as each line lands) | **VO:** "Miss Carter's Christmas haul: nineteen mugs, twelve candles, one very full desk." **SFX:** clinks and thuds as each gift lands, sleigh-bell shimmer. **Music:** festive bed starts. |
-| 0:04.5–0:08.5 | **[HF]** A giant gold Pot rolls across the frame and wipes the pile away to a clean White background. Chip leaning on a gold gift in his Santa hat (`2`) slides in, relaxed. | CLASS REPS, THIS ONE'S FOR YOU (standfirst) · The thoughtful yet easy class gift | **VO:** "Class reps: this year, give the thoughtful yet easy class gift." **SFX:** whoosh on the Pot wipe. |
-| 0:08.5–0:13.5 | **[HF]** White. Chip with the Teacher Pot phone (`106`). Small gold Pots fly in from the edges and drop into one big Pot. The big Pot splits into two Pots tagged TEACHER and TA, each with a red Pot bobble hat. | Builds line by line: Set up a class Pot · Everyone chips in · Split it for teacher + TA | **VO:** "Set up a class Pot. Everyone chips in. Split it for teacher and TA." **SFX:** soft pops as each Pot drops in, a light "plink" on the split. |
-| 0:13.5–0:18.5 | **[HF + Higgs]** White. Three Gift Cards fan up out of the Pot. Each card is a Pot-framed mini loop: books with a steaming mug, a frosty potted plant, scissors with ribbon and glitter. A stray mug slides in, wobbles, and gently slides back out of frame. Chip with stacked gifts (`137`) waves from the side. | Over 100 Gift Cards · For the bookworm · For the keen gardener · For the creative one | **VO:** "Pick a Gift Card they'll actually love, from over 100." **SFX:** card flick on each card, a comic wobble on the mug. |
-| 0:18.5–0:22 | **[Higgs + HF]** Pot window: a cosy home desk at night by fairy lights; a little clay printer pushes out a Christmas card covered in coloured scribbles. Cut to Chip reading a card on the red beanbag (`141`) as Pot-shaped message bubbles pop around him. | Print the messages + Gift Card link · All from home · Bubbles: "Thank you Miss Carter!" "Best teacher ever" "Merry Christmas!" | **VO:** "Print the messages with the link. All from home." **SFX:** printer whirr, bubble pops. |
-| 0:22–0:25.5 | **[Higgs + HF]** White, pale blue Pot-snow. The Pot window returns to Miss Carter's desk: now clear, with a single card and gold Pot gift tag resting on it. A Christmas tree builds itself from stacked green Pots beside the window, red Pot baubles, gold Pot star. | Make your teacher **feel seen** · (not mug number 20) | **VO:** "Make your teacher feel seen. Not mug number twenty." **SFX:** a twinkle as the star lands. |
-| 0:25.5–0:29.5 | **[HF]** Gold. Logo animation per the guidelines: the Pot bounces, flips once, lands in the 'O', and the letters reveal from behind it. White Pot-snow. Chip headshot (`116`) rises from the bottom edge and winks. Hold. | Collection Pot logo · CREATE A POT button | **VO:** "Get it sorted with Collection Pot." **SFX:** small chime on the button. **Music:** resolves on the wink. |
+| 0:00–0:04.5 | **[Higgs + HF]** Gold background, white Pot-snow. A Pot-shaped window shows a clay kitchen table at night: one lamp, a cold cup of tea, a phone buzzing, snow at the dark window. Class group chat bubbles stack up over it, the last one landing hard. | Chat bubbles: "Who's sorting Miss Carter's Christmas present? 🎄" · "Not me 😅" · "@You you're class rep, right? 🙏" → **But someone has to.** | **VO:** "Nobody wants to organise the teacher's Christmas gift. But someone has to." **SFX:** phone buzz on each bubble. **Music:** festive bed, played small and plinky. |
+| 0:04.5–0:09 | **[Higgs + HF]** Three quick Pot-window cuts: coins and crumpled notes tipping out of a child's book bag; a reminder list scribbled on a sticky note; a snowy high street at night, a shop window full of mugs and candle sets, lights going off. Chip scratching his head (`9`) at the frame edge. | Tally builds: 6 reminders · 4 IOUs · 1 late-night dash to the shops | **VO:** "Chasing payments. Coins in book bags. A late-night dash to the shops." **SFX:** coin jingle, pen scribble, shop bell and shutter. |
+| 0:09–0:12.5 | **[Higgs + HF]** Pot window: Miss Carter's desk on the last day of term, already piled with mugs and candles. A wrapped gift drops on top and falls open: another mug. Chip's unhappy headshot (`117`) pops up in the bottom corner. | …another mug. · Tag on the mug: Mug no. 20 | **VO:** "And after all that, she gets… another mug." **SFX:** a dull clunk. **Music:** drops out for the beat. |
+| 0:12.5–0:16 | **[HF + Higgs]** A giant gold Pot rolls across and wipes the pile away to a clean White background. Pot window: a cosy clay living room at night, laptop on the sofa, fairy lights, snow outside. A Christmas tree builds itself beside it from green Pots, red Pot baubles and a gold Pot star. Chip in his Santa hat, leaning on a gold gift (`2`), slides in, relaxed. Pale blue Pot-snow. | CLASS REPS, THIS ONE'S FOR YOU (standfirst) · **Sort your class gift from home** | **VO:** "This year, sort your class gift from home." **SFX:** whoosh on the Pot wipe, twinkle as the star lands. **Music:** comes back in, fuller and brighter. |
+| 0:16–0:21.5 | **[HF + Higgs]** White. Chip with the Teacher Pot phone (`106`). Small gold Pots fly in from the edges and drop into one big Pot. Three Gift Cards fan up out of it, each a Pot-framed mini loop: books with a steaming mug, a frosty potted plant, scissors with ribbon and glitter. | Builds line by line: Set up a class Pot · Everyone chips in · Pick from over 100 Gift Cards | **VO:** "Set up a class Pot. Everyone chips in. Pick a Gift Card she'll actually love." **SFX:** soft pops as the Pots drop in, a card flick on each card. |
+| 0:21.5–0:25 | **[Higgs + HF]** White, split by a Pot-shaped divider. Left Pot window: Miss Carter's desk, now clear, with a single card and a gold Pot gift tag; Pot-shaped message bubbles float up from the card. Right: Chip raising his cocoa on the sofa (`107`). | Left: **Thoughtful for her.** · Right: **Easy for you.** · Bubbles: "Thank you Miss Carter!" "Best teacher ever" "Merry Christmas!" | **VO:** "Thoughtful for her. Easy for you." **SFX:** bubble pops, a warm "ahh" swell in the music. |
+| 0:25–0:29.5 | **[HF]** Gold. Logo animation per the guidelines: the Pot bounces, flips once, lands in the 'O', and the letters reveal from behind it. White Pot-snow. Chip headshot (`116`) rises from the bottom edge and winks. Hold. | Collection Pot logo · CREATE A POT button | **VO:** "Get it sorted with Collection Pot." **SFX:** small chime on the button. **Music:** resolves on the wink. |
 
-**VO read:** British English, warm, smiley and quick, with a dry, knowing smile on the haul and the mug line. Not salesy, not shouty. "TA" = "tee-ay". Chip never speaks; the VO is the brand narrator. ~70 words.
-**Music:** light festive bed (pizzicato, celesta, sleigh bells, soft brushed kit, ~100 BPM), ducked under VO.
+**VO read:** British English, warm and quick. Sympathetic and a little wry through the old way ("But someone has to." lands flat and knowing; "another mug" gets a beat before it), then lifts and smiles from "This year". Not salesy, not shouty. ~67 words.
+**Music:** one festive track (pizzicato, celesta, sleigh bells, ~100 BPM). Sparse and plinky for the old way, drops out on the mug, comes back full on the turn. Ducked under VO.
 
 ## Emailer lines carried into the reel
 
-"The thoughtful yet easy class gift" · class reps · "set up a class Pot, split it for the teacher and TA" · "a Gift Card you know they'd love" · over 100 Gift Cards · bookworm / keen gardener / creative one · "Print out the messages with the Gift Card link" · "from home" · "Make your teacher feel seen" · CREATE A POT.
-Left out: "Giving you both time back this Christmas" (it belongs to the organiser territory, not this one).
+"Sort your class gift from home" (the turn) · class reps · "thoughtful yet easy" (as "Thoughtful for her. Easy for you.") · class Pot · "a Gift Card you know they'd love" · over 100 Gift Cards · bookworm / keen gardener / creative one (shown in the card loops) · the messages (bubbles from the card) · CREATE A POT.
+Left out for time: "split it for the teacher and TA", "print out the messages", "giving you both time back".
 
 ## Look and feel rules applied
 
-- **Pot device everywhere:** backgrounds divided by big Pot shapes (p.44), Pot-shaped windows and wipes, Pot snow, Pot tree, Pot baubles, Pot speech bubbles.
+- **Old way on Gold, new way on White:** the problem scenes sit on Gold with white Pot-snow; the gold Pot wipe opens up a calm White world where the Christmas red and green can live; the CTA returns to Gold.
+- **Pot device everywhere:** Pot-shaped windows, wipes and dividers (p.44), Pot snow, Pot tree, Pot baubles, Pot message bubbles.
 - **Snow is made of Pots:** white Pots on Gold, pale blue (`#A3DEF5`) Pots on White. They drift and turn slowly, never scatter.
-- **Christmas colour without breaking the palette:** red and green are brand secondaries, so they only appear on White scenes. Gold scenes stay Gold / Black / White.
-- **3D Chip** only on Gold or White, never on Black. Renders with purple or red furniture (`141`) go on White. Chip only looks puzzled at the old way (the gift pile); he is happy at the payoff.
-- **Type:** Faro Display Lucky headlines (sentence case), Faro uppercase for the standfirst, Inter SemiBold for labels and the button. Every super holds at least 2 s. Expressive setting only on 1–2 words (**feel seen**).
+- **Christmas colour without breaking the palette:** red and green are brand secondaries, so they only appear on White scenes.
+- **3D Chip** only on Gold or White, never on Black. Renders on Gold (`9`, `117`, `116`) are black, white and gold only; renders with coloured props (`2`, `106`, `107`) go on White.
+- **Type:** Faro Display Lucky headlines (sentence case), Faro uppercase for the standfirst, Inter for chat bubbles, Inter SemiBold for labels and the button. Every super holds at least 2 s. Expressive setting only on 1–2 words.
 - **Motion:** calm and confident. Chip pops, settles and idles with a gentle sway. No stretching, no shines, no scattering letters.
 
 ## Higgs shots (draft list)
 
-All: soft matte clay 3D, gentle studio light, warm palette of gold, off-white and charcoal with muted red and green, no people or faces, no logos, no readable text, slow camera move, 3–5 s. Generate one still of Miss Carter's desk first and use it as the start frame for HX1 and HX5 so the set matches.
+All: soft matte clay 3D, gentle studio light, warm palette of gold, off-white and charcoal with muted red and green, no people or faces, no logos, no readable text, slow camera move, 2–5 s. Generate one still of Miss Carter's desk first and use it as the start frame for HX5 and HX8 so the set matches. Old-way shots (HX1–HX5) are lit a little cooler and dimmer; new-way shots warm.
 
 | ID | Time stamp | Shot |
 |---|---|---|
-| HX1 | 0:00 | Teacher's desk in an empty classroom on the last day of term, snow outside the window. Mugs, candles, chocolate boxes and gift bags drop onto the desk and pile up. |
-| HX2 | 0:13.5 | Stack of books with a steaming mug, snow drifting. Slow orbit. |
-| HX3 | 0:13.5 | Potted plant with a tiny frost dusting, trowel beside it. Slow orbit. |
-| HX4 | 0:13.5 | Craft scissors, ribbon spool and glitter. Slow orbit. |
-| HX5 | 0:18.5 | Cosy home desk at night, fairy lights; a little printer pushes out a festive card covered in colourful scribbles. |
-| HX6 | 0:22 | Same teacher's desk as HX1, now clear, with a single card and gift tag on it, snow outside. Slow push-in. |
+| HX1 | 0:00 | Kitchen table at night: one lamp, a cold cup of tea, a phone lying face-up and buzzing, snow at the dark window. Slow push-in. |
+| HX2 | 0:04.5 | Coins and crumpled notes tipping out of a child's book bag onto a table. |
+| HX3 | 0:06 | A sticky note reminder list (scribbles, no readable text) stuck to a fridge, a pen tapping beside it. |
+| HX4 | 0:07.5 | Snowy high street at night: a shop window full of mugs and candle sets, its lights switching off. |
+| HX5 | 0:09 | Teacher's desk in an empty classroom on the last day of term, piled with mugs and candles. A wrapped gift drops on top and falls open to reveal a mug. |
+| HX6 | 0:12.5 | Cosy living room at night: sofa with a laptop on a cushion, fairy lights, snow outside the window. Slow push-in. |
+| HX7 | 0:16 | Three loops: stack of books with a steaming mug; potted plant with a frost dusting; craft scissors, ribbon and glitter. Slow orbits. |
+| HX8 | 0:21.5 | Same teacher's desk as HX5, now clear, with a single card and gift tag, snow outside. Slow push-in. |

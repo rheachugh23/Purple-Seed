@@ -5,7 +5,7 @@
 - **Built with:** Higgs (Higgsfield) for the live-action shots · HyperFrames for type, graphics and render
 - **Chip:** 3D (official renders only, no 2D)
 - **Rule:** no people's faces anywhere in the video. Live action shows hands, feet and props only, or people from the chest down
-- **Status:** Storyboard v5 (Pot backgrounds, secondary-colour baubles, Pot-shaped snow) for sign-off: [source/reel/STORYBOARD.md](source/reel/STORYBOARD.md), board page `source/reel/boards/storyboard.html`. Script v3 in [SCRIPT.md](SCRIPT.md)
+- **Status:** Video v1 rendered: `export/class-gift-reel_1080x1920.mp4` (28.5 s). Built from storyboard v5; delivery notes in [source/reel/REVIEW.md](source/reel/REVIEW.md)
 
 ## Folders
 

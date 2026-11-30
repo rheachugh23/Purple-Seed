@@ -1,0 +1,66 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      overflow: hidden;
+    }
+    .s03-panel {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      height: 956px;
+      overflow: hidden;
+    }
+    #s03-top { top: 0; }
+    #s03-bot { top: 964px; }
+    .s03-zoom {
+      position: absolute;
+      inset: 0;
+    }
+    .s03-panel video {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 956px;
+      object-fit: cover;
+      object-position: 50% 12%;
+    }
+    .s03-label {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      text-align: center;
+      font-family: "Inter", sans-serif;
+      font-weight: 700;
+      font-size: 100px;
+      line-height: 0.95;
+      letter-spacing: 0.01em;
+      color: #ffffff;
+      text-shadow: 0 6px 28px rgba(0, 0, 0, 0.5);
+    }
+    #s03-label-top { top: 600px; }
+    #s03-label-bot { top: 1056px; }
+  </style>
+  <div id="root" data-composition-id="s03" data-width="1080" data-height="1920">
+    <div id="s03-top" class="s03-panel">
+      <div id="s03-top-zoom" class="s03-zoom"><video id="s03-top-vid" class="clip" src="assets/higgs/s3a-sofa-last-christmas.mp4" data-start="0" data-duration="2.0" data-track-index="0" muted playsinline data-end="2" data-has-audio="false"></video></div>
+    </div>
+    <div id="s03-bot" class="s03-panel">
+      <div id="s03-bot-zoom" class="s03-zoom"><video id="s03-bot-vid" class="clip" src="assets/higgs/s3b-sofa-this-christmas.mp4" data-start="0" data-duration="2.0" data-track-index="1" muted playsinline data-end="2" data-has-audio="false"></video></div>
+    </div>
+    <div id="s03-label-top" class="s03-label">LAST<br />CHRISTMAS</div>
+    <div id="s03-label-bot" class="s03-label">THIS<br />CHRISTMAS</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s03-top-zoom", { scale: 1.0 }, { scale: 1.04, duration: 2, ease: "none" }, 0);
+      tl.fromTo("#s03-bot-zoom", { scale: 1.0 }, { scale: 1.04, duration: 2, ease: "none" }, 0);
+      tl.fromTo(".s03-label", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "power3.out", stagger: 0.12 }, 0);
+      window.__timelines["s03"] = tl;
+    })();
+  </script>
+</template>

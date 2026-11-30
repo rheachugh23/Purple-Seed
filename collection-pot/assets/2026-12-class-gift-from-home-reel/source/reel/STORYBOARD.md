@@ -14,7 +14,7 @@ rules: The Pot as a background on every brand frame (no plain frames), made fest
 - duration: 2.5s
 - poster: 1.5
 - transition_in: cut
-- status: built
+- status: animated
 - src: compositions/s01-split-cash.html
 - reads: "8:45AM" / "8:45PM" and the "Class rep this Christmas?" sticker are on screen from frame 0 (0-2.5s)
 - sound: plucky music bed enters low; coin drop on the top half; phone buzz on the bottom half
@@ -28,7 +28,7 @@ The hook and thumbnail. Hands only, a mustard sleeve and a gold ring. The phone 
 - duration: 2.5s
 - poster: 1.5
 - transition_in: cut
-- status: built
+- status: animated
 - src: compositions/s02-split-shops.html
 - reads: "11AM" / "5PM" land together (0.0-0.3s) and hold
 - sound: street bustle under the bed; cut on the beat
@@ -40,7 +40,7 @@ The hook and thumbnail. Hands only, a mustard sleeve and a gold ring. The phone 
 - duration: 2s
 - poster: 1.6
 - transition_in: cut
-- status: built
+- status: animated
 - src: compositions/s03-split-sofa.html
 - reads: "LAST CHRISTMAS" (0-0.3s), then "THIS CHRISTMAS" (0.12-0.4s); both hold to 2s
 - sound: music drops out for a beat
@@ -52,7 +52,7 @@ The hook and thumbnail. Hands only, a mustard sleeve and a gold ring. The phone 
 - duration: 3s
 - poster: 2.6
 - transition_in: the bottom panel expands (wipe up)
-- status: built
+- status: animated
 - src: compositions/s04-sorted-sofa.html
 - reads: "No cash in book bags." (0.25-3s); "No trips to the shops." (1.0-3s); "(unless you want to!)" pops (1.55-3s)
 - sound: music opens fully as the panel expands; pop on the aside
@@ -64,7 +64,7 @@ The hook and thumbnail. Hands only, a mustard sleeve and a gold ring. The phone 
 - duration: 2.5s
 - poster: 2.2
 - transition_in: match cut
-- status: built
+- status: animated
 - src: compositions/s05-reveal.html
 - reads: "Sort your / class gift / from home." line by line (0.1-0.7s); "home" leans (0.8s); hold to 2.5s
 - sound: soft whoosh on the cut
@@ -76,7 +76,7 @@ The hook and thumbnail. Hands only, a mustard sleeve and a gold ring. The phone 
 - duration: 2.5s
 - poster: 2.3
 - transition_in: Pot-shaped wipe
-- status: built
+- status: animated
 - src: compositions/s06-step1-pot.html
 - reads: "1 Set up a class Pot" (0-2.5s); "Parents chip in and add a message" (0.15-2.5s); tiles (0.3-2.5s)
 - sound: a pop per message tile
@@ -88,7 +88,7 @@ The hook and thumbnail. Hands only, a mustard sleeve and a gold ring. The phone 
 - duration: 2.5s
 - poster: 2.3
 - transition_in: cut
-- status: built
+- status: animated
 - src: compositions/s07-step2-split.html
 - reads: "2 Split it for the teacher and TA" (0-2.5s); the split (0.6-1.05s); tags (0.95-2.5s)
 - sound: one clean pop on the split; the labels appear once the Pots have separated
@@ -100,7 +100,7 @@ The hook and thumbnail. Hands only, a mustard sleeve and a gold ring. The phone 
 - duration: 3s
 - poster: 2.8
 - transition_in: cut
-- status: built
+- status: animated
 - src: compositions/s08-step3-cards.html
 - reads: "3 Pick a Gift Card they'll love" (0-3s); "100+ to choose from" (0.35-3s); bookworm (0.6s), keen gardener (1.2s), creative one (1.8s)
 - sound: a card flick per label, varied takes
@@ -112,7 +112,7 @@ The hook and thumbnail. Hands only, a mustard sleeve and a gold ring. The phone 
 - duration: 2.5s
 - poster: 2.4
 - transition_in: Pot-shaped wipe
-- status: built
+- status: animated
 - src: compositions/s09-step4-print.html
 - reads: "4 Print the messages with the Gift Card link" (0-2.5s); "Simple." pops (1.4-2.5s)
 - sound: paper rustle; pop on "Simple."
@@ -124,7 +124,7 @@ The hook and thumbnail. Hands only, a mustard sleeve and a gold ring. The phone 
 - duration: 2.5s
 - poster: 2.3
 - transition_in: cut
-- status: built
+- status: animated
 - src: compositions/s10-payoff.html
 - reads: "Make your teacher feel seen." (0.5-2.5s)
 - sound: music lifts; the riser starts
@@ -136,7 +136,7 @@ The hook and thumbnail. Hands only, a mustard sleeve and a gold ring. The phone 
 - duration: 3s
 - poster: 2.8
 - transition_in: cut
-- status: built
+- status: animated
 - src: compositions/s11-end-card.html
 - reads: logo (0-0.35s); "Ready for Christmas." (0.35-3s); CREATE A POT (0.6-3s); collectionpot.com (0.75-3s)
 - sound: riser peaks into the card; pop on the button; the music resolves

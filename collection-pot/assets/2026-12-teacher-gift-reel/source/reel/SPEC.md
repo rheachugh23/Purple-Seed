@@ -1,7 +1,7 @@
 # SPEC: Teacher gift reel (Christmas 2026)
 
 GOAL:    a class rep, tired of the chasing, sees that this year she can sort a gift the teacher will actually love, from her sofa, and taps CREATE A POT.
-OUTPUT:  HyperFrames, 1080 x 1920, 30 fps. Script: ../../script.md (v3.2). VO: ../vo/vo_florence_take1.mp3.
+OUTPUT:  HyperFrames, 1080 x 1920, 30 fps. Script: ../../script.md (v3.2). VO: ../vo/vo_florence_take2.mp3 (take 2, chosen), copied to assets/vo/vo.mp3.
 TIME:    29.5 s x 30 = 885 frames. Music ~100 BPM = 18 frames per beat.
 
 LOOK

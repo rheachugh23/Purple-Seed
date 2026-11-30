@@ -1,9 +1,9 @@
-# Teacher gift reel: script v3.3 (matches storyboard v1)
+# Teacher gift reel: script v3.4 (matches storyboard v1.1)
 
 **Territory:** 2. Poor gift giving, told through the class rep
 **Idea:** at Christmas, the class gift lands on the class rep, with all the chasing that comes with it. After all that, the teacher still gets another mug. This year, sort it from home: thoughtful for her, easy for you.
 **Runtime:** 29.5 s · **Format:** 1080×1920 (9:16), 30 fps · **Chip:** 3D only (official renders and the emailer's Chip images, never AI-generated)
-**VO:** ElevenLabs, voice "Florence" (British female, 30–45, conversational and warm), model eleven_v4. A class rep mum's voice.
+**VO:** ElevenLabs, voice "Florence" (British female, 30–45, conversational and warm), model eleven_v4, take 2. A class rep mum's voice.
 
 No faces: we feel the class rep through her world (the group chat, the kitchen table at night, coins in book bags, the late dash to the shops). The old way plays on White; a gold Pot rolls in and the new way plays on Gold, matching the emailer hero. "Miss Carter" is a made-up teacher and is never shown.
 
@@ -18,7 +18,7 @@ No faces: we feel the class rep through her world (the group chat, the kitchen t
 | 0:16–0:18.5 | **[HF + official render]** Gold. The real Teacher Pot on a phone (cropped from render `106`, no Chip). Small white Pots fly in from the edges and drop into the phone. | Set up a class Pot · Everyone chips in | **VO:** "Set up a class Pot. Everyone chips in." **SFX:** soft pops as each Pot lands. |
 | 0:18.5–0:21.5 | **[HF + emailer image]** Pot wipe to White. Santa Chip holding the emailer's three Gift Cards pops in; the labels build with Pot bullets. Pale blue Pot-snow. | Over 100 Gift Cards · For the bookworm · For the keen gardener · For the creative one | **VO:** "Pick a Gift Card she'll actually love." **SFX:** a card flick on each label. |
 | 0:21.5–0:25 | **[Higgs + HF]** A gold Pot rises and splits the frame at a lean. Top (White): Pot window onto the same desk, now clear with one card; message bubbles pop beside it. Bottom (Gold): Chip back on the sofa. | Thoughtful for her. · Easy for you. · Bubbles: "Thank you Miss Carter!" · "Best teacher ever ⭐" · "Merry Christmas! 💛" | **VO:** "Thoughtful for her. Easy for you." **SFX:** bubble pops, a warm swell in the music. |
-| 0:25–0:29.5 | **[HF]** Gold. Logo animation per the guidelines (the Pot bounces, flips once, lands in the 'O', letters reveal). CREATE A POT button. Chip's headshot (`116`) rises from the bottom edge and winks. Hold. | Collection Pot logo · CREATE A POT | **VO:** "Get it sorted with Collection Pot." **SFX:** a chime on the button. **Music:** resolves on the wink. |
+| 0:25–0:29.5 | **[HF]** Gold. Logo (Pot-icon lockup, Black on Gold): the Pot drops in, bounces once while flipping once, lands, then COLLECTION POT reveals from behind it. CREATE A POT button. Chip's headshot (`116`) rises from the bottom edge and winks. Hold. | Collection Pot logo · CREATE A POT | **VO:** "Get it sorted with Collection Pot." **SFX:** a chime on the button. **Music:** resolves on the wink. |
 
 **VO read:** British English, warm and quick. "You know the drill" is knowing and sympathetic, never a complaint; "another mug" gets a beat before it; lifts and smiles from "This year". ~63 words, 23.5 s, spaced across the 29.5 s.
 **Music:** one festive track (pizzicato, celesta, sleigh bells, ~100 BPM). Sparse for the old way, drops out on the mug, comes back full on the turn. Ducked under VO.

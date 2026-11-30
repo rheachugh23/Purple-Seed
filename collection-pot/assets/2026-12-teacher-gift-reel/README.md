@@ -5,7 +5,7 @@
 **Format:** 1080×1920, 9:16, 30 fps, ≤30 s
 **Chip:** 3D (official renders only; no 2D Chip in this piece)
 **Territory:** 2. Poor gift giving, told through the reluctant class rep
-**Status:** script v3.3 and storyboard v1 ready for review; VO recorded (take 1 placed)
+**Status:** script v3.4 and storyboard v1.1; VO take 2 placed; next: Higgs clips (pricing), music and SFX, animation
 
 ## Files
 - `script.md`: script table (Time stamp / Visual / On screen text / Audio/VO) and Higgs shot list
@@ -30,6 +30,7 @@ None.
 - Partner Gift Card visuals: show them as the emailer does.
 - VO: female (most class reps are mums), recorded in ElevenLabs.
 
-## Waiting on
-- Stacked logo SVG (the Pot as the 'O'), needed for the guideline logo animation. Only linear logos are in `brand/logos/`.
-- Higher-res originals of the two emailer Chip images, if they exist (supplied images are ~1000 px wide screenshots).
+## Decisions (30 Nov)
+- No stacked logo available: the CTA uses the Pot-icon lockup from `brand/logos/`, split into Pot + wordmark and set Black on Gold (approved pair). The Pot leads the animation, as the guideline asks.
+- No higher-res Chip images: the emailer cutouts are upscaled 2x locally (Lanczos + light sharpen), no AI, so Chip is unaltered.
+- VO: take 2.

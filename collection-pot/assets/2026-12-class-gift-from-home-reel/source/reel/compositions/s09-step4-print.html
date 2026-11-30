@@ -38,7 +38,7 @@
       height: 92px;
       flex: none;
     }
-    #s09-num img { width: 88px; height: 92px; }
+    #s09-num svg { position: absolute; inset: 0; width: 88px; height: 92px; }
     #s09-num span {
       position: absolute;
       left: 0;
@@ -48,8 +48,16 @@
       font-family: "Faro Display Lucky", "Inter", sans-serif;
       font-size: 56px;
       line-height: 1;
-      color: #2f2f32;
+      color: #fffcf8;
     }
+    .s09-potdot {
+      display: inline-block;
+      width: 0.27em;
+      height: 0.28em;
+      margin-left: 0.05em;
+      vertical-align: baseline;
+    }
+    .s09-potdot svg { display: block; width: 100%; height: 100%; }
     #s09-title {
       text-align: center;
       font-family: "Faro Display Lucky", "Inter", sans-serif;
@@ -75,10 +83,10 @@
   <div id="root" data-composition-id="s09" data-width="1080" data-height="1920">
     <img id="s09-img" src="assets/higgs/h4-card-overhead.jpg" alt="" />
     <div id="s09-card">
-      <div id="s09-num"><img src="assets/brand/pot.svg" alt="" /><span>4</span></div>
+      <div id="s09-num"><svg viewBox="0 0 50 52" aria-hidden="true"><path fill="#2F2F32" d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z"/></svg><span>4</span></div>
       <div id="s09-title">Print the messages<br />with the Gift Card link</div>
     </div>
-    <div id="s09-simple">Simple.</div>
+    <div id="s09-simple">Simple<span class="s09-potdot"><svg viewBox="0 0 50 52" aria-hidden="true"><path fill="currentColor" d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z"/></svg></span></div>
   </div>
   <script>
     (function () {

@@ -15,20 +15,6 @@
       inset: 0;
       background: #f2b309;
     }
-    #s05-head {
-      position: absolute;
-      left: 120px;
-      top: 290px;
-      width: 840px;
-      text-align: center;
-      font-family: "Faro Display Lucky", "Inter", sans-serif;
-      font-size: 124px;
-      line-height: 1;
-      letter-spacing: -0.01em;
-      color: #2f2f32;
-    }
-    #s05-head .s05-line { display: block; }
-    #s05-home { display: inline-block; }
     #s05-hero-wrap {
       position: absolute;
       left: 0;
@@ -46,25 +32,79 @@
       width: 1360px;
       height: 735px;
     }
+    /* The Pot as a background: a giant Wedding White Pot crops into the top-right corner. */
+    #s05-crop {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .s05-acc {
+      position: absolute;
+    }
+    #s05-acc-solid { left: 868px; top: 318px; width: 124px; height: 129px; }
+    #s05-acc-outline { left: 920px; top: 440px; width: 132px; height: 137px; }
+    #s05-acc-spark1 { left: 832px; top: 292px; width: 40px; height: 40px; }
+    #s05-acc-spark2 { left: 1000px; top: 640px; width: 30px; height: 30px; }
+    #s05-head {
+      position: absolute;
+      left: 120px;
+      top: 300px;
+      width: 760px;
+      font-family: "Faro Display Lucky", "Inter", sans-serif;
+      font-size: 124px;
+      line-height: 1;
+      letter-spacing: -0.01em;
+      color: #2f2f32;
+    }
+    #s05-head .s05-line { display: block; }
+    #s05-home { display: inline-block; }
+    .s05-potdot {
+      display: inline-block;
+      width: 0.27em;
+      height: 0.28em;
+      margin-left: 0.05em;
+      vertical-align: baseline;
+    }
+    .s05-potdot svg { display: block; width: 100%; height: 100%; }
   </style>
   <div id="root" data-composition-id="s05" data-width="1080" data-height="1920">
     <div id="s05-ground"></div>
     <div id="s05-hero-wrap" data-layout-allow-overflow>
       <img id="s05-hero" src="assets/emailer/emailer-hero-chip-sofa.webp" alt="Chip on a sofa holding a phone" />
     </div>
+    <svg id="s05-crop" viewBox="0 0 1080 1920" data-layout-ignore aria-hidden="true">
+      <path fill="#FFFCF8" transform="translate(1540 250) rotate(20) scale(30) translate(-24.57 -26)" d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z"/>
+    </svg>
+    <svg id="s05-acc-solid" class="s05-acc" viewBox="0 0 50 52" data-layout-ignore aria-hidden="true">
+      <path fill="#2F2F32" transform="rotate(16 24.57 26)" d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z"/>
+    </svg>
+    <svg id="s05-acc-outline" class="s05-acc" viewBox="-4 -4 58 60" data-layout-ignore aria-hidden="true">
+      <path fill="none" stroke="#2F2F32" stroke-width="2.4" transform="rotate(-14 24.57 26)" d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z"/>
+    </svg>
+    <svg id="s05-acc-spark1" class="s05-acc" viewBox="-1 -1 2 2" data-layout-ignore aria-hidden="true">
+      <path fill="#F9B910" d="M0 -1C0.12 -0.12 0.12 -0.12 1 0C0.12 0.12 0.12 0.12 0 1C-0.12 0.12 -0.12 0.12 -1 0C-0.12 -0.12 -0.12 -0.12 0 -1Z"/>
+    </svg>
+    <svg id="s05-acc-spark2" class="s05-acc" viewBox="-1 -1 2 2" data-layout-ignore aria-hidden="true">
+      <path fill="#FFFCF8" d="M0 -1C0.12 -0.12 0.12 -0.12 1 0C0.12 0.12 0.12 0.12 0 1C-0.12 0.12 -0.12 0.12 -1 0C-0.12 -0.12 -0.12 -0.12 0 -1Z"/>
+    </svg>
     <div id="s05-head">
       <span class="s05-line">Sort your</span>
       <span class="s05-line">class gift</span>
-      <span class="s05-line">from <span id="s05-home">home.</span></span>
+      <span class="s05-line">from <span id="s05-home">home<span class="s05-potdot"><svg viewBox="0 0 50 52" aria-hidden="true"><path fill="currentColor" d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z"/></svg></span></span></span>
     </div>
   </div>
   <script>
     (function () {
       const tl = gsap.timeline({ paused: true });
+      // The Pot crop sweeps in from the corner as the cut lands.
+      tl.fromTo("#s05-crop", { x: 260, y: -200 }, { x: 0, y: 0, duration: 0.6, ease: "power3.out" }, 0);
       tl.fromTo("#s05-hero", { scale: 1.08 }, { scale: 1.0, duration: 2.5, ease: "power2.out" }, 0);
       tl.fromTo("#s05-head .s05-line", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out", stagger: 0.14 }, 0.1);
       // "home" gets the brand's expressive setting: it lands, then relaxes into a lean.
       tl.fromTo("#s05-home", { rotation: 0 }, { rotation: -6, duration: 0.35, ease: "back.out(3)" }, 0.8);
+      tl.fromTo(".s05-acc", { scale: 0 }, { scale: 1, duration: 0.35, ease: "back.out(2)", stagger: 0.08 }, 0.45);
       window.__timelines["s05"] = tl;
     })();
   </script>

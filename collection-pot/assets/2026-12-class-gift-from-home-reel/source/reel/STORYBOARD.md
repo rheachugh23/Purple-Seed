@@ -4,7 +4,7 @@ duration: 28.5s
 message: "Sort your class gift from home: no cash in book bags, no trips to the shops"
 arc: Old way (split screens) → This Christmas → Reveal → 4 steps → Teacher feels seen → End card
 audience: UK class reps (parents) sorting the teacher's Christmas gift, on Instagram Reels
-rules: No people's faces · 3D Chip only from official renders or the emailer, always in his Santa hat · Copy inside the Reels safe zone
+rules: The Pot as a background on every brand frame (no plain frames) · No people's faces · 3D Chip only from official renders or the emailer, always in his Santa hat · Copy inside the Reels safe zone
 ---
 
 ## Frame 1 — Split: cash (0-2.5s)
@@ -60,7 +60,7 @@ The hook and thumbnail. Hands only, a mustard sleeve and a gold ring. The phone 
 ## Frame 5 — Reveal (10-12.5s)
 
 - act: Act 2: The new way
-- scene: Match cut from the rep's hands holding the phone to Chip holding his phone on his sofa (emailer hero, on gold)
+- scene: Match cut from the rep's hands holding the phone to Chip holding his phone on his sofa (emailer hero, on gold); a giant white Pot crops in from the top right with a small Pot cluster; the full stop in "home." is a Pot
 - duration: 2.5s
 - poster: 2.2
 - transition_in: match cut
@@ -72,7 +72,7 @@ The hook and thumbnail. Hands only, a mustard sleeve and a gold ring. The phone 
 ## Frame 6 — Step 1: set up a class Pot (12.5-15s)
 
 - act: Act 3: The four steps
-- scene: The Teacher Pot on a phone slides up; parents' messages pop in with initials (no photos)
+- scene: On gold, a giant white Pot cuts diagonally behind the phone; the Teacher Pot slides up and parents' messages pop in with initials (no photos)
 - duration: 2.5s
 - poster: 2.3
 - transition_in: Pot-shaped wipe
@@ -84,19 +84,19 @@ The hook and thumbnail. Hands only, a mustard sleeve and a gold ring. The phone 
 ## Frame 7 — Step 2: split it (15-17.5s)
 
 - act: Act 3: The four steps
-- scene: One gold Pot splits into two, labelled TEACHER and TA
+- scene: One Pot splits in two; a giant gold Pot divides the frame so the Teacher Pot lands on white and the TA Pot on gold
 - duration: 2.5s
 - poster: 2.3
 - transition_in: cut
 - status: built
 - src: compositions/s07-step2-split.html
 - reads: "2 Split it for the teacher and TA" (0-2.5s); the split (0.6-1.05s); tags (0.95-2.5s)
-- sound: one clean pop on the split
+- sound: one clean pop on the split; the labels appear once the Pots have separated
 
 ## Frame 8 — Step 3: pick a Gift Card (17.5-20.5s)
 
 - act: Act 3: The four steps
-- scene: The emailer image of Chip with the three Gift Cards, on pink; a label lands under each card
+- scene: The emailer image of Chip with the three Gift Cards, on pink; the round base of a giant white Pot holds the title; a label lands under each card
 - duration: 3s
 - poster: 2.8
 - transition_in: cut
@@ -132,7 +132,7 @@ The hook and thumbnail. Hands only, a mustard sleeve and a gold ring. The phone 
 ## Frame 11 — End card (25.5-28.5s)
 
 - act: Act 4: Payoff and sign-off
-- scene: Logo, Chip in his Santa hat raising a hot chocolate, "Ready for Christmas.", CREATE A POT button
+- scene: Gold; a white Pot rises from the bottom and Chip sits on top of it raising a hot chocolate; "Ready for Christmas." with a Pot full stop; CREATE A POT inside the Pot
 - duration: 3s
 - poster: 2.8
 - transition_in: cut

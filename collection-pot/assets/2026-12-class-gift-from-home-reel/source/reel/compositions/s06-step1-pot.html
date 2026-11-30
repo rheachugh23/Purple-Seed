@@ -7,9 +7,22 @@
     #root {
       position: absolute;
       inset: 0;
-      background: #fffcf8;
+      background: #f9b910;
       overflow: hidden;
     }
+    #s06-defs { position: absolute; width: 0; height: 0; }
+    /* The Pot as a background: a giant Wedding White Pot cuts diagonally behind the phone. */
+    #s06-crop {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .s06-acc { position: absolute; }
+    #s06-acc-outline { left: 40px; top: 1170px; width: 120px; height: 124px; }
+    #s06-acc-spark1 { left: 200px; top: 590px; width: 38px; height: 38px; }
+    #s06-acc-spark2 { left: 900px; top: 1140px; width: 44px; height: 44px; }
     #s06-num {
       position: absolute;
       left: 484px;
@@ -17,7 +30,7 @@
       width: 112px;
       height: 116px;
     }
-    #s06-num img { width: 112px; height: 116px; }
+    #s06-num svg { position: absolute; inset: 0; width: 112px; height: 116px; }
     #s06-num span {
       position: absolute;
       left: 0;
@@ -27,7 +40,7 @@
       font-family: "Faro Display Lucky", "Inter", sans-serif;
       font-size: 72px;
       line-height: 1;
-      color: #2f2f32;
+      color: #fffcf8;
     }
     #s06-title {
       position: absolute;
@@ -53,7 +66,6 @@
       line-height: 1.1;
       letter-spacing: -0.02em;
       color: #2f2f32;
-      opacity: 0.8;
     }
     #s06-phone {
       position: absolute;
@@ -71,7 +83,8 @@
       display: flex;
       gap: 16px;
       align-items: flex-start;
-      box-shadow: 0 16px 36px rgba(47, 47, 50, 0.16);
+      border: 3px solid #2f2f32;
+      box-shadow: 0 16px 36px rgba(47, 47, 50, 0.18);
       font-family: "Inter", sans-serif;
       color: #2f2f32;
     }
@@ -101,7 +114,14 @@
     #s06-tile3 .s06-avatar { background: #a3def5; }
   </style>
   <div id="root" data-composition-id="s06" data-width="1080" data-height="1920">
-    <div id="s06-num"><img src="assets/brand/pot.svg" alt="" /><span>1</span></div>
+    <svg id="s06-defs" aria-hidden="true"><defs><path id="s06-pot" d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z"/><path id="s06-spark" d="M0 -1C0.12 -0.12 0.12 -0.12 1 0C0.12 0.12 0.12 0.12 0 1C-0.12 0.12 -0.12 0.12 -1 0C-0.12 -0.12 -0.12 -0.12 0 -1Z"/></defs></svg>
+    <svg id="s06-crop" viewBox="0 0 1080 1920" data-layout-ignore aria-hidden="true">
+      <use href="#s06-pot" fill="#FFFCF8" transform="translate(1175 1400) rotate(-25) scale(32) translate(-24.57 -26)" />
+    </svg>
+    <svg id="s06-acc-outline" class="s06-acc" viewBox="-4 -4 58 60" data-layout-ignore aria-hidden="true"><use href="#s06-pot" fill="none" stroke="#2F2F32" stroke-width="2.6" transform="rotate(-18 24.57 26)" /></svg>
+    <svg id="s06-acc-spark1" class="s06-acc" viewBox="-1 -1 2 2" data-layout-ignore aria-hidden="true"><use href="#s06-spark" fill="#FFFCF8" /></svg>
+    <svg id="s06-acc-spark2" class="s06-acc" viewBox="-1 -1 2 2" data-layout-ignore aria-hidden="true"><use href="#s06-spark" fill="#F9B910" /></svg>
+    <div id="s06-num"><svg viewBox="0 0 50 52" aria-hidden="true"><use href="#s06-pot" fill="#2F2F32" /></svg><span>1</span></div>
     <div id="s06-title">Set up a class Pot</div>
     <div id="s06-sub">Parents chip in and add a message</div>
     <img id="s06-phone" src="assets/brand/teacher-pot-phone.png" alt="Teacher Pot on a phone" />
@@ -121,11 +141,13 @@
   <script>
     (function () {
       const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s06-crop", { x: 300, y: 260 }, { x: 0, y: 0, duration: 0.6, ease: "power3.out" }, 0);
       tl.fromTo("#s06-num", { scale: 0 }, { scale: 1, duration: 0.3, ease: "back.out(2)" }, 0);
       tl.fromTo("#s06-title", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.05);
       tl.fromTo("#s06-sub", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.15);
       tl.fromTo("#s06-phone", { y: 260, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 0.1);
       tl.fromTo(".s06-tile", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(1.8)", stagger: 0.15 }, 0.3);
+      tl.fromTo(".s06-acc", { scale: 0 }, { scale: 1, duration: 0.35, ease: "back.out(2)", stagger: 0.1 }, 0.5);
       window.__timelines["s06"] = tl;
     })();
   </script>

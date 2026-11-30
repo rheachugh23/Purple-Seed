@@ -10,6 +10,19 @@
       background: #fffcf8;
       overflow: hidden;
     }
+    #s07-defs { position: absolute; width: 0; height: 0; }
+    /* The Pot as a background: a giant Pot of Gold splits the frame, so the two Pots land on opposite colours. */
+    #s07-crop {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .s07-acc { position: absolute; }
+    #s07-acc-outline { left: 92px; top: 1090px; width: 110px; height: 114px; }
+    #s07-acc-spark1 { left: 470px; top: 610px; width: 44px; height: 44px; }
+    #s07-acc-spark2 { left: 960px; top: 820px; width: 40px; height: 40px; }
     #s07-num {
       position: absolute;
       left: 484px;
@@ -17,7 +30,7 @@
       width: 112px;
       height: 116px;
     }
-    #s07-num img { width: 112px; height: 116px; }
+    #s07-num svg { position: absolute; inset: 0; width: 112px; height: 116px; }
     #s07-num span {
       position: absolute;
       left: 0;
@@ -27,7 +40,7 @@
       font-family: "Faro Display Lucky", "Inter", sans-serif;
       font-size: 72px;
       line-height: 1;
-      color: #2f2f32;
+      color: #fffcf8;
     }
     #s07-title {
       position: absolute;
@@ -43,63 +56,59 @@
     }
     .s07-pot {
       position: absolute;
-      top: 660px;
       width: 330px;
       height: 343px;
     }
-    .s07-pot img { width: 330px; height: 343px; }
-    #s07-pot-l { left: 145px; }
-    #s07-pot-r { left: 605px; }
-    .s07-tag {
+    .s07-pot svg { position: absolute; left: -6px; top: -6px; width: 342px; height: 355px; }
+    .s07-pot span {
       position: absolute;
-      top: 1050px;
+      left: 0;
+      top: 178px;
       width: 330px;
-      display: flex;
-      justify-content: center;
-    }
-    .s07-tag span {
-      background: #2f2f32;
-      color: #fffcf8;
+      text-align: center;
       font-family: "Inter", sans-serif;
       font-weight: 600;
-      font-size: 40px;
+      font-size: 44px;
       line-height: 1;
       letter-spacing: 0.025em;
       text-transform: uppercase;
-      padding: 18px 34px;
-      border-radius: 999px;
+      color: #2f2f32;
     }
-    #s07-tag-l { left: 145px; }
-    #s07-tag-r { left: 605px; }
-    #s07-gap {
-      position: absolute;
-      left: 538px;
-      top: 670px;
-      width: 4px;
-      height: 330px;
-      background: repeating-linear-gradient(to bottom, #2f2f32 0 18px, transparent 18px 34px);
-      opacity: 0.35;
-    }
+    #s07-pot-l { left: 120px; top: 640px; }
+    #s07-pot-r { left: 640px; top: 870px; }
   </style>
   <div id="root" data-composition-id="s07" data-width="1080" data-height="1920">
-    <div id="s07-num"><img src="assets/brand/pot.svg" alt="" /><span>2</span></div>
+    <svg id="s07-defs" aria-hidden="true"><defs><path id="s07-pot" d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z"/><path id="s07-spark" d="M0 -1C0.12 -0.12 0.12 -0.12 1 0C0.12 0.12 0.12 0.12 0 1C-0.12 0.12 -0.12 0.12 -1 0C-0.12 -0.12 -0.12 -0.12 0 -1Z"/></defs></svg>
+    <svg id="s07-crop" viewBox="0 0 1080 1920" data-layout-ignore aria-hidden="true">
+      <use href="#s07-pot" fill="#F9B910" transform="translate(1150 1550) rotate(25) scale(38) translate(-24.57 -26)" />
+    </svg>
+    <svg id="s07-acc-outline" class="s07-acc" viewBox="-4 -4 58 60" data-layout-ignore aria-hidden="true"><use href="#s07-pot" fill="none" stroke="#2F2F32" stroke-width="2.6" transform="rotate(14 24.57 26)" /></svg>
+    <svg id="s07-acc-spark1" class="s07-acc" viewBox="-1 -1 2 2" data-layout-ignore aria-hidden="true"><use href="#s07-spark" fill="#F9B910" /></svg>
+    <svg id="s07-acc-spark2" class="s07-acc" viewBox="-1 -1 2 2" data-layout-ignore aria-hidden="true"><use href="#s07-spark" fill="#FFFCF8" /></svg>
+    <div id="s07-num"><svg viewBox="0 0 50 52" aria-hidden="true"><use href="#s07-pot" fill="#2F2F32" /></svg><span>2</span></div>
     <div id="s07-title">Split it for<br />the teacher and TA</div>
-    <div id="s07-gap"></div>
-    <div id="s07-pot-l" class="s07-pot"><img src="assets/brand/pot.svg" alt="" /></div>
-    <div id="s07-pot-r" class="s07-pot"><img src="assets/brand/pot.svg" alt="" /></div>
-    <div id="s07-tag-l" class="s07-tag"><span>Teacher</span></div>
-    <div id="s07-tag-r" class="s07-tag"><span>TA</span></div>
+    <!-- TA sits under Teacher at the start, so the two read as one Pot before the split. -->
+    <div id="s07-pot-r" class="s07-pot">
+      <svg viewBox="-1 -1 51.6 53.6" aria-hidden="true"><use href="#s07-pot" fill="#FFFCF8" stroke="#2F2F32" stroke-width="1.1" /></svg>
+      <span>TA</span>
+    </div>
+    <div id="s07-pot-l" class="s07-pot">
+      <svg viewBox="-1 -1 51.6 53.6" aria-hidden="true"><use href="#s07-pot" fill="#F9B910" /></svg>
+      <span>Teacher</span>
+    </div>
   </div>
   <script>
     (function () {
       const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s07-crop", { x: 280, y: 320 }, { x: 0, y: 0, duration: 0.6, ease: "power3.out" }, 0);
       tl.fromTo("#s07-num", { scale: 0 }, { scale: 1, duration: 0.3, ease: "back.out(2)" }, 0);
       tl.fromTo("#s07-title", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.05);
-      // One Pot in the middle, then it splits into two.
-      tl.fromTo("#s07-pot-l", { x: 230 }, { x: 0, duration: 0.45, ease: "back.out(1.4)" }, 0.6);
-      tl.fromTo("#s07-pot-r", { x: -230 }, { x: 0, duration: 0.45, ease: "back.out(1.4)" }, 0.6);
-      tl.fromTo("#s07-gap", { opacity: 0 }, { opacity: 0.35, duration: 0.2 }, 0.9);
-      tl.fromTo(".s07-tag", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power3.out", stagger: 0.1 }, 0.95);
+      // One Pot in the middle, then it splits: Teacher up-left onto white, TA down-right onto gold.
+      tl.fromTo("#s07-pot-l", { x: 260, y: 115 }, { x: 0, y: 0, duration: 0.5, ease: "back.out(1.4)" }, 0.6);
+      tl.fromTo("#s07-pot-r", { x: -260, y: -115 }, { x: 0, y: 0, duration: 0.5, ease: "back.out(1.4)" }, 0.6);
+      // Labels appear once the Pots have split, so they never sit on top of each other.
+      tl.fromTo(".s07-pot span", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 0.95);
+      tl.fromTo(".s07-acc", { scale: 0 }, { scale: 1, duration: 0.3, ease: "back.out(2)", stagger: 0.08 }, 1.0);
       window.__timelines["s07"] = tl;
     })();
   </script>

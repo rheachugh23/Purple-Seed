@@ -7,9 +7,23 @@
     #root {
       position: absolute;
       inset: 0;
-      background: #fffcf8;
+      background: #f9b910;
       overflow: hidden;
     }
+    #s11-defs { position: absolute; width: 0; height: 0; }
+    /* The Pot as a background: a giant Wedding White Pot rises from the bottom; Chip sits on its flat top. */
+    #s11-crop {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .s11-acc { position: absolute; }
+    #s11-acc-solid { left: 96px; top: 760px; width: 112px; height: 116px; }
+    #s11-acc-outline { left: 872px; top: 640px; width: 124px; height: 128px; }
+    #s11-acc-spark1 { left: 214px; top: 668px; width: 40px; height: 40px; }
+    #s11-acc-spark2 { left: 900px; top: 900px; width: 34px; height: 34px; }
     #s11-logo {
       position: absolute;
       left: 290px;
@@ -17,18 +31,10 @@
       width: 500px;
       height: 43px;
     }
-    #s11-chip {
-      position: absolute;
-      left: 220px;
-      top: 372px;
-      width: 640px;
-      height: 478px;
-      object-fit: contain;
-    }
     #s11-head {
       position: absolute;
       left: 120px;
-      top: 864px;
+      top: 372px;
       width: 840px;
       text-align: center;
       font-family: "Faro Display Lucky", "Inter", sans-serif;
@@ -37,10 +43,25 @@
       letter-spacing: -0.01em;
       color: #2f2f32;
     }
+    .s11-potdot {
+      display: inline-block;
+      width: 0.27em;
+      height: 0.28em;
+      margin-left: 0.05em;
+      vertical-align: baseline;
+    }
+    .s11-potdot svg { display: block; width: 100%; height: 100%; }
+    #s11-chip {
+      position: absolute;
+      left: 255px;
+      top: 615px;
+      width: 640px;
+      height: 478px;
+    }
     #s11-cta-row {
       position: absolute;
       left: 0;
-      top: 1072px;
+      top: 1092px;
       width: 1080px;
       display: flex;
       justify-content: center;
@@ -60,7 +81,7 @@
     #s11-url {
       position: absolute;
       left: 0;
-      top: 1192px;
+      top: 1208px;
       width: 1080px;
       text-align: center;
       font-family: "Inter", sans-serif;
@@ -72,22 +93,31 @@
     }
   </style>
   <div id="root" data-composition-id="s11" data-width="1080" data-height="1920">
+    <svg id="s11-defs" aria-hidden="true"><defs><path id="s11-pot" d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z"/><path id="s11-spark" d="M0 -1C0.12 -0.12 0.12 -0.12 1 0C0.12 0.12 0.12 0.12 0 1C-0.12 0.12 -0.12 0.12 -1 0C-0.12 -0.12 -0.12 -0.12 0 -1Z"/></defs></svg>
+    <svg id="s11-crop" viewBox="0 0 1080 1920" data-layout-ignore aria-hidden="true">
+      <use href="#s11-pot" fill="#FFFCF8" transform="translate(540 1746) scale(26) translate(-24.57 -26)" />
+    </svg>
+    <svg id="s11-acc-solid" class="s11-acc" viewBox="0 0 50 52" data-layout-ignore aria-hidden="true"><use href="#s11-pot" fill="#2F2F32" transform="rotate(-18 24.57 26)" /></svg>
+    <svg id="s11-acc-outline" class="s11-acc" viewBox="-4 -4 58 60" data-layout-ignore aria-hidden="true"><use href="#s11-pot" fill="none" stroke="#2F2F32" stroke-width="2.6" transform="rotate(14 24.57 26)" /></svg>
+    <svg id="s11-acc-spark1" class="s11-acc" viewBox="-1 -1 2 2" data-layout-ignore aria-hidden="true"><use href="#s11-spark" fill="#FFFCF8" /></svg>
+    <svg id="s11-acc-spark2" class="s11-acc" viewBox="-1 -1 2 2" data-layout-ignore aria-hidden="true"><use href="#s11-spark" fill="#FFFCF8" /></svg>
     <img id="s11-logo" src="assets/brand/collection-pot-logo-linear-black.svg" alt="Collection Pot" />
+    <div id="s11-head">Ready for<br />Christmas<span class="s11-potdot"><svg viewBox="0 0 50 52" aria-hidden="true"><use href="#s11-pot" fill="currentColor" /></svg></span></div>
     <img id="s11-chip" src="assets/brand/chip-cocoa-cheers.png" alt="Chip raising a hot chocolate" />
-    <div id="s11-head">Ready for<br />Christmas.</div>
     <div id="s11-cta-row"><div id="s11-cta">Create a Pot</div></div>
     <div id="s11-url">collectionpot.com</div>
   </div>
   <script>
     (function () {
       const tl = gsap.timeline({ paused: true });
+      // The Pot rises into frame, then Chip lands on top of it.
+      tl.fromTo("#s11-crop", { y: 520 }, { y: 0, duration: 0.55, ease: "power3.out" }, 0);
       tl.fromTo("#s11-logo", { y: -20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0);
-      tl.fromTo("#s11-chip", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "back.out(1.4)" }, 0.1);
-      tl.fromTo("#s11-head", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.35);
+      tl.fromTo("#s11-head", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.15);
+      tl.fromTo("#s11-chip", { y: -80, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "back.out(1.6)" }, 0.35);
       tl.fromTo("#s11-cta", { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 0.6);
-      tl.fromTo("#s11-url", { opacity: 0 }, { opacity: 0.8, duration: 0.3 }, 0.75);
-      // Gentle idle sway on Chip once he has landed.
-      tl.fromTo("#s11-chip", { rotation: 0 }, { rotation: 1.5, duration: 0.9, ease: "sine.inOut", yoyo: true, repeat: 1 }, 1.0);
+      tl.fromTo("#s11-url", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.75);
+      tl.fromTo(".s11-acc", { scale: 0 }, { scale: 1, duration: 0.3, ease: "back.out(2)", stagger: 0.08 }, 0.7);
       window.__timelines["s11"] = tl;
     })();
   </script>

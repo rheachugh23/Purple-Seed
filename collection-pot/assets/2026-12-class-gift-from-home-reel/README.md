@@ -5,7 +5,7 @@
 - **Built with:** Higgs (Higgsfield) for the live-action shots · HyperFrames for type, graphics and render
 - **Chip:** 3D (official renders only, no 2D)
 - **Rule:** no people's faces anywhere in the video. Live action shows hands, feet and props only, or people from the chest down
-- **Status:** Storyboard v1 for sign-off: [source/reel/STORYBOARD.md](source/reel/STORYBOARD.md), board page `source/reel/boards/storyboard.html`. Script v3 in [SCRIPT.md](SCRIPT.md)
+- **Status:** Storyboard v2 (Pot backgrounds) for sign-off: [source/reel/STORYBOARD.md](source/reel/STORYBOARD.md), board page `source/reel/boards/storyboard.html`. Script v3 in [SCRIPT.md](SCRIPT.md)
 
 ## Folders
 

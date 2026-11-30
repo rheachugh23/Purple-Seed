@@ -4,10 +4,12 @@
 - **Channel / format:** Instagram Reels · 9:16 · 1080×1920 · 30 fps · 30 s max
 - **Built with:** Higgs (Higgsfield) for the live-action shots · HyperFrames for type, graphics and render
 - **Chip:** 3D (official renders only, no 2D)
-- **Status:** Script draft v1, see [SCRIPT.md](SCRIPT.md)
+- **Status:** Script draft v2, see [SCRIPT.md](SCRIPT.md)
 
 ## Folders
 
 - `SCRIPT.md`: the script, shot list, copy sources and open questions
-- `source/`: the HyperFrames project and the Higgs generations (added once the script is approved)
+- `source/emailer/`: the two emailer images supplied by the client (Chip on the sofa, Chip with Gift Cards)
+- `source/references/`: split-screen "11AM / 8PM" references for the opening
+- `source/`: the HyperFrames project and the Higgs generations will go here once the script is approved
 - `export/`: final files, e.g. `class-gift-reel_1080x1920.mp4`

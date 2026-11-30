@@ -12,7 +12,7 @@
     #root .pot { position: absolute; -webkit-mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; }
     #root .potwin { position: absolute; overflow: hidden;
       -webkit-mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; }
-    #root .potwin img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    #root .potwin img, #root .potwin video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
     #root .disp { position: absolute; font-family: "Faro Display Lucky", sans-serif; color: #2F2F32; letter-spacing: -0.01em; line-height: 1.0; }
     #root .disp .w { display: inline-block; }
     #root .stand { position: absolute; font-family: "Faro Display Lucky", sans-serif; text-transform: uppercase; color: #2F2F32; letter-spacing: 0.02em; }
@@ -27,6 +27,7 @@
     #s5a-phone { position: absolute; left: 500px; top: 250px; width: 540px; }
     #s5a-phone img { width: 100%; display: block; }
     #root .coin { position: absolute; width: 64px; height: 66px; background: #FFFCF8; }
+    #s5a-wipe { left: -960px; top: -590px; width: 3000px; height: 3100px; background: #FFFCF8; z-index: 5; }
 
   </style>
   <div id="root" data-composition-id="s5a" data-width="1080" data-height="1920">
@@ -39,6 +40,7 @@
     <div class="chip" id="s5a-phone"><img src="assets/ui/teacher-pot-phone.png" alt="" /></div>
     <div class="pot coin" id="s5a-c1"></div><div class="pot coin" id="s5a-c2"></div>
     <div class="pot coin" id="s5a-c3"></div><div class="pot coin" id="s5a-c4"></div>
+    <div class="pot" id="s5a-wipe"></div>
 
   </div>
   <script>
@@ -80,9 +82,10 @@
     potSnow(tl, "#s5a-snow", 22, "#FFFCF8", 55, 2.5);
     tl.fromTo("#s5a-phone", { y: 120, opacity: 0 }, { y: 0, opacity: 1, duration: 0.55, ease: "expo.out" }, 0);
     tl.fromTo("#s5a-l1", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "expo.out" }, 0.1);
-    tl.fromTo("#s5a-l2", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "expo.out" }, 1.4);
+    tl.fromTo("#s5a-l2", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "expo.out" }, 0.95);
     [["#s5a-c1", 40, 1500, 1.35], ["#s5a-c2", 980, 1650, 1.5], ["#s5a-c3", 120, 1800, 1.65], ["#s5a-c4", 1000, 220, 1.8]].forEach(([s, x, y, t]) =>
       tl.fromTo(s, { x: x, y: y, rotation: -27, scale: 1 }, { x: 735, y: 700, rotation: 10, scale: 0.4, duration: 0.6, ease: "power3.in" }, t));
+    tl.fromTo("#s5a-wipe", { scale: 0, rotation: -27 }, { scale: 1, rotation: 0, duration: 0.38, ease: "power2.in" }, 2.12);
 
     tl.set({}, {}, 2.5);
     window.__timelines["s5a"] = tl;

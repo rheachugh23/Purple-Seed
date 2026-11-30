@@ -12,7 +12,7 @@
     #root .pot { position: absolute; -webkit-mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; }
     #root .potwin { position: absolute; overflow: hidden;
       -webkit-mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; }
-    #root .potwin img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    #root .potwin img, #root .potwin video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
     #root .disp { position: absolute; font-family: "Faro Display Lucky", sans-serif; color: #2F2F32; letter-spacing: -0.01em; line-height: 1.0; }
     #root .disp .w { display: inline-block; }
     #root .stand { position: absolute; font-family: "Faro Display Lucky", sans-serif; text-transform: uppercase; color: #2F2F32; letter-spacing: 0.02em; }
@@ -24,21 +24,23 @@
 
     #s3-win-wrap { position: absolute; left: 130px; top: 210px; width: 820px; height: 847px; }
     #s3-win { inset: 0; width: 100%; height: 100%; }
-    #s3-tag { position: absolute; left: 470px; top: 245px; width: 150px; height: 155px; }
+    #s3-tag { position: absolute; left: 480px; top: 30px; width: 150px; height: 155px; }
     #s3-tag .pot { inset: 0; background: #F9B910; }
     #s3-tag span { position: absolute; left: 0; right: 0; top: 62px; text-align: center; font-family: "InterCP", sans-serif;
       font-weight: 600; font-size: 34px; letter-spacing: 0.02em; color: #2F2F32; text-transform: uppercase; }
     #s3-title { left: 120px; top: 1090px; width: 880px; font-size: 104px; white-space: nowrap; }
     #s3-chip { left: 20px; top: 1420px; width: 520px; }
+    #s3-flood { left: -1500px; top: -300px; width: 3000px; height: 3100px; background: #F9B910; z-index: 5; }
 
   </style>
   <div id="root" data-composition-id="s3" data-width="1080" data-height="1920">
 
     <div class="layer" id="s3-snow"></div>
-    <div id="s3-win-wrap"><div class="potwin" id="s3-win"><img id="s3-img" src="assets/footage/hx5-desk-piled.png" alt="" /></div>
+    <div id="s3-win-wrap"><div class="potwin" id="s3-win"><img id="s3-img" src="assets/footage/hx5-desk-piled.png" alt="" /><video id="s3-vid" class="clip" src="assets/footage/hx5-desk-piled.mp4" data-start="0" data-duration="3.5" data-track-index="2" muted playsinline></video></div>
       <div id="s3-tag"><div class="pot"></div><span>No. 20</span></div></div>
     <div class="disp" id="s3-title">…another mug.</div>
     <div class="chip" id="s3-chip"><img src="assets/chip/chip-headshot-unhappy.png" alt="" /></div>
+    <div class="pot" id="s3-flood"></div>
 
   </div>
   <script>
@@ -80,10 +82,10 @@
     potSnow(tl, "#s3-snow", 22, "#A3DEF5", 33, 3.5);
     words("#s3-title");
     tl.fromTo("#s3-win-wrap", { rotation: -10 }, { rotation: -10, duration: 0.01 }, 0);
-    tl.fromTo("#s3-img", { scale: 1.0 }, { scale: 1.06, duration: 3.5, ease: "none" }, 0);
-    tl.fromTo("#s3-tag", { scale: 0, rotation: -27 }, { scale: 1, rotation: 10, duration: 0.5, ease: "back.out(2)" }, 2.1);
+    tl.fromTo("#s3-tag", { scale: 0, rotation: -27 }, { scale: 1, rotation: 10, duration: 0.5, ease: "back.out(2)" }, 2.75);
     relax(tl, "#s3-title", 2.25);
     tl.fromTo("#s3-chip", { y: 700 }, { y: 0, duration: 0.6, ease: "expo.out" }, 2.4);
+    tl.fromTo("#s3-flood", { x: -1500, rotation: -120 }, { x: 1040, rotation: 0, duration: 0.42, ease: "power1.in" }, 3.08);
 
     tl.set({}, {}, 3.5);
     window.__timelines["s3"] = tl;

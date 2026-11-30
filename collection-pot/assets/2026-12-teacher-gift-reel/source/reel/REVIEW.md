@@ -1,0 +1,22 @@
+# REVIEW: Teacher gift reel, draft 1 (30 Nov 2026)
+
+## Creative calls
+- Territory 2 (poor gift giving), told through the reluctant class rep; no faces. Storyline chosen by the client in script rounds v1–v3.
+- The old way plays on White; a gold Pot rolls over it and the new way plays on Gold, matching the emailer hero (sofa Chip on gold).
+- Every transition is a Pot: window carry (s1→s2→s3), gold Pot roll (s3→s4), white Pot growth (s5a→s5b), gold Pot rise and flood (s6→s7). Transitions sit at the end of the outgoing scene so nothing disappears before the wipe.
+- Higgs clips (Seedance 2.5, 1080p, from the approved stills) on the three shots where motion matters: kitchen table (phone lights up), the gift dropping and opening to a mug, the clear desk push-in. The three chores shots stay stills with a push, cut on the VO.
+- Logo: no stacked logo exists, so the Pot-icon lockup is split and set Black on Gold; the Pot drops, bounces once while flipping once, lands, and the wordmark reveals from behind it.
+- VO: Florence take 2, cut at its own silences and placed on the beats.
+
+## Measured vs looked at
+- `check --safe-zone reels`: 0 errors, 0 warnings (lint, runtime, layout, motion, contrast, craft).
+- Looked at: review beat sheet, all seven seam strips, then the three fixed seams again.
+- Sound was measured (levels of the music bed), not heard. Music is ducked to 0.3 under VO, dips to 0.04 from 10.85–12.45 s for the mug beat, returns at 0.36 and lifts to 0.6 for the ending.
+
+## Weakest shots
+- s3 0:09–0:11: the bottom half is empty while the gift drops; the clip carries the motion, but a small "And after all that…" line could fill it.
+- s5a: the phone is a still render; a live Pot-total counter on the screen would make "Everyone chips in" land harder.
+- The two emailer Chip images are ~1000 px screenshots upscaled 2x (Lanczos, no AI); slightly soft at full size.
+
+## Open
+- SFX are the bundled Pixabay set (pop, whoosh, click, sparkle, chime). Six Epidemic Sound effects (phone buzz, coins, shop bell, mug on wood, sleigh bells, pen scribble) were licensed through Higgs, and pdn.epidemicsound.com is now allowed, but fetching them was blocked by this session's permission check. Swap them in once allowed.

@@ -12,7 +12,7 @@
     #root .pot { position: absolute; -webkit-mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; }
     #root .potwin { position: absolute; overflow: hidden;
       -webkit-mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; }
-    #root .potwin img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    #root .potwin img, #root .potwin video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
     #root .disp { position: absolute; font-family: "Faro Display Lucky", sans-serif; color: #2F2F32; letter-spacing: -0.01em; line-height: 1.0; }
     #root .disp .w { display: inline-block; }
     #root .stand { position: absolute; font-family: "Faro Display Lucky", sans-serif; text-transform: uppercase; color: #2F2F32; letter-spacing: 0.02em; }
@@ -86,11 +86,13 @@
     potSnow(tl, "#s2-snow", 26, "#A3DEF5", 22, 4.5);
     tl.fromTo("#s2-win-wrap", { rotation: 10 }, { rotation: 10, duration: 0.01 }, 0);
     tl.set("#s2-i1", { opacity: 1 }, 0).set("#s2-i1", { opacity: 0 }, 1.4).set("#s2-i2", { opacity: 1 }, 1.4)
-      .set("#s2-i2", { opacity: 0 }, 2.45).set("#s2-i3", { opacity: 1 }, 2.45);
-    [["#s2-i1", 0, 1.4], ["#s2-i2", 1.4, 1.05], ["#s2-i3", 2.45, 2.05]].forEach(([s, t, d]) => tl.fromTo(s, { scale: 1.12 }, { scale: 1.0, duration: d, ease: "power2.out" }, t));
-    [["#s2-t1", 0.1], ["#s2-t2", 1.45], ["#s2-t3", 2.45]].forEach(([s, t]) =>
+      .set("#s2-i2", { opacity: 0 }, 2.3).set("#s2-i3", { opacity: 1 }, 2.3);
+    [["#s2-i1", 0, 1.4], ["#s2-i2", 1.4, 0.9], ["#s2-i3", 2.3, 1.8]].forEach(([s, t, d]) => tl.fromTo(s, { scale: 1.12 }, { scale: 1.0, duration: d, ease: "power2.out" }, t));
+    [["#s2-t1", 0.1], ["#s2-t2", 1.45], ["#s2-t3", 2.3]].forEach(([s, t]) =>
       tl.fromTo(s, { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "expo.out" }, t));
     pop(tl, "#s2-chip", 0.5);
+    tl.fromTo(["#s2-tally", "#s2-chip"], { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "power2.in", immediateRender: false }, 4.3);
+    tl.fromTo("#s2-win-wrap", { x: 0, y: 0, scale: 1, rotation: 10 }, { x: 0, y: 83, scale: 1.3226, rotation: -10, duration: 0.4, ease: "power3.inOut", immediateRender: false }, 4.1);
 
     tl.set({}, {}, 4.5);
     window.__timelines["s2"] = tl;

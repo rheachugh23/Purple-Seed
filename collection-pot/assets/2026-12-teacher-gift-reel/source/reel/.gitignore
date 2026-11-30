@@ -1,3 +1,4 @@
 .hyperframes/artifacts/
 .hyperframes/cache/
 .hyperframes/video-state-lock
+.transcode-cache/

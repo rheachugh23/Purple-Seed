@@ -12,7 +12,7 @@
     #root .pot { position: absolute; -webkit-mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; }
     #root .potwin { position: absolute; overflow: hidden;
       -webkit-mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; }
-    #root .potwin img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    #root .potwin img, #root .potwin video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
     #root .disp { position: absolute; font-family: "Faro Display Lucky", sans-serif; color: #2F2F32; letter-spacing: -0.01em; line-height: 1.0; }
     #root .disp .w { display: inline-block; }
     #root .stand { position: absolute; font-family: "Faro Display Lucky", sans-serif; text-transform: uppercase; color: #2F2F32; letter-spacing: 0.02em; }
@@ -22,8 +22,6 @@
 
     #root { --ground: #F9B910; }
 
-    #s4-flood { position: absolute; left: -1500px; top: -300px; width: 3000px; height: 3100px; background: #F9B910; }
-    #s4-white { position: absolute; inset: 0; background: #FFFCF8; }
     #s4-stand { left: 120px; top: 300px; width: 840px; font-size: 44px; }
     #s4-title { left: 120px; top: 380px; width: 860px; font-size: 124px; }
     #s4-sofa { left: -230px; top: 800px; width: 1540px; filter: none; }
@@ -31,8 +29,6 @@
   </style>
   <div id="root" data-composition-id="s4" data-width="1080" data-height="1920">
 
-    <div class="layer" id="s4-white"></div>
-    <div class="pot" id="s4-flood"></div>
     <div class="layer" id="s4-snow"></div>
     <div class="stand" id="s4-stand">Class reps, this one's for you</div>
     <div class="disp" id="s4-title">Sort your<br />class gift<br />from home</div>
@@ -75,13 +71,13 @@
 
     const tl = gsap.timeline({ paused: true });
 
-    tl.fromTo("#s4-flood", { x: -1700, rotation: -120 }, { x: 1040, rotation: 0, duration: 0.7, ease: "power2.inOut" }, 0);
-    tl.fromTo("#s4-white", { opacity: 1 }, { opacity: 0, duration: 0.15, ease: "none" }, 0.55);
     potSnow(tl, "#s4-snow", 26, "#FFFCF8", 44, 3.5);
     words("#s4-title");
-    tl.fromTo("#s4-stand", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, 0.55);
-    relax(tl, "#s4-title", 0.65);
-    tl.fromTo("#s4-sofa", { y: 160, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "expo.out" }, 0.45);
+    tl.fromTo("#s4-stand", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, 0.15);
+    relax(tl, "#s4-title", 0.3);
+    tl.fromTo("#s4-sofa", { y: 160, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "expo.out" }, 0.2);
+    tl.fromTo(["#s4-title", "#s4-stand"], { opacity: 1 }, { opacity: 0, duration: 0.25, ease: "power2.in", immediateRender: false }, 3.2);
+    tl.fromTo("#s4-sofa", { y: 0 }, { y: 900, duration: 0.35, ease: "power3.in", immediateRender: false }, 3.15);
 
     tl.set({}, {}, 3.5);
     window.__timelines["s4"] = tl;

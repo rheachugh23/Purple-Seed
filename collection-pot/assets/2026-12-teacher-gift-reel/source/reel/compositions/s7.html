@@ -12,7 +12,7 @@
     #root .pot { position: absolute; -webkit-mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; }
     #root .potwin { position: absolute; overflow: hidden;
       -webkit-mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; }
-    #root .potwin img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    #root .potwin img, #root .potwin video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
     #root .disp { position: absolute; font-family: "Faro Display Lucky", sans-serif; color: #2F2F32; letter-spacing: -0.01em; line-height: 1.0; }
     #root .disp .w { display: inline-block; }
     #root .stand { position: absolute; font-family: "Faro Display Lucky", sans-serif; text-transform: uppercase; color: #2F2F32; letter-spacing: 0.02em; }
@@ -86,8 +86,8 @@
     tl.fromTo("#s7-pot-img", { y: -90 }, { y: 0, duration: 0.22, ease: "power2.in", immediateRender: false }, 0.77);
     tl.fromTo("#s7-pot-img", { rotation: 0 }, { rotation: 360, duration: 0.44, ease: "power1.inOut" }, 0.55);
     tl.fromTo("#s7-word-img", { x: -700 }, { x: 0, duration: 0.6, ease: "expo.out" }, 1.0);
-    tl.fromTo("#s7-btn", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.6)" }, 1.55);
-    tl.fromTo("#s7-chip", { y: 1000 }, { y: 0, duration: 0.8, ease: "expo.out" }, 1.85);
+    tl.fromTo("#s7-btn", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.6)" }, 1.15);
+    tl.fromTo("#s7-chip", { y: 1000 }, { y: 0, duration: 0.8, ease: "expo.out" }, 1.5);
 
     tl.set({}, {}, 4.5);
     window.__timelines["s7"] = tl;

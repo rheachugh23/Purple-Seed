@@ -4,7 +4,7 @@ duration: 28.5s
 message: "Sort your class gift from home: no cash in book bags, no trips to the shops"
 arc: Old way (split screens) → This Christmas → Reveal → 4 steps → Teacher feels seen → End card
 audience: UK class reps (parents) sorting the teacher's Christmas gift, on Instagram Reels
-rules: The Pot as a background on every brand frame (no plain frames), made festive with fairy lights on the Pot edges, Pot baubles and snow (gold, black and Wedding White only) · No people's faces · 3D Chip only from official renders or the emailer, always in his Santa hat · Copy inside the Reels safe zone
+rules: The Pot as a background on every brand frame (no plain frames), made festive with fairy lights on the Pot edges, Pot baubles in secondary colours (only on white or pink, never on gold) and snow; Step 3 is plain pink · No people's faces · 3D Chip only from official renders or the emailer, always in his Santa hat · Copy inside the Reels safe zone
 ---
 
 ## Frame 1 — Split: cash (0-2.5s)
@@ -96,7 +96,7 @@ The hook and thumbnail. Hands only, a mustard sleeve and a gold ring. The phone 
 ## Frame 8 — Step 3: pick a Gift Card (17.5-20.5s)
 
 - act: Act 3: The four steps
-- scene: The emailer image of Chip with the three Gift Cards, on pink; the round base of a giant white Pot holds the title; a label lands under each card
+- scene: The emailer image of Chip with the three Gift Cards, on plain pink; a garland of fairy lights across the top with coloured Pot baubles; a label lands under each card
 - duration: 3s
 - poster: 2.8
 - transition_in: cut
@@ -132,7 +132,7 @@ The hook and thumbnail. Hands only, a mustard sleeve and a gold ring. The phone 
 ## Frame 11 — End card (25.5-28.5s)
 
 - act: Act 4: Payoff and sign-off
-- scene: Gold; a white Pot rises from the bottom and Chip sits on top of it raising a hot chocolate; "Ready for Christmas." with a Pot full stop; CREATE A POT inside the Pot
+- scene: Wedding White; a Pot of Gold strung with fairy lights rises from the bottom and Chip sits on top of it raising a hot chocolate; coloured Pot baubles above; "Ready for Christmas." with a Pot full stop; CREATE A POT (black button) inside the Pot
 - duration: 3s
 - poster: 2.8
 - transition_in: cut

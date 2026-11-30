@@ -4,7 +4,8 @@
 - **Channel / format:** Instagram Reels · 9:16 · 1080×1920 · 30 fps · 30 s max
 - **Built with:** Higgs (Higgsfield) for the live-action shots · HyperFrames for type, graphics and render
 - **Chip:** 3D (official renders only, no 2D)
-- **Status:** Script draft v2, see [SCRIPT.md](SCRIPT.md)
+- **Rule:** no people's faces anywhere in the video. Live action shows hands, feet and props only, or people from the chest down
+- **Status:** Script draft v3 (no faces), see [SCRIPT.md](SCRIPT.md)
 
 ## Folders
 

@@ -1,6 +1,6 @@
 # Script: "Sort your class gift from home" (Instagram Reel)
 
-**Status:** Draft v2, for review (v1 answers: partner logos ✓, emailer images shared ✓, "No cash in book bags." ✓)
+**Status:** Draft v3, for review (v1 answers: partner logos ✓, emailer images shared ✓, "No cash in book bags." ✓ · v3: no faces)
 **Campaign:** Christmas 2026, the class-gift emailer "Sort your class gift from home…"
 **Format:** Instagram Reel, 9:16, 1080×1920, 30 fps, **28.5 s** (cap 30 s)
 **Audience:** Class reps (parents) sorting the teacher's Christmas gift
@@ -35,22 +35,24 @@ References: `source/references/split-template-0*.webp`
 - **Colours and type:** Work Bash Black `#2F2F32` type and the Pot of Gold `#F9B910` CTA pill. Headlines in Faro Display, sentence case. Labels and the button in Inter SemiBold, uppercase.
 - **Chip wears the Santa hat throughout:** the two emailer images, plus render 107 (hat, cheers with hot cocoa) on the end card. Chip doesn't appear in step 1, so there is never a hat-less Chip in the reel.
 - **Live action (Higgs):** a warm UK home at Christmas, lived-in rather than glossy, with one consistent grade across all shots and the same class rep in every shot.
+- **No faces, anywhere.** No person's face appears in the reel, including passers-by and the teacher. People are shown only through hands, sleeves, feet and props, or from below the shoulders. The framing does this on purpose: overhead, low angles and tight crops, with locked-off cameras that never tilt up. The in-app message tiles use initials, not profile photos.
+- **How we know it's the same rep:** their wardrobe, since we never see a face. They wear a mustard cable-knit jumper (a nod to Pot of Gold), a thin gold ring on the right hand, a dark green coat and tan ankle boots, and fuzzy socks at home.
 - **Transitions:** a match cut from the rep's sofa to Chip's sofa, then Pot-shaped mask wipes. Calm and intentional (brand motion rules).
 
 ## Script
 
 | # | Time | Picture | On-screen copy | Source | Sound |
 |---|---|---|---|---|---|
-| 1 | 0.0–2.5 | **SPLIT · CASH.** The same kitchen table, same camera. **Top:** morning, tidy table, coffee, a school bag; the rep drops the first coins into an envelope for the class gift. **Bottom:** night, the table buried in coins, crumpled notes and envelopes; the phone buzzes and the rep rubs their temples | **8:45AM** / **8:45PM** · sticker on the divider: **CLASS REP THIS CHRISTMAS?** | Higgs S1a / S1b | Coin drop on the top half, phone buzz on the bottom. Music low and plucky |
-| 2 | 2.5–5.0 | **SPLIT · SHOPS.** The same spot on a UK high street, same camera. **Top:** grey, drizzly late morning; the rep with an umbrella and a list. **Bottom:** dark, Christmas lights on, wet pavement; the rep is still there, arms full of bags, frazzled | **11AM** / **5PM** | Higgs S2a / S2b | Street bustle |
-| 3 | 5.0–7.0 | **SPLIT · SOFA (the twist).** The same sofa, same camera. **Top:** the rep collapsed, coat still on, bags and receipts on the floor. **Bottom:** the rep relaxed under a blanket with a hot chocolate, smiling at their phone | **LAST CHRISTMAS** / **THIS CHRISTMAS** | Higgs S3a / S3b | Music drops out for a beat |
-| 4 | 7.0–10.0 | The bottom half grows to fill the frame: this Christmas, sorted from the sofa | **No cash in book bags.** / **No trips to the shops.** then a pop-in: *(unless you want to!)* | Higgs S3b, full frame | **Music opens properly here.** Pop on the aside |
-| 5 | 10.0–12.5 | **REVEAL.** Match cut from the rep on the sofa holding a phone to Chip on his sofa holding a phone (the emailer hero, on Gold) | **Sort your class gift** / **from home.** ("home" in the brand's expressive bounce) | Emailer hero image | Soft whoosh on the cut |
-| 6 | 12.5–15.0 | **STEP 1.** White frame. The phone with the Teacher Pot (cropped from render 106) slides up, and parents' message tiles pop in around it | **1  Set up a class Pot** / *Parents chip in and add a message* | Render 106 (phone only) · HyperFrames tiles | A pop per tile |
+| 1 | 0.0–2.5 | **SPLIT · CASH.** The same kitchen table, same camera, hands only. **Top:** morning, tidy table, coffee, a school bag; the rep's hand (mustard sleeve, gold ring) drops the first coins into an envelope for the class gift. **Bottom:** night, the table buried in coins, crumpled notes and envelopes; one hand sorts coins into piles while the phone buzzes beside it with notifications stacking up | **8:45AM** / **8:45PM** · sticker on the divider: **CLASS REP THIS CHRISTMAS?** | Higgs S1a / S1b | Coin drop on the top half, phone buzz on the bottom. Music low and plucky |
+| 2 | 2.5–5.0 | **SPLIT · SHOPS.** The same spot on a UK high-street pavement, framed at knee height so only legs, bags and puddles are in shot. **Top:** grey, drizzly late morning; the rep's tan boots and one shopping bag, setting off. **Bottom:** dark, Christmas lights reflected in the puddles; the same boots, now with five bulging bags dragging at their sides, shuffling | **11AM** / **5PM** | Higgs S2a / S2b | Street bustle |
+| 3 | 5.0–7.0 | **SPLIT · SOFA (the twist).** The same sofa, same camera, framed from the chest down. **Top:** the rep slumped, coat and boots still on, an arm flopped over the sofa arm, bags and receipts dumped on the floor. **Bottom:** the rep relaxed, feet up in fuzzy socks under a blanket, a hot chocolate on the side table, both hands holding the phone at their chest | **LAST CHRISTMAS** / **THIS CHRISTMAS** | Higgs S3a / S3b | Music drops out for a beat |
+| 4 | 7.0–10.0 | The bottom half grows to fill the frame: this Christmas, sorted from the sofa (still chest down, no face) | **No cash in book bags.** / **No trips to the shops.** then a pop-in: *(unless you want to!)* | Higgs S3b, full frame | **Music opens properly here.** Pop on the aside |
+| 5 | 10.0–12.5 | **REVEAL.** Match cut from the rep's hands holding the phone at their chest to Chip holding his phone at his chest on his sofa (the emailer hero, on Gold) | **Sort your class gift** / **from home.** ("home" in the brand's expressive bounce) | Emailer hero image | Soft whoosh on the cut |
+| 6 | 12.5–15.0 | **STEP 1.** White frame. The phone with the Teacher Pot (cropped from render 106) slides up, and parents' message tiles pop in around it, each with an initials avatar (no photos) | **1  Set up a class Pot** / *Parents chip in and add a message* | Render 106 (phone only) · HyperFrames tiles | A pop per tile |
 | 7 | 15.0–17.5 | **STEP 2.** One gold Pot splits neatly into two, labelled TEACHER and TA | **2  Split it for** / **the teacher and TA** | HyperFrames (Pot device) | One clean pop on the split |
 | 8 | 17.5–20.5 | **STEP 3.** The emailer image of Chip holding the three Gift Cards, on pink. Each card lifts in turn with its label, about 1 s each | **3  Pick a Gift Card** / **they'll love** · tag: *100+ to choose from* · *For the bookworm* · *For the keen gardener* · *For the creative one* | Emailer Gift Cards image (Waterstones, National Garden Gift Vouchers, Hobbycraft) | A card flick per card, varied takes |
-| 9 | 20.5–23.0 | **STEP 4.** Back at the kitchen table from shot 1, now calm and tidy, seen from above. The rep tucks printed messages and the Gift Card link into a Christmas card | **4  Print the messages** / **with the Gift Card link** then **Simple.** | Higgs H4 | Paper rustle |
-| 10 | 23.0–25.5 | **PAYOFF.** A classroom at the end of term, with paper snowflakes on the windows. The teacher, with the TA beside her, opens the card, reads it and puts a hand on her heart | **Make your teacher** / **feel seen.** | Higgs H5 | Music lifts. The riser starts |
+| 9 | 20.5–23.0 | **STEP 4.** Back at the kitchen table from shot 1, now calm and tidy, seen from above, hands only. The rep tucks printed messages and the Gift Card link into a Christmas card | **4  Print the messages** / **with the Gift Card link** then **Simple.** | Higgs H4 | Paper rustle |
+| 10 | 23.0–25.5 | **PAYOFF.** A teacher's desk at the end of term, with paper snowflakes on the window behind it, framed from the chest down. The teacher's hands open the card and unfold the printed messages. A second pair of hands (the TA) leans in to read, then the teacher's hand goes to her heart | **Make your teacher** / **feel seen.** | Higgs H5 | Music lifts. The riser starts |
 | 11 | 25.5–28.5 | **END CARD.** White. The Pot pops into the "O" of the logo, Chip raises his hot chocolate, and the button lands | **Ready for Christmas.** · [**CREATE A POT**] · collectionpot.com | Linear logo + render 107 · HyperFrames | Pop on the Pot. The music resolves on the button |
 
 **Timing and layout:**
@@ -63,6 +65,15 @@ References: `source/references/split-template-0*.webp`
 - The split-screen opening replaces the single hook shot and the two old-way shots.
 - The rep relaxing on the sofa is now the THIS CHRISTMAS half, so the separate claim shot is gone.
 - "Giving you both time back this Christmas." moves to the Instagram caption, because the sofa beat now shows it.
+
+**Changes in v3 (no faces):**
+- Every live-action shot is reframed to hands, legs, feet and props, or from the chest down.
+- The high street is shot at knee height, so passers-by are never in frame above the waist.
+- The teacher's reaction is now her hands and a hand on her heart.
+- The rep is recognised by their wardrobe instead of a face.
+- The match cut is now hands holding a phone to Chip holding his phone.
+- The step 1 message tiles use initials instead of profile photos.
+- The copy and timing are unchanged.
 
 ## Where the copy comes from
 
@@ -92,7 +103,7 @@ Brand checks: capital P in Pot · "Gift Card" capitalised as in the emailer · n
 ## Higgs shot list (live action)
 
 **How we keep the template's matched framing:**
-1. Make the rep a character reference first, so the same person appears in every shot.
+1. Make a **wardrobe reference** for the rep first: mustard cable-knit sleeves, a thin gold ring on the right hand, a dark green coat, tan ankle boots and fuzzy socks. That's how the same person carries through shots without a face.
 2. For each pair, generate the top still.
 3. Edit that same still into the bottom one, changing only the time of day and the mess. This keeps the camera, lens and set identical.
 4. Animate each still with image-to-video, using only small, natural movement.
@@ -101,17 +112,18 @@ Brand checks: capital P in Pot · "Gift Card" capitalised as in the emailer · n
 - Split halves are generated **square (1:1)** and cropped to their 1080×956 panel. S3b, H4 and H5 are generated at **9:16**.
 - The shots contain **no text, logos or Chip**. All of that is added in HyperFrames.
 - Setting: UK, warm and lived-in.
+- **No faces.** Every prompt fixes the framing so a face can't be in shot: overhead, knee height or chest down, with a locked-off camera that never tilts up. Every prompt also excludes faces and heads. Each still is checked for faces, including people in the background and reflections, before it's animated, and each clip is checked again after.
 
 | Shot | Length | Framing | Prompt direction |
 |---|---|---|---|
-| S1a | 2.5 s | 1:1, locked-off, three-quarter view of the kitchen table | Morning daylight, tidy table, mug of coffee, child's school bag on a chair. The rep's hand drops a few coins into a plain paper envelope. Calm |
-| S1b | 2.5 s | Same as S1a | Same table at night under a warm pendant lamp. Coins, crumpled notes and torn envelopes everywhere, a scribbled list. The phone buzzes face up and the rep rubs their temples |
-| S2a | 2.5 s | 1:1, locked-off from across a UK high street | Grey, drizzly late morning, Christmas shoppers, shop windows. The rep, with an umbrella and a list in hand, sets off with purpose |
-| S2b | 2.5 s | Same as S2a | Same street after dark, Christmas lights overhead, wet reflections. The rep is still there with an armful of shopping bags, frazzled, checking their phone |
-| S3a | 2 s | 1:1, locked-off, living room sofa with the tree in the background | Night. The rep is slumped on the sofa, coat still on, eyes closed, shopping bags and receipts dumped on the floor |
-| S3b | 5 s | 9:16 (cropped for the split, then shown full frame) | Same sofa and room. The rep is relaxed with feet up under a blanket, hot chocolate in hand, smiling at their phone. Fairy lights twinkle. Gentle, calm |
-| H4 | 2.5 s | 9:16, overhead on the kitchen table from S1 | Calm and tidy now. The rep's hands fold a printed sheet of messages into a Christmas card next to a hot chocolate. Shallow depth of field |
-| H5 | 2.5 s | 9:16, classroom | Primary school classroom at the end of term, paper snowflakes on the windows. The teacher, with the TA beside her, opens a card, reads it, smiles and puts a hand on her heart. Soft window light |
+| S1a | 2.5 s | 1:1, locked-off, high three-quarter view of the kitchen table, only hands and forearms in frame | Morning daylight, tidy table, mug of coffee, child's school bag on a chair. A hand in a mustard knit sleeve with a thin gold ring drops a few coins into a plain paper envelope. Calm |
+| S1b | 2.5 s | Same as S1a | Same table at night under a warm pendant lamp. Coins, crumpled notes and torn envelopes everywhere, a scribbled list. The same hand sorts coins into piles while the phone beside it lights up and buzzes again and again |
+| S2a | 2.5 s | 1:1, locked-off at knee height on a UK high-street pavement; nothing above the waist in frame | Grey, drizzly late morning, wet paving, shop doorways. Tan ankle boots and the hem of a dark green coat stride into frame carrying one shopping bag. Other shoppers' legs pass, out of focus |
+| S2b | 2.5 s | Same as S2a | Same spot after dark, Christmas lights reflected in the puddles. The same boots and coat hem, now with five bulging shopping bags dragging at the sides, shuffling to a stop |
+| S3a | 2 s | 1:1, locked-off on the living-room sofa, framed from the chest down, tree lights blurred behind | Night. The rep is slumped, coat still on, tan boots still on, one arm flopped over the sofa arm. Shopping bags and receipts are dumped on the floor |
+| S3b | 5 s | 9:16, same sofa, chest down (cropped for the split, then shown full frame) | The mustard jumper now, feet up in fuzzy socks under a blanket, a hot chocolate on the side table. Both hands hold the phone at chest height, thumbs tapping. Fairy lights twinkle. Gentle, calm |
+| H4 | 2.5 s | 9:16, straight overhead on the kitchen table from S1, hands only | Calm and tidy now. The hands in the mustard sleeves fold a printed sheet of messages into a Christmas card next to a hot chocolate. Shallow depth of field |
+| H5 | 2.5 s | 9:16, teacher's desk, chest down, paper snowflakes on the window behind | End of term. The teacher's hands (cardigan sleeves) open a Christmas card and unfold the printed messages. A second pair of hands, the TA's, leans in to point at a message. The teacher's hand rises to rest on her heart. Soft window light |
 
 ## Chip images used
 

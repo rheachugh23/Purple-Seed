@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "5dafa0bc-9e8d-438b-a636-46bf8e5b4dba",
-  "currentRevision": "a15cecea-dc1a-4294-b9b9-2eda8ff52072",
+  "currentRevision": "9c9101b7-cc61-48fc-8ca3-1284c32d9221",
   "pendingChanges": false,
   "files": {
     "AGENTS.md": {
@@ -229,8 +229,8 @@
       "content": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/40/408d0f047ab0f17c5ae35db0565deb817d6ce39e826d83be363d8dc2aae02e99"
     },
     "REVIEW.md": {
-      "hash": "0ed2f0c38a8a1c1ac36deac2bbbc17f0af42cec06a1b477b0835acf8278ccd96",
-      "content": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/0e/0ed2f0c38a8a1c1ac36deac2bbbc17f0af42cec06a1b477b0835acf8278ccd96"
+      "hash": "9df779f959cddc01495f89d4fc51aa5ca0739460cd4c67a9b58af783d83e3b83",
+      "content": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/9d/9df779f959cddc01495f89d4fc51aa5ca0739460cd4c67a9b58af783d83e3b83"
     }
   },
   "revisions": {
@@ -604,6 +604,21 @@
         "index.html": {
           "before": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/08/08935e1c51724cff1759f4eb3e624227cf9ae908c2a06b6fc47eef03012f14a2",
           "after": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/48/48daa52e04e3666054ebe5bb4d450af6ef0d2c7890e32bfb56e16dd169fcf81d"
+        }
+      }
+    },
+    "9c9101b7-cc61-48fc-8ca3-1284c32d9221": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796060064673,
+      "endedAt": 1796060064675,
+      "files": {
+        "REVIEW.md": {
+          "before": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/0e/0ed2f0c38a8a1c1ac36deac2bbbc17f0af42cec06a1b477b0835acf8278ccd96",
+          "after": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/9d/9df779f959cddc01495f89d4fc51aa5ca0739460cd4c67a9b58af783d83e3b83"
         }
       }
     }
@@ -1005,8 +1020,8 @@
   },
   "snapshots": {
     "latest": {
-      "revision": "8fbd6f36-e22d-4a75-a216-9c6dc3d85d00",
-      "id": "ec972ffd-a65a-4636-b018-023926c7d02a-9"
+      "revision": "9c9101b7-cc61-48fc-8ca3-1284c32d9221",
+      "id": "82d6375e-783d-495f-81de-6ab1110cebcd-1"
     },
     "revisions": {
       "f674fec4-74ad-4b37-a039-e641143b5819": [
@@ -3970,6 +3985,48 @@
           "inputScope": "local-project-files",
           "attribution": "recorded-revision"
         }
+      ],
+      "9c9101b7-cc61-48fc-8ca3-1284c32d9221": [
+        {
+          "scope": "full",
+          "id": "82d6375e-783d-495f-81de-6ab1110cebcd-0",
+          "image": "/home/user/Purple-Seed/collection-pot/assets/2026-12-teacher-gift-reel/source/reel/.hyperframes/artifacts/snapshots/c1447441-45f1-4285-bed7-bbff59a906d9/frame-00-at-28.5s.png",
+          "time": 28.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796060069322,
+          "contentHash": "9bd1f2fe003adf76f8cf6f7033bc3146491023b2f12e74e78d55bd2f290e083d",
+          "revision": "9c9101b7-cc61-48fc-8ca3-1284c32d9221",
+          "inputFingerprint": "f3a0fa0fa3e5067e367295446df78c3610cd23442928a46151241c6364135830",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "82d6375e-783d-495f-81de-6ab1110cebcd-1",
+          "image": "/home/user/Purple-Seed/collection-pot/assets/2026-12-teacher-gift-reel/source/reel/.hyperframes/artifacts/snapshots/c1447441-45f1-4285-bed7-bbff59a906d9/frame-01-at-29.25s.png",
+          "time": 29.25,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796060069323,
+          "contentHash": "a3a2401c125920f54a67d6d520916fbeeb2f36313442ee91732f20bb0622d07b",
+          "revision": "9c9101b7-cc61-48fc-8ca3-1284c32d9221",
+          "inputFingerprint": "f3a0fa0fa3e5067e367295446df78c3610cd23442928a46151241c6364135830",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
       ]
     },
     "unversioned": [
@@ -4157,9 +4214,9 @@
   },
   "renders": {
     "latest": {
-      "id": "1e71f1dc-dd14-48c8-a594-a819a71965cc",
-      "completedAt": 1796059419947,
-      "output": "/home/user/Purple-Seed/collection-pot/assets/2026-12-teacher-gift-reel/export/teacher-gift-reel_1080x1920_draft1.mp4",
+      "id": "582353d4-88bd-413b-94b1-9401e67a666e",
+      "completedAt": 1796060027072,
+      "output": "/home/user/Purple-Seed/collection-pot/assets/2026-12-teacher-gift-reel/export/teacher-gift-reel_1080x1920_draft2_raw.mp4",
       "status": "completed",
       "revision": null
     },

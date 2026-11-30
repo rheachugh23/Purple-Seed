@@ -5,7 +5,7 @@
 **Format:** 1080×1920, 9:16, 30 fps, ≤30 s
 **Chip:** 3D (official renders only; no 2D Chip in this piece)
 **Territory:** 2. Poor gift giving, told through the reluctant class rep
-**Status:** draft 2 rendering (stacked logo fix); draft 1 approved apart from the logo
+**Status:** final delivered (`export/teacher-gift-reel_1080x1920.mp4`, 29.6 s, -14 LUFS)
 
 ## Files
 - `script.md`: script table (Time stamp / Visual / On screen text / Audio/VO) and Higgs shot list
@@ -13,7 +13,7 @@
 - `source/reel/`: HyperFrames project (`SPEC.md`, `index.html`, `compositions/`, `assets/`)
 - `source/vo/`: ElevenLabs VO takes (Florence)
 - `source/emailer/`: Chip images from the emailer (as supplied)
-- `export/`: final MP4 (to come), named `teacher-gift-reel_1080x1920.mp4`
+- `export/`: final MP4, `teacher-gift-reel_1080x1920.mp4`
 
 ## Source copy (emailer)
 - Preheader: "Sort your class gift from home…"

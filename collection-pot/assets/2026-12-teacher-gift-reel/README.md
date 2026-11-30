@@ -5,11 +5,14 @@
 **Format:** 1080×1920, 9:16, 30 fps, ≤30 s
 **Chip:** 3D (official renders only; no 2D Chip in this piece)
 **Territory:** 2. Poor gift giving, told through the reluctant class rep
-**Status:** script v3.2 approved; VO in progress
+**Status:** script v3.3 and storyboard v1 ready for review; VO recorded (take 1 placed)
 
 ## Files
-- `script.md`: VO, scene-by-scene script, Higgs shot list
-- `source/`: HyperFrames project (to come)
+- `script.md`: script table (Time stamp / Visual / On screen text / Audio/VO) and Higgs shot list
+- `storyboard/`: `teacher-gift-reel_storyboard.pdf` (+ page PNGs, frames, source HTML)
+- `source/reel/`: HyperFrames project (`SPEC.md`, `index.html`, `compositions/`, `assets/`)
+- `source/vo/`: ElevenLabs VO takes (Florence)
+- `source/emailer/`: Chip images from the emailer (as supplied)
 - `export/`: final MP4 (to come), named `teacher-gift-reel_1080x1920.mp4`
 
 ## Source copy (emailer)
@@ -28,4 +31,5 @@ None.
 - VO: female (most class reps are mums), recorded in ElevenLabs.
 
 ## Waiting on
-- Original image files from the emailer: Chip on the sofa with the Christmas Pot on screen, Chip in a Santa hat holding 3 gift cards, and the Waterstones / garden / Hobbycraft card images. img-cache.net is blocked in the build environment.
+- Stacked logo SVG (the Pot as the 'O'), needed for the guideline logo animation. Only linear logos are in `brand/logos/`.
+- Higher-res originals of the two emailer Chip images, if they exist (supplied images are ~1000 px wide screenshots).

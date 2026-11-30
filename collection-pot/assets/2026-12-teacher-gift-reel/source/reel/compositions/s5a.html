@@ -1,0 +1,90 @@
+<template>
+  <style>
+
+    @font-face { font-family: "Faro Display Lucky"; src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype"); }
+    @font-face { font-family: "InterCP"; src: url("assets/fonts/Inter-Regular.otf") format("opentype"); font-weight: 400; }
+    @font-face { font-family: "InterCP"; src: url("assets/fonts/Inter-SemiBold.otf") format("opentype"); font-weight: 600; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: var(--ground, #FFFCF8); }
+    #root .layer { position: absolute; inset: 0; }
+    #root .snow { position: absolute; left: 0; top: 0;
+      -webkit-mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; }
+    #root .snow.ring { -webkit-mask-image: url("assets/shapes/pot-ring.svg"); mask-image: url("assets/shapes/pot-ring.svg"); }
+    #root .pot { position: absolute; -webkit-mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; }
+    #root .potwin { position: absolute; overflow: hidden;
+      -webkit-mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; }
+    #root .potwin img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    #root .disp { position: absolute; font-family: "Faro Display Lucky", sans-serif; color: #2F2F32; letter-spacing: -0.01em; line-height: 1.0; }
+    #root .disp .w { display: inline-block; }
+    #root .stand { position: absolute; font-family: "Faro Display Lucky", sans-serif; text-transform: uppercase; color: #2F2F32; letter-spacing: 0.02em; }
+    #root .sub { position: absolute; font-family: "InterCP", sans-serif; font-weight: 600; color: #2F2F32; letter-spacing: -0.025em; line-height: 1.1; }
+    #root .chip { position: absolute; filter: drop-shadow(0 10px 24px rgba(10, 10, 10, 0.18)); }
+    #root .chip img { width: 100%; display: block; }
+
+    #root { --ground: #F9B910; }
+
+    #s5a-list { left: 110px; top: 380px; width: 430px; font-size: 84px; }
+    #s5a-list div { margin-bottom: 56px; }
+    #s5a-phone { position: absolute; left: 500px; top: 250px; width: 540px; }
+    #s5a-phone img { width: 100%; display: block; }
+    #root .coin { position: absolute; width: 64px; height: 66px; background: #FFFCF8; }
+
+  </style>
+  <div id="root" data-composition-id="s5a" data-width="1080" data-height="1920">
+
+    <div class="layer" id="s5a-snow"></div>
+    <div class="disp" id="s5a-list">
+      <div id="s5a-l1">Set up a<br />class Pot</div>
+      <div id="s5a-l2">Everyone<br />chips in</div>
+    </div>
+    <div class="chip" id="s5a-phone"><img src="assets/ui/teacher-pot-phone.png" alt="" /></div>
+    <div class="pot coin" id="s5a-c1"></div><div class="pot coin" id="s5a-c2"></div>
+    <div class="pot coin" id="s5a-c3"></div><div class="pot coin" id="s5a-c4"></div>
+
+  </div>
+  <script>
+
+    function potSnow(tl, hostSel, n, color, seed, dur) {
+      let s = seed;
+      const rnd = () => { s |= 0; s = (s + 0x6d2b79f5) | 0; let t = Math.imul(s ^ (s >>> 15), 1 | s);
+        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+      const host = document.querySelector(hostSel);
+      const wrapY = gsap.utils.unitize(gsap.utils.wrap(-60, 1980));
+      for (let i = 0; i < n; i++) {
+        const d = document.createElement("div");
+        d.className = "snow" + (rnd() < 0.3 ? " ring" : "");
+        const sz = 14 + rnd() * 30;
+        d.style.width = sz + "px"; d.style.height = (sz * 35 / 33.88) + "px"; d.style.background = color;
+        host.appendChild(d);
+        const x0 = rnd() * 1080, y0 = rnd() * 2040 - 60, sp = 90 + rnd() * 70, r0 = rnd() * 360;
+        const rs = (20 + rnd() * 40) * (rnd() < 0.5 ? -1 : 1), sway = 12 + rnd() * 18;
+        tl.fromTo(d, { x: x0, y: y0, rotation: r0 },
+          { x: x0 + sway, y: y0 + sp * dur, rotation: r0 + rs * dur, ease: "none", duration: dur, modifiers: { y: wrapY } }, 0);
+      }
+    }
+    function words(sel) {
+      document.querySelectorAll(sel).forEach((el) => {
+        el.innerHTML = el.innerHTML.split(/(<br\s*\/?>)/).map((part) => part.match(/^<br/) ? part :
+          part.split(/(\s+)/).map((w) => (w.trim() ? '<span class="w">' + w + "</span>" : w)).join("")).join("");
+      });
+    }
+    function relax(tl, sel, at) {
+      tl.fromTo(sel + " .w", { y: 60, rotation: 8, opacity: 0 },
+        { y: 0, rotation: 0, opacity: 1, duration: 0.55, ease: "back.out(1.7)", stagger: 0.07 }, at);
+    }
+    function pop(tl, sel, at) {
+      tl.fromTo(sel, { scale: 0.85, y: 40, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.45, ease: "back.out(1.6)" }, at);
+    }
+
+    const tl = gsap.timeline({ paused: true });
+
+    potSnow(tl, "#s5a-snow", 22, "#FFFCF8", 55, 2.5);
+    tl.fromTo("#s5a-phone", { y: 120, opacity: 0 }, { y: 0, opacity: 1, duration: 0.55, ease: "expo.out" }, 0);
+    tl.fromTo("#s5a-l1", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "expo.out" }, 0.1);
+    tl.fromTo("#s5a-l2", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "expo.out" }, 1.4);
+    [["#s5a-c1", 40, 1500, 1.35], ["#s5a-c2", 980, 1650, 1.5], ["#s5a-c3", 120, 1800, 1.65], ["#s5a-c4", 1000, 220, 1.8]].forEach(([s, x, y, t]) =>
+      tl.fromTo(s, { x: x, y: y, rotation: -27, scale: 1 }, { x: 735, y: 700, rotation: 10, scale: 0.4, duration: 0.6, ease: "power3.in" }, t));
+
+    tl.set({}, {}, 2.5);
+    window.__timelines["s5a"] = tl;
+  </script>
+</template>

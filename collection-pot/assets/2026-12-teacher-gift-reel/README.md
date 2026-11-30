@@ -5,7 +5,7 @@
 **Format:** 1080×1920, 9:16, 30 fps, ≤30 s
 **Chip:** 3D (official renders only; no 2D Chip in this piece)
 **Territory:** 2. Poor gift giving, told through the reluctant class rep
-**Status:** draft 1 rendered (`export/teacher-gift-reel_1080x1920_draft1.mp4`), awaiting review
+**Status:** draft 2 rendering (stacked logo fix); draft 1 approved apart from the logo
 
 ## Files
 - `script.md`: script table (Time stamp / Visual / On screen text / Audio/VO) and Higgs shot list
@@ -31,7 +31,7 @@ None.
 - VO: female (most class reps are mums), recorded in ElevenLabs.
 
 ## Decisions (30 Nov)
-- No stacked logo available: the CTA uses the Pot-icon lockup from `brand/logos/`, split into Pot + wordmark and set Black on Gold (approved pair). The Pot leads the animation, as the guideline asks.
+- Logo: the stacked logo (guideline p.19), extracted as vector paths from the guideline PDF and set Black on Gold, with the p.24 standard animation. (Draft 1 wrongly used the website Pot-icon lockup.)
 - No higher-res Chip images: the emailer cutouts are upscaled 2x locally (Lanczos + light sharpen), no AI, so Chip is unaltered.
 - VO: take 2.
 - Higgs clips: option A, 3 clips at 1080p (Seedance 2.5, 192 credits): kitchen table, gift drop to mug, clear desk.

@@ -5,7 +5,7 @@
 - The old way plays on White; a gold Pot rolls over it and the new way plays on Gold, matching the emailer hero (sofa Chip on gold).
 - Every transition is a Pot: window carry (s1→s2→s3), gold Pot roll (s3→s4), white Pot growth (s5a→s5b), gold Pot rise and flood (s6→s7). Transitions sit at the end of the outgoing scene so nothing disappears before the wipe.
 - Higgs clips (Seedance 2.5, 1080p, from the approved stills) on the three shots where motion matters: kitchen table (phone lights up), the gift dropping and opening to a mug, the clear desk push-in. The three chores shots stay stills with a push, cut on the VO.
-- Logo: no stacked logo exists, so the Pot-icon lockup is split and set Black on Gold; the Pot drops, bounces once while flipping once, lands, and the wordmark reveals from behind it.
+- Logo: the stacked logo (guideline p.19; the brand has only stacked and linear), vector paths extracted from the guideline PDF, Black on Gold. Standard animation per p.24: a solid Pot bounces and flips once, lands and becomes the 'O'; P and T reveal from behind it, then COLLECTION rises from behind POT.
 - VO: Florence take 2, cut at its own silences and placed on the beats.
 
 ## Measured vs looked at

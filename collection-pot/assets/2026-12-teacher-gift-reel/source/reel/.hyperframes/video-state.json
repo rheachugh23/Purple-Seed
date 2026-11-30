@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "5dafa0bc-9e8d-438b-a636-46bf8e5b4dba",
-  "currentRevision": "eaf785b9-de06-4dab-b0e8-a69bbc840528",
+  "currentRevision": "a15cecea-dc1a-4294-b9b9-2eda8ff52072",
   "pendingChanges": false,
   "files": {
     "AGENTS.md": {
@@ -121,16 +121,16 @@
       "content": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/9a/9acff24a0cd62374107b1cb004bdac39e72a378062d319c9dcb0b0077b5f4918"
     },
     "compositions/s7.html": {
-      "hash": "d06e92fccf0621a9b1020390c8afdf4c6d98f3ad53f21aa0f48349b52b842494",
-      "content": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/d0/d06e92fccf0621a9b1020390c8afdf4c6d98f3ad53f21aa0f48349b52b842494"
+      "hash": "28cb6f44b37013859f49d3cc820987fc301b159849d88d8abef13fa4ddf89e7f",
+      "content": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/28/28cb6f44b37013859f49d3cc820987fc301b159849d88d8abef13fa4ddf89e7f"
     },
     "hyperframes.json": {
       "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
       "content": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
     },
     "index.html": {
-      "hash": "63d23a4258b8353b0f1921b4226c0a9f087a72a1b5bffeecfbd86212126ed41c",
-      "content": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/63/63d23a4258b8353b0f1921b4226c0a9f087a72a1b5bffeecfbd86212126ed41c"
+      "hash": "48daa52e04e3666054ebe5bb4d450af6ef0d2c7890e32bfb56e16dd169fcf81d",
+      "content": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/48/48daa52e04e3666054ebe5bb4d450af6ef0d2c7890e32bfb56e16dd169fcf81d"
     },
     "meta.json": {
       "hash": "96ca13a3c3ed30188cd68ceee2278214eb92bae9f8ef6eebb03351ac13fa0de4",
@@ -167,14 +167,6 @@
     "assets/ui/teacher-pot-phone.png": {
       "hash": "54fbae835d80b3125de030eaac940f31ac832289e37a62c88529af7b09079a7b",
       "content": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/54/54fbae835d80b3125de030eaac940f31ac832289e37a62c88529af7b09079a7b"
-    },
-    "assets/logo/logo-lockup-pot-black.svg": {
-      "hash": "901a06a3a77154c1e73fc544670105523013a6e5ec216605a7ca7c1a8daba6b9",
-      "content": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/90/901a06a3a77154c1e73fc544670105523013a6e5ec216605a7ca7c1a8daba6b9"
-    },
-    "assets/logo/logo-lockup-wordmark-black.svg": {
-      "hash": "19af0fccaef456e8a95b4b207f86384006abd962efe08ea62daf40ec6188c8e6",
-      "content": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/19/19af0fccaef456e8a95b4b207f86384006abd962efe08ea62daf40ec6188c8e6"
     },
     "assets/footage/hx1-kitchen-table.mp4": {
       "hash": "f69f24bee720d0e7d5beb3387725c93b6e532bca02019359b7fb2bf9fba0c110",
@@ -215,6 +207,30 @@
     "assets/sfx/whoosh.mp3": {
       "hash": "c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30",
       "content": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/c2/c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30"
+    },
+    "assets/logo/logo-stacked-black.svg": {
+      "hash": "dd4fc8b59e1cda8be68db33084ffab431ef37c5de93b71d8233f7cd477dd1b70",
+      "content": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/dd/dd4fc8b59e1cda8be68db33084ffab431ef37c5de93b71d8233f7cd477dd1b70"
+    },
+    "assets/logo/logo-stacked-collection.svg": {
+      "hash": "3f16bf76bb9d23c7581fbfaae26e5557acb8fbd5b69c18ac28579ff3ffe749b7",
+      "content": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/3f/3f16bf76bb9d23c7581fbfaae26e5557acb8fbd5b69c18ac28579ff3ffe749b7"
+    },
+    "assets/logo/logo-stacked-o.svg": {
+      "hash": "9e124ce414a1282bf41da4cde310ae8a6262bd7810093aa809b666cf2affcea1",
+      "content": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/9e/9e124ce414a1282bf41da4cde310ae8a6262bd7810093aa809b666cf2affcea1"
+    },
+    "assets/logo/logo-stacked-p.svg": {
+      "hash": "b9017b3cf53202a81490ef368ab6bf08dadb9982a930674c3ec628e1738eccbb",
+      "content": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/b9/b9017b3cf53202a81490ef368ab6bf08dadb9982a930674c3ec628e1738eccbb"
+    },
+    "assets/logo/logo-stacked-t.svg": {
+      "hash": "408d0f047ab0f17c5ae35db0565deb817d6ce39e826d83be363d8dc2aae02e99",
+      "content": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/40/408d0f047ab0f17c5ae35db0565deb817d6ce39e826d83be363d8dc2aae02e99"
+    },
+    "REVIEW.md": {
+      "hash": "0ed2f0c38a8a1c1ac36deac2bbbc17f0af42cec06a1b477b0835acf8278ccd96",
+      "content": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/0e/0ed2f0c38a8a1c1ac36deac2bbbc17f0af42cec06a1b477b0835acf8278ccd96"
     }
   },
   "revisions": {
@@ -520,12 +536,82 @@
           "after": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/63/63d23a4258b8353b0f1921b4226c0a9f087a72a1b5bffeecfbd86212126ed41c"
         }
       }
+    },
+    "8fbd6f36-e22d-4a75-a216-9c6dc3d85d00": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796059837913,
+      "endedAt": 1796059837939,
+      "files": {
+        "assets/logo/logo-lockup-pot-black.svg": {
+          "before": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/90/901a06a3a77154c1e73fc544670105523013a6e5ec216605a7ca7c1a8daba6b9",
+          "after": null
+        },
+        "assets/logo/logo-lockup-wordmark-black.svg": {
+          "before": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/19/19af0fccaef456e8a95b4b207f86384006abd962efe08ea62daf40ec6188c8e6",
+          "after": null
+        },
+        "assets/logo/logo-stacked-black.svg": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/dd/dd4fc8b59e1cda8be68db33084ffab431ef37c5de93b71d8233f7cd477dd1b70"
+        },
+        "assets/logo/logo-stacked-collection.svg": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/3f/3f16bf76bb9d23c7581fbfaae26e5557acb8fbd5b69c18ac28579ff3ffe749b7"
+        },
+        "assets/logo/logo-stacked-o.svg": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/9e/9e124ce414a1282bf41da4cde310ae8a6262bd7810093aa809b666cf2affcea1"
+        },
+        "assets/logo/logo-stacked-p.svg": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/b9/b9017b3cf53202a81490ef368ab6bf08dadb9982a930674c3ec628e1738eccbb"
+        },
+        "assets/logo/logo-stacked-t.svg": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/40/408d0f047ab0f17c5ae35db0565deb817d6ce39e826d83be363d8dc2aae02e99"
+        },
+        "compositions/s7.html": {
+          "before": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/d0/d06e92fccf0621a9b1020390c8afdf4c6d98f3ad53f21aa0f48349b52b842494",
+          "after": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/86/86f71e0bbd943ef8ce1d78399885bb704abe8dabf1568dbee5aced22fb4f0a9b"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/63/63d23a4258b8353b0f1921b4226c0a9f087a72a1b5bffeecfbd86212126ed41c",
+          "after": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/08/08935e1c51724cff1759f4eb3e624227cf9ae908c2a06b6fc47eef03012f14a2"
+        },
+        "REVIEW.md": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/0e/0ed2f0c38a8a1c1ac36deac2bbbc17f0af42cec06a1b477b0835acf8278ccd96"
+        }
+      }
+    },
+    "a15cecea-dc1a-4294-b9b9-2eda8ff52072": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796059890973,
+      "endedAt": 1796059890977,
+      "files": {
+        "compositions/s7.html": {
+          "before": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/86/86f71e0bbd943ef8ce1d78399885bb704abe8dabf1568dbee5aced22fb4f0a9b",
+          "after": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/28/28cb6f44b37013859f49d3cc820987fc301b159849d88d8abef13fa4ddf89e7f"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/08/08935e1c51724cff1759f4eb3e624227cf9ae908c2a06b6fc47eef03012f14a2",
+          "after": "/root/.cache/hyperframes/history/5dafa0bc-9e8d-438b-a636-46bf8e5b4dba/blobs/48/48daa52e04e3666054ebe5bb4d450af6ef0d2c7890e32bfb56e16dd169fcf81d"
+        }
+      }
     }
   },
   "checks": {
     "latest": {
-      "revision": "eaf785b9-de06-4dab-b0e8-a69bbc840528",
-      "id": "ee76850a-2375-4bd5-9202-39e8cfed600a"
+      "revision": "a15cecea-dc1a-4294-b9b9-2eda8ff52072",
+      "id": "b237d2e5-b0de-46d3-9179-c3cae1c0bbe8"
     },
     "revisions": {
       "f674fec4-74ad-4b37-a039-e641143b5819": [
@@ -807,6 +893,76 @@
           "inputScope": "local-project-files",
           "attribution": "recorded-revision"
         }
+      ],
+      "8fbd6f36-e22d-4a75-a216-9c6dc3d85d00": [
+        {
+          "id": "5dd28a68-87b1-41b2-88bc-ca42dfc867d0",
+          "scope": "project",
+          "report": "/home/user/Purple-Seed/collection-pot/assets/2026-12-teacher-gift-reel/source/reel/.hyperframes/artifacts/checks/5dd28a68-87b1-41b2-88bc-ca42dfc867d0.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "reels"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796059855286,
+          "contentHash": "2260422ae683b6e8ebbc2c4f1c2ec30072e13de421fe26c3b3e10e73ad402d39",
+          "revision": "8fbd6f36-e22d-4a75-a216-9c6dc3d85d00",
+          "inputFingerprint": "ba6404092fdd02f6248a3e0159216c1ff892602fd5fd120e70c81fc2fd7636a5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "a15cecea-dc1a-4294-b9b9-2eda8ff52072": [
+        {
+          "id": "b237d2e5-b0de-46d3-9179-c3cae1c0bbe8",
+          "scope": "project",
+          "report": "/home/user/Purple-Seed/collection-pot/assets/2026-12-teacher-gift-reel/source/reel/.hyperframes/artifacts/checks/b237d2e5-b0de-46d3-9179-c3cae1c0bbe8.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "reels"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796059909464,
+          "contentHash": "876963740b9c971bc1b71989acade77f03d6059d49ad487a4830ae8584890a29",
+          "revision": "a15cecea-dc1a-4294-b9b9-2eda8ff52072",
+          "inputFingerprint": "95f5bb89d70d77c221f9734e25ed4723c6db10b216734620752c67edd1cd7706",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
       ]
     },
     "unversioned": [
@@ -849,8 +1005,8 @@
   },
   "snapshots": {
     "latest": {
-      "revision": "eaf785b9-de06-4dab-b0e8-a69bbc840528",
-      "id": "8f874a60-ff25-4c7c-a5dc-becab0bca889-12"
+      "revision": "8fbd6f36-e22d-4a75-a216-9c6dc3d85d00",
+      "id": "ec972ffd-a65a-4636-b018-023926c7d02a-9"
     },
     "revisions": {
       "f674fec4-74ad-4b37-a039-e641143b5819": [
@@ -3609,6 +3765,208 @@
           "contentHash": "59a097b9ae8b557d1bcd0aa7fac2299cdbd8dc1e39af20132d4a7a22772e82cb",
           "revision": "eaf785b9-de06-4dab-b0e8-a69bbc840528",
           "inputFingerprint": "f0223535fe63ef4d7f7b7b5b1d71803802c044c773777278372aea318829a5d4",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "8fbd6f36-e22d-4a75-a216-9c6dc3d85d00": [
+        {
+          "scope": "full",
+          "id": "ec972ffd-a65a-4636-b018-023926c7d02a-0",
+          "image": "/home/user/Purple-Seed/collection-pot/assets/2026-12-teacher-gift-reel/source/reel/.hyperframes/artifacts/snapshots/2a2c3182-7ff8-4381-99c1-04c404daf6cd/frame-00-at-25.3s.png",
+          "time": 25.3,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796059862875,
+          "contentHash": "ae742d0d897447e4ee49f4d4a35f02cb9d22d9c436485175970874c7478d0f93",
+          "revision": "8fbd6f36-e22d-4a75-a216-9c6dc3d85d00",
+          "inputFingerprint": "ba6404092fdd02f6248a3e0159216c1ff892602fd5fd120e70c81fc2fd7636a5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "ec972ffd-a65a-4636-b018-023926c7d02a-1",
+          "image": "/home/user/Purple-Seed/collection-pot/assets/2026-12-teacher-gift-reel/source/reel/.hyperframes/artifacts/snapshots/2a2c3182-7ff8-4381-99c1-04c404daf6cd/frame-01-at-25.55s.png",
+          "time": 25.55,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796059862876,
+          "contentHash": "d9cb5d79e55b04c4bcc274ff89efe8734793871ee8ff92304accffb8f5ae3c3e",
+          "revision": "8fbd6f36-e22d-4a75-a216-9c6dc3d85d00",
+          "inputFingerprint": "ba6404092fdd02f6248a3e0159216c1ff892602fd5fd120e70c81fc2fd7636a5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "ec972ffd-a65a-4636-b018-023926c7d02a-2",
+          "image": "/home/user/Purple-Seed/collection-pot/assets/2026-12-teacher-gift-reel/source/reel/.hyperframes/artifacts/snapshots/2a2c3182-7ff8-4381-99c1-04c404daf6cd/frame-02-at-25.75s.png",
+          "time": 25.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796059862876,
+          "contentHash": "62d3f8feda16ad098492adfe2e0761e5f2d7fa3177b94de4925a9f0714f945f3",
+          "revision": "8fbd6f36-e22d-4a75-a216-9c6dc3d85d00",
+          "inputFingerprint": "ba6404092fdd02f6248a3e0159216c1ff892602fd5fd120e70c81fc2fd7636a5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "ec972ffd-a65a-4636-b018-023926c7d02a-3",
+          "image": "/home/user/Purple-Seed/collection-pot/assets/2026-12-teacher-gift-reel/source/reel/.hyperframes/artifacts/snapshots/2a2c3182-7ff8-4381-99c1-04c404daf6cd/frame-03-at-25.9s.png",
+          "time": 25.9,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796059862877,
+          "contentHash": "bcb8f600483caecbfd739813bc485466b16dc4a633c2fe31f2546202c36d2b3c",
+          "revision": "8fbd6f36-e22d-4a75-a216-9c6dc3d85d00",
+          "inputFingerprint": "ba6404092fdd02f6248a3e0159216c1ff892602fd5fd120e70c81fc2fd7636a5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "ec972ffd-a65a-4636-b018-023926c7d02a-4",
+          "image": "/home/user/Purple-Seed/collection-pot/assets/2026-12-teacher-gift-reel/source/reel/.hyperframes/artifacts/snapshots/2a2c3182-7ff8-4381-99c1-04c404daf6cd/frame-04-at-26.05s.png",
+          "time": 26.05,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796059862877,
+          "contentHash": "0340d8a8e42a560d1035b6b1156283c146d6ec12f78e0853abfed2ecc32b04d5",
+          "revision": "8fbd6f36-e22d-4a75-a216-9c6dc3d85d00",
+          "inputFingerprint": "ba6404092fdd02f6248a3e0159216c1ff892602fd5fd120e70c81fc2fd7636a5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "ec972ffd-a65a-4636-b018-023926c7d02a-5",
+          "image": "/home/user/Purple-Seed/collection-pot/assets/2026-12-teacher-gift-reel/source/reel/.hyperframes/artifacts/snapshots/2a2c3182-7ff8-4381-99c1-04c404daf6cd/frame-05-at-26.2s.png",
+          "time": 26.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796059862878,
+          "contentHash": "e23b2391000e50ba481211620cf33d7e4cb6a79f5dae939c686e7887f8c0ede8",
+          "revision": "8fbd6f36-e22d-4a75-a216-9c6dc3d85d00",
+          "inputFingerprint": "ba6404092fdd02f6248a3e0159216c1ff892602fd5fd120e70c81fc2fd7636a5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "ec972ffd-a65a-4636-b018-023926c7d02a-6",
+          "image": "/home/user/Purple-Seed/collection-pot/assets/2026-12-teacher-gift-reel/source/reel/.hyperframes/artifacts/snapshots/2a2c3182-7ff8-4381-99c1-04c404daf6cd/frame-06-at-26.45s.png",
+          "time": 26.45,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796059862878,
+          "contentHash": "f74e5b6bd708d1745cc3400eb3de0f19a59533897db383fbaae118a2e3a33527",
+          "revision": "8fbd6f36-e22d-4a75-a216-9c6dc3d85d00",
+          "inputFingerprint": "ba6404092fdd02f6248a3e0159216c1ff892602fd5fd120e70c81fc2fd7636a5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "ec972ffd-a65a-4636-b018-023926c7d02a-7",
+          "image": "/home/user/Purple-Seed/collection-pot/assets/2026-12-teacher-gift-reel/source/reel/.hyperframes/artifacts/snapshots/2a2c3182-7ff8-4381-99c1-04c404daf6cd/frame-07-at-26.8s.png",
+          "time": 26.8,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796059862879,
+          "contentHash": "376c9f96f8f14c4f3c5a8a61eee7ec8e7f5bb2856d09a610693b6270cca1f906",
+          "revision": "8fbd6f36-e22d-4a75-a216-9c6dc3d85d00",
+          "inputFingerprint": "ba6404092fdd02f6248a3e0159216c1ff892602fd5fd120e70c81fc2fd7636a5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "ec972ffd-a65a-4636-b018-023926c7d02a-8",
+          "image": "/home/user/Purple-Seed/collection-pot/assets/2026-12-teacher-gift-reel/source/reel/.hyperframes/artifacts/snapshots/2a2c3182-7ff8-4381-99c1-04c404daf6cd/frame-08-at-28.5s.png",
+          "time": 28.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796059862879,
+          "contentHash": "9bd1f2fe003adf76f8cf6f7033bc3146491023b2f12e74e78d55bd2f290e083d",
+          "revision": "8fbd6f36-e22d-4a75-a216-9c6dc3d85d00",
+          "inputFingerprint": "ba6404092fdd02f6248a3e0159216c1ff892602fd5fd120e70c81fc2fd7636a5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "ec972ffd-a65a-4636-b018-023926c7d02a-9",
+          "image": "/home/user/Purple-Seed/collection-pot/assets/2026-12-teacher-gift-reel/source/reel/.hyperframes/artifacts/snapshots/2a2c3182-7ff8-4381-99c1-04c404daf6cd/frame-09-at-29.25s.png",
+          "time": 29.25,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796059862880,
+          "contentHash": "a3a2401c125920f54a67d6d520916fbeeb2f36313442ee91732f20bb0622d07b",
+          "revision": "8fbd6f36-e22d-4a75-a216-9c6dc3d85d00",
+          "inputFingerprint": "ba6404092fdd02f6248a3e0159216c1ff892602fd5fd120e70c81fc2fd7636a5",
           "inputScope": "local-project-files",
           "attribution": "recorded-revision"
         }

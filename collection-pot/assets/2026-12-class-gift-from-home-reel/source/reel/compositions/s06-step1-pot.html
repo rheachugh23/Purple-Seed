@@ -1,0 +1,132 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Faro Display Lucky";
+      src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype");
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #fffcf8;
+      overflow: hidden;
+    }
+    #s06-num {
+      position: absolute;
+      left: 484px;
+      top: 280px;
+      width: 112px;
+      height: 116px;
+    }
+    #s06-num img { width: 112px; height: 116px; }
+    #s06-num span {
+      position: absolute;
+      left: 0;
+      top: 30px;
+      width: 112px;
+      text-align: center;
+      font-family: "Faro Display Lucky", "Inter", sans-serif;
+      font-size: 72px;
+      line-height: 1;
+      color: #2f2f32;
+    }
+    #s06-title {
+      position: absolute;
+      left: 120px;
+      top: 412px;
+      width: 840px;
+      text-align: center;
+      font-family: "Faro Display Lucky", "Inter", sans-serif;
+      font-size: 80px;
+      line-height: 1;
+      letter-spacing: -0.01em;
+      color: #2f2f32;
+    }
+    #s06-sub {
+      position: absolute;
+      left: 120px;
+      top: 510px;
+      width: 840px;
+      text-align: center;
+      font-family: "Inter", sans-serif;
+      font-weight: 600;
+      font-size: 40px;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      color: #2f2f32;
+      opacity: 0.8;
+    }
+    #s06-phone {
+      position: absolute;
+      left: 368px;
+      top: 600px;
+      width: 344px;
+      height: 611px;
+    }
+    .s06-tile {
+      position: absolute;
+      width: 330px;
+      background: #ffffff;
+      border-radius: 26px;
+      padding: 20px 22px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      box-shadow: 0 16px 36px rgba(47, 47, 50, 0.16);
+      font-family: "Inter", sans-serif;
+      color: #2f2f32;
+    }
+    .s06-avatar {
+      flex: none;
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 28px;
+      letter-spacing: 0.02em;
+    }
+    .s06-msg {
+      font-weight: 400;
+      font-size: 28px;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    #s06-tile1 { left: 120px; top: 660px; }
+    #s06-tile2 { left: 558px; top: 830px; }
+    #s06-tile3 { left: 120px; top: 1000px; }
+    #s06-tile1 .s06-avatar { background: #f0abd1; }
+    #s06-tile2 .s06-avatar { background: #b5fa80; }
+    #s06-tile3 .s06-avatar { background: #a3def5; }
+  </style>
+  <div id="root" data-composition-id="s06" data-width="1080" data-height="1920">
+    <div id="s06-num"><img src="assets/brand/pot.svg" alt="" /><span>1</span></div>
+    <div id="s06-title">Set up a class Pot</div>
+    <div id="s06-sub">Parents chip in and add a message</div>
+    <img id="s06-phone" src="assets/brand/teacher-pot-phone.png" alt="Teacher Pot on a phone" />
+    <div id="s06-tile1" class="s06-tile" data-layout-allow-overlap>
+      <div class="s06-avatar">AA</div>
+      <div class="s06-msg">Thank you for everything this year!</div>
+    </div>
+    <div id="s06-tile2" class="s06-tile" data-layout-allow-overlap>
+      <div class="s06-avatar">DS</div>
+      <div class="s06-msg">You made Year 3 so much fun.</div>
+    </div>
+    <div id="s06-tile3" class="s06-tile" data-layout-allow-overlap>
+      <div class="s06-avatar">LH</div>
+      <div class="s06-msg">Have the best Christmas, Miss P!</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s06-num", { scale: 0 }, { scale: 1, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s06-title", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.05);
+      tl.fromTo("#s06-sub", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.15);
+      tl.fromTo("#s06-phone", { y: 260, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 0.1);
+      tl.fromTo(".s06-tile", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(1.8)", stagger: 0.15 }, 0.3);
+      window.__timelines["s06"] = tl;
+    })();
+  </script>
+</template>

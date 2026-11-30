@@ -1,0 +1,145 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Faro Display Lucky";
+      src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype");
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    /* Ground matches the emailer's own pink so the image sits in it seamlessly. */
+    #s08-ground {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, #d478a4 0%, #d67aa4 40%, #db84ad 66%, #e18eb5 100%);
+    }
+    #s08-num {
+      position: absolute;
+      left: 484px;
+      top: 280px;
+      width: 112px;
+      height: 116px;
+    }
+    /* On pink the Pot is Wedding White: Gold never sits on a secondary colour. */
+    #s08-num svg { width: 112px; height: 116px; }
+    #s08-num span {
+      position: absolute;
+      left: 0;
+      top: 30px;
+      width: 112px;
+      text-align: center;
+      font-family: "Faro Display Lucky", "Inter", sans-serif;
+      font-size: 72px;
+      line-height: 1;
+      color: #2f2f32;
+    }
+    #s08-title {
+      position: absolute;
+      left: 120px;
+      top: 412px;
+      width: 840px;
+      text-align: center;
+      font-family: "Faro Display Lucky", "Inter", sans-serif;
+      font-size: 80px;
+      line-height: 1;
+      letter-spacing: -0.01em;
+      color: #2f2f32;
+    }
+    #s08-tag-row {
+      position: absolute;
+      left: 0;
+      top: 590px;
+      width: 1080px;
+      display: flex;
+      justify-content: center;
+    }
+    #s08-tag {
+      background: #2f2f32;
+      color: #fffcf8;
+      font-family: "Inter", sans-serif;
+      font-weight: 600;
+      font-size: 36px;
+      line-height: 1;
+      letter-spacing: 0.025em;
+      text-transform: uppercase;
+      padding: 16px 30px;
+      border-radius: 999px;
+    }
+    #s08-img-wrap {
+      position: absolute;
+      left: 0;
+      top: 660px;
+      width: 1080px;
+      height: 627px;
+      overflow: hidden;
+      -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 36px, #000 591px, transparent 627px);
+      mask-image: linear-gradient(to bottom, transparent 0, #000 36px, #000 591px, transparent 627px);
+    }
+    #s08-img {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 627px;
+      object-fit: cover;
+    }
+    .s08-label {
+      position: absolute;
+      top: 1124px;
+      width: 236px;
+      background: #fffcf8;
+      color: #2f2f32;
+      border-radius: 22px;
+      padding: 12px 14px;
+      text-align: center;
+      font-family: "Inter", sans-serif;
+      box-shadow: 0 10px 26px rgba(47, 47, 50, 0.18);
+    }
+    .s08-label small {
+      display: block;
+      font-weight: 400;
+      font-size: 28px;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+    }
+    .s08-label b {
+      display: block;
+      font-weight: 700;
+      font-size: 28px;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+    #s08-l1 { left: 120px; }
+    #s08-l2 { left: 422px; }
+    #s08-l3 { left: 652px; }
+  </style>
+  <div id="root" data-composition-id="s08" data-width="1080" data-height="1920">
+    <div id="s08-ground"></div>
+    <div id="s08-img-wrap">
+      <img id="s08-img" src="assets/emailer/emailer-chip-gift-cards.webp" alt="Chip holding three Gift Cards" />
+    </div>
+    <div id="s08-num">
+      <svg viewBox="0 0 50 52" aria-hidden="true"><path d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z" fill="#FFFCF8"/></svg>
+      <span>3</span>
+    </div>
+    <div id="s08-title">Pick a Gift Card<br />they'll love</div>
+    <div id="s08-tag-row"><div id="s08-tag">100+ to choose from</div></div>
+    <div id="s08-l1" class="s08-label"><small>For the</small><b>bookworm</b></div>
+    <div id="s08-l2" class="s08-label"><small>For the</small><b>keen gardener</b></div>
+    <div id="s08-l3" class="s08-label"><small>For the</small><b>creative one</b></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s08-num", { scale: 0 }, { scale: 1, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s08-title", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.05);
+      tl.fromTo("#s08-tag", { scale: 0, rotation: -3 }, { scale: 1, rotation: -3, duration: 0.3, ease: "back.out(2)" }, 0.35);
+      tl.fromTo("#s08-img", { scale: 1.06 }, { scale: 1.0, duration: 3, ease: "power1.out" }, 0);
+      // One card at a time: each label lands about 0.6 s apart.
+      tl.fromTo(".s08-label", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "back.out(1.8)", stagger: 0.6 }, 0.6);
+      window.__timelines["s08"] = tl;
+    })();
+  </script>
+</template>

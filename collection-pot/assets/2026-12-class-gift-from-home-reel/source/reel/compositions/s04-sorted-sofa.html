@@ -1,0 +1,83 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Faro Display Lucky";
+      src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype");
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      overflow: hidden;
+    }
+    #s04-media {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    #s04-img {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+      object-fit: cover;
+    }
+    #s04-copy {
+      position: absolute;
+      left: 120px;
+      top: 760px;
+      width: 768px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 22px;
+    }
+    .s04-card {
+      background: #fffcf8;
+      color: #2f2f32;
+      font-family: "Faro Display Lucky", "Inter", sans-serif;
+      font-size: 64px;
+      line-height: 1;
+      letter-spacing: -0.01em;
+      padding: 26px 40px 22px;
+      border-radius: 28px;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.28);
+      white-space: nowrap;
+    }
+    #s04-aside {
+      background: #f9b910;
+      color: #2f2f32;
+      font-family: "Inter", sans-serif;
+      font-weight: 600;
+      font-size: 38px;
+      line-height: 1;
+      letter-spacing: 0.02em;
+      padding: 18px 34px;
+      border-radius: 999px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    }
+  </style>
+  <div id="root" data-composition-id="s04" data-width="1080" data-height="1920">
+    <div id="s04-media">
+      <img id="s04-img" src="assets/higgs/s3b-sofa-this-christmas.jpg" alt="" />
+    </div>
+    <div id="s04-copy">
+      <div id="s04-line1" class="s04-card">No cash in book bags.</div>
+      <div id="s04-line2" class="s04-card">No trips to the shops.</div>
+      <div id="s04-aside">(unless you want to!)</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // The bottom half of the split grows to full frame: start framed like the split panel.
+      tl.fromTo("#s04-media", { clipPath: "inset(964px 0px 0px 0px)" }, { clipPath: "inset(0px 0px 0px 0px)", duration: 0.45, ease: "power3.inOut" }, 0);
+      tl.fromTo("#s04-img", { scale: 1.06 }, { scale: 1.0, duration: 3, ease: "power1.out" }, 0);
+      tl.fromTo("#s04-line1", { y: 40, opacity: 0, rotation: -2 }, { y: 0, opacity: 1, rotation: -2, duration: 0.35, ease: "back.out(1.6)" }, 0.25);
+      tl.fromTo("#s04-line2", { y: 40, opacity: 0, rotation: 1.5 }, { y: 0, opacity: 1, rotation: 1.5, duration: 0.35, ease: "back.out(1.6)" }, 1.0);
+      tl.fromTo("#s04-aside", { scale: 0, rotation: -4 }, { scale: 1, rotation: -4, duration: 0.3, ease: "back.out(2)" }, 1.55);
+      window.__timelines["s04"] = tl;
+    })();
+  </script>
+</template>

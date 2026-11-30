@@ -1,0 +1,50 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Faro Display Lucky";
+      src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype");
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      overflow: hidden;
+    }
+    #s10-img {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+      object-fit: cover;
+    }
+    #s10-card {
+      position: absolute;
+      left: 120px;
+      top: 600px;
+      width: 768px;
+      background: #fffcf8;
+      border-radius: 32px;
+      padding: 30px 36px 26px;
+      text-align: center;
+      font-family: "Faro Display Lucky", "Inter", sans-serif;
+      font-size: 70px;
+      line-height: 1;
+      letter-spacing: -0.01em;
+      color: #2f2f32;
+      box-shadow: 0 16px 44px rgba(0, 0, 0, 0.28);
+    }
+  </style>
+  <div id="root" data-composition-id="s10" data-width="1080" data-height="1920">
+    <img id="s10-img" src="assets/higgs/h5-teacher-desk.jpg" alt="" />
+    <div id="s10-card">Make your teacher<br />feel seen.</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s10-img", { scale: 1.0 }, { scale: 1.06, duration: 2.5, ease: "none" }, 0);
+      tl.fromTo("#s10-card", { y: 40, opacity: 0, rotation: -1.5 }, { y: 0, opacity: 1, rotation: -1.5, duration: 0.4, ease: "back.out(1.6)" }, 0.5);
+      window.__timelines["s10"] = tl;
+    })();
+  </script>
+</template>

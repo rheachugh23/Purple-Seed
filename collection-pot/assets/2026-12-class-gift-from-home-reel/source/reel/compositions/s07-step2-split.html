@@ -1,0 +1,106 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Faro Display Lucky";
+      src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype");
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #fffcf8;
+      overflow: hidden;
+    }
+    #s07-num {
+      position: absolute;
+      left: 484px;
+      top: 280px;
+      width: 112px;
+      height: 116px;
+    }
+    #s07-num img { width: 112px; height: 116px; }
+    #s07-num span {
+      position: absolute;
+      left: 0;
+      top: 30px;
+      width: 112px;
+      text-align: center;
+      font-family: "Faro Display Lucky", "Inter", sans-serif;
+      font-size: 72px;
+      line-height: 1;
+      color: #2f2f32;
+    }
+    #s07-title {
+      position: absolute;
+      left: 120px;
+      top: 412px;
+      width: 840px;
+      text-align: center;
+      font-family: "Faro Display Lucky", "Inter", sans-serif;
+      font-size: 80px;
+      line-height: 1;
+      letter-spacing: -0.01em;
+      color: #2f2f32;
+    }
+    .s07-pot {
+      position: absolute;
+      top: 660px;
+      width: 330px;
+      height: 343px;
+    }
+    .s07-pot img { width: 330px; height: 343px; }
+    #s07-pot-l { left: 145px; }
+    #s07-pot-r { left: 605px; }
+    .s07-tag {
+      position: absolute;
+      top: 1050px;
+      width: 330px;
+      display: flex;
+      justify-content: center;
+    }
+    .s07-tag span {
+      background: #2f2f32;
+      color: #fffcf8;
+      font-family: "Inter", sans-serif;
+      font-weight: 600;
+      font-size: 40px;
+      line-height: 1;
+      letter-spacing: 0.025em;
+      text-transform: uppercase;
+      padding: 18px 34px;
+      border-radius: 999px;
+    }
+    #s07-tag-l { left: 145px; }
+    #s07-tag-r { left: 605px; }
+    #s07-gap {
+      position: absolute;
+      left: 538px;
+      top: 670px;
+      width: 4px;
+      height: 330px;
+      background: repeating-linear-gradient(to bottom, #2f2f32 0 18px, transparent 18px 34px);
+      opacity: 0.35;
+    }
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1080" data-height="1920">
+    <div id="s07-num"><img src="assets/brand/pot.svg" alt="" /><span>2</span></div>
+    <div id="s07-title">Split it for<br />the teacher and TA</div>
+    <div id="s07-gap"></div>
+    <div id="s07-pot-l" class="s07-pot"><img src="assets/brand/pot.svg" alt="" /></div>
+    <div id="s07-pot-r" class="s07-pot"><img src="assets/brand/pot.svg" alt="" /></div>
+    <div id="s07-tag-l" class="s07-tag"><span>Teacher</span></div>
+    <div id="s07-tag-r" class="s07-tag"><span>TA</span></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s07-num", { scale: 0 }, { scale: 1, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s07-title", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.05);
+      // One Pot in the middle, then it splits into two.
+      tl.fromTo("#s07-pot-l", { x: 230 }, { x: 0, duration: 0.45, ease: "back.out(1.4)" }, 0.6);
+      tl.fromTo("#s07-pot-r", { x: -230 }, { x: 0, duration: 0.45, ease: "back.out(1.4)" }, 0.6);
+      tl.fromTo("#s07-gap", { opacity: 0 }, { opacity: 0.35, duration: 0.2 }, 0.9);
+      tl.fromTo(".s07-tag", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power3.out", stagger: 0.1 }, 0.95);
+      window.__timelines["s07"] = tl;
+    })();
+  </script>
+</template>

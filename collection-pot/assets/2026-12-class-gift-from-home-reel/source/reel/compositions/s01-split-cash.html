@@ -1,0 +1,87 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      overflow: hidden;
+    }
+    .s01-panel {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      height: 956px;
+      overflow: hidden;
+    }
+    #s01-top { top: 0; }
+    #s01-bot { top: 964px; }
+    .s01-panel img {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 956px;
+      object-fit: cover;
+    }
+    .s01-label {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      text-align: center;
+      font-family: "Inter", sans-serif;
+      font-weight: 700;
+      font-size: 128px;
+      line-height: 1;
+      letter-spacing: 0.01em;
+      color: #ffffff;
+      text-shadow: 0 6px 28px rgba(0, 0, 0, 0.45);
+    }
+    #s01-label-top { top: 664px; }
+    #s01-label-bot { top: 1090px; }
+    #s01-sticker {
+      position: absolute;
+      left: 0;
+      top: 872px;
+      width: 1080px;
+      display: flex;
+      justify-content: center;
+    }
+    #s01-sticker-pill {
+      background: #f9b910;
+      color: #2f2f32;
+      font-family: "Inter", sans-serif;
+      font-weight: 600;
+      font-size: 56px;
+      line-height: 1.05;
+      letter-spacing: 0.025em;
+      text-transform: uppercase;
+      text-align: center;
+      padding: 26px 48px;
+      border-radius: 999px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    }
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1080" data-height="1920">
+    <div id="s01-top" class="s01-panel">
+      <img id="s01-top-img" src="assets/higgs/s1a-table-morning.jpg" alt="" />
+    </div>
+    <div id="s01-bot" class="s01-panel">
+      <img id="s01-bot-img" src="assets/higgs/s1b-table-night.jpg" alt="" />
+    </div>
+    <div id="s01-label-top" class="s01-label">8:45AM</div>
+    <div id="s01-label-bot" class="s01-label">8:45PM</div>
+    <div id="s01-sticker" data-layout-allow-overlap>
+      <div id="s01-sticker-pill">Class rep<br />this Christmas?</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // Hook is on screen at frame 0: labels and sticker are already set.
+      tl.fromTo("#s01-top-img", { scale: 1.0 }, { scale: 1.05, duration: 2.5, ease: "none" }, 0);
+      tl.fromTo("#s01-bot-img", { scale: 1.0 }, { scale: 1.05, duration: 2.5, ease: "none" }, 0);
+      tl.fromTo("#s01-sticker-pill", { rotation: -3, scale: 1 }, { rotation: -3, scale: 1.04, duration: 0.5, ease: "power2.out", yoyo: true, repeat: 1 }, 0.6);
+      window.__timelines["s01"] = tl;
+    })();
+  </script>
+</template>

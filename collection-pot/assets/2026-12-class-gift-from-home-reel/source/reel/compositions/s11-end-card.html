@@ -1,0 +1,94 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Faro Display Lucky";
+      src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype");
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #fffcf8;
+      overflow: hidden;
+    }
+    #s11-logo {
+      position: absolute;
+      left: 290px;
+      top: 296px;
+      width: 500px;
+      height: 43px;
+    }
+    #s11-chip {
+      position: absolute;
+      left: 220px;
+      top: 372px;
+      width: 640px;
+      height: 478px;
+      object-fit: contain;
+    }
+    #s11-head {
+      position: absolute;
+      left: 120px;
+      top: 864px;
+      width: 840px;
+      text-align: center;
+      font-family: "Faro Display Lucky", "Inter", sans-serif;
+      font-size: 96px;
+      line-height: 1;
+      letter-spacing: -0.01em;
+      color: #2f2f32;
+    }
+    #s11-cta-row {
+      position: absolute;
+      left: 0;
+      top: 1072px;
+      width: 1080px;
+      display: flex;
+      justify-content: center;
+    }
+    #s11-cta {
+      background: #f9b910;
+      color: #2f2f32;
+      font-family: "Inter", sans-serif;
+      font-weight: 600;
+      font-size: 46px;
+      line-height: 1;
+      letter-spacing: 0.025em;
+      text-transform: uppercase;
+      padding: 28px 64px;
+      border-radius: 999px;
+    }
+    #s11-url {
+      position: absolute;
+      left: 0;
+      top: 1192px;
+      width: 1080px;
+      text-align: center;
+      font-family: "Inter", sans-serif;
+      font-weight: 400;
+      font-size: 32px;
+      line-height: 1;
+      letter-spacing: -0.01em;
+      color: #2f2f32;
+    }
+  </style>
+  <div id="root" data-composition-id="s11" data-width="1080" data-height="1920">
+    <img id="s11-logo" src="assets/brand/collection-pot-logo-linear-black.svg" alt="Collection Pot" />
+    <img id="s11-chip" src="assets/brand/chip-cocoa-cheers.png" alt="Chip raising a hot chocolate" />
+    <div id="s11-head">Ready for<br />Christmas.</div>
+    <div id="s11-cta-row"><div id="s11-cta">Create a Pot</div></div>
+    <div id="s11-url">collectionpot.com</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s11-logo", { y: -20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0);
+      tl.fromTo("#s11-chip", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "back.out(1.4)" }, 0.1);
+      tl.fromTo("#s11-head", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.35);
+      tl.fromTo("#s11-cta", { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 0.6);
+      tl.fromTo("#s11-url", { opacity: 0 }, { opacity: 0.8, duration: 0.3 }, 0.75);
+      // Gentle idle sway on Chip once he has landed.
+      tl.fromTo("#s11-chip", { rotation: 0 }, { rotation: 1.5, duration: 0.9, ease: "sine.inOut", yoyo: true, repeat: 1 }, 1.0);
+      window.__timelines["s11"] = tl;
+    })();
+  </script>
+</template>

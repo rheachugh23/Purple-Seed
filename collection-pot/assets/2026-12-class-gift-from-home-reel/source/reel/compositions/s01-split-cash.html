@@ -15,7 +15,11 @@
     }
     #s01-top { top: 0; }
     #s01-bot { top: 964px; }
-    .s01-panel img {
+    .s01-zoom {
+      position: absolute;
+      inset: 0;
+    }
+    .s01-panel video {
       position: absolute;
       left: 0;
       top: 0;
@@ -63,10 +67,10 @@
   </style>
   <div id="root" data-composition-id="s01" data-width="1080" data-height="1920">
     <div id="s01-top" class="s01-panel">
-      <img id="s01-top-img" src="assets/higgs/s1a-table-morning.jpg" alt="" />
+      <div id="s01-top-zoom" class="s01-zoom"><video id="s01-top-vid" class="clip" src="assets/higgs/s1a-table-morning.mp4" data-start="0" data-duration="2.5" data-track-index="0" muted playsinline></video></div>
     </div>
     <div id="s01-bot" class="s01-panel">
-      <img id="s01-bot-img" src="assets/higgs/s1b-table-night.jpg" alt="" />
+      <div id="s01-bot-zoom" class="s01-zoom"><video id="s01-bot-vid" class="clip" src="assets/higgs/s1b-table-night.mp4" data-start="0" data-duration="2.5" data-track-index="1" muted playsinline></video></div>
     </div>
     <div id="s01-label-top" class="s01-label">8:45AM</div>
     <div id="s01-label-bot" class="s01-label">8:45PM</div>
@@ -78,8 +82,8 @@
     (function () {
       const tl = gsap.timeline({ paused: true });
       // Hook is on screen at frame 0: labels and sticker are already set.
-      tl.fromTo("#s01-top-img", { scale: 1.0 }, { scale: 1.05, duration: 2.5, ease: "none" }, 0);
-      tl.fromTo("#s01-bot-img", { scale: 1.0 }, { scale: 1.05, duration: 2.5, ease: "none" }, 0);
+      tl.fromTo("#s01-top-zoom", { scale: 1.0 }, { scale: 1.05, duration: 2.5, ease: "none" }, 0);
+      tl.fromTo("#s01-bot-zoom", { scale: 1.0 }, { scale: 1.05, duration: 2.5, ease: "none" }, 0);
       tl.fromTo("#s01-sticker-pill", { rotation: -3, scale: 1 }, { rotation: -3, scale: 1.04, duration: 0.5, ease: "power2.out", yoyo: true, repeat: 1 }, 0.6);
       window.__timelines["s01"] = tl;
     })();

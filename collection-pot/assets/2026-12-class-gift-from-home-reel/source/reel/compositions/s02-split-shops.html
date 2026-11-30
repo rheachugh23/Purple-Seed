@@ -15,7 +15,11 @@
     }
     #s02-top { top: 0; }
     #s02-bot { top: 964px; }
-    .s02-panel img {
+    .s02-zoom {
+      position: absolute;
+      inset: 0;
+    }
+    .s02-panel video {
       position: absolute;
       left: 0;
       top: 0;
@@ -41,10 +45,10 @@
   </style>
   <div id="root" data-composition-id="s02" data-width="1080" data-height="1920">
     <div id="s02-top" class="s02-panel">
-      <img id="s02-top-img" src="assets/higgs/s2a-street-11am.jpg" alt="" />
+      <div id="s02-top-zoom" class="s02-zoom"><video id="s02-top-vid" class="clip" src="assets/higgs/s2a-street-11am.mp4" data-start="0" data-duration="2.5" data-track-index="0" muted playsinline></video></div>
     </div>
     <div id="s02-bot" class="s02-panel">
-      <img id="s02-bot-img" src="assets/higgs/s2b-street-5pm.jpg" alt="" />
+      <div id="s02-bot-zoom" class="s02-zoom"><video id="s02-bot-vid" class="clip" src="assets/higgs/s2b-street-5pm.mp4" data-start="0" data-duration="2.5" data-track-index="1" muted playsinline></video></div>
     </div>
     <div id="s02-label-top" class="s02-label">11AM</div>
     <div id="s02-label-bot" class="s02-label">5PM</div>
@@ -52,8 +56,8 @@
   <script>
     (function () {
       const tl = gsap.timeline({ paused: true });
-      tl.fromTo("#s02-top-img", { scale: 1.0 }, { scale: 1.05, duration: 2.5, ease: "none" }, 0);
-      tl.fromTo("#s02-bot-img", { scale: 1.0 }, { scale: 1.05, duration: 2.5, ease: "none" }, 0);
+      tl.fromTo("#s02-top-zoom", { scale: 1.0 }, { scale: 1.05, duration: 2.5, ease: "none" }, 0);
+      tl.fromTo("#s02-bot-zoom", { scale: 1.0 }, { scale: 1.05, duration: 2.5, ease: "none" }, 0);
       tl.fromTo(".s02-label", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "power3.out", stagger: 0.08 }, 0);
       window.__timelines["s02"] = tl;
     })();

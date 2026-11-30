@@ -5,7 +5,7 @@
 - **Built with:** Higgs (Higgsfield) for the live-action shots · HyperFrames for type, graphics and render
 - **Chip:** 3D (official renders only, no 2D)
 - **Rule:** no people's faces anywhere in the video. Live action shows hands, feet and props only, or people from the chest down
-- **Status:** Storyboard v4 (festive Pot backgrounds, secondary-colour baubles) for sign-off: [source/reel/STORYBOARD.md](source/reel/STORYBOARD.md), board page `source/reel/boards/storyboard.html`. Script v3 in [SCRIPT.md](SCRIPT.md)
+- **Status:** Storyboard v5 (Pot backgrounds, secondary-colour baubles, Pot-shaped snow) for sign-off: [source/reel/STORYBOARD.md](source/reel/STORYBOARD.md), board page `source/reel/boards/storyboard.html`. Script v3 in [SCRIPT.md](SCRIPT.md)
 
 ## Folders
 

@@ -41,4 +41,10 @@ Export: `../../export/class-gift-reel_1080x1920.mp4` · 1080×1920 · 30 fps · 
 
 ## Sound check (rendered file)
 
-To be filled from `hyperframes audio <export> --json` after the delivery render.
+- **As rendered:**
+  - −17.7 LUFS integrated, −1.0 dBTP, no clipping.
+  - The strongest hits land on screen actions: 1.0–2.0 s (coins, phone), 23.5 s (card), 25.1 s (riser and reveal into the end card).
+- **Delivered:**
+  - Two-pass `loudnorm` to the social range, video stream copied untouched.
+  - Result: −14.7 LUFS integrated, −1.2 dBTP, no clipping. The film's own dynamics (quiet old way, open new way) are preserved.
+- **Possible improvement:** the music's final chord rings out by about 27 s, so the last 1.5 s under CREATE A POT are near-silent. That reads as a clean ending and loops well. If a fuller finish is wanted, start the bed 0.5 s later or add a short reverb tail.

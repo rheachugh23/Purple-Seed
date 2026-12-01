@@ -1,4 +1,10 @@
-# REVIEW: Teacher gift reel, draft 1 (30 Nov 2026)
+# REVIEW: Teacher gift reel, v2 (1 Dec 2026)
+
+## v2 changes (client feedback)
+- Cut the mug scene (s3) and its VO: the mug comes from everyone sorting their own gift, so it didn't follow from a class rep collecting money. s2 now ends with the gold Pot roll straight into "Sort your class gift from home". Film is 26.5 s.
+- Teacher never gendered: "Pick a Gift Card they'll actually love", "Thoughtful for them." (re-recorded with Florence, fix take 1, gain-matched to take 2 at 0.92 and 1.19), chat "Who's sorting the teacher's Christmas present?", bubble "Thank you for everything!".
+- Music starts 3.5 s into the bed so its build lands on the turn at 9 s; the mug-beat dip is gone. End frame holds 0.5 s longer so CREATE A POT reads.
+
 
 ## Creative calls
 - Territory 2 (poor gift giving), told through the reluctant class rep; no faces. Storyline chosen by the client in script rounds v1–v3.

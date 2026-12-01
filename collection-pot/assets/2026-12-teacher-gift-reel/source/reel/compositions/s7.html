@@ -88,7 +88,7 @@
 
     const tl = gsap.timeline({ paused: true });
 
-    potSnow(tl, "#s7-snow", 26, "#FFFCF8", 88, 4.5);
+    potSnow(tl, "#s7-snow", 26, "#FFFCF8", 88, 5.0);
     // Standard logo animation (guidelines p.24): the solid Pot bounces and flips once in the air, lands within
     // the letter 'o' and becomes it; then the rest of the letters reveal from behind the centre of the logo.
     tl.fromTo("#s7-solid", { y: -760 }, { y: 0, duration: 0.45, ease: "power2.in" }, 0.1);
@@ -104,7 +104,7 @@
     tl.fromTo("#s7-btn", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.6)" }, 1.45);
     tl.fromTo("#s7-chip", { y: 1000 }, { y: 0, duration: 0.8, ease: "expo.out" }, 1.75);
 
-    tl.set({}, {}, 4.5);
+    tl.set({}, {}, 5.0);
     window.__timelines["s7"] = tl;
   </script>
 </template>

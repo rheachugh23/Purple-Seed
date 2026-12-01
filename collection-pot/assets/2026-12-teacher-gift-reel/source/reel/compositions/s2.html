@@ -29,6 +29,7 @@
     #s2-tally div { margin-bottom: 14px; }
     #s2-tally .n { color: #B03D3D; }
     #s2-chip { left: 60px; top: 1280px; width: 470px; }
+    #s2-flood { left: -1500px; top: -300px; width: 3000px; height: 3100px; background: #F9B910; z-index: 5; }
 
   </style>
   <div id="root" data-composition-id="s2" data-width="1080" data-height="1920">
@@ -45,6 +46,7 @@
       <div id="s2-t3"><span class="n">1</span> late-night dash<br />to the shops</div>
     </div>
     <div class="chip" id="s2-chip"><img src="assets/chip/chip-head-scratch.png" alt="" /></div>
+    <div class="pot" id="s2-flood"></div>
 
   </div>
   <script>
@@ -91,8 +93,7 @@
     [["#s2-t1", 0.1], ["#s2-t2", 1.45], ["#s2-t3", 2.3]].forEach(([s, t]) =>
       tl.fromTo(s, { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "expo.out" }, t));
     pop(tl, "#s2-chip", 0.5);
-    tl.fromTo(["#s2-tally", "#s2-chip"], { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "power2.in", immediateRender: false }, 4.3);
-    tl.fromTo("#s2-win-wrap", { x: 0, y: 0, scale: 1, rotation: 10 }, { x: 0, y: 83, scale: 1.3226, rotation: -10, duration: 0.4, ease: "power3.inOut", immediateRender: false }, 4.1);
+    tl.fromTo("#s2-flood", { x: -1500, rotation: -120 }, { x: 1040, rotation: 0, duration: 0.42, ease: "power1.in" }, 4.08);
 
     tl.set({}, {}, 4.5);
     window.__timelines["s2"] = tl;

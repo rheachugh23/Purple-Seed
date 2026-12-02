@@ -16,13 +16,22 @@
   body[data-view="closeup"]   #closeup,
   body[data-view="annotated"] #annotated,
   body[data-view="buildup"]   #buildup,
-  body[data-view="profile"]   #profile { display: block; }
+  body[data-view="profile"]   #profile,
+  body[data-view="tile"]      #single,
+  body[data-view="gridonly"]  #gridonly,
+  body[data-view="story"]     #storyview { display: block; }
+  body[data-view="tile"], body[data-view="gridonly"], body[data-view="story"] { background: #fff; }
+  body.bare #buildup h1, body.bare #buildup .sub { display: none; }
+  .story-tag { position: absolute; background: #FFFCF8; border-radius: 4px; padding: 6px 9px; font: 600 9.5px/1.2 Inter, sans-serif;
+               color: #2F2F32; box-shadow: 0 2px 6px rgba(10,10,10,.25); transform: rotate(8deg); width: 92px; text-align: center; }
+  .story-sticker { position: absolute; left: 24px; bottom: 34px; width: 170px; background: #fff; border-radius: 14px; padding: 12px 14px;
+                   box-shadow: 0 4px 14px rgba(10,10,10,.18); font-family: Inter, sans-serif; color: #2F2F32; }
 
   /* ---------- One cover tile, designed at 360 x 480 (the 3:4 grid crop) ---------- */
   .tile { position: relative; width: 360px; height: 480px; overflow: hidden; }
   .tile > * { position: absolute; }
   .tile svg.layer { left: 0; top: 0; width: 360px; height: 480px; overflow: visible; }
-  .tile .frame { left: 70px; top: 122px; width: 220px; height: 227px; }
+  .tile .frame { position: absolute; left: 70px; top: 122px; width: 220px; height: 227px; }
   .tile .frame .inside { position: absolute; inset: 0; clip-path: url(#potClip); background: var(--cp-white); }
   .tile .frame .inside img { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%);
                              max-width: 196px; max-height: 176px; }
@@ -196,6 +205,9 @@
 </div></section>
 
 <section id="profile" class="view"><div id="phoneOnly" style="width:430px;margin:0 auto"></div></section>
+<section id="single" class="view"><div id="singleTile" style="display:inline-block"></div></section>
+<section id="gridonly" class="view"><div id="gridOnlyWrap" style="width:430px"></div></section>
+<section id="storyview" class="view"><div id="storyWrap" style="display:inline-block"></div></section>
 
 <script>
 const THEMES = {
@@ -364,6 +376,38 @@ document.getElementById("stages").innerHTML = STAGES.map(st => {
   return `<div class="stage"><h3>${st.h}<small>${st.s}</small></h3><div class="grid">${gridHTML(POSTS.slice(0, n), T, 91, 18 - n)}</div></div>`;
 }).join("");
 
+// Single tile (for decks): ?view=tile&id=02&state=open|closed
+if (params.get("id")) {
+  const base = byId(params.get("id"));
+  const st = params.get("state");
+  const q = Object.assign({}, base, st ? { open: st === "open" } : {});
+  document.getElementById("singleTile").innerHTML = `<div style="zoom:${params.get("zoom") || 3}">${tile(q, T)}</div>`;
+}
+document.getElementById("gridOnlyWrap").innerHTML = `<div class="grid">${gridHTML(POSTS, T, 142, 0)}</div>`;
+// Story mock for the Sun 6 Dec teaser (9:16)
+(function () {
+  const p = { id: "01", open: false, onColour: false, i: 40, title: "" };
+  const ledgeY = 560;
+  document.getElementById("storyWrap").innerHTML = `<div style="zoom:${params.get("zoom") || 3}">
+   <div class="tile" style="width:360px;height:640px;background:${WHITE}">
+    <svg class="layer" viewBox="0 0 360 480" style="height:480px;top:150px">${snow(p, T)}</svg>
+    <svg class="layer" viewBox="0 0 360 480">${lights(p, T)}</svg>
+    <div style="position:absolute;left:24px;top:92px;width:312px;font-family:'Faro Display Lucky';font-size:30px;line-height:1.02;color:${BLACK}">Our advent calendar starts tomorrow.</div>
+    <div style="position:absolute;left:24px;top:160px;width:300px;font:400 14px/1.3 Inter,sans-serif;color:${BLACK}">Yes, on the 7th. Fashionably late, like Dave from Sales’ tenner.</div>
+    <div style="position:absolute;left:0;top:112px;width:360px;height:480px">
+      ${frame(p, T)}
+      <svg class="layer" viewBox="0 0 360 480">${snowcap()}</svg>
+      <div class="story-tag" style="left:242px;top:262px">Do not open until Mon 7th</div>
+    </div>
+    <svg class="layer" viewBox="0 0 360 640" style="height:640px"><path d="M-2 ${ledgeY} C60 548 120 552 180 558 C240 564 300 548 362 556 L362 642 L-2 642Z" fill="${WHITE}"/>
+      <path d="M-2 ${ledgeY} C60 548 120 552 180 558 C240 564 300 548 362 556" fill="none" stroke="#0A0A0A" stroke-opacity=".13" stroke-width="3" transform="translate(0 3)"/></svg>
+    <img src="chip/chip-2.webp" alt="" style="position:absolute;left:196px;top:498px;width:150px">
+    <div class="story-sticker"><div style="font-size:8.5px;letter-spacing:.12em;font-weight:600;color:#8a8a8a">COUNTDOWN</div>
+      <div style="font-size:14px;font-weight:600;margin-top:3px">Door 01 opens</div>
+      <div style="font-size:11px;margin-top:2px">Mon 7 Dec · 7:30am</div></div>
+   </div></div>`;
+})();
+if (params.get("bare")) document.body.classList.add("bare");
 if (params.get("view")) document.body.dataset.view = params.get("view");
 </script>
 </body>

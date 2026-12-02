@@ -1,6 +1,6 @@
 # Chip's Advent Pot: Instagram, December 2026
 
-**Status:** Concepts v3, calendar approved. Grid reference v3 in section 4: two colour options (Red + White recommended, Blue + White), awaiting your pick. Stories calendar next, then captions and production.
+**Status:** Concepts v3, calendar approved. Grid v3 locked: Red + White (section 4). Client deck: https://claude.ai/artifact/9DxksrHC7XHoMW1iVnqWeX (private until shared). Stories calendar next, then captions and production.
 **Channel:** Instagram feed (Reels, carousels, statics) and Stories.
 **Chip:** 3D only, existing renders from `brand/mascot-3d/renders/`. No 2D Chip anywhere in the series.
 **Run:** 2 warm-up posts (Thu 3 and Sat 5 Dec) and a teaser Story (Sun 6), then 13 doors every other day (Mon 7 Dec to Thu 31 Dec). That's 15 feed posts in total.
@@ -30,7 +30,7 @@ Each door pairs a real December pain point (the class chat, Secret Santa, the la
 
 ## 2. Schedule (recommended: start Mon 7 Dec)
 
-| # | Date | Post | Format | Audience | Pot feature it shows | Cover (option A) | Chip render |
+| # | Date | Post | Format | Audience | Pot feature it shows | Cover | Chip render |
 |---|---|---|---|---|---|---|---|
 | W1 | Thu 3 | The class chat | Reel | Parents, class reps | One link or QR code, no bank details | White · open | 102 → 106 |
 | W2 | Sat 5 | "I don't need anything" gift guide | Carousel ×5 | Friends, family | E-gift swaps for 60+ gift cards | Red · open | 143, 121 |
@@ -49,7 +49,7 @@ Each door pairs a real December pain point (the class chat, Secret Santa, the la
 | 12 | Tue 29 | Twixmas: open the Pot | Reel | Recipients | Read messages, swap for gift cards | Red · closed | 96 |
 | 13 | Thu 31 | Last door of the year | Static (or Reel recap) | Everyone | n/a | White · open | 44 |
 
-**Mix:** 15 feed posts (the teaser is a Story): 5 Reels, 6 carousels and 4 statics, about 4 a week. In option B, read Blue for Red in the Cover column. Keep it at exactly 15 feed posts so the grid completes (section 4). D09 and D13 can still become short Reels without changing the count.
+**Mix:** 15 feed posts (the teaser is a Story): 5 Reels, 6 carousels and 4 statics, about 4 a week. Keep it at exactly 15 feed posts so the grid completes (section 4). D09 and D13 can still become short Reels without changing the count.
 
 **Why 7 Dec and not 10 Dec:**
 1. Every other day from the 7th lands exactly on **Christmas Day (25)** and **New Year's Eve (31)**. From the 10th it lands on the 24th, 26th and 30th, so the rhythm breaks over Christmas.
@@ -110,9 +110,9 @@ Fallback if you have to start on Thu 10 Dec: see section 7.
 - `export/advent-grid_closeups-red-white.png` and `export/advent-grid_closeups-blue-white.png`: the four tile versions (closed or open, on the colour or on White).
 - `export/advent-grid_annotated-red-white.png`: every tile with its date, format and open/closed state, plus the grid rules.
 - `export/advent-grid_build-up-red-white.png`: how it fills up on 3, 7, 19 and 31 Dec.
-- Source: `source/grid/grid.html` (`?view=compare|closeup|annotated|buildup|profile&theme=red|blue`). Run `node source/grid/render.js` to re-export.
+- Source: `source/grid/grid.html` (`?view=compare|closeup|annotated|buildup|profile|gridonly|story|tile&theme=red|blue`; single tiles with `&id=02&state=open|closed`). Run `node source/grid/render.js` to re-export.
 
-**Colour: two options, A recommended**
+**Colour: Red + White (chosen). Blue + White was the alternative**
 - **A · Red + White** (Red dark `#B03D3D`). This is the Christmas pair.
 - **B · Blue + White** (Blue dark `#4278A1`). It reads more "winter" than "Christmas". The brand PDF lists this Blue with the wrong hex, so the brand team needs to confirm it before we use it.
 - In both options, **Gold stays as an accent**: the fairy-light bulbs on the White tiles (Gold on White is an approved pair), as well as Chip's beak and feet. Gold is the brand's hero colour, so it shouldn't vanish from a whole month of posts.
@@ -364,7 +364,8 @@ This gives 12 doors plus 3 warm-up posts, which is still 15 tiles, so the grid c
 ## 8. To confirm before production
 
 - [x] Calendar approved: 7 Dec start, doors to 31 Dec.
-- [ ] Grid v3: pick option A (Red + White, recommended) or B (Blue + White).
+- [x] Grid v3: Red + White.
+- [x] Client concept deck built (27 slides: grid, close-ups, every post).
 - [ ] "Dave from Sales" as the running character.
 - [ ] Footage route for Reels 05, 07 and 12: filmed, stock or AI (Chip is composited either way).
 - [ ] Royal Mail 2026 last posting dates (royalmail.com) and the Christmas Jumper Day date (Save the Children).

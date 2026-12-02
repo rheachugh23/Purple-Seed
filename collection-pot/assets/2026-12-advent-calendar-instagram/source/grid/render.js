@@ -9,6 +9,7 @@ const path = require('path');
     { v: 'profile',   w: 430,  name: 'advent-grid_profile-mock.png' },
     { v: 'annotated', w: 1360, name: 'advent-grid_annotated.png' },
     { v: 'buildup',   w: 1360, name: 'advent-grid_build-up.png' },
+    { v: 'closeup',   w: 1460, name: 'advent-grid_tile-closeups.png' },
   ];
   for (const { v, w, name } of views) {
     const page = await browser.newPage({ viewport: { width: w, height: 900 }, deviceScaleFactor: 2 });

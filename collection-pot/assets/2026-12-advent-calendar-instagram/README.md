@@ -1,6 +1,6 @@
 # Chip's Advent Pot: Instagram, December 2026
 
-**Status:** Concepts v3, calendar approved. Grid reference done (section 4). Stories calendar next, then captions and production.
+**Status:** Concepts v3, calendar approved. Grid reference v2 done (section 4: festive advent doors). Stories calendar next, then captions and production.
 **Channel:** Instagram feed (Reels, carousels, statics) and Stories.
 **Chip:** 3D only, existing renders from `brand/mascot-3d/renders/`. No 2D Chip anywhere in the series.
 **Run:** 2 warm-up posts (Thu 3 and Sat 5 Dec) and a teaser Story (Sun 6), then 13 doors every other day (Mon 7 Dec to Thu 31 Dec). That's 15 feed posts in total.
@@ -10,7 +10,7 @@
 - **Door 11 now talks to the couple,** not their friends. Honeymoon Pots are set up by newly engaged couples as their registry.
 - **No faces of people anywhere.** Hands, objects, screens and POV shots only. This is now a series rule, applied to W1, 05, 06, 07 and 12.
 - **The Sun 6 Dec teaser moves to Stories.** That leaves exactly 15 feed posts, so the grid ends as five full rows (section 4).
-- **Cover colours alternate Gold and White** so the grid forms a checkerboard. Some doors' backgrounds changed to fit.
+- **Cover tiles alternate Gold and Red** (Red is our Christmas secondary colour) so the grid forms a checkerboard, with real advent-style doors, Pot-shaped snow and fairy lights. See section 4.
 - **Door 06 opens on Chip,** with the card photo moved to slide 2. **Door 08 becomes a 2-slide carousel,** so its cover can be a clean door tile.
 
 ---
@@ -33,20 +33,20 @@ Each door pairs a real December pain point (the class chat, Secret Santa, the la
 | # | Date | Post | Format | Audience | Pot feature it shows | Cover tile | Chip render |
 |---|---|---|---|---|---|---|---|
 | W1 | Thu 3 | The class chat | Reel | Parents, class reps | One link or QR code, no bank details | Gold | 102 → 106 |
-| W2 | Sat 5 | "I don't need anything" gift guide | Carousel ×5 | Friends, family | E-gift swaps for 60+ gift cards | White | 143, 121 |
+| W2 | Sat 5 | "I don't need anything" gift guide | Carousel ×5 | Friends, family | E-gift swaps for 60+ gift cards | Red | 143, 121 |
 | W3 | Sun 6 | Teaser: doors open tomorrow | **Story only** | Everyone | n/a | n/a | 2 |
 | 01 | Mon 7 | December has entered the chat | Reel | Everyone | Series kick-off | Gold | 108 → 107 |
-| 02 | Wed 9 | Teacher gifts: "Do NOT swipe" | Carousel ×5 | Parents | Class Pot, messages | White | 85, 123 |
+| 02 | Wed 9 | Teacher gifts: "Do NOT swipe" | Carousel ×5 | Parents | Class Pot, messages | Red | 85, 123 |
 | 03 | Fri 11 | Secret Santa vs one team Pot | Carousel ×4 | Office | Link + QR code, chip-in alerts | Gold | 98, 99 |
-| 04 | Sun 13 | "It was 30% off" | Static | Everyone | They pick, you all get the credit | White | 11 |
+| 04 | Sun 13 | "It was 30% off" | Static | Everyone | They pick, you all get the credit | Red | 11 |
 | 05 | Tue 15 | Out of office, not out of the loop | Reel | Hybrid teams | No limit on contributors | Gold | 23 |
-| 06 | Thu 17 | What did Dave from Sales write? | Carousel ×5 | Office, everyone | Message wall, AI writing tool, printed card | White | 141 |
+| 06 | Thu 17 | What did Dave from Sales write? | Carousel ×5 | Office, everyone | Message wall, AI writing tool, printed card | Red | 141 |
 | 07 | Sat 19 | Peak December panic | Reel | Everyone | Set up in a few clicks | Gold | 67 |
-| 08 | Mon 21 | The real Christmas schedule | Carousel ×2 | Everyone | No chasing | White | 64 |
+| 08 | Mon 21 | The real Christmas schedule | Carousel ×2 | Everyone | No chasing | Red | 64 |
 | 09 | Wed 23 | Missed the last post? | Static (or 6 s Reel) | Last-minute givers | Digital: no stamps, no posting dates | Gold | 81 |
-| 10 | Fri 25 | Merry Christmas | Static | Everyone | n/a (no sell) | White | 57 |
+| 10 | Fri 25 | Merry Christmas | Static | Everyone | n/a (no sell) | Red | 57 |
 | 11 | Sun 27 | Engaged over Christmas? | Carousel ×5 | Newly engaged couples | Honeymoon Pot + Wishlist as their registry | Gold | 33, 28 |
-| 12 | Tue 29 | Twixmas: open the Pot | Reel | Recipients | Read messages, swap for gift cards | White | 96 |
+| 12 | Tue 29 | Twixmas: open the Pot | Reel | Recipients | Read messages, swap for gift cards | Red | 96 |
 | 13 | Thu 31 | Last door of the year | Static (or Reel recap) | Everyone | n/a | Gold | 44 |
 
 **Mix:** 15 feed posts (the teaser is a Story): 5 Reels, 6 carousels and 4 statics, about 4 a week. Keep it at exactly 15 feed posts so the grid completes (section 4). D09 and D13 can still become short Reels without changing the count.
@@ -65,9 +65,9 @@ Fallback if you have to start on Thu 10 Dec: see section 7.
 
 ## 3. Series system (applies to every door)
 
-**The door is the Pot.** Every door is the Pot silhouette (the 'O' in the logo) used as a door or window. The door number is set in Faro Display Lucky, and the door is Gold on White or White on Gold. The brand calls the Pot shape *the* graphic system, so this makes the series ownable rather than a generic advent template.
+**The door is the Pot.** Every door is the Pot silhouette (the 'O' in the logo) used as a door or window. The door is White with its number in Faro Display Lucky and a small Red bow, and it's shown swung open with Chip inside. The brand calls the Pot shape *the* graphic system, so this makes the series ownable rather than a generic advent template.
 - **Reels:** each one opens with the same 1 to 1.5 s sting, a Pot-shaped door swinging open. Calm and intentional, per the motion rules: no stretching or erratic moves.
-- **Carousels and statics:** the door number sits on slide 1 as a sticker ("DOOR 04", Inter SemiBold, uppercase, +25 tracking).
+- **Carousels and statics:** slide 1 (or the static itself) is the door tile.
 - **Profile grid:** every cover is one door tile, and together they form the calendar. See section 4 for the tile design and grid rules.
 
 **Chip rules this series has to respect** (from `brand/BRAND.md`):
@@ -105,27 +105,36 @@ Fallback if you have to start on Thu 10 Dec: see section 7.
 
 **Files:**
 - `export/advent-grid_annotated.png`: every tile, with dates, formats and the grid rules.
+- `export/advent-grid_tile-closeups.png`: the Gold and Red tile variants, large, with the tile anatomy.
 - `export/advent-grid_profile-mock.png`: how it looks on a phone on 31 Dec.
 - `export/advent-grid_build-up.png`: how it fills up on 3, 7, 19 and 31 Dec.
 - Source: `source/grid/grid.html`. Open it in a browser, or run `node source/grid/render.js` to re-export the PNGs.
 
 **How it works**
-- Every feed post's cover is one door tile: the Reel cover, carousel slide 1, or the static itself. 13 doors plus 2 warm-ups make **15 tiles, five full rows**, so on 31 Dec the calendar is a complete block at the top of the profile.
-- **Tile design:**
-  - The door number sits top-left in Faro Display Lucky, Work Bash Black. Warm-ups show their date instead.
-  - The Pot-shaped window is Wedding White, with a Gold rim on White tiles. Chip breaks out of its top.
-  - The Black Pot-shaped door is swung open on its left.
-  - A short title (the hook) runs along the bottom; statics can run to two lines.
-  - Because the window is always White, Chip is never on Black and props in secondary colours are never on Gold.
-- **Gold and White alternate by post order.** On a 3-column grid that always makes a checkerboard, at every stage of the month and not only at the end.
-- **No tile depends on its neighbours,** so the grid never looks broken halfway through the month.
+- Every feed post's cover is one cell of the calendar: the Reel cover, carousel slide 1, or the static itself. 13 doors plus 2 warm-ups make **15 tiles, five full rows**, so on 31 Dec the calendar is a complete block at the top of the profile.
+- **It reads as one calendar.** Pot-shaped fairy lights hang from the same point on every tile edge, and a snowy ledge meets at the same height on every edge. Each row therefore looks like one shelf of a single advent calendar, whatever order the tiles land in.
+- **Gold and Red alternate by post order.** On a 3-column grid that always makes a checkerboard, at every stage of the month and not only at the end.
+- **No picture is split across tiles,** so the grid never looks broken halfway through the month.
 - Instagram shows the newest post top-left, so the finished calendar reads 13 → 01 from the top: a countdown to New Year.
+
+**Tile anatomy** (see the close-ups)
+- **Opening:** the Pot outline from the logo, Wedding White inside, with an inner shadow for depth and a snow cap on the frame. Chip (official 3D render) sits fully inside it.
+- **Door:** the same Pot shape, swung open on its left hinge so you see its face. It carries the number in Faro Display Lucky (Work Bash Black), a small Red bow and a knob, and casts a soft shadow. Warm-ups show "WARM-UP" and their date instead of a number.
+- **Snow:** small White Pot shapes, never over Chip.
+- **Fairy lights:** White Pot-shaped bulbs on a White string.
+- **Ledge:** a snowy shelf along the bottom that carries the title (the hook) in Faro, Work Bash Black. Statics can run to two lines.
+
+**How it stays on guideline**
+- **Red is the Christmas occasion colour.** The guidelines allow one secondary colour per occasion; we use Red (dark `#B03D3D`) as the tile colour.
+- **No Red on Gold, no Gold on Red.** Everything that sits directly on a tile is White or Black. The Red bow sits on the White door, not on the Gold.
+- **3D Chip is only ever on White.** He stays inside the opening and never overlaps the Red or the Gold, so the Red tiles don't break the 3D Chip background rule.
+- **The Pot device does the Christmas work** (snow, lights, doors), so there are no generic clip-art trees or baubles. The Christmas props come from Chip's own festive renders.
 
 **Rules to keep it intact**
 - **Exactly 15 feed posts from 3 to 31 Dec.** Any extra feed post (a reactive post, an ad boosted from the feed) breaks the pattern, so put extras in Stories.
 - **Unpin any pinned posts before 3 Dec.** Pinned posts sit top-left and push the calendar out of order. You can pin Door 01 or 13 after 31 Dec.
-- **Reels:** upload the door tile as the custom cover.
-- **Safe zone:** posts are 4:5 (1080×1350) and the grid shows the 3:4 centre, so keep the number, window and title inside the middle ~1012 px. On Reels (1080×1920), keep them inside the centre 1080×1440.
+- **Reels:** upload the tile as the custom cover.
+- **Safe zone:** posts are 4:5 (1080×1350) and the grid shows the 3:4 centre, so keep the door, opening and title inside the middle ~1012 px. Keep the fairy lights and ledge running to the full width so they still meet the next tile. On Reels (1080×1920), keep the tile inside the centre 1080×1440.
 - **Statics** carry the hook line as the tile title. Longer copy goes in the caption (see Doors 10 and 13).
 
 ---
@@ -150,7 +159,7 @@ Fallback if you have to start on Thu 10 Dec: see section 7.
 *Was draft Door 03. Now a warm-up post, with Chip on the cover as well as the end.*
 
 - **Idea:** a saveable guide for the hardest person to buy for, ending in "let them choose".
-- **Visual:** alternating Gold and White slides. Cover: Chip **143** (dreaming of Christmas presents). He's a stronger thumb-stop on slide 1 than held back for the end. Last slide: Chip **121** (with gift).
+- **Visual:** the cover is the Red door tile; inside slides alternate Gold and White. Cover: Chip **143** (dreaming of Christmas presents). He's a stronger thumb-stop on slide 1 than held back for the end. Last slide: Chip **121** (with gift).
 - **Slides:**
   1. "Gift ideas for the person who says 'I don't need anything'."
   2. "The coffee snob → a proper espresso setup."
@@ -162,14 +171,14 @@ Fallback if you have to start on Thu 10 Dec: see section 7.
 ### W3 · Sun 6 Dec · Teaser: doors open tomorrow · Story only
 *New. It owns the late start instead of leaving people wondering why Door 01 is on the 7th. It lives in Stories, not the feed, so the grid stays at 15 tiles.*
 
-- **Visual:** a Wedding White background with a closed Gold Pot-shaped door marked "01" and a small gift tag: "Do not open until Mon 7th". Chip **2** (Christmas chilling with gift) lounges beside it.
+- **Visual:** the Gold tile design (fairy lights, Pot-shaped snow) with the White Pot-shaped door "01" still closed and a small gift tag on it: "Do not open until Mon 7th". Chip **2** (Christmas chilling with gift) lounges beside it.
 - **OST:** "Our advent calendar starts tomorrow. Yes, on the 7th. Fashionably late, like Dave from Sales' tenner." Small line: "A new door every other day till New Year."
 - **Caption hook:** "We're not late. We're pacing ourselves." **CTA:** Turn on post notifications.
 - **Story:** a countdown sticker to Mon 7 Dec, 7:30am, so followers can set a reminder.
 
 ### Door 01 · Mon 7 Dec · December has entered the chat · Reel, 8 to 10 s
 - **Idea:** the first door opens on Chip, hot chocolate in hand, and shows the series.
-- **Visual:** a Gold Pot-shaped door swings open onto a Wedding White interior with gentle snowfall. Chip **108** (hot cocoa, smiling, Santa hat) cuts on the beat to **107** (raising his hot chocolate, cheers), which reads as one move. Pull back to the full calendar: 13 Pot-shaped doors, 01 open and the rest closed.
+- **Visual:** on the Gold tile, under the fairy lights, the closed White Pot-shaped door ("01", Red bow) swings open onto the White opening as Pot-shaped snow falls. Chip **108** (hot cocoa, smiling, Santa hat) cuts on the beat to **107** (raising his hot chocolate, cheers), which reads as one move. Pull back to the full calendar: 13 Pot-shaped doors, 01 open and the rest closed.
 - **OST:** "Door 01: December has officially entered the chat." → "A new door every other day till New Year."
 - **VO** (warm, lightly jazzy): "Door one. Before the office party, the school-run chaos and three weeks of 'is it Friday yet?', here's Chip, hot chocolate in hand, to kick things off. New door Wednesday."
 - **Changed:** the knit jumper, elf hat and advent sign are gone. There's no render with them, and 3D Chip can't be edited or AI-generated. 107 and 108 already have the Santa hat, hot chocolate and snowflakes. If the jumper matters, the brand team would need to make a new render from the master model, which won't be ready by the 7th.
@@ -178,7 +187,7 @@ Fallback if you have to start on Thu 10 Dec: see section 7.
 ### Door 02 · Wed 9 Dec · Teacher gifts: "Do NOT swipe" · Carousel ×5
 *Was draft Door 06 (Fri 11). Moved earlier so class Pots have time to fill before term ends.*
 
-- **Visual:** Gold and White slides on a White cover tile. Cover: Chip **85** (Stop, hand up). He's literally telling you not to swipe. Last slide: Chip **123** (happy with teacher Pot).
+- **Visual:** Gold and White slides on a Red cover tile. Cover: Chip **85** (Stop, hand up). He's literally telling you not to swipe. Last slide: Chip **123** (happy with teacher Pot).
 - **Slides:**
   1. "Door 02: Do NOT swipe."
   2. "We said don't. Fine. Since you're here: 30 kids, 30 separate gifts. That's 14 mugs, 9 candles and enough chocolate to last till Easter."
@@ -204,7 +213,7 @@ Fallback if you have to start on Thu 10 Dec: see section 7.
 ### Door 04 · Sun 13 Dec · "It was 30% off" · Static
 *Was draft Door 07 (Mon 14). Moved to a Sunday, which is shopping day.*
 
-- **Fix:** the draft put Chip on Work Bash Black, arms crossed with a wry look. Chip can't sit on Black, and that pose and expression aren't on-model. The new version uses a Wedding White background (its slot in the grid checkerboard) with Black type, Gold accents and Chip **11** (hands out, shrugging). The shrug does the "…mate" job without breaking character.
+- **Fix:** the draft put Chip on Work Bash Black, arms crossed with a wry look. Chip can't sit on Black, and that pose and expression aren't on-model. The new version is the Red door tile (its slot in the grid checkerboard), with Chip **11** (hands out, shrugging) inside the White opening and no Gold on the Red. The shrug does the "…mate" job without breaking character.
 - **OST:** "'It was 30% off' isn't a gift strategy, mate." Sticker: "DOOR 04". Small line, or the caption's first line if the tile is tight (from the brand copy bank): "They pick the gift. You all get the credit."
 - **Caption hook:** "Drop the worst 'it was on offer' gift you've ever had 👇" (comments drive reach).
 - **Story:** poll, "Ever bought a gift just because it was on offer? Guilty / Never (sure)".
@@ -221,7 +230,7 @@ Fallback if you have to start on Thu 10 Dec: see section 7.
 ### Door 06 · Thu 17 Dec · What did Dave from Sales write? · Carousel ×5
 *Was draft Door 08 (Wed 16). Lands in party week, before many offices close.*
 
-- **Visual:** the cover is the White door tile with Chip **141** (Christmas reading card), which keeps the grid consistent. Slide 2 is a real photo of a cramped shop-bought card covered in illegible scrawl, which is cheap to shoot and funnier than AI. Slide 3 is the Pot message wall UI: styled messages, GIFs, and photos with no faces (pets, places, food). Slide 4 shows the printed-card option.
+- **Visual:** the cover is the Red door tile with Chip **141** (Christmas reading card), which keeps the grid consistent. Slide 2 is a real photo of a cramped shop-bought card covered in illegible scrawl, which is cheap to shoot and funnier than AI. Slide 3 is the Pot message wall UI: styled messages, GIFs, and photos with no faces (pets, places, food). Slide 4 shows the printed-card option.
 - **Slides:**
   1. "Door 06: Nobody knows what Dave from Sales wrote in 2019." (Chip 141)
   2. The scrawled card photo: "Is that 'Merry Xmas' or 'Mary's ex'?"
@@ -240,7 +249,7 @@ Fallback if you have to start on Thu 10 Dec: see section 7.
 - **Fix:** the draft's "Sorted in sixty seconds" is a timed claim, and UK ad rules (ASA/CAP) need proof for it. The site's own line is "Create a Pot in just a few clicks", so use that. Only bring "60 seconds" back if you time a real set-up on screen and it actually comes in under a minute.
 
 ### Door 08 · Mon 21 Dec · The real Christmas schedule · Carousel ×2
-- **Fix:** the draft had Black behind Chip and an "unimpressed" Chip. Both are off-brand. In the new version, the cover is the White door tile with Chip **64** (on the sofa under a blanket, watching TV). He's living the schedule, which is the joke. Slide 2 is a festive TV-guide grid on Gold with Black type.
+- **Fix:** the draft had Black behind Chip and an "unimpressed" Chip. Both are off-brand. In the new version, the cover is the Red door tile with Chip **64** (on the sofa under a blanket, watching TV). He's living the schedule, which is the joke. Slide 2 is a festive TV-guide grid on Gold with Black type.
 - **Slide 2, schedule copy:**
   - 24th 18:00, Christmas film you've seen 14 times
   - 25th 15:00, Nap (unofficial)
@@ -254,13 +263,13 @@ Fallback if you have to start on Thu 10 Dec: see section 7.
 *Was draft Door 11. Reframed.*
 
 - **Why:** Wed 23 Dec looks like Royal Mail's last recommended Special Delivery date (confirm on royalmail.com). By now every card and gift in the post is cutting it fine, and being digital is the Pot's biggest advantage. The draft's "Two days to go. Who ended up in charge of the gift?" becomes the caption and Story poll.
-- **Visual:** the Gold door tile with Chip **81** (sliding across the snow holding an envelope) in the White window. He's delivering it at speed. Add a Black postmark-style stamp: "DEC 23".
+- **Visual:** the Gold door tile with Chip **81** (sliding across the snow holding an envelope) in the White opening. He's delivering it at speed. Add a Black postmark-style stamp: "DEC 23".
 - **OST:** "Door 09: Missed the last post? Pots don't need it." Small line: "A card and gift in one, from everyone. No stamps. No queues. No posting dates."
 - **Caption hook:** "Two days to go. Who ended up in charge of the gift? 👀"
 - **Story:** poll, "Who's sorting the family gift? Me 😩 / Someone else 😌".
 
 ### Door 10 · Fri 25 Dec · Merry Christmas · Static (no sell)
-- **Visual:** a warm keepsake card in Wedding White with a Gold border and Pot-shaped fairy-light garland graphics. Chip **57** (hot cocoa in the armchair, tree, presents). His own render already has the Christmas details.
+- **Visual:** the Red door tile (Christmas Day lands on Red) with Chip **57** (hot cocoa in the armchair, tree, presents) in the White opening. His own render already has the Christmas details.
 - **Changed:** the hearth, crackers and half-finished puzzle are new props inside Chip's scene, which would need a new render. The brand also caps scenes at 2 to 3 accessories.
 - **OST:** "Door 10: Merry Christmas from Chip and the whole crew." The rest goes in the caption: "May your roast be crispy, your Wi-Fi behave, and nobody argue over the washing-up."
 - **Caption:** warm, no CTA, no link-in-bio push.
@@ -271,7 +280,7 @@ Fallback if you have to start on Thu 10 Dec: see section 7.
 - **Audience:** the couple themselves. Couples set up Honeymoon Pots as their registry, so this post talks to them, not to their friends.
 - **Why:** the draft had no reason to talk about honeymoons on the 27th. But Christmas is peak proposal season, so this week a lot of couples have just got engaged and are starting to think about the wedding. A Honeymoon Pot with a **Wishlist** is an easy first registry.
 - **Visual:**
-  - Cover: the Gold door tile with Chip **33** (two Chips on a cosy winter sofa, snowflakes) in the White window.
+  - Cover: the Gold door tile with Chip **33** (two Chips on a cosy winter sofa, snowflakes) in the White opening.
   - Slide 4: a screen recording of the Japan honeymoon demo Pot and its Wishlist (`brand/references/demo-pots/honeymoonjapan/`). It has no faces in it.
   - Last slide: Chip **28** (Just married, suitcases).
 - **Slides:**
@@ -285,14 +294,14 @@ Fallback if you have to start on Thu 10 Dec: see section 7.
 
 ### Door 12 · Tue 29 Dec · Twixmas: open the Pot · Reel, ~15 s
 - **Idea:** the receiving half of the brand promise. Read every message slowly, then spend the Pot in the sales.
-- **Visual:** a cosy POV scene (filmed, stock or AI, **without Chip and without faces**): jumper sleeves, a phone held in both hands, a blanket over the knees, a hot chocolate on the arm of the sofa. UI motion of the message wall (photos, GIFs), then the gift-card swap screen. End on Chip **96** (blanket burrito with cocoa), composited onto White.
+- **Visual:** a cosy POV scene (filmed, stock or AI, **without Chip and without faces**): jumper sleeves, a phone held in both hands, a blanket over the knees, a hot chocolate on the arm of the sofa. UI motion of the message wall (photos, GIFs), then the gift-card swap screen. End on Chip **96** (blanket burrito with cocoa), composited onto White. Reel cover: the Red door tile.
 - **OST:** "Door 12: Twixmas energy." → "Read every message. Twice." → "Then swap it for gift cards from 60+ big-name retailers. Just in time for the sales."
 - **VO** (warm, relaxed instrumental): "Between Christmas and New Year, time goes a bit slow. Open the Pot, read what everyone wrote, then put it towards the thing you've been eyeing up in the sales."
 - **Caption hook:** "What day is it? Doesn't matter. Read your Pot."
 
 ### Door 13 · Thu 31 Dec · Last door of the year · Static (or Reel recap)
 - **Fix:** Chip is never on Black. Chip **44** (New Year celebration: party hat, clock at midnight, confetti) is already a midnight countdown.
-- **Visual:** the Gold door tile with Chip 44 in the White window. **Reel version:** the grid opens door by door as a recap of the whole series, then lands on Chip 44.
+- **Visual:** the Gold door tile with Chip 44 in the White opening. **Reel version:** the grid opens door by door as a recap of the whole series, then lands on Chip 44.
 - **OST:** "Door 13: Last door of the year." The caption opens with: "Cheers to bigger milestones, better group chats, and showing up for your people in 2027."
 - **Caption hook:** a thank-you, plus a tease of January: "First Pot of 2027? January birthdays, we see you."
 
@@ -349,7 +358,7 @@ This gives 12 doors plus 3 warm-up posts, which is still 15 tiles, so the grid c
 ## 8. To confirm before production
 
 - [x] Calendar approved: 7 Dec start, doors to 31 Dec.
-- [ ] Grid tile design (section 4).
+- [ ] Grid v2 tile design (section 4): Gold/Red, advent doors, Pot-shaped snow and lights.
 - [ ] "Dave from Sales" as the running character.
 - [ ] Footage route for Reels 05, 07 and 12: filmed, stock or AI (Chip is composited either way).
 - [ ] Royal Mail 2026 last posting dates (royalmail.com) and the Christmas Jumper Day date (Save the Children).

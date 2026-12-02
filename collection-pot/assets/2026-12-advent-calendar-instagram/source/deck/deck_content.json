@@ -1,0 +1,825 @@
+{
+ "posts": [
+  {
+   "sid": "w1",
+   "img": "W1",
+   "eyebrow": "WARM-UP 1 · THU 3 DEC · REEL",
+   "title": "The class chat",
+   "idea": "Ask who’s collecting for the teacher gift, and watch the class chat go silent. One Pot link fixes it.",
+   "label": "ON SCREEN",
+   "items": [
+    "“Quick q: who’s collecting for Miss Patel’s gift this year?”",
+    "typing… typing… Seen by 31. “Cue tumbleweed.”",
+    "“One Pot link. Everyone chips in and signs the card. No bank details in the chat.”"
+   ],
+   "vo": "“The quickest way to silence a class chat? Ask who’s sorting the teacher gift. Drop a Pot link instead.”",
+   "meta": [
+    [
+     "FOR",
+     "Parents and class reps"
+    ],
+    [
+     "POT FEATURE",
+     "One link or QR code, no bank details"
+    ],
+    [
+     "CALL TO ACTION",
+     "Send this to your class rep"
+    ]
+   ],
+   "vlabel": "Reel cover (warm-up, open)",
+   "notes": "Goes first because most schools break up on Fri 18 Dec and class reps need time to collect. Visual: a phone-screen animation of a made-up chat, “Year 4 Parents”, with initials for avatars (no faces). The typing bubbles appear and vanish, “Seen by 31”, silence; then a Pot link drops in and the replies flood in. Ends on Chip with the teacher Pot on his phone. Caption hook: “Every class chat has a moment of silence. It’s usually this one.” Story poll: “Class rep this year? Yes / Thankfully not”.",
+   "L": {
+    "title": 1,
+    "idea": 2,
+    "items": [
+     1,
+     1,
+     2
+    ],
+    "vo": 2,
+    "meta": [
+     1,
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "sid": "w2",
+   "img": "W2",
+   "eyebrow": "WARM-UP 2 · SAT 5 DEC · CAROUSEL, 5 SLIDES",
+   "title": "“I don’t need anything”",
+   "idea": "A saveable gift guide for the hardest person to buy for, ending in “let them choose”.",
+   "label": "SLIDES",
+   "items": [
+    "“Gift ideas for the person who says ‘I don’t need anything’.”",
+    "“The coffee snob → a proper espresso setup.”",
+    "“The homebody → a weekend away they’d never book for themselves.”",
+    "“The one who means it → put it in a Pot. They swap it for gift cards at 60+ big-name retailers.”",
+    "“Save this for the next ‘oh, don’t get me anything’.”"
+   ],
+   "meta": [
+    [
+     "FOR",
+     "Friends and family"
+    ],
+    [
+     "POT FEATURE",
+     "E-gift, swapped for 60+ gift cards"
+    ],
+    [
+     "CAPTION HOOK",
+     "“‘I don’t need anything’ is not a gift list, Aunt Su.”"
+    ]
+   ],
+   "vlabel": "Carousel cover (warm-up, open)",
+   "notes": "Chip dreaming of presents on the cover; Chip with a gift on the last slide. Inside slides alternate White and Red. Call to action: save it, and tag the person who always says this.",
+   "L": {
+    "title": 1,
+    "idea": 2,
+    "items": [
+     1,
+     1,
+     1,
+     2,
+     1
+    ],
+    "vo": 0,
+    "meta": [
+     1,
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "sid": "w3",
+   "img": "story",
+   "story": true,
+   "eyebrow": "TEASER · SUN 6 DEC · STORY ONLY",
+   "title": "Doors open tomorrow",
+   "idea": "Owns the late start with a joke and sets up the series. It lives in Stories, so the feed stays at exactly 15 posts.",
+   "label": "ON SCREEN",
+   "items": [
+    "“Our advent calendar starts tomorrow.”",
+    "“Yes, on the 7th. Fashionably late, like Dave from Sales’ tenner.”",
+    "Door 01, still closed, with a gift tag: “Do not open until Mon 7th”."
+   ],
+   "meta": [
+    [
+     "FOR",
+     "Everyone"
+    ],
+    [
+     "STICKER",
+     "Countdown to Mon 7 Dec, 7:30am"
+    ],
+    [
+     "CALL TO ACTION",
+     "Turn on post notifications"
+    ]
+   ],
+   "vlabel": "Story (9:16)",
+   "notes": "Introduces Dave from Sales, the running joke: always late with his tenner, illegible on cards. He returns in Doors 05, 06 and 08. The countdown sticker lets followers set a reminder for Door 01.",
+   "L": {
+    "title": 1,
+    "idea": 2,
+    "items": [
+     1,
+     1,
+     1
+    ],
+    "vo": 0,
+    "meta": [
+     1,
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "sid": "door-01",
+   "img": "01",
+   "inside": "01o",
+   "eyebrow": "DOOR 01 · MON 7 DEC · REEL",
+   "title": "December has entered the chat",
+   "idea": "The first door opens on Chip, hot chocolate raised, and shows what the series is.",
+   "label": "ON SCREEN",
+   "items": [
+    "“Door 01: December has officially entered the chat.”",
+    "“A new door every other day till New Year.”"
+   ],
+   "vo": "“Door one. Before the office party, the school-run chaos and three weeks of ‘is it Friday yet?’, here’s Chip, hot chocolate in hand, to kick things off.”",
+   "meta": [
+    [
+     "FOR",
+     "Everyone"
+    ],
+    [
+     "POT FEATURE",
+     "The series itself"
+    ],
+    [
+     "CALL TO ACTION",
+     "Follow so you don’t miss a door"
+    ]
+   ],
+   "vlabel": "Cover · the Reel opens the door",
+   "notes": "The Reel cover is the closed door. In the first second, under the fairy lights, the door swings open as Pot-shaped snow falls; Chip (smiling, Santa hat) cuts on the beat to Chip raising his hot chocolate. Pull back to the full calendar: 13 doors, 01 open. Warm, lightly jazzy audio. Motion stays calm and intentional, per the brand’s motion rules.",
+   "L": {
+    "title": 2,
+    "idea": 2,
+    "items": [
+     1,
+     1
+    ],
+    "vo": 2,
+    "meta": [
+     1,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "sid": "door-02",
+   "img": "02",
+   "inside": "02o",
+   "eyebrow": "DOOR 02 · WED 9 DEC · CAROUSEL, 6 SLIDES",
+   "title": "Teacher gifts: “Do NOT swipe.”",
+   "idea": "Reverse psychology for the most time-critical Pot of December. A closed door that says “don’t swipe” is the perfect tease.",
+   "label": "BEHIND THE DOOR",
+   "items": [
+    "Door opens on Chip, hand up: “Door 02: Do NOT swipe.”",
+    "“We said don’t. Fine. 30 kids, 30 separate gifts: 14 mugs, 9 candles and enough chocolate to last till Easter.”",
+    "“Pool it, and it’s one gift worth having: a bookshop haul, a spa day, a proper night out.”",
+    "“One class Pot. Everyone chips in, adds a message, and Miss Patel picks her own treat.”",
+    "“Save this. Send it to your class rep. Term ends sooner than you think.”"
+   ],
+   "meta": [
+    [
+     "FOR",
+     "Parents"
+    ],
+    [
+     "POT FEATURE",
+     "Class Pot with everyone’s messages"
+    ],
+    [
+     "CALL TO ACTION",
+     "Send it to your class rep"
+    ]
+   ],
+   "vlabel": "Cover · swipe to open",
+   "notes": "Mugs and candles appear only as the pile-up of individual gifts a class Pot replaces. Slide 4 screen-records the teacher demo Pot, with the onboarding tooltip and chat widget hidden (it has no faces). Caption tip: some schools cap staff gift values, so check before setting a target. Last-call Story on Mon 14 Dec: “Term ends Friday. Class Pot sorted?”",
+   "L": {
+    "title": 1,
+    "idea": 2,
+    "items": [
+     1,
+     2,
+     2,
+     2,
+     1
+    ],
+    "vo": 0,
+    "meta": [
+     1,
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "sid": "door-03",
+   "img": "03",
+   "inside": "03o",
+   "eyebrow": "DOOR 03 · FRI 11 DEC · CAROUSEL, 5 SLIDES",
+   "title": "Secret Santa vs one team Pot",
+   "idea": "Pool the Secret Santa money into one team Pot for the person who kept the place running.",
+   "label": "BEHIND THE DOOR",
+   "items": [
+    "Door opens on Chip at a desk buried in admin: “Office Secret Santa. Thrilling in theory. Chaotic in practice.”",
+    "Photo flat-lay: “20 people. £10 each. £200 of novelty socks, scented candles and desk-sized snow globes.”",
+    "“This year, pool it. One team Pot for the office manager, the IT hero, the one who never forgets a birthday.”",
+    "Chip with his feet up: “One link, or a QR code on the kitchen fridge. Zero chasing. Happy holidays.”"
+   ],
+   "meta": [
+    [
+     "FOR",
+     "Office teams"
+    ],
+    [
+     "POT FEATURE",
+     "Link or QR code; alerts as people chip in"
+    ],
+    [
+     "CALL TO ACTION",
+     "Tag who deserves the team Pot"
+    ]
+   ],
+   "vlabel": "Cover · swipe to open",
+   "notes": "Collection Pot doesn’t run Secret Santa, so the post doesn’t pretend to: it swaps the lottery for one meaningful team gift. The flat-lay shows typical £10 individual buys (socks, a candle, a ‘World’s Okayest Colleague’ mug), which is what the team Pot replaces. Caption hook: “No shade to Secret Santa. Just to the snow globe.”",
+   "L": {
+    "title": 1,
+    "idea": 2,
+    "items": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "vo": 0,
+    "meta": [
+     1,
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "sid": "door-04",
+   "img": "04",
+   "eyebrow": "DOOR 04 · SUN 13 DEC · STATIC",
+   "title": "“It was 30% off”",
+   "idea": "A shareable one-liner for shopping day, built to get comments.",
+   "label": "ON SCREEN",
+   "items": [
+    "“‘It was 30% off’ isn’t a gift strategy, mate.”",
+    "Caption opens: “They pick the gift. You all get the credit.”"
+   ],
+   "meta": [
+    [
+     "FOR",
+     "Everyone"
+    ],
+    [
+     "POT FEATURE",
+     "They pick, you all get the credit"
+    ],
+    [
+     "COMMENT PROMPT",
+     "“Drop the worst ‘it was on offer’ gift you’ve ever had.”"
+    ]
+   ],
+   "vlabel": "Static (open door)",
+   "notes": "Chip shrugging in the open door: the shrug does the ‘…mate’ without breaking character. Story poll: “Ever bought a gift just because it was on offer? Guilty / Never (sure)”.",
+   "L": {
+    "title": 1,
+    "idea": 1,
+    "items": [
+     1,
+     1
+    ],
+    "vo": 0,
+    "meta": [
+     1,
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "sid": "door-05",
+   "img": "05",
+   "inside": "05o",
+   "eyebrow": "DOOR 05 · TUE 15 DEC · REEL",
+   "title": "Out of office, not out of the loop",
+   "idea": "Half the team is working from home, one’s on a train, one’s already at their parents’. Everyone still signs the card and chips in.",
+   "label": "ON SCREEN",
+   "items": [
+    "“Door 05: Out of office doesn’t mean out of the loop.”",
+    "“No limit on who can chip in. Or where from.”"
+   ],
+   "vo": "“Whether half the team’s already on their parents’ sofa or chasing the last train home, nobody gets left off the card. Or the gift.”",
+   "meta": [
+    [
+     "FOR",
+     "Hybrid teams"
+    ],
+    [
+     "POT FEATURE",
+     "No limit on contributors"
+    ],
+    [
+     "CAPTION HOOK",
+     "“Signed by everyone. Even Dave. Eventually.”"
+    ]
+   ],
+   "vlabel": "Cover · the Reel opens the door",
+   "notes": "Three hands-only scenes, with no faces (stock, filmed or AI, and never Chip in the AI footage): a laptop by a snowy window, a phone against a train window at dusk, hands round a cuppa. Each taps a phone and a small Pot icon floats into one glowing Pot. Ends on Chip sharing a Pot, added in the edit. Caption adds: no gift budget? A Pot works as a free group e-card too.",
+   "L": {
+    "title": 2,
+    "idea": 2,
+    "items": [
+     1,
+     1
+    ],
+    "vo": 2,
+    "meta": [
+     1,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "sid": "door-06",
+   "img": "06",
+   "inside": "06o",
+   "eyebrow": "DOOR 06 · THU 17 DEC · CAROUSEL, 6 SLIDES",
+   "title": "What did Dave from Sales write?",
+   "idea": "The card nobody can read, against a card wall everyone can.",
+   "label": "BEHIND THE DOOR",
+   "items": [
+    "Door opens on Chip reading a card: “Nobody knows what Dave from Sales wrote in 2019.”",
+    "Photo of a scrawled card: “Is that ‘Merry Xmas’ or ‘Mary’s ex’?”",
+    "“Neat messages. Proper photos. GIFs. Zero squinting.”",
+    "“Lost for words? The AI writing tool’s got you. Want it on paper? Turn it into a printed card.”",
+    "“Keep the words that actually meant something.”"
+   ],
+   "meta": [
+    [
+     "FOR",
+     "Office teams"
+    ],
+    [
+     "POT FEATURE",
+     "Message wall, AI writing tool, printed cards"
+    ],
+    [
+     "CAPTION HOOK",
+     "“Every name. Every message. One Pot they’ll keep.”"
+    ]
+   ],
+   "vlabel": "Cover · swipe to open",
+   "notes": "The scrawled card is a real photo: cheap to shoot and funnier than AI. Photos on the message wall show pets, places or food, never faces.",
+   "L": {
+    "title": 2,
+    "idea": 1,
+    "items": [
+     2,
+     1,
+     1,
+     2,
+     1
+    ],
+    "vo": 0,
+    "meta": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "sid": "door-07",
+   "img": "07",
+   "inside": "07o",
+   "eyebrow": "DOOR 07 · SAT 19 DEC · REEL",
+   "title": "Peak December panic",
+   "idea": "The last Saturday before Christmas: fast chaos cuts, then calm as a Pot is set up in a few taps.",
+   "label": "ON SCREEN",
+   "items": [
+    "“Door 07: Peak December panic.”",
+    "“Fairy lights: tangled. Food shop: not done. Sellotape: gone.”",
+    "“Group gift: sorted in a few clicks.”"
+   ],
+   "vo": "“Fairy lights tangled? Check. Food shop still to do? Check. At least the group gift only takes a few clicks.”",
+   "meta": [
+    [
+     "FOR",
+     "Everyone"
+    ],
+    [
+     "POT FEATURE",
+     "Set up in a few clicks"
+    ],
+    [
+     "CALL TO ACTION",
+     "Create a Pot, link in bio"
+    ]
+   ],
+   "vlabel": "Cover · the Reel opens the door",
+   "notes": "Hands and objects only, no faces. Cosy percussion that slows at the switch to a calm screen recording. Ends on Chip with hot cocoa. “A few clicks” is the website’s own claim; a timed claim such as “60 seconds” would need proof under UK advertising rules.",
+   "L": {
+    "title": 1,
+    "idea": 2,
+    "items": [
+     1,
+     1,
+     1
+    ],
+    "vo": 2,
+    "meta": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "sid": "door-08",
+   "img": "08",
+   "inside": "08o",
+   "eyebrow": "DOOR 08 · MON 21 DEC · CAROUSEL, 3 SLIDES",
+   "title": "The real Christmas schedule",
+   "idea": "A festive TV guide of what Christmas actually looks like.",
+   "label": "BEHIND THE DOOR",
+   "items": [
+    "Door opens on Chip on the sofa: “Door 08: The real Christmas schedule.”",
+    "TV guide: 24th, the Christmas film you’ve seen 14 times · 25th, nap (unofficial) · 26th, leftovers sandwich, round 1 · 27th, rounds 2 to 6 · 28th, chasing Dave for a tenner. “Next time, use a Pot and skip the 28th.”"
+   ],
+   "meta": [
+    [
+     "FOR",
+     "Everyone"
+    ],
+    [
+     "POT FEATURE",
+     "No chasing"
+    ],
+    [
+     "ALT HEADLINE",
+     "“Shortest day of the year. Longest list of people who owe you a tenner.”"
+    ]
+   ],
+   "vlabel": "Cover · swipe to open",
+   "notes": "21 Dec is the shortest day of the year, hence the alternative headline. The TV-guide slide is White with Red and Black type.",
+   "L": {
+    "title": 1,
+    "idea": 1,
+    "items": [
+     1,
+     3
+    ],
+    "vo": 0,
+    "meta": [
+     1,
+     1,
+     3
+    ]
+   }
+  },
+  {
+   "sid": "door-09",
+   "img": "09",
+   "eyebrow": "DOOR 09 · WED 23 DEC · STATIC",
+   "title": "Missed the last post?",
+   "idea": "23 Dec is expected to be Royal Mail’s last Special Delivery date. Pots are digital, so they don’t need the post.",
+   "label": "ON SCREEN",
+   "items": [
+    "“Door 09: Missed the last post? Pots don’t need it.”",
+    "“A card and gift in one, from everyone. No stamps. No queues. No posting dates.”"
+   ],
+   "meta": [
+    [
+     "FOR",
+     "Last-minute givers"
+    ],
+    [
+     "POT FEATURE",
+     "Digital: no stamps, no posting dates"
+    ],
+    [
+     "CAPTION HOOK",
+     "“Two days to go. Who ended up in charge of the gift?”"
+    ]
+   ],
+   "vlabel": "Static (open door)",
+   "notes": "Chip sliding across the snow with an envelope. Add a postmark-style stamp, “DEC 23”. Confirm Royal Mail’s 2026 last posting dates before publishing. Story poll: “Who’s sorting the family gift? Me / Someone else”.",
+   "L": {
+    "title": 1,
+    "idea": 2,
+    "items": [
+     1,
+     2
+    ],
+    "vo": 0,
+    "meta": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "sid": "door-10",
+   "img": "10",
+   "eyebrow": "DOOR 10 · FRI 25 DEC · STATIC",
+   "title": "Merry Christmas",
+   "idea": "Christmas Day lands on a Red door. Pure warmth, no sell.",
+   "label": "ON SCREEN",
+   "items": [
+    "“Door 10: Merry Christmas from Chip and the whole crew.”",
+    "Caption: “May your roast be crispy, your Wi-Fi behave, and nobody argue over the washing-up.”"
+   ],
+   "meta": [
+    [
+     "FOR",
+     "Everyone"
+    ],
+    [
+     "POT FEATURE",
+     "None today"
+    ],
+    [
+     "CALL TO ACTION",
+     "None: no link-in-bio push"
+    ]
+   ],
+   "vlabel": "Static (open door)",
+   "notes": "Chip with hot cocoa in the armchair, with a tree and presents: his own festive render carries the Christmas details.",
+   "L": {
+    "title": 1,
+    "idea": 1,
+    "items": [
+     1,
+     2
+    ],
+    "vo": 0,
+    "meta": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "sid": "door-11",
+   "img": "11",
+   "inside": "11o",
+   "eyebrow": "DOOR 11 · SUN 27 DEC · CAROUSEL, 6 SLIDES",
+   "title": "Engaged over Christmas?",
+   "idea": "Christmas is peak proposal season. For newly engaged couples, a Honeymoon Pot with a Wishlist is an easy first registry.",
+   "label": "BEHIND THE DOOR",
+   "items": [
+    "Door opens on the cosy couple: “Engaged over Christmas? Congratulations!”",
+    "“Now for the fun bit: the honeymoon. Amalfi sunsets. Kyoto at night. Slow mornings in Santorini.”",
+    "“Or a lazy beach week where the hardest decision is which cocktail to order.”",
+    "“Make it your registry: a Honeymoon Pot with a Wishlist. Guests chip in towards the moments you’ll remember.”",
+    "“Save this for when you start your wedding list. And tag your other half.”"
+   ],
+   "meta": [
+    [
+     "FOR",
+     "Newly engaged couples"
+    ],
+    [
+     "POT FEATURE",
+     "Honeymoon Pot + Wishlist"
+    ],
+    [
+     "CAPTION HOOK",
+     "“Your first wedding admin task is… daydreaming.”"
+    ]
+   ],
+   "vlabel": "Cover · swipe to open",
+   "notes": "This talks to the couple, not their friends: couples set up Honeymoon Pots as their registry. Slide 4 screen-records the Japan honeymoon demo Pot and its Wishlist (no faces in it). Last slide: Chip and partner, just married, with suitcases. Story quiz: “Dream honeymoon? Amalfi / Kyoto / Santorini / Beach week”.",
+   "L": {
+    "title": 1,
+    "idea": 2,
+    "items": [
+     1,
+     2,
+     1,
+     2,
+     1
+    ],
+    "vo": 0,
+    "meta": [
+     1,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "sid": "door-12",
+   "img": "12",
+   "inside": "12o",
+   "eyebrow": "DOOR 12 · TUE 29 DEC · REEL",
+   "title": "Twixmas: open the Pot",
+   "idea": "The receiving side of the promise: read every message slowly, then spend the Pot in the sales.",
+   "label": "ON SCREEN",
+   "items": [
+    "“Door 12: Twixmas energy.”",
+    "“Read every message. Twice.”",
+    "“Then swap it for gift cards from 60+ big-name retailers. Just in time for the sales.”"
+   ],
+   "vo": "“Between Christmas and New Year, time goes a bit slow. Open the Pot, read what everyone wrote, then put it towards the thing you’ve been eyeing up.”",
+   "meta": [
+    [
+     "FOR",
+     "People receiving a Pot"
+    ],
+    [
+     "POT FEATURE",
+     "Message wall; 60+ gift cards"
+    ],
+    [
+     "CAPTION HOOK",
+     "“What day is it? Doesn’t matter. Read your Pot.”"
+    ]
+   ],
+   "vlabel": "Cover · the Reel opens the door",
+   "notes": "A cosy point-of-view scene, hands only: jumper sleeves, a phone in both hands, a blanket, a hot chocolate on the sofa arm. Motion of the message wall, then the gift-card swap screen. Ends on Chip wrapped in a blanket, added in the edit.",
+   "L": {
+    "title": 1,
+    "idea": 2,
+    "items": [
+     1,
+     1,
+     2
+    ],
+    "vo": 2,
+    "meta": [
+     1,
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "sid": "door-13",
+   "img": "13",
+   "eyebrow": "DOOR 13 · THU 31 DEC · STATIC (OR REEL RECAP)",
+   "title": "Last door of the year",
+   "idea": "The finale: Chip at midnight. As a Reel, the grid opens door by door as a recap of the series.",
+   "label": "ON SCREEN",
+   "items": [
+    "“Door 13: Last door of the year.”",
+    "Caption: “Cheers to bigger milestones, better group chats, and showing up for your people in 2027.”"
+   ],
+   "meta": [
+    [
+     "FOR",
+     "Everyone"
+    ],
+    [
+     "POT FEATURE",
+     "The series recap"
+    ],
+    [
+     "CAPTION TEASE",
+     "“First Pot of 2027? January birthdays, we see you.”"
+    ]
+   ],
+   "vlabel": "Static (open door)",
+   "notes": "Chip in a party hat with a clock at midnight. The optional Reel version opens every door in turn and lands on Chip.",
+   "L": {
+    "title": 1,
+    "idea": 2,
+    "items": [
+     1,
+     2
+    ],
+    "vo": 0,
+    "meta": [
+     1,
+     1,
+     3
+    ]
+   }
+  }
+ ],
+ "rows": [
+  [
+   "W1",
+   "Thu 3 Dec",
+   "The class chat",
+   "Reel"
+  ],
+  [
+   "W2",
+   "Sat 5 Dec",
+   "“I don’t need anything”",
+   "Carousel"
+  ],
+  [
+   "W3",
+   "Sun 6 Dec",
+   "Doors open tomorrow",
+   "Story"
+  ],
+  [
+   "01",
+   "Mon 7 Dec",
+   "December has entered the chat",
+   "Reel"
+  ],
+  [
+   "02",
+   "Wed 9 Dec",
+   "Teacher gifts: “Do NOT swipe.”",
+   "Carousel"
+  ],
+  [
+   "03",
+   "Fri 11 Dec",
+   "Secret Santa vs one team Pot",
+   "Carousel"
+  ],
+  [
+   "04",
+   "Sun 13 Dec",
+   "“It was 30% off”",
+   "Static"
+  ],
+  [
+   "05",
+   "Tue 15 Dec",
+   "Out of office, not out of the loop",
+   "Reel"
+  ],
+  [
+   "06",
+   "Thu 17 Dec",
+   "What did Dave from Sales write?",
+   "Carousel"
+  ],
+  [
+   "07",
+   "Sat 19 Dec",
+   "Peak December panic",
+   "Reel"
+  ],
+  [
+   "08",
+   "Mon 21 Dec",
+   "The real Christmas schedule",
+   "Carousel"
+  ],
+  [
+   "09",
+   "Wed 23 Dec",
+   "Missed the last post?",
+   "Static"
+  ],
+  [
+   "10",
+   "Fri 25 Dec",
+   "Merry Christmas",
+   "Static"
+  ],
+  [
+   "11",
+   "Sun 27 Dec",
+   "Engaged over Christmas?",
+   "Carousel"
+  ],
+  [
+   "12",
+   "Tue 29 Dec",
+   "Twixmas: open the Pot",
+   "Reel"
+  ],
+  [
+   "13",
+   "Thu 31 Dec",
+   "Last door of the year",
+   "Static"
+  ]
+ ]
+}

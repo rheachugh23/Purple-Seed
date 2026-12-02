@@ -2,38 +2,36 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<title>Chip's Advent Pot: Instagram grid reference (v2)</title>
+<title>Chip's Advent Pot: Instagram grid reference (v3)</title>
 <link rel="stylesheet" href="../../../../brand/tokens.css">
+<!--
+  Views:  ?view=compare | closeup | annotated | buildup | profile
+  Themes: &theme=red (Red + White) | blue (Blue + White)
+-->
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { background: #E9E6E1; font-family: var(--cp-font-body); color: var(--cp-black); }
   .view { display: none; }
-  body[data-view="profile"]   #profile,
+  body[data-view="compare"]   #compare,
+  body[data-view="closeup"]   #closeup,
   body[data-view="annotated"] #annotated,
   body[data-view="buildup"]   #buildup,
-  body[data-view="closeup"]   #closeup { display: block; }
+  body[data-view="profile"]   #profile { display: block; }
 
   /* ---------- One cover tile, designed at 360 x 480 (the 3:4 grid crop) ---------- */
   .tile { position: relative; width: 360px; height: 480px; overflow: hidden; }
-  .tile.gold { background: var(--cp-gold); }
-  .tile.red  { background: var(--cp-red-dark); }
   .tile > * { position: absolute; }
   .tile svg.layer { left: 0; top: 0; width: 360px; height: 480px; overflow: visible; }
-
-  /* recess: the opened Pot-shaped door frame */
-  .tile .recess { left: 148px; top: 124px; width: 196px; height: 203px; }
-  .tile .recess .inside { position: absolute; inset: 0; clip-path: url(#potClip); background: var(--cp-white); }
-  .tile .recess .inside img { position: absolute; left: 50%; bottom: 8px; transform: translateX(-50%);
-                              max-width: 172px; max-height: 158px; }
-  .tile .recess .inside img.wide { max-width: 186px; bottom: 16px; }
-  .tile .recess svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-
-  /* the door: same Pot shape, hinged on the recess's left edge and swung open towards us */
-  .tile .door, .tile .doorshadow { left: 148px; top: 124px; width: 196px; height: 203px; transform-origin: 0 50%; }
-  .tile .door { transform: perspective(1100px) rotateY(-128deg); }
-  .tile .doorshadow { transform: perspective(1100px) rotateY(-152deg) translateY(10px); filter: blur(7px); opacity: .28; }
-  .tile .door svg, .tile .doorshadow svg { width: 100%; height: 100%; overflow: visible; }
-
+  .tile .frame { left: 70px; top: 122px; width: 220px; height: 227px; }
+  .tile .frame .inside { position: absolute; inset: 0; clip-path: url(#potClip); background: var(--cp-white); }
+  .tile .frame .inside img { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%);
+                             max-width: 196px; max-height: 176px; }
+  .tile .frame .inside img.wide { max-width: 206px; bottom: 18px; }
+  .tile .frame svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  .tile .num { left: 18px; top: 92px; line-height: 1; }
+  .tile .num small { display: block; font-weight: 600; font-size: 11px; letter-spacing: .16em; margin-bottom: 3px; }
+  .tile .num small.after { margin: 2px 0 0; font-size: 13px; }
+  .tile .num b { display: block; font-family: var(--cp-font-display); font-weight: 400; font-size: 50px; letter-spacing: -0.01em; }
   .tile .title { z-index: 3; left: 22px; right: 22px; bottom: 18px; font-family: var(--cp-font-display);
                  font-size: 24px; line-height: 1.02; letter-spacing: -0.01em; color: var(--cp-black); }
 
@@ -44,57 +42,54 @@
   .cell .badge { position: absolute; top: 6px; right: 6px; width: 16px; height: 16px; z-index: 5;
                  filter: drop-shadow(0 0 1.5px rgba(0,0,0,.55)); }
 
-  /* ---------- Profile mock ---------- */
-  #profile .phone { width: 430px; margin: 0 auto; background: #fff; min-height: 100vh; }
+  /* ---------- Phone profile mock ---------- */
+  .phone { width: 430px; background: #fff; }
   .ig-head { padding: 18px 16px 10px; display: flex; gap: 18px; align-items: center; }
   .ig-avatar { width: 86px; height: 86px; border-radius: 50%; background: var(--cp-black); display: grid; place-items: center; flex: none; }
   .ig-avatar svg { width: 44px; height: 46px; }
   .ig-name { font-weight: 600; font-size: 17px; }
   .ig-bio  { font-size: 13.5px; line-height: 1.35; margin-top: 4px; color: #262626; }
-  .ig-hl { display: flex; gap: 16px; padding: 8px 16px 14px; }
-  .ig-hl div { text-align: center; font-size: 12px; }
-  .ig-hl i { display: block; width: 64px; height: 64px; border-radius: 50%; border: 1px solid #ddd; padding: 3px; margin-bottom: 4px; }
-  .ig-hl i b { display: block; width: 100%; height: 100%; border-radius: 50%; background: var(--cp-gold); }
-  .ig-hl i b.ph { background: #EFEFEF; }
   .ig-tabs { border-top: 1px solid #DBDBDB; display: flex; justify-content: space-around; padding: 10px 0;
              font-size: 12px; font-weight: 600; letter-spacing: .06em; color: #8e8e8e; }
   .ig-tabs span:first-child { color: #000; }
 
-  /* ---------- Annotated ---------- */
-  #annotated { padding: 48px 56px 56px; width: 1360px; }
-  h1.big { font-family: var(--cp-font-display); font-size: 54px; line-height: 1; }
-  .sub { font-size: 18px; margin: 10px 0 30px; max-width: 1180px; line-height: 1.35; }
-  .ann-wrap { display: flex; gap: 48px; align-items: flex-start; }
-  .ann-grid { display: grid; grid-template-columns: repeat(3, 270px); gap: 6px; flex: none; }
-  .ann-grid .cap { font-size: 13px; line-height: 1.3; padding: 6px 2px 14px; }
-  .ann-grid .cap b { font-weight: 600; }
-  .notes { font-size: 15.5px; line-height: 1.45; max-width: 430px; }
-  .notes h2 { font-family: var(--cp-font-display); font-size: 30px; margin: 0 0 10px; line-height: 1; }
-  .notes h2:not(:first-child) { margin-top: 26px; }
+  /* ---------- Page layouts ---------- */
+  .page { padding: 44px 52px 52px; }
+  h1.big { font-family: var(--cp-font-display); font-size: 52px; line-height: 1; }
+  .sub { font-size: 18px; margin: 10px 0 28px; max-width: 1200px; line-height: 1.38; }
+  .notes { font-size: 15.5px; line-height: 1.45; }
+  .notes h2 { font-family: var(--cp-font-display); font-size: 28px; margin: 0 0 10px; line-height: 1; }
+  .notes h2:not(:first-child) { margin-top: 24px; }
   .notes ul { padding-left: 18px; }
   .notes li { margin-bottom: 7px; }
-  .readorder { display: grid; grid-template-columns: repeat(3, 44px); gap: 3px; margin: 8px 0 4px; }
-  .readorder span { height: 34px; display: grid; place-items: center; font-weight: 600; font-size: 13px; }
-  .readorder .gold { background: var(--cp-gold); }
-  .readorder .red { background: var(--cp-red-dark); color: var(--cp-white); }
 
-  /* ---------- Build-up ---------- */
-  #buildup { padding: 44px 48px 48px; width: 1360px; }
+  #compare .page { width: 1420px; }
+  .opts { display: flex; gap: 40px; align-items: flex-start; }
+  .opt h2 { font-family: var(--cp-font-display); font-size: 30px; margin-bottom: 4px; }
+  .opt p { font-size: 14.5px; margin-bottom: 12px; color: #444; max-width: 430px; line-height: 1.35; }
+  #compare .notes { max-width: 420px; }
+
+  #closeup .page { width: 1500px; }
+  .close-row { display: flex; gap: 22px; align-items: flex-start; }
+  .close-row figure figcaption { font-size: 14px; margin-top: 8px; line-height: 1.35; max-width: 270px; }
+  #closeup .notes { max-width: 300px; margin-left: 10px; }
+
+  #annotated .page { width: 1360px; }
+  .ann-wrap { display: flex; gap: 44px; align-items: flex-start; }
+  .ann-grid { display: grid; grid-template-columns: repeat(3, 270px); gap: 6px; flex: none; }
+  .ann-grid .cap { font-size: 13px; line-height: 1.3; padding: 6px 2px 14px; }
+  #annotated .notes { max-width: 440px; }
+  .readorder { display: grid; grid-template-columns: repeat(3, 52px); gap: 3px; margin: 8px 0 4px; }
+  .readorder span { height: 34px; display: grid; place-items: center; font-weight: 600; font-size: 12px; border: 1px solid #ddd; }
+
+  #buildup .page { width: 1360px; }
   .stages { display: flex; gap: 26px; align-items: flex-start; }
   .stage { width: 300px; background: #fff; padding: 12px; }
   .stage h3 { font-weight: 600; font-size: 15px; margin-bottom: 8px; }
   .stage h3 small { display: block; font-weight: 400; color: #666; font-size: 13px; margin-top: 2px; }
-
-  /* ---------- Close-up ---------- */
-  #closeup { padding: 44px 48px 48px; width: 1460px; }
-  .close-wrap { display: flex; gap: 36px; align-items: flex-start; }
-  .close-wrap figure figcaption { font-size: 15px; margin-top: 10px; line-height: 1.4; max-width: 480px; }
-  .callouts { font-size: 15.5px; line-height: 1.45; max-width: 300px; }
-  .callouts h2 { font-family: var(--cp-font-display); font-size: 28px; margin-bottom: 10px; line-height: 1; }
-  .callouts li { margin: 0 0 8px 18px; }
 </style>
 </head>
-<body data-view="annotated">
+<body data-view="compare">
 
 <!-- Pot outline from brand/logos/collection-pot-logo-pot-icon.svg (outer contour only), viewBox 0 0 33.88 35 -->
 <svg width="0" height="0" style="position:absolute">
@@ -103,17 +98,19 @@
     <clipPath id="potClip" clipPathUnits="objectBoundingBox">
       <use href="#pot" transform="scale(0.029516 0.028571)"/>
     </clipPath>
-    <!-- inner shadow: makes the opening read as a recess with depth -->
     <filter id="inset" x="-20%" y="-20%" width="140%" height="140%">
-      <feOffset dx="2.2" dy="2.6" in="SourceAlpha" result="off"/>
-      <feGaussianBlur stdDeviation="1.6" in="off" result="blur"/>
+      <feOffset dx="2" dy="2.4" in="SourceAlpha" result="off"/>
+      <feGaussianBlur stdDeviation="1.5" in="off" result="blur"/>
       <feComposite operator="out" in="SourceAlpha" in2="blur" result="inv"/>
-      <feFlood flood-color="#0A0A0A" flood-opacity=".38"/>
+      <feFlood flood-color="#0A0A0A" flood-opacity=".34"/>
       <feComposite operator="in" in2="inv"/>
     </filter>
-    <linearGradient id="doorface" x1="0" x2="1" y1="0" y2="0">
-      <stop offset="0" stop-color="#FFFCF8"/><stop offset="1" stop-color="#ECE6DD"/>
-    </linearGradient>
+    <filter id="raised" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx=".5" dy=".9" stdDeviation=".7" flood-color="#0A0A0A" flood-opacity=".3"/>
+    </filter>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%">
+      <feDropShadow dx="0" dy="1.4" stdDeviation="1.3" flood-color="#0A0A0A" flood-opacity=".16"/>
+    </filter>
     <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
       <feGaussianBlur stdDeviation="2.4" in="SourceGraphic" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
@@ -121,89 +118,96 @@
   </defs>
 </svg>
 
-<section id="profile" class="view">
-  <div class="phone">
-    <div class="ig-head">
-      <div class="ig-avatar"><svg viewBox="0 0 33.88 35"><use href="#pot" fill="#F9B910"/></svg></div>
-      <div>
-        <div class="ig-name">Collection Pot</div>
-        <div class="ig-bio">The easiest way to sort a group gift, for any occasion.<br>🎄 Chip's Advent Pot: a new door every other day till New Year.</div>
-      </div>
+<section id="compare" class="view"><div class="page">
+  <h1 class="big">Two colour options: Red + White, Blue + White</h1>
+  <p class="sub">Same calendar, two palettes. On the 31 Dec profile, closed doors are Reels and carousels: people swipe or press play to open them. Open doors are statics and the two warm-ups, with Chip inside and the number on the background.</p>
+  <div class="opts">
+    <div class="opt"><h2>A · Red + White</h2><p>The most Christmas of the two. Red is the brand's secondary Red (dark #B03D3D).</p><div id="phoneRed"></div></div>
+    <div class="opt"><h2>B · Blue + White</h2><p>Wintry and calm rather than Christmassy. Blue is the brand's secondary Blue (dark #4278A1).</p><div id="phoneBlue"></div></div>
+    <div class="notes">
+      <h2>Recommendation: A</h2>
+      <ul>
+        <li><b>Red + White is the Christmas pair.</b> Blue + White says "winter" more than "Christmas", and it would suit a January follow-up better.</li>
+        <li><b>The Blue dark hex isn't confirmed.</b> The brand PDF lists it with the wrong value, so we'd need the brand team to confirm #4278A1 first.</li>
+        <li><b>Gold doesn't disappear.</b> Gold is the brand's hero colour, so it stays as the fairy-light bulbs on the White tiles (Gold on White is an approved pair), as well as in Chip's beak and feet.</li>
+      </ul>
+      <h2>Guideline checks (both options)</h2>
+      <ul>
+        <li>One secondary colour for the occasion, used as the tile colour.</li>
+        <li>Nothing Gold on the Red or Blue tiles.</li>
+        <li>3D Chip only ever sits on White, inside the opening.</li>
+        <li>Pot-shaped doors, snow and fairy lights.</li>
+      </ul>
+      <h2>Open or closed?</h2>
+      <ul>
+        <li><b>Closed</b> (Reels, carousels): slide 1 or the Reel cover shows the closed door. The swipe or the first second of the Reel opens it.</li>
+        <li><b>Open</b> (statics, warm-ups): the post itself is the content, so the door is already open.</li>
+      </ul>
     </div>
-    <div class="ig-hl">
-      <div><i><b></b></i>Advent</div>
-      <div><i><b class="ph"></b></i>&nbsp;</div>
-      <div><i><b class="ph"></b></i>&nbsp;</div>
-    </div>
-    <div class="ig-tabs"><span>POSTS</span><span>REELS</span><span>TAGGED</span></div>
-    <div class="grid" id="profileGrid"></div>
   </div>
-</section>
+</div></section>
 
-<section id="annotated" class="view">
-  <h1 class="big">Chip's Advent Pot: the grid is the calendar</h1>
-  <p class="sub">Each feed post's cover is one cell of the calendar, with its Pot-shaped door swung open and Chip waiting inside. The fairy lights and the snowy ledge meet at every tile edge, so each row reads as one shelf of a single advent calendar. 13 doors plus 2 warm-ups make 15 tiles: five full rows by 31 Dec.</p>
+<section id="closeup" class="view"><div class="page">
+  <h1 class="big" id="closeTitle"></h1>
+  <p class="sub">The four versions of the tile: closed and open, on the colour and on White.</p>
+  <div class="close-row">
+    <figure id="c1"></figure><figure id="c2"></figure><figure id="c3"></figure><figure id="c4"></figure>
+    <div class="notes">
+      <h2>Tile anatomy</h2>
+      <ul>
+        <li><b>Closed door:</b> the Pot shape, flush in its frame with a perforated edge. It has the number in Faro Display Lucky, a bow and a knob, and a snow cap on top.</li>
+        <li><b>Open door:</b> the same frame, now a recess with depth, and Chip inside on White. The number moves to the background, top-left.</li>
+        <li><b>Fairy lights:</b> Pot-shaped bulbs. White on the colour; Gold on White.</li>
+        <li><b>Snow:</b> small Pot shapes, never over Chip.</li>
+        <li><b>Ledge:</b> a snowy shelf carrying the title in Faro, Work Bash Black.</li>
+        <li>The lights and the ledge meet the tile edges at the same height, so each row reads as one shelf of the calendar.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="annotated" class="view"><div class="page">
+  <h1 class="big" id="annTitle"></h1>
+  <p class="sub">Each feed post's cover is one door. 13 doors plus 2 warm-ups make 15 tiles: five full rows by 31 Dec. The colour and White alternate by post order, which always makes a checkerboard on a 3-column grid.</p>
   <div class="ann-wrap">
     <div class="ann-grid" id="annGrid"></div>
     <div class="notes">
-      <h2>Christmas, inside the guidelines</h2>
+      <h2>Rules that make it work</h2>
       <ul>
-        <li><b>Gold and Red alternate.</b> Red (dark, #B03D3D) is the secondary colour we use as the Christmas occasion colour. With three columns, alternating posts always make a checkerboard, at every stage of the month.</li>
-        <li><b>No Red on Gold, no Gold on Red.</b> Everything sitting on a tile is White or Black: snow, fairy lights, the door, the ledge and the type.</li>
-        <li><b>Chip stays inside the White opening</b> on every tile, so 3D Chip is only ever on White.</li>
-        <li><b>Pot-shaped snow and Pot-shaped fairy-light bulbs.</b> The Pot device does the Christmas work.</li>
-      </ul>
-      <h2>Why it reads as one calendar</h2>
-      <ul>
-        <li>The fairy lights hang from the same point on every tile edge, so the string runs unbroken along each row.</li>
-        <li>The snowy ledge meets at the same height on every edge, so each row is one shelf.</li>
-        <li>No picture is split across tiles, so it never looks broken when a new post shifts everything along one place.</li>
-      </ul>
-      <h2>Keep it intact</h2>
-      <ul>
-        <li>Exactly 15 feed posts from 3 to 31 Dec. Put anything extra in Stories.</li>
-        <li>Unpin all pinned posts from 3 Dec.</li>
-        <li>Reels: upload the tile as the custom cover.</li>
-        <li>Safe zone: posts are 4:5 (1080×1350); keep the door, opening and title inside the centre 1012 px. On Reels (1080×1920), keep them inside the centre 1080×1440.</li>
+        <li><b>15 feed posts, no more, no fewer.</b> Anything extra in December goes to Stories.</li>
+        <li><b>The colour and White alternate by post order,</b> so it's a checkerboard at every stage of the month.</li>
+        <li><b>Closed doors</b> for Reels and carousels; <b>open doors</b> for statics and warm-ups.</li>
+        <li><b>The fairy lights and the snowy ledge</b> meet at the same height on every tile edge, so the rows join up.</li>
+        <li><b>Unpin all pinned posts</b> from 3 Dec.</li>
+        <li><b>Reels:</b> upload the tile as the custom cover.</li>
+        <li><b>Safe zone:</b> posts are 4:5 (1080×1350); keep the door and title inside the centre 1012 px, and run the lights and ledge full width. On Reels (1080×1920), keep the tile inside the centre 1080×1440.</li>
       </ul>
       <h2>Reading order</h2>
-      <p>The newest post is top-left, so the calendar counts down to New Year:</p>
+      <p>The newest post is top-left, so it counts down to New Year (o = open, c = closed):</p>
       <div class="readorder" id="readOrder"></div>
     </div>
   </div>
-</section>
+</div></section>
 
-<section id="buildup" class="view">
+<section id="buildup" class="view"><div class="page">
   <h1 class="big">How it fills up through December</h1>
-  <p class="sub">Grey tiles are older posts. The checkerboard, the fairy lights and the snowy ledges line up at every stage, not only at the end.</p>
+  <p class="sub">Grey tiles are older posts. The checkerboard, the fairy lights and the snowy ledges line up at every stage.</p>
   <div class="stages" id="stages"></div>
-</section>
+</div></section>
 
-<section id="closeup" class="view">
-  <h1 class="big">Tile close-ups</h1>
-  <p class="sub">The two variants of the template, one Gold and one Red, shown large.</p>
-  <div class="close-wrap">
-    <figure id="closeA"></figure>
-    <figure id="closeB"></figure>
-    <div class="callouts">
-      <h2>Tile anatomy</h2>
-      <ul>
-        <li><b>Fairy lights:</b> Pot-shaped White bulbs on a White string, hanging edge to edge.</li>
-        <li><b>Snow:</b> White Pot shapes, small and scattered, never over Chip.</li>
-        <li><b>Opening:</b> the Pot outline from the logo, Wedding White inside, with an inner shadow for depth and a snow cap on the frame.</li>
-        <li><b>Door:</b> the same Pot shape, swung open on its left hinge, with the number in Faro Display Lucky, a small Red bow (Red on the White door, never on Gold) and a knob. It casts a soft shadow.</li>
-        <li><b>Chip:</b> official 3D render, fully inside the opening.</li>
-        <li><b>Ledge:</b> a snowy shelf along the bottom that carries the title in Faro, Work Bash Black.</li>
-      </ul>
-    </div>
-  </div>
-</section>
+<section id="profile" class="view"><div id="phoneOnly" style="width:430px;margin:0 auto"></div></section>
 
 <script>
-// Feed posts in posting order (oldest first). Background alternates gold / red by index.
+const THEMES = {
+  red:  { name: "Red + White",  acc: "#B03D3D", snowOnWhite: "#E3E8E8", snowOnWhiteEdge: "rgba(10,10,10,.10)" },
+  blue: { name: "Blue + White", acc: "#4278A1", snowOnWhite: "#A3DEF5", snowOnWhiteEdge: "rgba(10,10,10,.0)" },
+};
+const WHITE = "#FFFCF8", BLACK = "#2F2F32", GOLD = "#F9B910";
+
+// Feed posts in posting order (oldest first).
 const POSTS = [
-  { id:"W1", date:"Thu 3 Dec",  d:"3 DEC", fmt:"Reel",     chip:"106", title:"The class chat" },
-  { id:"W2", date:"Sat 5 Dec",  d:"5 DEC", fmt:"Carousel", chip:"143", title:"“I don’t need anything”", wide:true },
+  { id:"W1", date:"Thu 3 Dec",  d:"3 Dec", fmt:"Reel",     chip:"106", title:"The class chat" },
+  { id:"W2", date:"Sat 5 Dec",  d:"5 Dec", fmt:"Carousel", chip:"143", title:"“I don’t need anything”", wide:true },
   { id:"01", date:"Mon 7 Dec",  fmt:"Reel",     chip:"107", title:"December has entered the chat" },
   { id:"02", date:"Wed 9 Dec",  fmt:"Carousel", chip:"85",  title:"Do NOT swipe." },
   { id:"03", date:"Fri 11 Dec", fmt:"Carousel", chip:"98",  title:"Secret Santa vs one team Pot" },
@@ -218,88 +222,98 @@ const POSTS = [
   { id:"12", date:"Tue 29 Dec", fmt:"Reel",     chip:"96",  title:"Twixmas: open the Pot" },
   { id:"13", date:"Thu 31 Dec", fmt:"Static",   chip:"44",  title:"Last door of the year" },
 ];
-POSTS.forEach((p, i) => { p.bg = i % 2 === 0 ? "gold" : "red"; p.i = i; });
 const isWarm = p => p.id.startsWith("W");
+POSTS.forEach((p, i) => {
+  p.i = i;
+  p.onColour = i % 2 === 1;                       // alternate: White, colour, White, colour...
+  p.open = isWarm(p) || p.fmt === "Static";       // you swipe / press play to open Reels and carousels
+});
 
-// Seeded random so each tile's snow is stable between renders.
 function rng(seed) { let s = seed * 9301 + 49297; return () => (s = (s * 9301 + 49297) % 233280) / 233280; }
 
-// Fairy lights: a quadratic swag with the same end points on every tile, so rows join up.
-const SW = { y0: 30, yMid: 74 };
-function lights() {
-  const ctrlY = 2 * SW.yMid - SW.y0; // control point so the curve passes through yMid at t=.5
-  let s = `<path d="M-2 ${SW.y0} Q180 ${ctrlY} 362 ${SW.y0}" fill="none" stroke="#FFFCF8" stroke-opacity=".9" stroke-width="1.6"/>`;
+const F = { x: 70, y: 122, w: 220, h: 227 };      // the Pot-shaped frame
+
+function lights(p, T) {
+  const wire = p.onColour ? WHITE : T.acc, bulb = p.onColour ? WHITE : GOLD;
+  const y0 = 30, ctrlY = 2 * 70 - y0;
+  let s = `<path d="M-2 ${y0} Q180 ${ctrlY} 362 ${y0}" fill="none" stroke="${wire}" stroke-opacity=".9" stroke-width="1.6"/>`;
   [0.08, 0.25, 0.42, 0.58, 0.75, 0.92].forEach(t => {
     const x = (1 - t) * (1 - t) * -2 + 2 * (1 - t) * t * 180 + t * t * 362;
-    const y = (1 - t) * (1 - t) * SW.y0 + 2 * (1 - t) * t * ctrlY + t * t * SW.y0;
-    s += `<rect x="${x - 2.6}" y="${y - 1}" width="5.2" height="4.2" rx="1" fill="#2F2F32"/>
-          <g filter="url(#glow)"><use href="#pot" fill="#FFFCF8" transform="translate(${x - 6.4} ${y + 2.6}) scale(.378)"/></g>`;
+    const y = (1 - t) * (1 - t) * y0 + 2 * (1 - t) * t * ctrlY + t * t * y0;
+    s += `<rect x="${x - 2.6}" y="${y - 1}" width="5.2" height="4.2" rx="1" fill="${BLACK}"/>
+          <g filter="url(#glow)"><use href="#pot" fill="${bulb}" transform="translate(${x - 6.4} ${y + 2.6}) scale(.378)"/></g>`;
   });
   return s;
 }
-// Snow: White Pot shapes, kept off the opening, the door and the ledge.
-function snow(seed) {
-  const r = rng(seed + 3); let s = ""; let n = 0, tries = 0;
-  while (n < 15 && tries < 400) {
+function snow(p, T) {
+  const r = rng(p.i + 7); let s = ""; let n = 0, tries = 0;
+  const fill = p.onColour ? WHITE : T.snowOnWhite, edge = p.onColour ? "none" : T.snowOnWhiteEdge;
+  while (n < 16 && tries < 500) {
     tries++;
-    const x = r() * 350 + 5, y = 50 + r() * 330, size = 6 + r() * 11;
-    const inOpening = x > 140 && x < 352 && y > 108 && y < 336;
-    const inDoor = x > 40 && x < 150 && y > 100 && y < 350;
-    if (inOpening || inDoor || y > 380) continue;
-    const op = (0.55 + r() * 0.45).toFixed(2), rot = (r() * 40 - 20).toFixed(0);
-    s += `<use href="#pot" fill="#FFFCF8" fill-opacity="${op}" transform="translate(${x} ${y}) rotate(${rot}) scale(${(size / 34).toFixed(3)})"/>`;
+    const x = r() * 350 + 5, y = 54 + r() * 330, size = 6 + r() * 11;
+    const inFrame = x > 56 && x < 304 && y > 104 && y < 362;
+    const inNum = p.open && x < 112 && y > 80 && y < 178;
+    if (inFrame || inNum || y > 382) continue;
+    const op = (0.6 + r() * 0.4).toFixed(2), rot = (r() * 40 - 20).toFixed(0);
+    s += `<use href="#pot" fill="${fill}" fill-opacity="${op}" stroke="${edge}" stroke-width="1.2" transform="translate(${x} ${y}) rotate(${rot}) scale(${(size / 34).toFixed(3)})"/>`;
     n++;
   }
   return s;
 }
-// Snow cap sitting on the flat top of the opening (opening is 196 x 203 at 148,124).
 function snowcap() {
-  // flat top of the Pot runs from about 20% to 80% of its width
-  const L = 148 + 196 * 0.19, R = 148 + 196 * 0.81, T = 124.6, w = R - L;
-  return `<path d="M${L - 7} ${T + 1.5}
-     C${L - 8} ${T - 6} ${L + 4} ${T - 10} ${L + w * .18} ${T - 8}
+  const L = F.x + F.w * 0.205, R = F.x + F.w * 0.795, T = F.y + 0.6, w = R - L;
+  return `<g filter="url(#soft)"><path d="M${L - 3} ${T + 1.5}
+     C${L - 4} ${T - 6} ${L + 6} ${T - 10} ${L + w * .18} ${T - 8}
      C${L + w * .28} ${T - 15} ${L + w * .46} ${T - 14} ${L + w * .55} ${T - 9}
      C${L + w * .66} ${T - 14} ${L + w * .86} ${T - 13} ${L + w * .9} ${T - 7}
      C${R + 4} ${T - 8} ${R + 9} ${T - 3} ${R + 7} ${T + 1.5}
-     C${R + 3} ${T + 4} ${L - 3} ${T + 4} ${L - 7} ${T + 1.5}Z" fill="#FFFCF8"/>
-     <path d="M${L + w * .2} ${T - 6.5} C${L + w * .3} ${T - 9} ${L + w * .4} ${T - 9} ${L + w * .47} ${T - 7}" fill="none" stroke="#0A0A0A" stroke-opacity=".07" stroke-width="2"/>`;
+     C${R + 3} ${T + 4} ${L} ${T + 4} ${L - 3} ${T + 1.5}Z" fill="${WHITE}"/></g>`;
 }
-// Snowy ledge: meets the tile edges at y=402 on both sides so rows join up.
-const ledge = `<path d="M-2 402 C40 390 84 392 124 398 C166 404 206 386 252 392 C292 397 326 405 362 402 L362 482 L-2 482Z" fill="#FFFCF8"/>
-               <path d="M-2 402 C40 390 84 392 124 398 C166 404 206 386 252 392 C292 397 326 405 362 402" fill="none" stroke="#0A0A0A" stroke-opacity=".08" stroke-width="3" transform="translate(0 3)"/>`;
+function ledge(p) {
+  const d = "M-2 402 C40 390 84 392 124 398 C166 404 206 386 252 392 C292 397 326 405 362 402";
+  return `<path d="${d} L362 482 L-2 482Z" fill="${WHITE}"/>
+          <path d="${d}" fill="none" stroke="#0A0A0A" stroke-opacity="${p.onColour ? .08 : .13}" stroke-width="3" transform="translate(0 3)"/>`;
+}
+const bow = c => `<g fill="${c}">
+      <path d="M16.9 5.4 C14.6 2.8 11.2 2.6 11.3 4.8 C11.4 6.8 14.6 6.8 16.9 5.4Z"/>
+      <path d="M16.9 5.4 C19.2 2.8 22.6 2.6 22.5 4.8 C22.4 6.8 19.2 6.8 16.9 5.4Z"/>
+      <path d="M16.4 5.6 L14.6 9.8 L15.9 9.4 L16.6 10.6 L17.2 5.8Z"/>
+      <path d="M17.4 5.6 L19.2 9.8 L17.9 9.4 L17.2 10.6 L16.6 5.8Z"/>
+      <circle cx="16.9" cy="5.4" r="1.25"/></g>`;
 
-function doorFace(p) {
-  const label = isWarm(p)
-    ? `<text x="16.9" y="17.6" text-anchor="middle" font-family="Inter" font-weight="600" font-size="2.5" letter-spacing=".35" fill="#2F2F32">WARM-UP</text>
-       <text x="16.9" y="25" text-anchor="middle" font-family="Faro Display Lucky" font-size="8.4" fill="#2F2F32">${p.d}</text>`
-    : `<text x="16.9" y="27.4" text-anchor="middle" font-family="Faro Display Lucky" font-size="17" fill="#2F2F32">${p.id}</text>`;
-  // A small ribbon bow at the top of the door (Red on the White door, never on Gold).
-  const bow = `<g fill="#B03D3D">
-      <path d="M16.9 6.2 C14.6 3.6 11.2 3.4 11.3 5.6 C11.4 7.6 14.6 7.6 16.9 6.2Z"/>
-      <path d="M16.9 6.2 C19.2 3.6 22.6 3.4 22.5 5.6 C22.4 7.6 19.2 7.6 16.9 6.2Z"/>
-      <path d="M16.4 6.4 L14.6 10.6 L15.9 10.2 L16.6 11.4 L17.2 6.6Z"/>
-      <path d="M17.4 6.4 L19.2 10.6 L17.9 10.2 L17.2 11.4 L16.6 6.6Z"/>
-      <circle cx="16.9" cy="6.2" r="1.25"/></g>`;
-  // Seen from behind once swung past 90 degrees, so everything on the face is mirrored to read correctly.
-  return `<svg viewBox="0 0 33.88 35"><g transform="translate(33.88 0) scale(-1 1)">
-      <use href="#pot" fill="#D8D0C4" transform="translate(0.9 0)"/>
-      <use href="#pot" fill="url(#doorface)" stroke="#0A0A0A" stroke-opacity=".18" stroke-width=".25"/>
-      <g transform="translate(33.88 0) scale(-1 1)">${bow}</g>
-      ${label}
-      <circle cx="2.7" cy="21.2" r=".95" fill="#2F2F32"/>
-    </g></svg>`;
-}
-function tile(p) {
-  return `<div class="tile ${p.bg}">
-    <svg class="layer" viewBox="0 0 360 480">${snow(p.i)}</svg>
-    <div class="doorshadow"><svg viewBox="0 0 33.88 35"><use href="#pot" fill="#0A0A0A"/></svg></div>
-    <div class="recess">
+function frame(p, T) {
+  if (p.open) {
+    const rim = p.onColour ? `stroke="#0A0A0A" stroke-opacity=".25" stroke-width=".35"` : `stroke="${T.acc}" stroke-width=".55"`;
+    return `<div class="frame">
       <div class="inside"><img class="${p.wide ? "wide" : ""}" src="chip/chip-${p.chip}.webp" alt=""></div>
-      <svg viewBox="0 0 33.88 35"><use href="#pot" fill="#fff" filter="url(#inset)"/>
-        <use href="#pot" fill="none" stroke="#0A0A0A" stroke-opacity=".22" stroke-width=".35"/></svg>
-    </div>
-    <div class="door">${doorFace(p)}</div>
-    <svg class="layer" viewBox="0 0 360 480">${snowcap()}${lights()}${ledge}</svg>
+      <svg viewBox="0 0 33.88 35"><use href="#pot" fill="#fff" filter="url(#inset)"/><use href="#pot" fill="none" ${rim}/></svg>
+    </div>`;
+  }
+  const door = p.onColour ? WHITE : T.acc, ink = p.onColour ? T.acc : WHITE;
+  const perf = p.onColour ? "rgba(10,10,10,.16)" : "rgba(255,252,248,.4)";
+  const label = `<text x="16.94" y="15.2" text-anchor="middle" font-family="Inter" font-weight="600" font-size="2.2" letter-spacing=".42" fill="${ink}">DOOR</text>
+                 <text x="16.94" y="28.6" text-anchor="middle" font-family="Faro Display Lucky" font-size="13.4" fill="${ink}">${p.id}</text>`;
+  return `<div class="frame"><svg viewBox="0 0 33.88 35">
+      <use href="#pot" fill="${door}" filter="url(#raised)"/>
+      <use href="#pot" fill="none" stroke="#0A0A0A" stroke-opacity=".3" stroke-width=".3"/>
+      <use href="#pot" fill="none" stroke="${perf}" stroke-width=".22" stroke-dasharray=".55 .55" transform="translate(16.94 17.5) scale(.93) translate(-16.94 -17.5)"/>
+      ${bow(ink)}${label}
+      <circle cx="29.6" cy="20.4" r=".9" fill="${ink}"/>
+    </svg></div>`;
+}
+function bgNumber(p, T) {
+  if (!p.open) return "";
+  const c = p.onColour ? WHITE : T.acc;
+  return isWarm(p)
+    ? `<div class="num" style="color:${c}"><small>WARM-UP</small><b>${p.d.split(" ")[0]}</b><small class="after">DEC</small></div>`
+    : `<div class="num" style="color:${c}"><small>DOOR</small><b>${p.id}</b></div>`;
+}
+function tile(p, T) {
+  return `<div class="tile" style="background:${p.onColour ? T.acc : WHITE}">
+    <svg class="layer" viewBox="0 0 360 480">${snow(p, T)}</svg>
+    ${bgNumber(p, T)}
+    ${frame(p, T)}
+    <svg class="layer" viewBox="0 0 360 480">${snowcap()}${lights(p, T)}${ledge(p)}</svg>
     <div class="title">${p.title}</div>
   </div>`;
 }
@@ -308,16 +322,36 @@ const fmtIcon = f => f === "Reel"
   : f === "Carousel"
   ? `<svg class="badge" viewBox="0 0 24 24"><rect x="7" y="3" width="13" height="15" rx="2" fill="#fff"/><rect x="4" y="6" width="13" height="15" rx="2" fill="#fff" stroke="#bbb" stroke-width="1"/></svg>`
   : "";
-const cell = (p, w, badge = true) =>
-  `<div class="cell" style="width:${w}px;height:${w * 4 / 3}px">${badge ? fmtIcon(p.fmt) : ""}<div style="zoom:${w / 360}">${tile(p)}</div></div>`;
+const cell = (p, T, w, badge = true) =>
+  `<div class="cell" style="width:${w}px;height:${w * 4 / 3}px">${badge ? fmtIcon(p.fmt) : ""}<div style="zoom:${w / 360}">${tile(p, T)}</div></div>`;
 const oldCell = w => `<div class="cell old" style="width:${w}px;height:${w * 4 / 3}px">older post</div>`;
-const gridHTML = (posts, w, oldCount) =>
-  [...posts].reverse().map(p => cell(p, w)).join("") + Array.from({ length: oldCount }, () => oldCell(w)).join("");
+const gridHTML = (posts, T, w, oldCount) =>
+  [...posts].reverse().map(p => cell(p, T, w)).join("") + Array.from({ length: oldCount }, () => oldCell(w)).join("");
+const phone = T => `<div class="phone">
+    <div class="ig-head"><div class="ig-avatar"><svg viewBox="0 0 33.88 35"><use href="#pot" fill="${GOLD}"/></svg></div>
+      <div><div class="ig-name">Collection Pot</div><div class="ig-bio">The easiest way to sort a group gift, for any occasion.<br>🎄 Chip's Advent Pot: a new door every other day till New Year.</div></div></div>
+    <div class="ig-tabs"><span>POSTS</span><span>REELS</span><span>TAGGED</span></div>
+    <div class="grid">${gridHTML(POSTS, T, 142, 0)}</div></div>`;
 
-document.getElementById("profileGrid").innerHTML = gridHTML(POSTS, 142, 3);
+const params = new URLSearchParams(location.search);
+const T = THEMES[params.get("theme") || "red"];
+const byId = id => POSTS.find(p => p.id === id);
+
+document.getElementById("phoneRed").innerHTML = phone(THEMES.red);
+document.getElementById("phoneBlue").innerHTML = phone(THEMES.blue);
+document.getElementById("phoneOnly").innerHTML = phone(T);
+
+document.getElementById("closeTitle").textContent = `Tile close-ups · ${T.name}`;
+[["c1", "02", "Closed, on the colour (Door 02, carousel)"], ["c2", "10", "Open, on the colour (Door 10, static)"],
+ ["c3", "01", "Closed, on White (Door 01, Reel)"], ["c4", "13", "Open, on White (Door 13, static)"]].forEach(([el, id, cap]) => {
+  document.getElementById(el).innerHTML = cell(byId(id), T, 270, false) + `<figcaption>${cap}</figcaption>`;
+});
+
+document.getElementById("annTitle").textContent = `The grid is the calendar · ${T.name}`;
 document.getElementById("annGrid").innerHTML = [...POSTS].reverse().map(p =>
-  `<div>${cell(p, 270)}<div class="cap"><b>${isWarm(p) ? "Warm-up " + p.id.slice(1) : "Door " + p.id}</b> · ${p.date} · ${p.fmt}</div></div>`).join("");
-document.getElementById("readOrder").innerHTML = [...POSTS].reverse().map(p => `<span class="${p.bg}">${p.id}</span>`).join("");
+  `<div>${cell(p, T, 270)}<div class="cap"><b>${isWarm(p) ? "Warm-up " + p.id.slice(1) : "Door " + p.id}</b> · ${p.date} · ${p.fmt} · ${p.open ? "open" : "closed"}</div></div>`).join("");
+document.getElementById("readOrder").innerHTML = [...POSTS].reverse().map(p =>
+  `<span style="background:${p.onColour ? T.acc : WHITE};color:${p.onColour ? WHITE : BLACK}">${p.id} ${p.open ? "o" : "c"}</span>`).join("");
 
 const STAGES = [
   { upto: "W1", h: "Thu 3 Dec", s: "First warm-up post" },
@@ -327,15 +361,10 @@ const STAGES = [
 ];
 document.getElementById("stages").innerHTML = STAGES.map(st => {
   const n = POSTS.findIndex(p => p.id === st.upto) + 1;
-  return `<div class="stage"><h3>${st.h}<small>${st.s}</small></h3><div class="grid">${gridHTML(POSTS.slice(0, n), 91, 18 - n)}</div></div>`;
+  return `<div class="stage"><h3>${st.h}<small>${st.s}</small></h3><div class="grid">${gridHTML(POSTS.slice(0, n), T, 91, 18 - n)}</div></div>`;
 }).join("");
 
-const byId = id => POSTS.find(p => p.id === id);
-document.getElementById("closeA").innerHTML = cell(byId("01"), 480, false) + `<figcaption><b>Door 01 · Gold tile.</b> Only White and Black sit on the Gold.</figcaption>`;
-document.getElementById("closeB").innerHTML = cell(byId("10"), 480, false) + `<figcaption><b>Door 10 · Red tile (Christmas Day).</b> No Gold sits on the Red, and Chip stays on White.</figcaption>`;
-
-const v = new URLSearchParams(location.search).get("view");
-if (v) document.body.dataset.view = v;
+if (params.get("view")) document.body.dataset.view = params.get("view");
 </script>
 </body>
 </html>

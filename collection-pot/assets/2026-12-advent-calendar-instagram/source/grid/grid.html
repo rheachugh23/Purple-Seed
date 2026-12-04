@@ -15,6 +15,7 @@
   body[data-view="compare"]   #compare,
   body[data-view="closeup"]   #closeup,
   body[data-view="brandcompare"] #brandcompare,
+  body[data-view="option"]    #optionview,
   body[data-view="annotated"] #annotated,
   body[data-view="buildup"]   #buildup,
   body[data-view="profile"]   #profile,
@@ -180,6 +181,22 @@
       <ul>
         <li><b>Closed</b> (Reels, carousels): the swipe or the first second of the Reel opens the door.</li>
         <li><b>Open</b> (statics, warm-ups): Chip inside, number on the background.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="optionview" class="view"><div class="page" style="width:1480px">
+  <h1 class="big">Chip’s Advent Pot · Black + White, Gold doors</h1>
+  <p class="sub">The profile on 31 December, and the four versions of the tile. Every closed door is the Gold Pot from the logo; Chip always sits inside the White opening.</p>
+  <div style="display:flex; gap:56px; align-items:flex-start">
+    <div id="optPhone"></div>
+    <div>
+      <div id="optTiles" style="display:grid; grid-template-columns:repeat(2, 300px); gap:28px 32px"></div>
+      <ul class="notes" style="margin-top:28px; max-width:640px; padding-left:18px">
+        <li><b>Black and White tiles alternate,</b> so the grid is a checkerboard on every day of December.</li>
+        <li><b>Closed doors</b> are Reels and carousels: the swipe or the first second of the Reel opens them. <b>Open doors</b> are statics and the warm-ups.</li>
+        <li><b>The brand’s secondary tints</b> appear only in the fairy-light bulbs, on Black and White tiles, never on Gold.</li>
       </ul>
     </div>
   </div>
@@ -423,6 +440,11 @@ document.getElementById("closeTitle").textContent = `Tile close-ups · ${T.name}
   const p = byId(id), cap = `${p.open ? "Open" : "Closed"}, on ${kindOf(p, T).label} (Door ${id}, ${p.fmt.toLowerCase()})`;
   document.getElementById(el).innerHTML = cell(p, T, 270, false) + `<figcaption>${cap}</figcaption>`;
 });
+document.getElementById("optPhone").innerHTML = phone(T);
+document.getElementById("optTiles").innerHTML = [["01"], ["02"], ["13"], ["10"]].map(([id]) => {
+  const p = byId(id);
+  return `<figure>${cell(p, T, 300, false)}<figcaption style="font-size:15px;margin-top:8px">${p.open ? "Open" : "Closed"}, on ${kindOf(p, T).label} · Door ${id} (${p.fmt.toLowerCase()})</figcaption></figure>`;
+}).join("");
 if (T.anatomy) document.getElementById("anatomy").innerHTML = T.anatomy.map(x => `<li>${x}</li>`).join("");
 
 document.getElementById("annTitle").textContent = `The grid is the calendar · ${T.name}`;

@@ -14,6 +14,7 @@
   .view { display: none; }
   body[data-view="compare"]   #compare,
   body[data-view="closeup"]   #closeup,
+  body[data-view="brandcompare"] #brandcompare,
   body[data-view="annotated"] #annotated,
   body[data-view="buildup"]   #buildup,
   body[data-view="profile"]   #profile,
@@ -156,14 +157,42 @@
   </div>
 </div></section>
 
+<section id="brandcompare" class="view"><div class="page">
+  <h1 class="big">Brand colours only: Black, Gold and White</h1>
+  <p class="sub">The same calendar in the primary palette. Secondary colours appear only as small accents, in the fairy-light bulbs, and only on Black or White tiles, never on Gold.</p>
+  <div class="opts">
+    <div class="opt"><h2>A · Black + White, Gold doors</h2><p>Gold is the hero: every closed door is the Gold Pot from the logo, on Black nights and White snow.</p><div id="phoneBW"></div></div>
+    <div class="opt"><h2>B · Black + Gold, White doors</h2><p>Bolder and brighter: Black and Gold tiles alternate, with White Pot doors.</p><div id="phoneBG"></div></div>
+    <div class="notes">
+      <h2>Recommendation: A</h2>
+      <ul>
+        <li><b>Gold is the hero without taking over.</b> Every closed door is the Gold Pot from the logo, so the brand mark is in every tile, and the Black and White tiles keep the winter-night feel.</li>
+        <li><b>B is louder.</b> Half the grid is solid Gold, which brings back the “too much yellow” feel.</li>
+        <li><b>Secondary colours only where they earn it:</b> the fairy-light bulbs, in the brand’s tints (pink, turquoise, orange, blue, purple, green). They never sit on Gold, so B’s Gold tiles get White bulbs.</li>
+      </ul>
+      <h2>Guideline checks</h2>
+      <ul>
+        <li>Primary colours in legible pairs: Black on Gold, Gold on Black, Black on White.</li>
+        <li>Chip never sits on Black: he’s inside the White opening on every tile.</li>
+        <li>No secondary colour on Gold, and no Gold on a secondary colour.</li>
+      </ul>
+      <h2>Open or closed?</h2>
+      <ul>
+        <li><b>Closed</b> (Reels, carousels): the swipe or the first second of the Reel opens the door.</li>
+        <li><b>Open</b> (statics, warm-ups): Chip inside, number on the background.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
 <section id="closeup" class="view"><div class="page">
   <h1 class="big" id="closeTitle"></h1>
-  <p class="sub">The four versions of the tile: closed and open, on the colour and on White.</p>
+  <p class="sub">The four versions of the tile: closed and open, on each of the two tile colours.</p>
   <div class="close-row">
     <figure id="c1"></figure><figure id="c2"></figure><figure id="c3"></figure><figure id="c4"></figure>
     <div class="notes">
       <h2>Tile anatomy</h2>
-      <ul>
+      <ul id="anatomy">
         <li><b>Closed door:</b> the Pot shape, flush in its frame with a perforated edge. It has the number in Faro Display Lucky, a bow and a knob, and a snow cap on top.</li>
         <li><b>Open door:</b> the same frame, now a recess with depth, and Chip inside on White. The number moves to the background, top-left.</li>
         <li><b>Fairy lights:</b> Pot-shaped bulbs. White on the colour; Gold on White.</li>
@@ -210,11 +239,45 @@
 <section id="storyview" class="view"><div id="storyWrap" style="display:inline-block"></div></section>
 
 <script>
+const WHITE = "#FFFCF8", BLACK = "#2F2F32", GOLD = "#F9B910", RED = "#B03D3D", BLUE = "#4278A1";
+// Secondary tints (brand p.46): pink, turquoise, orange, blue, purple, green. Only ever on Black or White, never on Gold.
+const SEC = ["#F0ABD1", "#78DEC2", "#FC9E59", "#A3DEF5", "#CFB0F0", "#B5FA80"];
+const RIM_DARK = `stroke="#0A0A0A" stroke-opacity=".25" stroke-width=".35"`;
+const rimOf = c => `stroke="${c}" stroke-width=".55"`;
+// Each theme has two tile kinds: kinds[0] for even posts (W1, 01, 03…), kinds[1] for odd posts (W2, 02, 04…).
+const onWhite = (acc, snow, edge) => ({ label: "White", bg: WHITE, door: acc, ink: WHITE, bow: WHITE, perf: "rgba(255,252,248,.4)",
+  wire: acc, bulbs: [GOLD], snow, snowEdge: edge, num: acc, rim: rimOf(acc), shade: .13 });
+const onAcc = (label, acc) => ({ label, bg: acc, door: WHITE, ink: acc, bow: acc, perf: "rgba(10,10,10,.16)",
+  wire: WHITE, bulbs: [WHITE], snow: WHITE, snowEdge: "none", num: WHITE, rim: RIM_DARK, shade: .08 });
 const THEMES = {
-  red:  { name: "Red + White",  acc: "#B03D3D", snowOnWhite: "#E3E8E8", snowOnWhiteEdge: "rgba(10,10,10,.10)" },
-  blue: { name: "Blue + White", acc: "#4278A1", snowOnWhite: "#A3DEF5", snowOnWhiteEdge: "rgba(10,10,10,.0)" },
+  red:  { name: "Red + White",  kinds: [onWhite(RED, "#E3E8E8", "rgba(10,10,10,.10)"), onAcc("Red", RED)] },
+  blue: { name: "Blue + White", kinds: [onWhite(BLUE, "#A3DEF5", "none"), onAcc("Blue", BLUE)] },
+  "black-white": { name: "Black + White, Gold doors", kinds: [
+    { label: "Black", bg: BLACK, door: GOLD, ink: BLACK, bow: BLACK, perf: "rgba(10,10,10,.28)", wire: WHITE,
+      bulbs: [GOLD, ...SEC], snow: WHITE, snowEdge: "none", num: GOLD, rim: rimOf(GOLD), shade: .08 },
+    { label: "White", bg: WHITE, door: GOLD, ink: BLACK, bow: BLACK, perf: "rgba(10,10,10,.28)", wire: BLACK,
+      bulbs: [GOLD, ...SEC], snow: "#E3E8E8", snowEdge: "rgba(10,10,10,.10)", num: BLACK, rim: rimOf(GOLD), shade: .13 } ] },
+  "black-gold": { name: "Black + Gold, White doors", kinds: [
+    { label: "Black", bg: BLACK, door: WHITE, ink: BLACK, bow: GOLD, perf: "rgba(10,10,10,.16)", wire: WHITE,
+      bulbs: [GOLD, ...SEC], snow: WHITE, snowEdge: "none", num: GOLD, rim: RIM_DARK, shade: .08 },
+    { label: "Gold", bg: GOLD, door: WHITE, ink: BLACK, bow: GOLD, perf: "rgba(10,10,10,.16)", wire: BLACK,
+      bulbs: [WHITE], snow: WHITE, snowEdge: "none", num: BLACK, rim: RIM_DARK, shade: .08 } ] },
 };
-const WHITE = "#FFFCF8", BLACK = "#2F2F32", GOLD = "#F9B910";
+const kindOf = (p, T) => T.kinds[p.i % 2];
+THEMES["black-white"].anatomy = [
+  "<b>Closed door:</b> the Gold Pot from the logo, flush in its frame with a perforated edge. DOOR and the number in Black Faro, a Black bow and knob, a snow cap on top.",
+  "<b>Open door:</b> a White recess with a Gold rim and Chip inside, on White. The number moves to the background: Gold on Black, Black on White.",
+  "<b>Fairy lights:</b> Pot-shaped bulbs in Gold and the brand’s secondary tints, on Black and White tiles only.",
+  "<b>Snow:</b> small Pot shapes, White on Black and pale on White, never over Chip.",
+  "<b>Ledge:</b> a snowy shelf carrying the title in Faro, Work Bash Black.",
+  "The lights and the ledge meet the tile edges at the same height, so each row reads as one shelf of the calendar."];
+THEMES["black-gold"].anatomy = [
+  "<b>Closed door:</b> a White Pot door with DOOR and the number in Black Faro, a Gold bow and a Black knob, and a snow cap.",
+  "<b>Open door:</b> a White recess with Chip inside. The number moves to the background: Gold on Black, Black on Gold.",
+  "<b>Fairy lights:</b> Gold and secondary-tint bulbs on Black tiles; White bulbs on Gold tiles, because secondary colours never sit on Gold.",
+  "<b>Snow:</b> small White Pot shapes, never over Chip.",
+  "<b>Ledge:</b> a snowy shelf carrying the title in Faro, Work Bash Black.",
+  "The lights and the ledge meet the tile edges at the same height, so each row reads as one shelf of the calendar."];
 
 // Feed posts in posting order (oldest first).
 const POSTS = [
@@ -246,10 +309,11 @@ function rng(seed) { let s = seed * 9301 + 49297; return () => (s = (s * 9301 + 
 const F = { x: 70, y: 122, w: 220, h: 227 };      // the Pot-shaped frame
 
 function lights(p, T) {
-  const wire = p.onColour ? WHITE : T.acc, bulb = p.onColour ? WHITE : GOLD;
+  const K = kindOf(p, T), wire = K.wire;
   const y0 = 30, ctrlY = 2 * 70 - y0;
   let s = `<path d="M-2 ${y0} Q180 ${ctrlY} 362 ${y0}" fill="none" stroke="${wire}" stroke-opacity=".9" stroke-width="1.6"/>`;
-  [0.08, 0.25, 0.42, 0.58, 0.75, 0.92].forEach(t => {
+  [0.08, 0.25, 0.42, 0.58, 0.75, 0.92].forEach((t, j) => {
+    const bulb = K.bulbs[(j + p.i * 2) % K.bulbs.length];
     const x = (1 - t) * (1 - t) * -2 + 2 * (1 - t) * t * 180 + t * t * 362;
     const y = (1 - t) * (1 - t) * y0 + 2 * (1 - t) * t * ctrlY + t * t * y0;
     s += `<rect x="${x - 2.6}" y="${y - 1}" width="5.2" height="4.2" rx="1" fill="${BLACK}"/>
@@ -259,7 +323,7 @@ function lights(p, T) {
 }
 function snow(p, T) {
   const r = rng(p.i + 7); let s = ""; let n = 0, tries = 0;
-  const fill = p.onColour ? WHITE : T.snowOnWhite, edge = p.onColour ? "none" : T.snowOnWhiteEdge;
+  const K = kindOf(p, T), fill = K.snow, edge = K.snowEdge;
   while (n < 16 && tries < 500) {
     tries++;
     const x = r() * 350 + 5, y = 54 + r() * 330, size = 6 + r() * 11;
@@ -281,10 +345,10 @@ function snowcap() {
      C${R + 4} ${T - 8} ${R + 9} ${T - 3} ${R + 7} ${T + 1.5}
      C${R + 3} ${T + 4} ${L} ${T + 4} ${L - 3} ${T + 1.5}Z" fill="${WHITE}"/></g>`;
 }
-function ledge(p) {
+function ledge(p, T) {
   const d = "M-2 402 C40 390 84 392 124 398 C166 404 206 386 252 392 C292 397 326 405 362 402";
   return `<path d="${d} L362 482 L-2 482Z" fill="${WHITE}"/>
-          <path d="${d}" fill="none" stroke="#0A0A0A" stroke-opacity="${p.onColour ? .08 : .13}" stroke-width="3" transform="translate(0 3)"/>`;
+          <path d="${d}" fill="none" stroke="#0A0A0A" stroke-opacity="${kindOf(p, T).shade}" stroke-width="3" transform="translate(0 3)"/>`;
 }
 const bow = c => `<g fill="${c}">
       <path d="M16.9 5.4 C14.6 2.8 11.2 2.6 11.3 4.8 C11.4 6.8 14.6 6.8 16.9 5.4Z"/>
@@ -295,37 +359,36 @@ const bow = c => `<g fill="${c}">
 
 function frame(p, T) {
   if (p.open) {
-    const rim = p.onColour ? `stroke="#0A0A0A" stroke-opacity=".25" stroke-width=".35"` : `stroke="${T.acc}" stroke-width=".55"`;
+    const rim = kindOf(p, T).rim;
     return `<div class="frame">
       <div class="inside"><img class="${p.wide ? "wide" : ""}" src="chip/chip-${p.chip}.webp" alt=""></div>
       <svg viewBox="0 0 33.88 35"><use href="#pot" fill="#fff" filter="url(#inset)"/><use href="#pot" fill="none" ${rim}/></svg>
     </div>`;
   }
-  const door = p.onColour ? WHITE : T.acc, ink = p.onColour ? T.acc : WHITE;
-  const perf = p.onColour ? "rgba(10,10,10,.16)" : "rgba(255,252,248,.4)";
+  const K = kindOf(p, T), door = K.door, ink = K.ink, perf = K.perf;
   const label = `<text x="16.94" y="15.2" text-anchor="middle" font-family="Inter" font-weight="600" font-size="2.2" letter-spacing=".42" fill="${ink}">DOOR</text>
                  <text x="16.94" y="28.6" text-anchor="middle" font-family="Faro Display Lucky" font-size="13.4" fill="${ink}">${p.id}</text>`;
   return `<div class="frame"><svg viewBox="0 0 33.88 35">
       <use href="#pot" fill="${door}" filter="url(#raised)"/>
       <use href="#pot" fill="none" stroke="#0A0A0A" stroke-opacity=".3" stroke-width=".3"/>
       <use href="#pot" fill="none" stroke="${perf}" stroke-width=".22" stroke-dasharray=".55 .55" transform="translate(16.94 17.5) scale(.93) translate(-16.94 -17.5)"/>
-      ${bow(ink)}${label}
+      ${bow(K.bow)}${label}
       <circle cx="29.6" cy="20.4" r=".9" fill="${ink}"/>
     </svg></div>`;
 }
 function bgNumber(p, T) {
   if (!p.open) return "";
-  const c = p.onColour ? WHITE : T.acc;
+  const c = kindOf(p, T).num;
   return isWarm(p)
     ? `<div class="num" style="color:${c}"><small>WARM-UP</small><b>${p.d.split(" ")[0]}</b><small class="after">DEC</small></div>`
     : `<div class="num" style="color:${c}"><small>DOOR</small><b>${p.id}</b></div>`;
 }
 function tile(p, T) {
-  return `<div class="tile" style="background:${p.onColour ? T.acc : WHITE}">
+  return `<div class="tile" style="background:${kindOf(p, T).bg}">
     <svg class="layer" viewBox="0 0 360 480">${snow(p, T)}</svg>
     ${bgNumber(p, T)}
     ${frame(p, T)}
-    <svg class="layer" viewBox="0 0 360 480">${snowcap()}${lights(p, T)}${ledge(p)}</svg>
+    <svg class="layer" viewBox="0 0 360 480">${snowcap()}${lights(p, T)}${ledge(p, T)}</svg>
     <div class="title">${p.title}</div>
   </div>`;
 }
@@ -350,20 +413,23 @@ const T = THEMES[params.get("theme") || "red"];
 const byId = id => POSTS.find(p => p.id === id);
 
 document.getElementById("phoneRed").innerHTML = phone(THEMES.red);
+document.getElementById("phoneBW").innerHTML = phone(THEMES["black-white"]);
+document.getElementById("phoneBG").innerHTML = phone(THEMES["black-gold"]);
 document.getElementById("phoneBlue").innerHTML = phone(THEMES.blue);
 document.getElementById("phoneOnly").innerHTML = phone(T);
 
 document.getElementById("closeTitle").textContent = `Tile close-ups · ${T.name}`;
-[["c1", "02", "Closed, on the colour (Door 02, carousel)"], ["c2", "10", "Open, on the colour (Door 10, static)"],
- ["c3", "01", "Closed, on White (Door 01, Reel)"], ["c4", "13", "Open, on White (Door 13, static)"]].forEach(([el, id, cap]) => {
-  document.getElementById(el).innerHTML = cell(byId(id), T, 270, false) + `<figcaption>${cap}</figcaption>`;
+[["c1", "02"], ["c2", "10"], ["c3", "01"], ["c4", "13"]].forEach(([el, id]) => {
+  const p = byId(id), cap = `${p.open ? "Open" : "Closed"}, on ${kindOf(p, T).label} (Door ${id}, ${p.fmt.toLowerCase()})`;
+  document.getElementById(el).innerHTML = cell(p, T, 270, false) + `<figcaption>${cap}</figcaption>`;
 });
+if (T.anatomy) document.getElementById("anatomy").innerHTML = T.anatomy.map(x => `<li>${x}</li>`).join("");
 
 document.getElementById("annTitle").textContent = `The grid is the calendar · ${T.name}`;
 document.getElementById("annGrid").innerHTML = [...POSTS].reverse().map(p =>
   `<div>${cell(p, T, 270)}<div class="cap"><b>${isWarm(p) ? "Warm-up " + p.id.slice(1) : "Door " + p.id}</b> · ${p.date} · ${p.fmt} · ${p.open ? "open" : "closed"}</div></div>`).join("");
 document.getElementById("readOrder").innerHTML = [...POSTS].reverse().map(p =>
-  `<span style="background:${p.onColour ? T.acc : WHITE};color:${p.onColour ? WHITE : BLACK}">${p.id} ${p.open ? "o" : "c"}</span>`).join("");
+  `<span style="background:${kindOf(p, T).bg};color:${kindOf(p, T).bg === WHITE || kindOf(p, T).bg === GOLD ? BLACK : WHITE}">${p.id} ${p.open ? "o" : "c"}</span>`).join("");
 
 const STAGES = [
   { upto: "W1", h: "Thu 3 Dec", s: "First warm-up post" },

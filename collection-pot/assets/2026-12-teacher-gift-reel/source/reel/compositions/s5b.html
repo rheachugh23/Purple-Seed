@@ -1,0 +1,91 @@
+<template>
+  <style>
+
+    @font-face { font-family: "Faro Display Lucky"; src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype"); }
+    @font-face { font-family: "InterCP"; src: url("assets/fonts/Inter-Regular.otf") format("opentype"); font-weight: 400; }
+    @font-face { font-family: "InterCP"; src: url("assets/fonts/Inter-SemiBold.otf") format("opentype"); font-weight: 600; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: var(--ground, #FFFCF8); }
+    #root .layer { position: absolute; inset: 0; }
+    #root .snow { position: absolute; left: 0; top: 0;
+      -webkit-mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; }
+    #root .snow.ring { -webkit-mask-image: url("assets/shapes/pot-ring.svg"); mask-image: url("assets/shapes/pot-ring.svg"); }
+    #root .pot { position: absolute; -webkit-mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; }
+    #root .potwin { position: absolute; overflow: hidden;
+      -webkit-mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; }
+    #root .potwin img, #root .potwin video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    #root .disp { position: absolute; font-family: "Faro Display Lucky", sans-serif; color: #2F2F32; letter-spacing: -0.01em; line-height: 1.0; }
+    #root .disp .w { display: inline-block; }
+    #root .stand { position: absolute; font-family: "Faro Display Lucky", sans-serif; text-transform: uppercase; color: #2F2F32; letter-spacing: 0.02em; }
+    #root .sub { position: absolute; font-family: "InterCP", sans-serif; font-weight: 600; color: #2F2F32; letter-spacing: -0.025em; line-height: 1.1; }
+    #root .chip { position: absolute; filter: drop-shadow(0 10px 24px rgba(10, 10, 10, 0.18)); }
+    #root .chip img { width: 100%; display: block; }
+
+    #root { --ground: #FFFCF8; }
+
+    #s5b-title { left: 120px; top: 290px; width: 860px; font-size: 118px; }
+    #s5b-labels { left: 120px; top: 560px; width: 860px; font-size: 40px; }
+    #s5b-labels div { margin-bottom: 14px; display: flex; align-items: center; gap: 18px; }
+    #s5b-labels i { display: inline-block; width: 30px; height: 31px; position: relative; }
+    #s5b-chip { left: -110px; top: 730px; width: 1300px; filter: none; }
+
+  </style>
+  <div id="root" data-composition-id="s5b" data-width="1080" data-height="1920">
+
+    <div class="layer" id="s5b-snow"></div>
+    <div class="disp" id="s5b-title">Over 100<br />Gift Cards</div>
+    <div class="sub" id="s5b-labels">
+      <div id="s5b-g1"><i class="pot" style="background:#B03D3D"></i>For the bookworm</div>
+      <div id="s5b-g2"><i class="pot" style="background:#37B051"></i>For the keen gardener</div>
+      <div id="s5b-g3"><i class="pot" style="background:#4278A1"></i>For the creative one</div>
+    </div>
+    <div class="chip" id="s5b-chip"><img src="assets/chip/chip-santa-gift-cards.png" alt="" /></div>
+
+  </div>
+  <script>
+
+    function potSnow(tl, hostSel, n, color, seed, dur) {
+      let s = seed;
+      const rnd = () => { s |= 0; s = (s + 0x6d2b79f5) | 0; let t = Math.imul(s ^ (s >>> 15), 1 | s);
+        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+      const host = document.querySelector(hostSel);
+      const wrapY = gsap.utils.unitize(gsap.utils.wrap(-60, 1980));
+      for (let i = 0; i < n; i++) {
+        const d = document.createElement("div");
+        d.className = "snow" + (rnd() < 0.3 ? " ring" : "");
+        const sz = 14 + rnd() * 30;
+        d.style.width = sz + "px"; d.style.height = (sz * 35 / 33.88) + "px"; d.style.background = color;
+        host.appendChild(d);
+        const x0 = rnd() * 1080, y0 = rnd() * 2040 - 60, sp = 90 + rnd() * 70, r0 = rnd() * 360;
+        const rs = (20 + rnd() * 40) * (rnd() < 0.5 ? -1 : 1), sway = 12 + rnd() * 18;
+        tl.fromTo(d, { x: x0, y: y0, rotation: r0 },
+          { x: x0 + sway, y: y0 + sp * dur, rotation: r0 + rs * dur, ease: "none", duration: dur, modifiers: { y: wrapY } }, 0);
+      }
+    }
+    function words(sel) {
+      document.querySelectorAll(sel).forEach((el) => {
+        el.innerHTML = el.innerHTML.split(/(<br\s*\/?>)/).map((part) => part.match(/^<br/) ? part :
+          part.split(/(\s+)/).map((w) => (w.trim() ? '<span class="w">' + w + "</span>" : w)).join("")).join("");
+      });
+    }
+    function relax(tl, sel, at) {
+      tl.fromTo(sel + " .w", { y: 60, rotation: 8, opacity: 0 },
+        { y: 0, rotation: 0, opacity: 1, duration: 0.55, ease: "back.out(1.7)", stagger: 0.07 }, at);
+    }
+    function pop(tl, sel, at) {
+      tl.fromTo(sel, { scale: 0.85, y: 40, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.45, ease: "back.out(1.6)" }, at);
+    }
+
+    const tl = gsap.timeline({ paused: true });
+
+    potSnow(tl, "#s5b-snow", 24, "#A3DEF5", 66, 3.0);
+    words("#s5b-title");
+    relax(tl, "#s5b-title", 0.08);
+    pop(tl, "#s5b-chip", 0.22);
+    tl.fromTo("#s5b-labels > div", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "expo.out", stagger: 0.2 }, 0.75);
+    tl.fromTo(["#s5b-title", "#s5b-labels"], { opacity: 1 }, { opacity: 0, duration: 0.25, ease: "power2.in", immediateRender: false }, 2.72);
+    tl.fromTo("#s5b-chip", { y: 0 }, { y: 1000, duration: 0.33, ease: "power3.in", immediateRender: false }, 2.67);
+
+    tl.set({}, {}, 3.0);
+    window.__timelines["s5b"] = tl;
+  </script>
+</template>

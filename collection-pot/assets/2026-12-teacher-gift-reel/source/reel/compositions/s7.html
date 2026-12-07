@@ -1,0 +1,110 @@
+<template>
+  <style>
+
+    @font-face { font-family: "Faro Display Lucky"; src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype"); }
+    @font-face { font-family: "InterCP"; src: url("assets/fonts/Inter-Regular.otf") format("opentype"); font-weight: 400; }
+    @font-face { font-family: "InterCP"; src: url("assets/fonts/Inter-SemiBold.otf") format("opentype"); font-weight: 600; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: var(--ground, #FFFCF8); }
+    #root .layer { position: absolute; inset: 0; }
+    #root .snow { position: absolute; left: 0; top: 0;
+      -webkit-mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; }
+    #root .snow.ring { -webkit-mask-image: url("assets/shapes/pot-ring.svg"); mask-image: url("assets/shapes/pot-ring.svg"); }
+    #root .pot { position: absolute; -webkit-mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; }
+    #root .potwin { position: absolute; overflow: hidden;
+      -webkit-mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; mask: url("assets/shapes/pot.svg") center / 100% 100% no-repeat; }
+    #root .potwin img, #root .potwin video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    #root .disp { position: absolute; font-family: "Faro Display Lucky", sans-serif; color: #2F2F32; letter-spacing: -0.01em; line-height: 1.0; }
+    #root .disp .w { display: inline-block; }
+    #root .stand { position: absolute; font-family: "Faro Display Lucky", sans-serif; text-transform: uppercase; color: #2F2F32; letter-spacing: 0.02em; }
+    #root .sub { position: absolute; font-family: "InterCP", sans-serif; font-weight: 600; color: #2F2F32; letter-spacing: -0.025em; line-height: 1.1; }
+    #root .chip { position: absolute; filter: drop-shadow(0 10px 24px rgba(10, 10, 10, 0.18)); }
+    #root .chip img { width: 100%; display: block; }
+
+    #root { --ground: #F9B910; }
+
+    /* Stacked logo (guidelines p.19), Work Bash Black on Pot of Gold (p.21). Vector paths extracted from the
+       guideline PDF; viewBox 968 457 512 263 drawn at 760 x 390 px (1.484 px/unit). Parts share the viewBox. */
+    #s7-logo { position: absolute; left: 160px; top: 430px; width: 760px; height: 390px; }
+    #s7-logo img { position: absolute; left: 0; top: 0; width: 760px; height: 390px; display: block; }
+    #s7-cw { position: absolute; left: 0; top: 0; width: 760px; height: 113px; overflow: hidden; }
+    #s7-pw { position: absolute; left: 0; top: 0; width: 257px; height: 390px; overflow: hidden; }
+    #s7-tw { position: absolute; left: 521px; top: 0; width: 239px; height: 390px; overflow: hidden; }
+    #s7-tw img { left: -521px; }
+    #s7-o { transform-origin: 389px 249px; }
+    #s7-solid { left: 261px; top: 117px; width: 256px; height: 264px; background: #2F2F32; }
+    #s7-btn { position: absolute; left: 270px; top: 880px; width: 540px; height: 116px; background: #2F2F32; color: #FFFCF8;
+      border-radius: 16px; font-family: "InterCP", sans-serif; font-weight: 600; font-size: 44px; letter-spacing: 0.025em;
+      text-transform: uppercase; display: flex; align-items: center; justify-content: center; }
+    #s7-chip { left: 60px; top: 1080px; width: 960px; }
+
+  </style>
+  <div id="root" data-composition-id="s7" data-width="1080" data-height="1920">
+
+    <div class="layer" id="s7-snow"></div>
+    <div id="s7-logo" role="img" aria-label="Collection Pot">
+      <div id="s7-cw"><img id="s7-col" src="assets/logo/logo-stacked-collection.svg" alt="" /></div>
+      <div id="s7-pw"><img id="s7-p" src="assets/logo/logo-stacked-p.svg" alt="" /></div>
+      <div id="s7-tw"><img id="s7-t" src="assets/logo/logo-stacked-t.svg" alt="" /></div>
+      <img id="s7-o" src="assets/logo/logo-stacked-o.svg" alt="" />
+      <div class="pot" id="s7-solid"></div>
+    </div>
+    <div id="s7-btn">Create a Pot</div>
+    <div class="chip" id="s7-chip"><img src="assets/chip/chip-headshot-wink.png" alt="" /></div>
+
+  </div>
+  <script>
+
+    function potSnow(tl, hostSel, n, color, seed, dur) {
+      let s = seed;
+      const rnd = () => { s |= 0; s = (s + 0x6d2b79f5) | 0; let t = Math.imul(s ^ (s >>> 15), 1 | s);
+        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+      const host = document.querySelector(hostSel);
+      const wrapY = gsap.utils.unitize(gsap.utils.wrap(-60, 1980));
+      for (let i = 0; i < n; i++) {
+        const d = document.createElement("div");
+        d.className = "snow" + (rnd() < 0.3 ? " ring" : "");
+        const sz = 14 + rnd() * 30;
+        d.style.width = sz + "px"; d.style.height = (sz * 35 / 33.88) + "px"; d.style.background = color;
+        host.appendChild(d);
+        const x0 = rnd() * 1080, y0 = rnd() * 2040 - 60, sp = 90 + rnd() * 70, r0 = rnd() * 360;
+        const rs = (20 + rnd() * 40) * (rnd() < 0.5 ? -1 : 1), sway = 12 + rnd() * 18;
+        tl.fromTo(d, { x: x0, y: y0, rotation: r0 },
+          { x: x0 + sway, y: y0 + sp * dur, rotation: r0 + rs * dur, ease: "none", duration: dur, modifiers: { y: wrapY } }, 0);
+      }
+    }
+    function words(sel) {
+      document.querySelectorAll(sel).forEach((el) => {
+        el.innerHTML = el.innerHTML.split(/(<br\s*\/?>)/).map((part) => part.match(/^<br/) ? part :
+          part.split(/(\s+)/).map((w) => (w.trim() ? '<span class="w">' + w + "</span>" : w)).join("")).join("");
+      });
+    }
+    function relax(tl, sel, at) {
+      tl.fromTo(sel + " .w", { y: 60, rotation: 8, opacity: 0 },
+        { y: 0, rotation: 0, opacity: 1, duration: 0.55, ease: "back.out(1.7)", stagger: 0.07 }, at);
+    }
+    function pop(tl, sel, at) {
+      tl.fromTo(sel, { scale: 0.85, y: 40, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.45, ease: "back.out(1.6)" }, at);
+    }
+
+    const tl = gsap.timeline({ paused: true });
+
+    potSnow(tl, "#s7-snow", 26, "#FFFCF8", 88, 5.0);
+    // Standard logo animation (guidelines p.24): the solid Pot bounces and flips once in the air, lands within
+    // the letter 'o' and becomes it; then the rest of the letters reveal from behind the centre of the logo.
+    tl.fromTo("#s7-solid", { y: -760 }, { y: 0, duration: 0.45, ease: "power2.in" }, 0.1);
+    tl.fromTo("#s7-solid", { y: 0 }, { y: -110, duration: 0.22, ease: "power2.out", immediateRender: false }, 0.55);
+    tl.fromTo("#s7-solid", { y: -110 }, { y: 0, duration: 0.22, ease: "power2.in", immediateRender: false }, 0.77);
+    tl.fromTo("#s7-solid", { rotation: 0 }, { rotation: 360, duration: 0.44, ease: "power1.inOut" }, 0.55);
+    tl.fromTo("#s7-solid", { opacity: 1 }, { opacity: 0, duration: 0.01 }, 0.99);
+    tl.fromTo("#s7-o", { opacity: 0 }, { opacity: 1, duration: 0.01 }, 0.99);
+    tl.fromTo("#s7-o", { scale: 1.12 }, { scale: 1, duration: 0.3, ease: "back.out(2)" }, 0.99);
+    tl.fromTo("#s7-p", { x: 257 }, { x: 0, duration: 0.5, ease: "expo.out" }, 1.05);
+    tl.fromTo("#s7-t", { x: -236 }, { x: 0, duration: 0.5, ease: "expo.out" }, 1.05);
+    tl.fromTo("#s7-col", { y: 113 }, { y: 0, duration: 0.5, ease: "expo.out" }, 1.25);
+    tl.fromTo("#s7-btn", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.6)" }, 1.45);
+    tl.fromTo("#s7-chip", { y: 1000 }, { y: 0, duration: 0.8, ease: "expo.out" }, 1.75);
+
+    tl.set({}, {}, 5.0);
+    window.__timelines["s7"] = tl;
+  </script>
+</template>

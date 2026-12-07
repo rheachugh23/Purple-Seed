@@ -67,7 +67,7 @@ Every piece of comms sits in one of these five territories (set by the Collectio
 - **Clear space:** stacked = width of the Pot counter; linear = 2× the Pot counter.
 - **Minimum size:** stacked 180 px / 30 mm; linear 300 px / 50 mm.
 - **Motion:** the Pot leads. In the short version the Pot pops into the 'O'. In the standard version it bounces, flips once, and lands in the 'O', then the letters reveal from behind it. Calm and intentional: no scattering letters, shines, stretching, or erratic moves.
-- Files: `logos/` (linear black, linear white, Pot-icon lockup). A stacked-logo SVG isn't in the repo yet; ask the brand team.
+- Files: `logos/` holds the two brand logos: linear (black, white) and stacked (black, `collection-pot-logo-stacked-black.svg`, vector paths extracted unchanged from guideline p.19). `collection-pot-logo-pot-icon.svg` is the website header lockup, not a brand logo: never use it as the logo.
 
 ## 4. Chip the Zenguin (pp.25–41)
 Cool, calm and collected. Uses he/him in the guidelines. Built almost entirely from Pot shapes.

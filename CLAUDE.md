@@ -14,7 +14,7 @@ Every script is a table with these four columns, in this order. Leave a cell emp
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
 
-Sound, music and production notes go under the table, not in extra columns.
+Sound, music and production notes go under the table, not in extra columns. Show the full table in the chat reply, not only in a file.
 
 ### Communication territories
 Every script or storyline names its territory at the top. When offering options, spread them across different territories. Details are in `collection-pot/brand/BRAND.md` → "Communication territories".

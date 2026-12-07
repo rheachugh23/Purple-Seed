@@ -474,7 +474,7 @@ if (params.get("id")) {
 document.getElementById("gridOnlyWrap").innerHTML = `<div class="grid">${gridHTML(POSTS, T, 142, 0)}</div>`;
 // Story mock for the Sun 6 Dec teaser (9:16)
 (function () {
-  const p = { id: "01", open: false, onColour: false, i: 40, title: "" };
+  const p = { id: "01", open: false, onColour: false, i: 41, title: "" }; // odd index = the theme's light tile, so Chip sits on White
   const ledgeY = 560;
   document.getElementById("storyWrap").innerHTML = `<div style="zoom:${params.get("zoom") || 3}">
    <div class="tile" style="width:360px;height:640px;background:${WHITE}">

@@ -25,6 +25,8 @@ collection-pot/
 │       ├── website/home/      ← collectionpot.com screenshots, HTML, copy text
 │       ├── website/site-assets/ ← every image/SVG the site and demos load, original CDN paths
 │       └── demo-pots/<occasion>/ ← each demo Pot: desktop + mobile screenshot, HTML, copy
+├── campaigns/                 ← one folder per campaign: the master doc (concept, look, calendar) + approved visuals
+│   └── 2026-12-chips-advent-pot/   ← Chip’s Advent Pot, Instagram, December 2026
 └── assets/                    ← marketing assets, one folder each
     └── README.md              ← naming + per-asset conventions
 ```

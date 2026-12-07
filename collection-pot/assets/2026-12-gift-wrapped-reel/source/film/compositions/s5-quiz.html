@@ -1,0 +1,50 @@
+<template>
+  <style>
+    @font-face { font-family: "Faro Display Lucky"; src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype"); font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; --gold: #f9b910; --black: #2f2f32; --white: #fffcf8; }
+    #root .ground { position: absolute; inset: 0; }
+    #root .grain { position: absolute; inset: 0; background-image: url("assets/textures/grain.png"); background-size: 512px 512px; mix-blend-mode: soft-light; opacity: 0.5; }
+    #root .faro { font-family: "Faro Display Lucky", sans-serif; font-weight: 400; letter-spacing: -0.01em; line-height: 1; }
+    #root .inter { font-family: "Inter CP", sans-serif; letter-spacing: -0.025em; }
+    #root .label { font-family: "Inter CP", sans-serif; font-weight: 600; font-size: 44px; letter-spacing: -0.025em; line-height: 1.1; }
+    #root .caps { font-family: "Inter CP", sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 0.025em; line-height: 1; }
+
+    #q-ground { background: var(--black); }
+    #q-top, #q-bottom { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+    #q-ask, #q-answer { position: absolute; inset: 0; }
+    #q-head { position: absolute; left: 192px; right: 192px; top: 330px; text-align: center; color: var(--white); font-size: 78px; }
+    .q-pill { position: absolute; left: 300px; width: 480px; height: 96px; border-radius: 48px; border: 3px solid var(--gold); color: var(--white); font-size: 36px; display: flex; align-items: center; justify-content: center; }
+    #q-p1 { top: 700px; background: var(--gold); color: var(--black); }
+    #q-p2 { top: 820px; }
+    #q-p3 { top: 940px; }
+    #q-nope { position: absolute; left: 192px; right: 192px; top: 318px; text-align: center; color: var(--white); font-size: 100px; }
+    #q-zero { position: absolute; left: 192px; right: 192px; top: 430px; text-align: center; color: var(--gold); font-size: 560px; line-height: 1; }
+    #q-sub { position: absolute; left: 300px; width: 480px; top: 960px; text-align: center; color: var(--white); font-size: 48px; font-weight: 600; line-height: 1.15; }
+
+  </style>
+  <div id="root" data-composition-id="quiz" data-width="1080" data-height="1920">
+    <div id="q-ground" class="ground"></div>
+    <img id="q-top" src="assets/contours/quiz-top.svg" alt="" data-layout-ignore />
+    <img id="q-bottom" src="assets/contours/quiz-bottom.svg" alt="" data-layout-ignore />
+    <div class="grain" data-layout-ignore></div>
+    <div id="q-ask" class="clip" data-start="0" data-duration="2.5">
+      <h1 id="q-head" class="faro">How many times<br />did you share your<br />bank details?</h1>
+      <div id="q-p1" class="q-pill caps">A few</div>
+      <div id="q-p2" class="q-pill caps">Loads</div>
+      <div id="q-p3" class="q-pill caps">Every Pot</div>
+    </div>
+    <div id="q-answer" class="clip" data-start="2.5" data-duration="2.5">
+      <h1 id="q-nope" class="faro">Not quite.</h1>
+      <div id="q-zero" class="faro">0</div>
+      <p id="q-sub" class="inter">One link.<br />Everyone chipped in.</p>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    window.__timelines["quiz"] = tl;
+  </script>
+</template>

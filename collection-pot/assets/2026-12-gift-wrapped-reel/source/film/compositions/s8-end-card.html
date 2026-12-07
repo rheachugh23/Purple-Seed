@@ -1,0 +1,38 @@
+<template>
+  <style>
+    @font-face { font-family: "Faro Display Lucky"; src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype"); font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; --gold: #f9b910; --black: #2f2f32; --white: #fffcf8; }
+    #root .ground { position: absolute; inset: 0; }
+    #root .grain { position: absolute; inset: 0; background-image: url("assets/textures/grain.png"); background-size: 512px 512px; mix-blend-mode: soft-light; opacity: 0.5; }
+    #root .faro { font-family: "Faro Display Lucky", sans-serif; font-weight: 400; letter-spacing: -0.01em; line-height: 1; }
+    #root .inter { font-family: "Inter CP", sans-serif; letter-spacing: -0.025em; }
+    #root .label { font-family: "Inter CP", sans-serif; font-weight: 600; font-size: 44px; letter-spacing: -0.025em; line-height: 1.1; }
+    #root .caps { font-family: "Inter CP", sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 0.025em; line-height: 1; }
+
+    #e-ground { background: var(--gold); }
+    #e-chip { position: absolute; left: 330px; top: 300px; width: 420px; height: 420px; }
+    #e-shelf { position: absolute; left: 0; right: 0; top: 598px; bottom: 0; background: var(--gold); }
+    #e-line { position: absolute; left: 192px; right: 192px; top: 618px; text-align: center; color: var(--black); font-size: 68px; line-height: 1.08; }
+    #e-logo { position: absolute; left: 240px; top: 838px; width: 600px; height: 52px; }
+    #e-cta { position: absolute; left: 330px; top: 948px; width: 420px; height: 100px; border-radius: 50px; background: var(--black); color: var(--white); font-size: 36px; display: flex; align-items: center; justify-content: center; }
+    #e-url { position: absolute; left: 192px; right: 192px; top: 1078px; text-align: center; color: var(--black); font-size: 36px; font-weight: 600; }
+
+  </style>
+  <div id="root" data-composition-id="endcard" data-width="1080" data-height="1920">
+    <div id="e-ground" class="ground"></div>
+    <img id="e-chip" src="assets/chip/chip-headshot-wink.png" alt="" />
+    <div id="e-shelf"></div>
+    <h1 id="e-line" class="faro">Easy to sort.<br />Impossible to forget.</h1>
+    <img id="e-logo" src="assets/brand/logo-linear-black.svg" alt="Collection Pot" />
+    <div id="e-cta" class="caps">Create a Pot</div>
+    <p id="e-url" class="inter">collectionpot.com</p>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    window.__timelines["endcard"] = tl;
+  </script>
+</template>

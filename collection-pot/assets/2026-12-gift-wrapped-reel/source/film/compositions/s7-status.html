@@ -1,0 +1,37 @@
+<template>
+  <style>
+    @font-face { font-family: "Faro Display Lucky"; src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype"); font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; --gold: #f9b910; --black: #2f2f32; --white: #fffcf8; }
+    #root .ground { position: absolute; inset: 0; }
+    #root .grain { position: absolute; inset: 0; background-image: url("assets/textures/grain.png"); background-size: 512px 512px; mix-blend-mode: soft-light; opacity: 0.5; }
+    #root .faro { font-family: "Faro Display Lucky", sans-serif; font-weight: 400; letter-spacing: -0.01em; line-height: 1; }
+    #root .inter { font-family: "Inter CP", sans-serif; letter-spacing: -0.025em; }
+    #root .label { font-family: "Inter CP", sans-serif; font-weight: 600; font-size: 44px; letter-spacing: -0.025em; line-height: 1.1; }
+    #root .caps { font-family: "Inter CP", sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 0.025em; line-height: 1; }
+
+    #s-ground { background: var(--gold); }
+    #s-label { position: absolute; left: 192px; right: 192px; top: 318px; text-align: center; color: var(--black); }
+    #s-word { position: absolute; left: 192px; right: 192px; top: 400px; text-align: center; color: var(--black); font-size: 180px; letter-spacing: 0.03em; }
+    .s-ch { display: inline-block; transform: translateY(var(--y)) rotate(var(--r)); }
+    #s-chip { position: absolute; left: -150px; top: 560px; width: 1380px; height: 1031px; }
+    #s-chip img { position: absolute; inset: 0; width: 1380px; height: 1031px; }
+
+  </style>
+  <div id="root" data-composition-id="status" data-width="1080" data-height="1920">
+    <div id="s-ground" class="ground"></div>
+    <div id="s-chip" data-layout-allow-overflow>
+      <img id="s-chip-admin" src="assets/chip/chip-gifting-admin.png" alt="" style="opacity: 0" />
+      <img id="s-chip-sorted" src="assets/chip/chip-gifting-sorted.png" alt="" />
+    </div>
+    <div id="s-label" class="label">Your gifting status</div>
+    <h1 id="s-word" class="faro" data-layout-allow-overflow><span class="s-ch" style="--r:-6deg; --y:0px">S</span><span class="s-ch" style="--r:5deg; --y:-16px">o</span><span class="s-ch" style="--r:-3deg; --y:8px">r</span><span class="s-ch" style="--r:6deg; --y:-10px">t</span><span class="s-ch" style="--r:-4deg; --y:6px">e</span><span class="s-ch" style="--r:7deg; --y:-12px">d</span><span class="s-ch" style="--r:0deg; --y:0px">.</span></h1>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    window.__timelines["status"] = tl;
+  </script>
+</template>

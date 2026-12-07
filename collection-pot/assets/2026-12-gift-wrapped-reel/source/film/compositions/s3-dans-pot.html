@@ -1,0 +1,43 @@
+<template>
+  <style>
+    @font-face { font-family: "Faro Display Lucky"; src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype"); font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; --gold: #f9b910; --black: #2f2f32; --white: #fffcf8; }
+    #root .ground { position: absolute; inset: 0; }
+    #root .grain { position: absolute; inset: 0; background-image: url("assets/textures/grain.png"); background-size: 512px 512px; mix-blend-mode: soft-light; opacity: 0.5; }
+    #root .faro { font-family: "Faro Display Lucky", sans-serif; font-weight: 400; letter-spacing: -0.01em; line-height: 1; }
+    #root .inter { font-family: "Inter CP", sans-serif; letter-spacing: -0.025em; }
+    #root .label { font-family: "Inter CP", sans-serif; font-weight: 600; font-size: 44px; letter-spacing: -0.025em; line-height: 1.1; }
+    #root .caps { font-family: "Inter CP", sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 0.025em; line-height: 1; }
+
+    #d-ground { background: var(--black); }
+    #d-contours { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+    #d-lines { position: absolute; left: 120px; top: 318px; width: 780px; color: var(--white); font-size: 96px; }
+    #d-lines .n { color: var(--gold); }
+    #d-lines p { margin: 0 0 10px 0; }
+    #d-card { position: absolute; left: 190px; top: 860px; width: 700px; height: 920px; border-radius: 32px; overflow: hidden; background: var(--white); box-shadow: 0 24px 60px rgba(10, 10, 10, 0.45); }
+    #d-wall { position: absolute; left: 0; top: 0; width: 700px; height: auto; }
+
+  </style>
+  <div id="root" data-composition-id="danspot" data-width="1080" data-height="1920">
+    <div id="d-ground" class="ground"></div>
+    <img id="d-contours" src="assets/contours/leaving.svg" alt="" data-layout-ignore />
+    <div class="grain" data-layout-ignore></div>
+    <div id="d-card" data-layout-allow-overflow>
+      <img id="d-wall" src="assets/pots/leaver-pot-wall.jpg" alt="" />
+    </div>
+    <div id="d-lines" class="faro">
+      <p id="d-l1"><span class="n">23</span> messages.</p>
+      <p id="d-l2"><span class="n">9</span> GIFs.</p>
+      <p id="d-l3"><span class="n">1</span> very emotional<br />leaving do.</p>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Pose: the card leans like a dropped Polaroid (brand lean, 10 degrees max).
+    tl.set("#d-card", { rotation: 4 }, 0);
+    window.__timelines["danspot"] = tl;
+  </script>
+</template>

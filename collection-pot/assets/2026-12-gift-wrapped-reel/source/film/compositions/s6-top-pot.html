@@ -1,0 +1,53 @@
+<template>
+  <style>
+    @font-face { font-family: "Faro Display Lucky"; src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype"); font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; --gold: #f9b910; --black: #2f2f32; --white: #fffcf8; }
+    #root .ground { position: absolute; inset: 0; }
+    #root .grain { position: absolute; inset: 0; background-image: url("assets/textures/grain.png"); background-size: 512px 512px; mix-blend-mode: soft-light; opacity: 0.5; }
+    #root .faro { font-family: "Faro Display Lucky", sans-serif; font-weight: 400; letter-spacing: -0.01em; line-height: 1; }
+    #root .inter { font-family: "Inter CP", sans-serif; letter-spacing: -0.025em; }
+    #root .label { font-family: "Inter CP", sans-serif; font-weight: 600; font-size: 44px; letter-spacing: -0.025em; line-height: 1.1; }
+    #root .caps { font-family: "Inter CP", sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 0.025em; line-height: 1; }
+
+    #t-ground { background: var(--black); }
+    #t-pack { position: absolute; left: 110px; top: 1360px; width: 760px; height: 700px; background: var(--gold); border-radius: 28px; clip-path: polygon(0 6%, 5% 0, 10% 5%, 15% 0, 20% 5%, 25% 0, 30% 5%, 35% 0, 40% 5%, 45% 0, 50% 5%, 55% 0, 60% 5%, 65% 0, 70% 5%, 75% 0, 80% 5%, 85% 0, 90% 5%, 95% 0, 100% 6%, 100% 100%, 0 100%); }
+    #t-pack svg { position: absolute; left: 230px; top: 120px; width: 300px; height: 312px; }
+    #t-label { position: absolute; left: 120px; top: 318px; color: var(--gold); }
+    #t-card { position: absolute; left: 130px; top: 400px; width: 640px; height: 880px; border-radius: 36px; background: var(--white); overflow: hidden; box-shadow: 0 30px 70px rgba(10, 10, 10, 0.5); }
+    #t-band { position: absolute; right: 0; top: 0; bottom: 0; width: 64px; background: #f0abd1; }
+    #t-band span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(90deg); white-space: nowrap; font-size: 28px; color: var(--black); }
+    #t-photo { position: absolute; left: 28px; top: 28px; width: 520px; height: 320px; border-radius: 20px; object-fit: cover; }
+    #t-badge { position: absolute; left: 44px; top: 44px; width: 104px; height: 104px; border-radius: 52px; background: var(--black); color: var(--white); font-size: 52px; display: flex; align-items: center; justify-content: center; padding-top: 6px; }
+    #t-title { position: absolute; left: 36px; top: 384px; width: 500px; color: var(--black); font-size: 78px; }
+    #t-stats { position: absolute; left: 36px; top: 590px; width: 510px; }
+    .t-stat { display: flex; justify-content: space-between; align-items: baseline; height: 76px; border-top: 3px solid #f0abd1; padding-top: 14px; }
+    .t-stat .k { font-size: 28px; color: var(--black); }
+    .t-stat .v { font-size: 52px; color: var(--black); }
+
+  </style>
+  <div id="root" data-composition-id="toppot" data-width="1080" data-height="1920">
+    <div id="t-ground" class="ground"></div>
+    <div class="grain" data-layout-ignore></div>
+    <div id="t-pack" data-layout-allow-overflow><svg viewBox="0 0 50 52" aria-hidden="true"><path d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z" fill="none" stroke="#EA9C00" stroke-width="1.6"/></svg></div>
+    <div id="t-label" class="label">Your top Pot</div>
+    <div id="t-card">
+      <img id="t-photo" src="assets/pots/birthday-cupcakes.jpg" alt="" />
+      <div id="t-badge" class="faro">#1</div>
+      <h1 id="t-title" class="faro">Aunt Su's<br />big 50th</h1>
+      <div id="t-stats">
+        <div class="t-stat"><span class="k caps">Messages</span><span class="v faro">41</span></div>
+        <div class="t-stat"><span class="k caps">Chipped in</span><span class="v faro">28</span></div>
+        <div class="t-stat"><span class="k caps">Happy tears</span><span class="v faro">Yes</span></div>
+      </div>
+      <div id="t-band"><span class="caps">2026 · Top Pot · 2026</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#t-card", { rotation: -4 }, 0);
+    window.__timelines["toppot"] = tl;
+  </script>
+</template>

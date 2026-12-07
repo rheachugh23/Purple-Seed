@@ -1,7 +1,7 @@
 # "Your 2026, gift-wrapped": script v1
 
 **Asset:** 2026-12-gift-wrapped-reel · **Length:** 29.5 s (cap 30 s) · **Format:** 9:16, 1080×1920, 30 fps
-**Mascot:** 3D Chip only (official renders) · **Voiceover:** none (on-screen text, music and SFX) · **Status:** script for sign-off
+**Mascot:** 3D Chip only (official renders) · **Voiceover:** none (on-screen text, music and SFX) · **Status:** script v1.2, signed off 7 Dec 2026; scenes 1, 3, 4 and 6 refined at storyboard
 
 ---
 
@@ -11,7 +11,7 @@ This week everyone's feed is full of their Spotify Wrapped. We make the version 
 
 The double meaning of "wrapped" does the work: Wrapped is a year in review, and gifts get wrapped. We borrow the Wrapped 2026 format (story cards, stat reveals, a ranked list, a guess-the-answer card, a trading card, a "status"). Then we fill it with a relatable organiser's year, built from our story cast (Dan from Finance, Aunt Su). The story runs through both halves of the promise, *Easy to sort* and then *Impossible to forget*.
 
-All the numbers belong to one fictional organiser's year, so none of them is a company stat (see open questions).
+All the numbers are made up for one fictional organiser's year, so none of them is a company stat. If the client supplies real numbers later, we swap them in.
 
 ---
 
@@ -23,7 +23,7 @@ All the numbers belong to one fictional organiser's year, so none of them is a c
 | 2 | 0:02.5–0:05.0 | Your first Pot of 2026 · **Dan from Finance's leaving prezzie** |
 | 3 | 0:05.0–0:09.0 | **23 messages. / 9 GIFs. / 1 very emotional leaving do.** |
 | 4 | 0:09.0–0:13.0 | Your top occasions · **1 Leaving dos · 2 Birthdays · 3 Weddings · 4 Teacher thank-yous · 5 New babies** · 12 Pots. That's a lot of cake. |
-| 5 | 0:13.0–0:18.0 | **How many mates did you chase for gift money?** · A FEW / LOADS / ALL OF THEM → **Not quite.** · **0** · One link. Everyone chipped in. |
+| 5 | 0:13.0–0:18.0 | **How many times did you share your bank details?** · A FEW / LOADS / EVERY POT → **Not quite.** · **0** · One link. Everyone chipped in. |
 | 6 | 0:18.0–0:22.0 | Your top Pot · **Aunt Su's big 50th** · MESSAGES 41 · CHIPPED IN 28 · HAPPY TEARS YES |
 | 7 | 0:22.0–0:25.0 | Your gifting status · **Sorted.** |
 | 8 | 0:25.0–0:29.5 | **Easy to sort. Impossible to forget.** · [logo] · CREATE A POT · collectionpot.com |
@@ -45,7 +45,7 @@ Taken from Spotify's own launch posts and press images (sources at the end).
 | Story cards, "Next" arrow, white "Share this story" pill | Rounded story cards with progress ticks; our pill is **CREATE A POT**. |
 | Intro Track (your first song of the year) | Your first Pot of 2026 |
 | Top 5 Genres list (colour-coded, ranked) | Your top occasions, colour-coded by occasion |
-| Listening Age 2.0 (guess, then "Not quite", then the big number) | How many mates did you chase? Guess, "Not quite.", **0** |
+| Listening Age 2.0 (guess, then "Not quite", then the big number) | How many times did you share your bank details? Guess, "Not quite.", **0** |
 | Top Artist Trading Cards (holographic pack, flip, stats) | Your top Pot, a gold-foil pack and a card with stats |
 | Sound Status ("Married", "Love Triangle", "Single") | Your gifting status: **Sorted.** |
 
@@ -69,7 +69,7 @@ Cuts land on a 0.5 s grid, so every cut falls on the beat at 120 BPM. Between ca
 
 ### 1 · Intro (0:00.0–0:02.5)
 - **On screen:** standfirst THE ORGANISER'S EDITION (Faro uppercase, small, Gold). Headline **Your 2026, gift-wrapped.** (Faro, Wedding White, about 4 words, so Max relaxing).
-- **Visual:** Work Bash Black plus grain. A single Gold Pot drops into the centre and lands with a soft bounce, so the Pot leads, as it does in our logo motion. As it lands, Pot contours ripple out to the edges.
+- **Visual:** Work Bash Black plus grain. The words sit at the top; below them a single Gold Pot drops in and lands with a soft bounce, so the Pot leads, as it does in our logo motion. As it lands, Pot contours ripple out from it down to the edges.
 - **Motion:** headline letters slide in from the right, squish and relax into their lean (Max relaxing). Fully settled by 0:00.5, then held 2 s.
 - **Sound:** music starts on the downbeat as the Pot lands, with a soft "pop" SFX.
 - **Made with:** HyperFrames.
@@ -83,7 +83,7 @@ Cuts land on a 0.5 s grid, so every cut falls on the beat at 120 BPM. Between ca
 
 ### 3 · Dan's Pot in numbers (0:05.0–0:09.0)
 - **On screen:** three lines, one per beat: **23 messages.** / **9 GIFs.** / **1 very emotional leaving do.** (straight from the copy bank). Numbers in Gold, words in Wedding White.
-- **Visual:** behind the text, inside the card, the real leaver demo Pot wall (`pot wall - leaver.jpg`) scrolls slowly, dimmed to about 25%, so viewers see the actual product. Turquoise and Gold Pot contours pulse once per line.
+- **Visual:** under the text, the real leaver demo Pot wall (`pot wall - leaver.jpg`) drops in as a leaning card and scrolls slowly, so viewers see the actual product. Turquoise and Gold Pot contours pulse once per line.
 - **Motion:** numbers count up as each line lands. All three lines are in by 0:07.0 and held 2 s.
 - **Sound:** soft counter ticks under each number.
 - **Made with:** HyperFrames + brand asset.
@@ -92,19 +92,19 @@ Cuts land on a 0.5 s grid, so every cut falls on the beat at 120 BPM. Between ca
 - **On screen:** header *Your top occasions* (Inter SemiBold, Gold). Ranked rows (Faro), each in its occasion tint, with a small count on the right, receipt-style:
   1 Leaving dos (4) · 2 Birthdays (3) · 3 Weddings (2) · 4 Teacher thank-yous (2) · 5 New babies (1)
   Footer (Inter): *12 Pots. That's a lot of cake.*
-- **Visual:** thin rules between rows. A small Pot icon stands in for Wrapped's play arrow, and row 1 gets a mini "equaliser" of tiny Pots bouncing to the beat.
+- **Visual:** thin rules between rows in each tint. Below the list, stacks of Pots in the occasion colours (4, 3, 2, 2, 1) build up on the beat, one Pot per Pot run.
 - **Motion:** rows stagger in over 1 s, then everything holds for 2.5 s.
 - **Proposed occasion colours** (confirm with the brand team; loosely matched to the site): Leaving = Turquoise, Birthday = Pink, Wedding = Orange, Teacher = Purple, New baby = Blue.
 - **Made with:** HyperFrames.
 
-### 5 · The chasing quiz (0:13.0–0:18.0)
-- **5a (0:13.0–0:15.5):** **How many mates did you chase for gift money?** (Faro, White) with three outlined Gold pills: A FEW / LOADS / ALL OF THEM. Gold contour arcs at the top and bottom of the frame. A tap ripple picks A FEW.
-- **5b (0:15.5–0:18.0):** the headline swaps to **Not quite.** A huge Gold Faro numeral rolls down fast from 23 to **0**. Subline (Inter): *One link. Everyone chipped in.*
+### 5 · The bank-details quiz (0:13.0–0:18.0)
+- **5a (0:13.0–0:15.5):** **How many times did you share your bank details?** (Faro, White) with three outlined Gold pills: A FEW / LOADS / EVERY POT. Gold contour arcs at the top and bottom of the frame. A tap ripple picks A FEW.
+- **5b (0:15.5–0:18.0):** the headline swaps to **Not quite.** A huge Gold Faro numeral rolls down fast from 12 (one per Pot) to **0**. Subline (Inter): *One link. Everyone chipped in.*
 - **Sound:** a soft tap on the pick, a little "nope" note on "Not quite.", and the counter rolls down to a clean stop on the beat.
 - **Made with:** HyperFrames.
 
 ### 6 · Your top Pot (0:18.0–0:22.0)
-- **6a (0:18.0–0:19.5):** a Gold-foil card pack with an embossed Pot shape rises into frame and tears open across the top. It has no words on it, so there's nothing to read.
+- **6a (0:18.0–0:19.5):** a Gold-foil card pack with an embossed Pot shape rises into frame and tears open across the top. It has no words on it, so there's nothing to read. The card pops out above it, with a gap, so the pink band never sits on Gold.
 - **6b (0:19.5–0:22.0):** a card flips out. Card face in Wedding White with a Pink (birthday) frame band. Cover photo is the cupcakes from the birthday demo Pot. Label *Your top Pot*, title **Aunt Su's big 50th**, stat row in Inter SemiBold uppercase: MESSAGES 41 · CHIPPED IN 28 · HAPPY TEARS YES.
 - **Motion:** one calm card flip and a slow foil sheen across the pack (not the logo).
 - **Sound:** foil crinkle, then a card flip.
@@ -129,7 +129,7 @@ Cuts land on a 0.5 s grid, so every cut falls on the beat at 120 BPM. Between ca
 
 ## Audio
 
-- **Music:** around 120 BPM, warm and bright but laid-back (calm, cool, collected, not frantic). Think mellow disco-house: rolling bass, soft claps, Rhodes chords, one clean button ending. The kick drives the Pot contours. Source: a track from your Epidemic Sound library, or a Higgs-generated bed if you'd rather own it.
+- **Music:** generated in Higgs. Around 120 BPM, warm and bright but laid-back (calm, cool, collected, not frantic). Think mellow disco-house: rolling bass, soft claps, Rhodes chords, one clean button ending. The kick drives the Pot contours.
 - **SFX:** pop (Pot lands), swish (card change), ticks (counters), tap (quiz pick), foil crinkle and card flip, ding ("Sorted."). All soft; nothing harsh.
 - **No voiceover.** Wrapped is read, not narrated, and Chip doesn't talk.
 
@@ -142,19 +142,19 @@ Cuts land on a 0.5 s grid, so every cut falls on the beat at 120 BPM. Between ca
 | Tool | Does |
 |---|---|
 | **HyperFrames** | Every card, all type and motion, Pot contours and audio-reactivity, counters, the list, the quiz, the trading card, Chip render compositing, the logo animation, grain, the audio mix and the final render to MP4 |
-| **Higgs** | The scene 2 desk clip. Optionally the music bed and a gold-foil texture plate. **Never Chip.** |
+| **Higgs** | The scene 2 desk clip and the music bed. Optionally a gold-foil texture plate. **Never Chip.** |
 | **Brand library** | 3D Chip renders 98, 99 and 116; the linear logo; Faro and Inter; the leaver Pot wall and birthday cupcake cover from the demo Pots |
 
 ---
 
-## Open questions before we build
+## Decisions (7 Dec 2026)
 
-1. **Fictional organiser vs real stats.** The script uses one made-up organiser's year, so nothing needs substantiating. If you have real 2026 numbers (Pots created, messages sent), we could add one as a final stat, but each would need evidence behind it.
-2. **"0 mates chased".** It's a playful line inside a fictional year, but it implies Collection Pot removes chasing. If brand or legal would rather go literal, the swap is *"Bank details you had to send round: 0"*.
-3. **Occasion colours.** The mapping in scene 4 is my proposal; the guidelines don't assign them.
-4. **Music source.** Epidemic Sound track or Higgs-generated?
-5. **Cutdowns.** Do you want 4:5 and 1:1 versions after the 9:16 master?
-6. **Caption and hashtags.** On screen we never say "Spotify" or "Wrapped". In the post copy, a light nod (for example, "Everyone's sharing their year. Here's the organiser's.") is safer than #SpotifyWrapped.
+1. **Numbers:** made up for now; swap in the client's real numbers if they supply them.
+2. **Claim:** the chasing line is replaced with the bank-details quiz (scene 5).
+3. **Occasion colours:** as proposed in scene 4.
+4. **Music:** generated in Higgs.
+5. **Sizes:** 9:16 reel only.
+6. **Caption and hashtags:** on screen we never say "Spotify" or "Wrapped". In the post copy, a light nod (for example, "Everyone's sharing their year. Here's the organiser's.") is safer than #SpotifyWrapped.
 
 ## Sources (Wrapped 2026)
 

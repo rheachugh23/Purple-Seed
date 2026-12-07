@@ -1,0 +1,36 @@
+<template>
+  <style>
+    @font-face { font-family: "Faro Display Lucky"; src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype"); font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; --gold: #f9b910; --black: #2f2f32; --white: #fffcf8; }
+    #root .ground { position: absolute; inset: 0; }
+    #root .grain { position: absolute; inset: 0; background-image: url("assets/textures/grain.png"); background-size: 512px 512px; mix-blend-mode: soft-light; opacity: 0.5; }
+    #root .faro { font-family: "Faro Display Lucky", sans-serif; font-weight: 400; letter-spacing: -0.01em; line-height: 1; }
+    #root .inter { font-family: "Inter CP", sans-serif; letter-spacing: -0.025em; }
+    #root .label { font-family: "Inter CP", sans-serif; font-weight: 600; font-size: 44px; letter-spacing: -0.025em; line-height: 1.1; }
+    #root .caps { font-family: "Inter CP", sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 0.025em; line-height: 1; }
+
+    #f-ground { background: var(--black); }
+    #f-label { position: absolute; left: 120px; top: 318px; color: var(--gold); }
+    #f-head { position: absolute; left: 120px; top: 384px; width: 800px; color: #78dec2; font-size: 82px; }
+    #f-card { position: absolute; left: 90px; top: 610px; width: 900px; height: 1150px; border-radius: 44px; overflow: hidden; }
+    #f-photo { position: absolute; left: 0; top: -250px; width: 900px; height: 1609px; object-fit: cover; }
+
+  </style>
+  <div id="root" data-composition-id="firstpot" data-width="1080" data-height="1920">
+    <div id="f-ground" class="ground"></div>
+    <div class="grain" data-layout-ignore></div>
+    <div id="f-card" data-layout-allow-overflow>
+      <img id="f-photo" src="assets/footage/desk-still.jpg" alt="" />
+    </div>
+    <div id="f-label" class="label">Your first Pot of 2026</div>
+    <h1 id="f-head" class="faro">Dan from Finance's<br />leaving prezzie</h1>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    window.__timelines["firstpot"] = tl;
+  </script>
+</template>

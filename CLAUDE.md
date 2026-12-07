@@ -1,0 +1,43 @@
+# Purple Seed
+
+Video and marketing work for brands. Each brand has its own workspace folder (e.g. `collection-pot/`).
+
+For any brand video (AI clips + brand graphic frames: brief → brand study → 4-column script → one-page storyboard image → Higgsfield plates → HyperFrames film), use the `brand-reel` skill in `.claude/skills/brand-reel/`. The brand-specific rules below sit on top of it.
+
+## Collection Pot
+
+Read `collection-pot/brand/BRAND.md` before making anything. Videos live in `collection-pot/Videos/<YYYY-MM-slug>/`, one folder per video (see `collection-pot/Videos/README.md`).
+
+### Scripts: always this format
+Every script is a table with these four columns, in this order. Leave a cell empty when the script doesn't need it (e.g. no VO).
+
+| Timing | What happens on the screen | VO | On screen text |
+|---|---|---|---|
+
+Sound, music and production notes go under the table, not in extra columns. Show the full table in the chat reply, not only in a file.
+
+### Communication territories
+Every script or storyline names its territory at the top. When offering options, spread them across different territories. Details are in `collection-pot/brand/BRAND.md` → "Communication territories".
+1. Awkwardness of a gift organiser
+2. Gifting is better when done together (meaningful gifting, joy of the receiver)
+3. Poor gift giving
+4. Post brown envelope era
+5. Cultural moments (e.g. GTA 6 launch, The Traitors, Dune 3, Avengers)
+
+### Look and feel (feedback, Nov 2026)
+- **Not too yellow.** Never a frame that's all Gold. Mix Wedding White, Gold and a touch of Work Bash Black, divided by big crops of the Pot shape (brand pp.42–44).
+- **The Pot shape** comes from `collection-pot/brand/references/website/site-assets/Marketing Website/Icons/potYellow.svg`. Recolour it (CSS mask) or reuse its path for outlines, but never redraw it. Use it as background crops, shapes around Chip, and seasonal props (e.g. baubles, snow).
+- **Type:** standard Faro Display Lucky headlines only (sentence case). No expressive bouncing letters and no Pot full stops: the client found them too messy.
+- **Seasonal pieces must feel seasonal,** with props built from the Pot shape (baubles, snow, a snowy hill).
+- **Seasonal Chip:** use the standard renders with at most a seasonal hat added as its own layer (a Santa hat lifted from an official render), or the seasonal versions the client supplied (`collection-pot/brand/mascot-3d/christmas-emailer/`). Don't use other Chip variants for seasonal looks.
+
+### Captions (feedback, Nov 2026)
+- **Never repeat the video.** A caption must not repeat the on-screen text or the VO. It earns its place by adding value (a tip, a how-to, a detail the film leaves out) or by making people watch to the end (a hook, a tease, "sound on" when there's VO).
+- **Open with the hook.** Put it in the first line, the part that shows before "…more". Close on a CTA or a tag/comment prompt.
+- **Keep the campaign line out of the body.** It can go in a hashtag (e.g. #TeachersGiftMadeEasy) instead.
+
+### Hard rules
+- **No people's faces** in any video. Hands, objects and places only.
+- **Never recreate a brand asset** (logo, Chip, the Pot icon, printed cards, fonts). Always use the files in `collection-pot/brand/` as they are. Chip is never AI-generated, re-drawn or animated by an AI video model.
+- Higgsfield is for live-action plates only (rooms, desks, hands, phones). Never Chip, the logo or card artwork.
+- Workflow for a video: script → storyboard → final video, with the person's go between each step.

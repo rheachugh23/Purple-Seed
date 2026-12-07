@@ -1,0 +1,3 @@
+# Render scratch folders (HyperFrames writes these while rendering)
+work-*/
+.*.hf-transaction-*/

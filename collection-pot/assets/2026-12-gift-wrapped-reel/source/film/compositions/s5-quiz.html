@@ -1,0 +1,95 @@
+<template>
+  <style>
+    @font-face { font-family: "Faro Display Lucky"; src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype"); font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; --gold: #f9b910; --black: #2f2f32; --white: #fffcf8; }
+    #root .ground { position: absolute; inset: 0; }
+    #root .grain { position: absolute; inset: 0; background-image: url("assets/textures/grain.png"); background-size: 512px 512px; mix-blend-mode: soft-light; opacity: 0.5; }
+    #root .faro { font-family: "Faro Display Lucky", sans-serif; font-weight: 400; letter-spacing: -0.01em; line-height: 1; }
+    #root .inter { font-family: "Inter CP", sans-serif; letter-spacing: -0.025em; }
+    #root .label { font-family: "Inter CP", sans-serif; font-weight: 600; font-size: 44px; letter-spacing: -0.025em; line-height: 1.1; }
+    #root .caps { font-family: "Inter CP", sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 0.025em; line-height: 1; }
+
+    #q-ground { background: var(--black); }
+    #q-stage { position: absolute; inset: 0; }
+    #q-top, #q-bottom { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #q-top { transform-origin: 540px 0; }
+    #q-bottom { transform-origin: 540px 1920px; }
+    #q-topw, #q-botw { position: absolute; inset: 0; }
+    #q-ask, #q-answer { position: absolute; inset: 0; }
+    #q-head { position: absolute; left: 192px; right: 192px; top: 330px; text-align: center; color: var(--white); font-size: 78px; }
+    #q-head .w { display: inline-block; }
+    .q-pill { position: absolute; left: 300px; width: 480px; height: 96px; border-radius: 48px; border: 3px solid var(--gold); color: var(--white); font-size: 36px; display: flex; align-items: center; justify-content: center; }
+    #q-p1 { top: 700px; }
+    #q-p2 { top: 820px; }
+    #q-p3 { top: 940px; }
+    #q-nope { position: absolute; left: 192px; right: 192px; top: 318px; text-align: center; color: var(--white); font-size: 100px; }
+    #q-zero { position: absolute; left: 192px; right: 192px; top: 430px; text-align: center; color: var(--gold); font-size: 560px; line-height: 1; font-variant-numeric: tabular-nums; }
+    #q-sub { position: absolute; left: 300px; width: 480px; top: 960px; text-align: center; color: var(--white); font-size: 48px; font-weight: 600; line-height: 1.15; }
+    #root .ln { display: block; overflow: hidden; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+    #root .ln > span { display: block; }
+  </style>
+  <div id="root" data-composition-id="quiz" data-width="1080" data-height="1920">
+    <div id="q-ground" class="ground"></div>
+    <div id="q-stage">
+      <div id="q-topw" data-layout-ignore><img id="q-top" src="assets/contours/quiz-top.svg" alt="" data-layout-ignore /></div>
+      <div id="q-botw" data-layout-ignore><img id="q-bottom" src="assets/contours/quiz-bottom.svg" alt="" data-layout-ignore /></div>
+      <div id="q-ask" class="clip" data-start="0" data-duration="3">
+        <h1 id="q-head" class="faro"><span class="w">How</span> <span class="w">many</span> <span class="w">times</span><br /><span class="w">did</span> <span class="w">you</span> <span class="w">share</span> <span class="w">your</span><br /><span class="w">bank</span> <span class="w">details?</span></h1>
+        <div id="q-p1" class="q-pill caps">A few</div>
+        <div id="q-p2" class="q-pill caps">Loads</div>
+        <div id="q-p3" class="q-pill caps">Every Pot</div>
+      </div>
+      <div id="q-answer" class="clip" data-start="3" data-duration="3">
+        <h1 id="q-nope" class="faro">Not quite.</h1>
+        <div id="q-zero" class="faro">0</div>
+        <p id="q-sub" class="inter"><span class="ln"><span>One link.</span></span><span class="ln"><span>Everyone chipped in.</span></span></p>
+      </div>
+    </div>
+    <div class="grain" data-layout-ignore></div>
+  </div>
+  <script>
+    // Scene clock: 0 = film 13.0 s. Ask 0-2.5, answer 2.5-5.
+    const tl = gsap.timeline({ paused: true });
+    const GUESS = 12; // the number the roll starts from (12 Pots)
+
+    // Swipe in: the contour arcs close in from the top and bottom edges.
+    tl.fromTo("#q-topw", { y: -320 }, { y: 0, duration: 0.7, ease: "expo.out" }, 0);
+    tl.fromTo("#q-botw", { y: 320 }, { y: 0, duration: 0.7, ease: "expo.out" }, 0);
+
+    // The question, word by word (blur in, no movement), then the three answers.
+    tl.fromTo("#q-head .w", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power2.out", stagger: 0.067 }, 0.02);
+    tl.fromTo(".q-pill", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out", stagger: 0.06 }, 0.65);
+
+    // The tap: A FEW presses in and fills with Gold.
+    tl.fromTo("#q-p1", { scale: 1 }, { scale: 0.94, duration: 0.07, ease: "power2.in", immediateRender: false }, 2.1);
+    tl.fromTo("#q-p1", { backgroundColor: "rgba(249, 185, 16, 0)", color: "#fffcf8" }, { backgroundColor: "rgba(249, 185, 16, 1)", color: "#2f2f32", duration: 0.12, ease: "power2.out", immediateRender: false }, 2.14);
+    tl.fromTo("#q-p1", { scale: 0.94 }, { scale: 1, duration: 0.3, ease: "power3.out", immediateRender: false }, 2.17);
+
+    // Blur swap on one stage: the question goes, the answer arrives.
+    tl.fromTo(["#q-head", ".q-pill"], { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(8px)", duration: 0.15, ease: "power2.in", immediateRender: false }, 2.85);
+    tl.fromTo("#q-nope", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, ease: "power2.out" }, 3.0);
+
+    // The numeral rolls down from the guess to 0, slowing like a slot machine, stopping on the beat (film 16.5 s).
+    const zero = document.querySelector("#q-zero");
+    const roll = { v: GUESS };
+    tl.fromTo("#q-zero", { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "none" }, 3.12);
+    tl.fromTo(roll, { v: GUESS }, { v: 0, duration: 0.85, ease: "power2.out", onUpdate: () => { zero.textContent = Math.round(roll.v); } }, 3.15);
+    tl.fromTo("#q-zero", { scale: 1.08 }, { scale: 1, duration: 0.35, ease: "power3.out", immediateRender: false }, 4.0);
+
+    // The point, line by line.
+    tl.fromTo("#q-sub .ln > span", { yPercent: 110 }, { yPercent: 0, duration: 0.45, ease: "power4.out", stagger: 0.1 }, 3.35);
+
+    // The arcs thump on the kicks.
+    for (let i = 0; i < 10; i++) {
+      tl.fromTo(["#q-top", "#q-bottom"], { scale: 1.03 }, { scale: 1, duration: 0.42, ease: "power2.out", immediateRender: false }, 1.0 + i * 0.5);
+    }
+
+    // Exit: story swipe up.
+    tl.fromTo("#q-stage", { y: 0, opacity: 1 }, { y: -170, opacity: 0, duration: 0.15, ease: "power3.in", immediateRender: false }, 5.85);
+
+    window.__timelines["quiz"] = tl;
+  </script>
+</template>

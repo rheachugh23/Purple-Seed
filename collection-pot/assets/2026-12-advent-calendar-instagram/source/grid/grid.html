@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Chip's Advent Pot: Instagram grid reference (v3)</title>
+<link rel="stylesheet" href="../../../../brand/tokens.css">
+<!--
+  Views:  ?view=compare | closeup | annotated | buildup | profile
+  Themes: &theme=red (Red + White) | blue (Blue + White)
+-->
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #E9E6E1; font-family: var(--cp-font-body); color: var(--cp-black); }
+  .view { display: none; }
+  body[data-view="compare"]   #compare,
+  body[data-view="closeup"]   #closeup,
+  body[data-view="brandcompare"] #brandcompare,
+  body[data-view="option"]    #optionview,
+  body[data-view="annotated"] #annotated,
+  body[data-view="buildup"]   #buildup,
+  body[data-view="profile"]   #profile,
+  body[data-view="tile"]      #single,
+  body[data-view="gridonly"]  #gridonly,
+  body[data-view="story"]     #storyview { display: block; }
+  body[data-view="tile"], body[data-view="gridonly"], body[data-view="story"] { background: #fff; }
+  body.bare #buildup h1, body.bare #buildup .sub { display: none; }
+  .story-tag { position: absolute; background: #FFFCF8; border-radius: 4px; padding: 6px 9px; font: 600 9.5px/1.2 Inter, sans-serif;
+               color: #2F2F32; box-shadow: 0 2px 6px rgba(10,10,10,.25); transform: rotate(8deg); width: 92px; text-align: center; }
+  .story-sticker { position: absolute; left: 24px; bottom: 34px; width: 170px; background: #fff; border-radius: 14px; padding: 12px 14px;
+                   box-shadow: 0 4px 14px rgba(10,10,10,.18); font-family: Inter, sans-serif; color: #2F2F32; }
+
+  /* ---------- One cover tile, designed at 360 x 480 (the 3:4 grid crop) ---------- */
+  .tile { position: relative; width: 360px; height: 480px; overflow: hidden; }
+  .tile > * { position: absolute; }
+  .tile svg.layer { left: 0; top: 0; width: 360px; height: 480px; overflow: visible; }
+  .tile .frame { position: absolute; left: 70px; top: 122px; width: 220px; height: 227px; }
+  .tile .frame .inside { position: absolute; inset: 0; clip-path: url(#potClip); background: var(--cp-white); }
+  .tile .frame .inside img { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%);
+                             max-width: 196px; max-height: 176px; }
+  .tile .frame .inside img.wide { max-width: 206px; bottom: 18px; }
+  .tile .frame svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  .tile .num { left: 18px; top: 92px; line-height: 1; }
+  .tile .num small { display: block; font-weight: 600; font-size: 11px; letter-spacing: .16em; margin-bottom: 3px; }
+  .tile .num small.after { margin: 2px 0 0; font-size: 13px; }
+  .tile .num b { display: block; font-family: var(--cp-font-display); font-weight: 400; font-size: 50px; letter-spacing: -0.01em; }
+  .tile .title { z-index: 3; left: 22px; right: 22px; bottom: 18px; font-family: var(--cp-font-display);
+                 font-size: 24px; line-height: 1.02; letter-spacing: -0.01em; color: var(--cp-black); }
+
+  /* ---------- Grid cells ---------- */
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
+  .cell { position: relative; overflow: hidden; }
+  .cell.old { background: #EFEFEF; display: grid; place-items: center; font-size: 11px; color: #9a9a9a; }
+  .cell .badge { position: absolute; top: 6px; right: 6px; width: 16px; height: 16px; z-index: 5;
+                 filter: drop-shadow(0 0 1.5px rgba(0,0,0,.55)); }
+
+  /* ---------- Phone profile mock ---------- */
+  .phone { width: 430px; background: #fff; }
+  .ig-head { padding: 18px 16px 10px; display: flex; gap: 18px; align-items: center; }
+  .ig-avatar { width: 86px; height: 86px; border-radius: 50%; background: var(--cp-black); display: grid; place-items: center; flex: none; }
+  .ig-avatar svg { width: 44px; height: 46px; }
+  .ig-name { font-weight: 600; font-size: 17px; }
+  .ig-bio  { font-size: 13.5px; line-height: 1.35; margin-top: 4px; color: #262626; }
+  .ig-tabs { border-top: 1px solid #DBDBDB; display: flex; justify-content: space-around; padding: 10px 0;
+             font-size: 12px; font-weight: 600; letter-spacing: .06em; color: #8e8e8e; }
+  .ig-tabs span:first-child { color: #000; }
+
+  /* ---------- Page layouts ---------- */
+  .page { padding: 44px 52px 52px; }
+  h1.big { font-family: var(--cp-font-display); font-size: 52px; line-height: 1; }
+  .sub { font-size: 18px; margin: 10px 0 28px; max-width: 1200px; line-height: 1.38; }
+  .notes { font-size: 15.5px; line-height: 1.45; }
+  .notes h2 { font-family: var(--cp-font-display); font-size: 28px; margin: 0 0 10px; line-height: 1; }
+  .notes h2:not(:first-child) { margin-top: 24px; }
+  .notes ul { padding-left: 18px; }
+  .notes li { margin-bottom: 7px; }
+
+  #compare .page { width: 1420px; }
+  .opts { display: flex; gap: 40px; align-items: flex-start; }
+  .opt h2 { font-family: var(--cp-font-display); font-size: 30px; margin-bottom: 4px; }
+  .opt p { font-size: 14.5px; margin-bottom: 12px; color: #444; max-width: 430px; line-height: 1.35; }
+  #compare .notes { max-width: 420px; }
+
+  #closeup .page { width: 1500px; }
+  .close-row { display: flex; gap: 22px; align-items: flex-start; }
+  .close-row figure figcaption { font-size: 14px; margin-top: 8px; line-height: 1.35; max-width: 270px; }
+  #closeup .notes { max-width: 300px; margin-left: 10px; }
+
+  #annotated .page { width: 1360px; }
+  .ann-wrap { display: flex; gap: 44px; align-items: flex-start; }
+  .ann-grid { display: grid; grid-template-columns: repeat(3, 270px); gap: 6px; flex: none; }
+  .ann-grid .cap { font-size: 13px; line-height: 1.3; padding: 6px 2px 14px; }
+  #annotated .notes { max-width: 440px; }
+  .readorder { display: grid; grid-template-columns: repeat(3, 52px); gap: 3px; margin: 8px 0 4px; }
+  .readorder span { height: 34px; display: grid; place-items: center; font-weight: 600; font-size: 12px; border: 1px solid #ddd; }
+
+  #buildup .page { width: 1360px; }
+  .stages { display: flex; gap: 26px; align-items: flex-start; }
+  .stage { width: 300px; background: #fff; padding: 12px; }
+  .stage h3 { font-weight: 600; font-size: 15px; margin-bottom: 8px; }
+  .stage h3 small { display: block; font-weight: 400; color: #666; font-size: 13px; margin-top: 2px; }
+</style>
+</head>
+<body data-view="compare">
+
+<!-- Pot outline from brand/logos/collection-pot-logo-pot-icon.svg (outer contour only), viewBox 0 0 33.88 35 -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <path id="pot" d="M33.8731 17.2032V17.1201C33.8452 16.3796 33.6414 15.6339 33.2862 14.9539L26.9623 2.90833C26.2116 1.46363 25.3495 0.268066 22.4183 0.268066H11.4635C8.53228 0.268066 7.67017 1.46363 6.91778 2.90833L0.593898 14.9539C0.240346 15.6339 0.0365742 16.3796 0.00696637 17.1201V17.2032C0 17.3935 0 17.5838 0 17.7759C0 23.3955 2.44352 28.4529 6.70704 31.652C7.23128 32.0465 7.80427 32.4219 8.40688 32.768C10.9601 34.2282 13.9087 34.9999 16.9392 34.9999H16.9409C19.9731 34.9999 22.9199 34.2282 25.4732 32.768C26.0775 32.4219 26.6505 32.0465 27.1748 31.652C31.4365 28.4529 33.8801 23.3955 33.8801 17.7759C33.8801 17.5838 33.8801 17.3935 33.8731 17.2032Z"/>
+    <clipPath id="potClip" clipPathUnits="objectBoundingBox">
+      <use href="#pot" transform="scale(0.029516 0.028571)"/>
+    </clipPath>
+    <filter id="inset" x="-20%" y="-20%" width="140%" height="140%">
+      <feOffset dx="2" dy="2.4" in="SourceAlpha" result="off"/>
+      <feGaussianBlur stdDeviation="1.5" in="off" result="blur"/>
+      <feComposite operator="out" in="SourceAlpha" in2="blur" result="inv"/>
+      <feFlood flood-color="#0A0A0A" flood-opacity=".34"/>
+      <feComposite operator="in" in2="inv"/>
+    </filter>
+    <filter id="raised" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx=".5" dy=".9" stdDeviation=".7" flood-color="#0A0A0A" flood-opacity=".3"/>
+    </filter>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%">
+      <feDropShadow dx="0" dy="1.4" stdDeviation="1.3" flood-color="#0A0A0A" flood-opacity=".16"/>
+    </filter>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.4" in="SourceGraphic" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+</svg>
+
+<section id="compare" class="view"><div class="page">
+  <h1 class="big">Two colour options: Red + White, Blue + White</h1>
+  <p class="sub">Same calendar, two palettes. On the 31 Dec profile, closed doors are Reels and carousels: people swipe or press play to open them. Open doors are statics and the two warm-ups, with Chip inside and the number on the background.</p>
+  <div class="opts">
+    <div class="opt"><h2>A · Red + White</h2><p>The most Christmas of the two. Red is the brand's secondary Red (dark #B03D3D).</p><div id="phoneRed"></div></div>
+    <div class="opt"><h2>B · Blue + White</h2><p>Wintry and calm rather than Christmassy. Blue is the brand's secondary Blue (dark #4278A1).</p><div id="phoneBlue"></div></div>
+    <div class="notes">
+      <h2>Recommendation: A</h2>
+      <ul>
+        <li><b>Red + White is the Christmas pair.</b> Blue + White says "winter" more than "Christmas", and it would suit a January follow-up better.</li>
+        <li><b>The Blue dark hex isn't confirmed.</b> The brand PDF lists it with the wrong value, so we'd need the brand team to confirm #4278A1 first.</li>
+        <li><b>Gold doesn't disappear.</b> Gold is the brand's hero colour, so it stays as the fairy-light bulbs on the White tiles (Gold on White is an approved pair), as well as in Chip's beak and feet.</li>
+      </ul>
+      <h2>Guideline checks (both options)</h2>
+      <ul>
+        <li>One secondary colour for the occasion, used as the tile colour.</li>
+        <li>Nothing Gold on the Red or Blue tiles.</li>
+        <li>3D Chip only ever sits on White, inside the opening.</li>
+        <li>Pot-shaped doors, snow and fairy lights.</li>
+      </ul>
+      <h2>Open or closed?</h2>
+      <ul>
+        <li><b>Closed</b> (Reels, carousels): slide 1 or the Reel cover shows the closed door. The swipe or the first second of the Reel opens it.</li>
+        <li><b>Open</b> (statics, warm-ups): the post itself is the content, so the door is already open.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="brandcompare" class="view"><div class="page">
+  <h1 class="big">Brand colours only: Black, Gold and White</h1>
+  <p class="sub">The same calendar in the primary palette. Secondary colours appear only as small accents, in the fairy-light bulbs, and only on Black or White tiles, never on Gold.</p>
+  <div class="opts">
+    <div class="opt"><h2>A · Black + White, Gold doors</h2><p>Gold is the hero: every closed door is the Gold Pot from the logo, on Black nights and White snow.</p><div id="phoneBW"></div></div>
+    <div class="opt"><h2>B · Black + Gold, White doors</h2><p>Bolder and brighter: Black and Gold tiles alternate, with White Pot doors.</p><div id="phoneBG"></div></div>
+    <div class="notes">
+      <h2>Recommendation: A</h2>
+      <ul>
+        <li><b>Gold is the hero without taking over.</b> Every closed door is the Gold Pot from the logo, so the brand mark is in every tile, and the Black and White tiles keep the winter-night feel.</li>
+        <li><b>B is louder.</b> Half the grid is solid Gold, which brings back the “too much yellow” feel.</li>
+        <li><b>Secondary colours only where they earn it:</b> the fairy-light bulbs, in the brand’s tints (pink, turquoise, orange, blue, purple, green). They never sit on Gold, so B’s Gold tiles get White bulbs.</li>
+      </ul>
+      <h2>Guideline checks</h2>
+      <ul>
+        <li>Primary colours in legible pairs: Black on Gold, Gold on Black, Black on White.</li>
+        <li>Chip never sits on Black: he’s inside the White opening on every tile.</li>
+        <li>No secondary colour on Gold, and no Gold on a secondary colour.</li>
+      </ul>
+      <h2>Open or closed?</h2>
+      <ul>
+        <li><b>Closed</b> (Reels, carousels): the swipe or the first second of the Reel opens the door.</li>
+        <li><b>Open</b> (statics, warm-ups): Chip inside, number on the background.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="optionview" class="view"><div class="page" style="width:1480px">
+  <h1 class="big">Chip’s Advent Pot · Black + White, Gold doors</h1>
+  <p class="sub">The profile on 31 December, and the four versions of the tile. Every closed door is the Gold Pot from the logo; Chip always sits inside the White opening.</p>
+  <div style="display:flex; gap:56px; align-items:flex-start">
+    <div id="optPhone"></div>
+    <div>
+      <div id="optTiles" style="display:grid; grid-template-columns:repeat(2, 300px); gap:28px 32px"></div>
+      <ul class="notes" style="margin-top:28px; max-width:640px; padding-left:18px">
+        <li><b>Black and White tiles alternate,</b> so the grid is a checkerboard on every day of December.</li>
+        <li><b>Closed doors</b> are Reels and carousels: the swipe or the first second of the Reel opens them. <b>Open doors</b> are statics and the warm-ups.</li>
+        <li><b>The brand’s secondary tints</b> appear only in the fairy-light bulbs, on Black and White tiles, never on Gold.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="closeup" class="view"><div class="page">
+  <h1 class="big" id="closeTitle"></h1>
+  <p class="sub">The four versions of the tile: closed and open, on each of the two tile colours.</p>
+  <div class="close-row">
+    <figure id="c1"></figure><figure id="c2"></figure><figure id="c3"></figure><figure id="c4"></figure>
+    <div class="notes">
+      <h2>Tile anatomy</h2>
+      <ul id="anatomy">
+        <li><b>Closed door:</b> the Pot shape, flush in its frame with a perforated edge. It has the number in Faro Display Lucky, a bow and a knob, and a snow cap on top.</li>
+        <li><b>Open door:</b> the same frame, now a recess with depth, and Chip inside on White. The number moves to the background, top-left.</li>
+        <li><b>Fairy lights:</b> Pot-shaped bulbs. White on the colour; Gold on White.</li>
+        <li><b>Snow:</b> small Pot shapes, never over Chip.</li>
+        <li><b>Ledge:</b> a snowy shelf carrying the title in Faro, Work Bash Black.</li>
+        <li>The lights and the ledge meet the tile edges at the same height, so each row reads as one shelf of the calendar.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="annotated" class="view"><div class="page">
+  <h1 class="big" id="annTitle"></h1>
+  <p class="sub">Each feed post's cover is one door. 13 doors plus 2 warm-ups make 15 tiles: five full rows by 31 Dec. The colour and White alternate by post order, which always makes a checkerboard on a 3-column grid.</p>
+  <div class="ann-wrap">
+    <div class="ann-grid" id="annGrid"></div>
+    <div class="notes">
+      <h2>Rules that make it work</h2>
+      <ul>
+        <li><b>15 feed posts, no more, no fewer.</b> Anything extra in December goes to Stories.</li>
+        <li><b>The colour and White alternate by post order,</b> so it's a checkerboard at every stage of the month.</li>
+        <li><b>Closed doors</b> for Reels and carousels; <b>open doors</b> for statics and warm-ups.</li>
+        <li><b>The fairy lights and the snowy ledge</b> meet at the same height on every tile edge, so the rows join up.</li>
+        <li><b>Unpin all pinned posts</b> from 3 Dec.</li>
+        <li><b>Reels:</b> upload the tile as the custom cover.</li>
+        <li><b>Safe zone:</b> posts are 4:5 (1080×1350); keep the door and title inside the centre 1012 px, and run the lights and ledge full width. On Reels (1080×1920), keep the tile inside the centre 1080×1440.</li>
+      </ul>
+      <h2>Reading order</h2>
+      <p>The newest post is top-left, so it counts down to New Year (o = open, c = closed):</p>
+      <div class="readorder" id="readOrder"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="buildup" class="view"><div class="page">
+  <h1 class="big">How it fills up through December</h1>
+  <p class="sub">Grey tiles are older posts. The checkerboard, the fairy lights and the snowy ledges line up at every stage.</p>
+  <div class="stages" id="stages"></div>
+</div></section>
+
+<section id="profile" class="view"><div id="phoneOnly" style="width:430px;margin:0 auto"></div></section>
+<section id="single" class="view"><div id="singleTile" style="display:inline-block"></div></section>
+<section id="gridonly" class="view"><div id="gridOnlyWrap" style="width:430px"></div></section>
+<section id="storyview" class="view"><div id="storyWrap" style="display:inline-block"></div></section>
+
+<script>
+const WHITE = "#FFFCF8", BLACK = "#2F2F32", GOLD = "#F9B910", RED = "#B03D3D", BLUE = "#4278A1";
+// Secondary tints (brand p.46): pink, turquoise, orange, blue, purple, green. Only ever on Black or White, never on Gold.
+const SEC = ["#F0ABD1", "#78DEC2", "#FC9E59", "#A3DEF5", "#CFB0F0", "#B5FA80"];
+const RIM_DARK = `stroke="#0A0A0A" stroke-opacity=".25" stroke-width=".35"`;
+const rimOf = c => `stroke="${c}" stroke-width=".55"`;
+// Each theme has two tile kinds: kinds[0] for even posts (W1, 01, 03…), kinds[1] for odd posts (W2, 02, 04…).
+const onWhite = (acc, snow, edge) => ({ label: "White", bg: WHITE, door: acc, ink: WHITE, bow: WHITE, perf: "rgba(255,252,248,.4)",
+  wire: acc, bulbs: [GOLD], snow, snowEdge: edge, num: acc, rim: rimOf(acc), shade: .13 });
+const onAcc = (label, acc) => ({ label, bg: acc, door: WHITE, ink: acc, bow: acc, perf: "rgba(10,10,10,.16)",
+  wire: WHITE, bulbs: [WHITE], snow: WHITE, snowEdge: "none", num: WHITE, rim: RIM_DARK, shade: .08 });
+const THEMES = {
+  red:  { name: "Red + White",  kinds: [onWhite(RED, "#E3E8E8", "rgba(10,10,10,.10)"), onAcc("Red", RED)] },
+  blue: { name: "Blue + White", kinds: [onWhite(BLUE, "#A3DEF5", "none"), onAcc("Blue", BLUE)] },
+  "black-white": { name: "Black + White, Gold doors", kinds: [
+    { label: "Black", bg: BLACK, door: GOLD, ink: BLACK, bow: BLACK, perf: "rgba(10,10,10,.28)", wire: WHITE,
+      bulbs: [GOLD, ...SEC], snow: WHITE, snowEdge: "none", num: GOLD, rim: rimOf(GOLD), shade: .08 },
+    { label: "White", bg: WHITE, door: GOLD, ink: BLACK, bow: BLACK, perf: "rgba(10,10,10,.28)", wire: BLACK,
+      bulbs: [GOLD, ...SEC], snow: "#E3E8E8", snowEdge: "rgba(10,10,10,.10)", num: BLACK, rim: rimOf(GOLD), shade: .13 } ] },
+  "black-gold": { name: "Black + Gold, White doors", kinds: [
+    { label: "Black", bg: BLACK, door: WHITE, ink: BLACK, bow: GOLD, perf: "rgba(10,10,10,.16)", wire: WHITE,
+      bulbs: [GOLD, ...SEC], snow: WHITE, snowEdge: "none", num: GOLD, rim: RIM_DARK, shade: .08 },
+    { label: "Gold", bg: GOLD, door: WHITE, ink: BLACK, bow: GOLD, perf: "rgba(10,10,10,.16)", wire: BLACK,
+      bulbs: [WHITE], snow: WHITE, snowEdge: "none", num: BLACK, rim: RIM_DARK, shade: .08 } ] },
+};
+const kindOf = (p, T) => T.kinds[p.i % 2];
+THEMES["black-white"].anatomy = [
+  "<b>Closed door:</b> the Gold Pot from the logo, flush in its frame with a perforated edge. DOOR and the number in Black Faro, a Black bow and knob, a snow cap on top.",
+  "<b>Open door:</b> a White recess with a Gold rim and Chip inside, on White. The number moves to the background: Gold on Black, Black on White.",
+  "<b>Fairy lights:</b> Pot-shaped bulbs in Gold and the brand’s secondary tints, on Black and White tiles only.",
+  "<b>Snow:</b> small Pot shapes, White on Black and pale on White, never over Chip.",
+  "<b>Ledge:</b> a snowy shelf carrying the title in Faro, Work Bash Black.",
+  "The lights and the ledge meet the tile edges at the same height, so each row reads as one shelf of the calendar."];
+THEMES["black-gold"].anatomy = [
+  "<b>Closed door:</b> a White Pot door with DOOR and the number in Black Faro, a Gold bow and a Black knob, and a snow cap.",
+  "<b>Open door:</b> a White recess with Chip inside. The number moves to the background: Gold on Black, Black on Gold.",
+  "<b>Fairy lights:</b> Gold and secondary-tint bulbs on Black tiles; White bulbs on Gold tiles, because secondary colours never sit on Gold.",
+  "<b>Snow:</b> small White Pot shapes, never over Chip.",
+  "<b>Ledge:</b> a snowy shelf carrying the title in Faro, Work Bash Black.",
+  "The lights and the ledge meet the tile edges at the same height, so each row reads as one shelf of the calendar."];
+
+// Feed posts in posting order (oldest first).
+const POSTS = [
+  { id:"W1", date:"Thu 3 Dec",  d:"3 Dec", fmt:"Reel",     chip:"106", title:"The class chat" },
+  { id:"W2", date:"Sat 5 Dec",  d:"5 Dec", fmt:"Carousel", chip:"143", title:"“I don’t need anything”", wide:true },
+  { id:"01", date:"Mon 7 Dec",  fmt:"Reel",     chip:"107", title:"December has entered the chat" },
+  { id:"02", date:"Wed 9 Dec",  fmt:"Carousel", chip:"85",  title:"Do NOT swipe." },
+  { id:"03", date:"Fri 11 Dec", fmt:"Carousel", chip:"98",  title:"Secret Santa vs one team Pot" },
+  { id:"04", date:"Sun 13 Dec", fmt:"Static",   chip:"11",  title:"“It was 30% off” isn’t a gift strategy, mate." },
+  { id:"05", date:"Tue 15 Dec", fmt:"Reel",     chip:"23",  title:"Out of office, not out of the loop" },
+  { id:"06", date:"Thu 17 Dec", fmt:"Carousel", chip:"141", title:"What did Dave from Sales write?" },
+  { id:"07", date:"Sat 19 Dec", fmt:"Reel",     chip:"67",  title:"Peak December panic" },
+  { id:"08", date:"Mon 21 Dec", fmt:"Carousel", chip:"64",  title:"The real Christmas schedule" },
+  { id:"09", date:"Wed 23 Dec", fmt:"Static",   chip:"81",  title:"Missed the last post? Pots don’t need it.", wide:true },
+  { id:"10", date:"Fri 25 Dec", fmt:"Static",   chip:"57",  title:"Merry Christmas from Chip and the whole crew.", wide:true },
+  { id:"11", date:"Sun 27 Dec", fmt:"Carousel", chip:"33",  title:"Engaged over Christmas?" },
+  { id:"12", date:"Tue 29 Dec", fmt:"Reel",     chip:"96",  title:"Twixmas: open the Pot" },
+  { id:"13", date:"Thu 31 Dec", fmt:"Static",   chip:"44",  title:"Last door of the year" },
+];
+const isWarm = p => p.id.startsWith("W");
+POSTS.forEach((p, i) => {
+  p.i = i;
+  p.onColour = i % 2 === 1;                       // alternate: White, colour, White, colour...
+  p.open = isWarm(p) || p.fmt === "Static";       // you swipe / press play to open Reels and carousels
+});
+
+function rng(seed) { let s = seed * 9301 + 49297; return () => (s = (s * 9301 + 49297) % 233280) / 233280; }
+
+const F = { x: 70, y: 122, w: 220, h: 227 };      // the Pot-shaped frame
+
+function lights(p, T) {
+  const K = kindOf(p, T), wire = K.wire;
+  const y0 = 30, ctrlY = 2 * 70 - y0;
+  let s = `<path d="M-2 ${y0} Q180 ${ctrlY} 362 ${y0}" fill="none" stroke="${wire}" stroke-opacity=".9" stroke-width="1.6"/>`;
+  [0.08, 0.25, 0.42, 0.58, 0.75, 0.92].forEach((t, j) => {
+    const bulb = K.bulbs[(j + p.i * 2) % K.bulbs.length];
+    const x = (1 - t) * (1 - t) * -2 + 2 * (1 - t) * t * 180 + t * t * 362;
+    const y = (1 - t) * (1 - t) * y0 + 2 * (1 - t) * t * ctrlY + t * t * y0;
+    s += `<rect x="${x - 2.6}" y="${y - 1}" width="5.2" height="4.2" rx="1" fill="${BLACK}"/>
+          <g filter="url(#glow)"><use href="#pot" fill="${bulb}" transform="translate(${x - 6.4} ${y + 2.6}) scale(.378)"/></g>`;
+  });
+  return s;
+}
+function snow(p, T) {
+  const r = rng(p.i + 7); let s = ""; let n = 0, tries = 0;
+  const K = kindOf(p, T), fill = K.snow, edge = K.snowEdge;
+  while (n < 16 && tries < 500) {
+    tries++;
+    const x = r() * 350 + 5, y = 54 + r() * 330, size = 6 + r() * 11;
+    const inFrame = x > 56 && x < 304 && y > 104 && y < 362;
+    const inNum = p.open && x < 112 && y > 80 && y < 178;
+    if (inFrame || inNum || y > 382) continue;
+    const op = (0.6 + r() * 0.4).toFixed(2), rot = (r() * 40 - 20).toFixed(0);
+    s += `<use href="#pot" fill="${fill}" fill-opacity="${op}" stroke="${edge}" stroke-width="1.2" transform="translate(${x} ${y}) rotate(${rot}) scale(${(size / 34).toFixed(3)})"/>`;
+    n++;
+  }
+  return s;
+}
+function snowcap() {
+  const L = F.x + F.w * 0.205, R = F.x + F.w * 0.795, T = F.y + 0.6, w = R - L;
+  return `<g filter="url(#soft)"><path d="M${L - 3} ${T + 1.5}
+     C${L - 4} ${T - 6} ${L + 6} ${T - 10} ${L + w * .18} ${T - 8}
+     C${L + w * .28} ${T - 15} ${L + w * .46} ${T - 14} ${L + w * .55} ${T - 9}
+     C${L + w * .66} ${T - 14} ${L + w * .86} ${T - 13} ${L + w * .9} ${T - 7}
+     C${R + 4} ${T - 8} ${R + 9} ${T - 3} ${R + 7} ${T + 1.5}
+     C${R + 3} ${T + 4} ${L} ${T + 4} ${L - 3} ${T + 1.5}Z" fill="${WHITE}"/></g>`;
+}
+function ledge(p, T) {
+  const d = "M-2 402 C40 390 84 392 124 398 C166 404 206 386 252 392 C292 397 326 405 362 402";
+  return `<path d="${d} L362 482 L-2 482Z" fill="${WHITE}"/>
+          <path d="${d}" fill="none" stroke="#0A0A0A" stroke-opacity="${kindOf(p, T).shade}" stroke-width="3" transform="translate(0 3)"/>`;
+}
+const bow = c => `<g fill="${c}">
+      <path d="M16.9 5.4 C14.6 2.8 11.2 2.6 11.3 4.8 C11.4 6.8 14.6 6.8 16.9 5.4Z"/>
+      <path d="M16.9 5.4 C19.2 2.8 22.6 2.6 22.5 4.8 C22.4 6.8 19.2 6.8 16.9 5.4Z"/>
+      <path d="M16.4 5.6 L14.6 9.8 L15.9 9.4 L16.6 10.6 L17.2 5.8Z"/>
+      <path d="M17.4 5.6 L19.2 9.8 L17.9 9.4 L17.2 10.6 L16.6 5.8Z"/>
+      <circle cx="16.9" cy="5.4" r="1.25"/></g>`;
+
+function frame(p, T) {
+  if (p.open) {
+    const rim = kindOf(p, T).rim;
+    return `<div class="frame">
+      <div class="inside"><img class="${p.wide ? "wide" : ""}" src="chip/chip-${p.chip}.webp" alt=""></div>
+      <svg viewBox="0 0 33.88 35"><use href="#pot" fill="#fff" filter="url(#inset)"/><use href="#pot" fill="none" ${rim}/></svg>
+    </div>`;
+  }
+  const K = kindOf(p, T), door = K.door, ink = K.ink, perf = K.perf;
+  const label = `<text x="16.94" y="15.2" text-anchor="middle" font-family="Inter" font-weight="600" font-size="2.2" letter-spacing=".42" fill="${ink}">DOOR</text>
+                 <text x="16.94" y="28.6" text-anchor="middle" font-family="Faro Display Lucky" font-size="13.4" fill="${ink}">${p.id}</text>`;
+  return `<div class="frame"><svg viewBox="0 0 33.88 35">
+      <use href="#pot" fill="${door}" filter="url(#raised)"/>
+      <use href="#pot" fill="none" stroke="#0A0A0A" stroke-opacity=".3" stroke-width=".3"/>
+      <use href="#pot" fill="none" stroke="${perf}" stroke-width=".22" stroke-dasharray=".55 .55" transform="translate(16.94 17.5) scale(.93) translate(-16.94 -17.5)"/>
+      ${bow(K.bow)}${label}
+      <circle cx="29.6" cy="20.4" r=".9" fill="${ink}"/>
+    </svg></div>`;
+}
+function bgNumber(p, T) {
+  if (!p.open) return "";
+  const c = kindOf(p, T).num;
+  return isWarm(p)
+    ? `<div class="num" style="color:${c}"><small>WARM-UP</small><b>${p.d.split(" ")[0]}</b><small class="after">DEC</small></div>`
+    : `<div class="num" style="color:${c}"><small>DOOR</small><b>${p.id}</b></div>`;
+}
+function tile(p, T) {
+  return `<div class="tile" style="background:${kindOf(p, T).bg}">
+    <svg class="layer" viewBox="0 0 360 480">${snow(p, T)}</svg>
+    ${bgNumber(p, T)}
+    ${frame(p, T)}
+    <svg class="layer" viewBox="0 0 360 480">${snowcap()}${lights(p, T)}${ledge(p, T)}</svg>
+    <div class="title">${p.title}</div>
+  </div>`;
+}
+const fmtIcon = f => f === "Reel"
+  ? `<svg class="badge" viewBox="0 0 24 24"><path fill="#fff" d="M8 5.5v13l10.5-6.5z"/></svg>`
+  : f === "Carousel"
+  ? `<svg class="badge" viewBox="0 0 24 24"><rect x="7" y="3" width="13" height="15" rx="2" fill="#fff"/><rect x="4" y="6" width="13" height="15" rx="2" fill="#fff" stroke="#bbb" stroke-width="1"/></svg>`
+  : "";
+const cell = (p, T, w, badge = true) =>
+  `<div class="cell" style="width:${w}px;height:${w * 4 / 3}px">${badge ? fmtIcon(p.fmt) : ""}<div style="zoom:${w / 360}">${tile(p, T)}</div></div>`;
+const oldCell = w => `<div class="cell old" style="width:${w}px;height:${w * 4 / 3}px">older post</div>`;
+const gridHTML = (posts, T, w, oldCount) =>
+  [...posts].reverse().map(p => cell(p, T, w)).join("") + Array.from({ length: oldCount }, () => oldCell(w)).join("");
+const phone = T => `<div class="phone">
+    <div class="ig-head"><div class="ig-avatar"><svg viewBox="0 0 33.88 35"><use href="#pot" fill="${GOLD}"/></svg></div>
+      <div><div class="ig-name">Collection Pot</div><div class="ig-bio">The easiest way to sort a group gift, for any occasion.<br>🎄 Chip's Advent Pot: a new door every other day till New Year.</div></div></div>
+    <div class="ig-tabs"><span>POSTS</span><span>REELS</span><span>TAGGED</span></div>
+    <div class="grid">${gridHTML(POSTS, T, 142, 0)}</div></div>`;
+
+const params = new URLSearchParams(location.search);
+const T = THEMES[params.get("theme") || "red"];
+const byId = id => POSTS.find(p => p.id === id);
+
+document.getElementById("phoneRed").innerHTML = phone(THEMES.red);
+document.getElementById("phoneBW").innerHTML = phone(THEMES["black-white"]);
+document.getElementById("phoneBG").innerHTML = phone(THEMES["black-gold"]);
+document.getElementById("phoneBlue").innerHTML = phone(THEMES.blue);
+document.getElementById("phoneOnly").innerHTML = phone(T);
+
+document.getElementById("closeTitle").textContent = `Tile close-ups · ${T.name}`;
+[["c1", "02"], ["c2", "10"], ["c3", "01"], ["c4", "13"]].forEach(([el, id]) => {
+  const p = byId(id), cap = `${p.open ? "Open" : "Closed"}, on ${kindOf(p, T).label} (Door ${id}, ${p.fmt.toLowerCase()})`;
+  document.getElementById(el).innerHTML = cell(p, T, 270, false) + `<figcaption>${cap}</figcaption>`;
+});
+document.getElementById("optPhone").innerHTML = phone(T);
+document.getElementById("optTiles").innerHTML = [["01"], ["02"], ["13"], ["10"]].map(([id]) => {
+  const p = byId(id);
+  return `<figure>${cell(p, T, 300, false)}<figcaption style="font-size:15px;margin-top:8px">${p.open ? "Open" : "Closed"}, on ${kindOf(p, T).label} · Door ${id} (${p.fmt.toLowerCase()})</figcaption></figure>`;
+}).join("");
+if (T.anatomy) document.getElementById("anatomy").innerHTML = T.anatomy.map(x => `<li>${x}</li>`).join("");
+
+document.getElementById("annTitle").textContent = `The grid is the calendar · ${T.name}`;
+document.getElementById("annGrid").innerHTML = [...POSTS].reverse().map(p =>
+  `<div>${cell(p, T, 270)}<div class="cap"><b>${isWarm(p) ? "Warm-up " + p.id.slice(1) : "Door " + p.id}</b> · ${p.date} · ${p.fmt} · ${p.open ? "open" : "closed"}</div></div>`).join("");
+document.getElementById("readOrder").innerHTML = [...POSTS].reverse().map(p =>
+  `<span style="background:${kindOf(p, T).bg};color:${kindOf(p, T).bg === WHITE || kindOf(p, T).bg === GOLD ? BLACK : WHITE}">${p.id} ${p.open ? "o" : "c"}</span>`).join("");
+
+const STAGES = [
+  { upto: "W1", h: "Thu 3 Dec", s: "First warm-up post" },
+  { upto: "01", h: "Mon 7 Dec", s: "Door 01 opens" },
+  { upto: "07", h: "Sat 19 Dec", s: "Halfway: Door 07" },
+  { upto: "13", h: "Thu 31 Dec", s: "Complete: 5 full rows" },
+];
+document.getElementById("stages").innerHTML = STAGES.map(st => {
+  const n = POSTS.findIndex(p => p.id === st.upto) + 1;
+  return `<div class="stage"><h3>${st.h}<small>${st.s}</small></h3><div class="grid">${gridHTML(POSTS.slice(0, n), T, 91, 18 - n)}</div></div>`;
+}).join("");
+
+// Single tile (for decks): ?view=tile&id=02&state=open|closed
+if (params.get("id")) {
+  const base = byId(params.get("id"));
+  const st = params.get("state");
+  const q = Object.assign({}, base, st ? { open: st === "open" } : {});
+  document.getElementById("singleTile").innerHTML = `<div style="zoom:${params.get("zoom") || 3}">${tile(q, T)}</div>`;
+}
+document.getElementById("gridOnlyWrap").innerHTML = `<div class="grid">${gridHTML(POSTS, T, 142, 0)}</div>`;
+// Story mock for the Sun 6 Dec teaser (9:16)
+(function () {
+  const p = { id: "01", open: false, onColour: false, i: 40, title: "" };
+  const ledgeY = 560;
+  document.getElementById("storyWrap").innerHTML = `<div style="zoom:${params.get("zoom") || 3}">
+   <div class="tile" style="width:360px;height:640px;background:${WHITE}">
+    <svg class="layer" viewBox="0 0 360 480" style="height:480px;top:150px">${snow(p, T)}</svg>
+    <svg class="layer" viewBox="0 0 360 480">${lights(p, T)}</svg>
+    <div style="position:absolute;left:24px;top:92px;width:312px;font-family:'Faro Display Lucky';font-size:30px;line-height:1.02;color:${BLACK}">Our advent calendar starts tomorrow.</div>
+    <div style="position:absolute;left:24px;top:160px;width:300px;font:400 14px/1.3 Inter,sans-serif;color:${BLACK}">Yes, on the 7th. Fashionably late, like Dave from Sales’ tenner.</div>
+    <div style="position:absolute;left:0;top:112px;width:360px;height:480px">
+      ${frame(p, T)}
+      <svg class="layer" viewBox="0 0 360 480">${snowcap()}</svg>
+      <div class="story-tag" style="left:242px;top:262px">Do not open until Mon 7th</div>
+    </div>
+    <svg class="layer" viewBox="0 0 360 640" style="height:640px"><path d="M-2 ${ledgeY} C60 548 120 552 180 558 C240 564 300 548 362 556 L362 642 L-2 642Z" fill="${WHITE}"/>
+      <path d="M-2 ${ledgeY} C60 548 120 552 180 558 C240 564 300 548 362 556" fill="none" stroke="#0A0A0A" stroke-opacity=".13" stroke-width="3" transform="translate(0 3)"/></svg>
+    <img src="chip/chip-2.webp" alt="" style="position:absolute;left:196px;top:498px;width:150px">
+    <div class="story-sticker"><div style="font-size:8.5px;letter-spacing:.12em;font-weight:600;color:#8a8a8a">COUNTDOWN</div>
+      <div style="font-size:14px;font-weight:600;margin-top:3px">Door 01 opens</div>
+      <div style="font-size:11px;margin-top:2px">Mon 7 Dec · 7:30am</div></div>
+   </div></div>`;
+})();
+if (params.get("bare")) document.body.classList.add("bare");
+if (params.get("view")) document.body.dataset.view = params.get("view");
+</script>
+</body>
+</html>

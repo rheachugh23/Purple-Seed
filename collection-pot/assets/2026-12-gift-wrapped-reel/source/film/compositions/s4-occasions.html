@@ -1,0 +1,82 @@
+<template>
+  <style>
+    @font-face { font-family: "Faro Display Lucky"; src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype"); font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; --gold: #f9b910; --black: #2f2f32; --white: #fffcf8; }
+    #root .ground { position: absolute; inset: 0; }
+    #root .grain { position: absolute; inset: 0; background-image: url("assets/textures/grain.png"); background-size: 512px 512px; mix-blend-mode: soft-light; opacity: 0.5; }
+    #root .faro { font-family: "Faro Display Lucky", sans-serif; font-weight: 400; letter-spacing: -0.01em; line-height: 1; }
+    #root .inter { font-family: "Inter CP", sans-serif; letter-spacing: -0.025em; }
+    #root .label { font-family: "Inter CP", sans-serif; font-weight: 600; font-size: 44px; letter-spacing: -0.025em; line-height: 1.1; }
+    #root .caps { font-family: "Inter CP", sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 0.025em; line-height: 1; }
+
+    #o-ground { background: var(--black); }
+    #o-label { position: absolute; left: 120px; top: 318px; color: var(--gold); }
+    #o-list { position: absolute; left: 120px; top: 390px; width: 768px; }
+    .o-row { display: flex; align-items: center; height: 92px; border-bottom: 3px solid var(--tint); }
+    .o-num { width: 56px; font-weight: 600; font-size: 40px; color: var(--tint); }
+    .o-name { flex: 1; font-size: 64px; color: var(--tint); padding-top: 6px; }
+    .o-count { width: 70px; text-align: right; font-weight: 600; font-size: 40px; color: var(--white); }
+    #o-stacks { position: absolute; left: 120px; top: 1010px; width: 660px; height: 560px; display: flex; align-items: flex-end; justify-content: space-between; }
+    .o-stack { width: 112px; display: flex; flex-direction: column-reverse; align-items: center; gap: 12px; }
+    .o-pot { width: 104px; height: 108px; display: block; }
+    #o-foot { position: absolute; left: 120px; top: 896px; width: 660px; color: var(--white); font-size: 44px; font-weight: 400; }
+    #o-stage { position: absolute; inset: 0; }
+    #o-foot .w { display: inline-block; }
+  </style>
+  <div id="root" data-composition-id="occasions" data-width="1080" data-height="1920">
+    <div id="o-ground" class="ground"></div>
+        <div id="o-stage">
+    <div id="o-label" class="label">Your top occasions</div>
+    <div id="o-list">
+      <div class="o-row" id="o-row1" style="--tint: #78dec2">
+        <span class="o-num inter">1</span><span class="o-name faro">Leaving dos</span><span class="o-count inter">4</span>
+      </div>
+      <div class="o-row" id="o-row2" style="--tint: #f0abd1">
+        <span class="o-num inter">2</span><span class="o-name faro">Birthdays</span><span class="o-count inter">3</span>
+      </div>
+      <div class="o-row" id="o-row3" style="--tint: #fc9e59">
+        <span class="o-num inter">3</span><span class="o-name faro">Weddings</span><span class="o-count inter">2</span>
+      </div>
+      <div class="o-row" id="o-row4" style="--tint: #cfb0f0">
+        <span class="o-num inter">4</span><span class="o-name faro">Teacher thank-yous</span><span class="o-count inter">2</span>
+      </div>
+      <div class="o-row" id="o-row5" style="--tint: #a3def5">
+        <span class="o-num inter">5</span><span class="o-name faro">New babies</span><span class="o-count inter">1</span>
+      </div>
+    </div>
+    <div id="o-stacks" data-layout-allow-overflow>
+      <div class="o-stack" id="o-stack1"><svg class="o-pot" viewBox="0 0 50 52" aria-hidden="true"><path d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z" fill="#78dec2"/></svg><svg class="o-pot" viewBox="0 0 50 52" aria-hidden="true"><path d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z" fill="#78dec2"/></svg><svg class="o-pot" viewBox="0 0 50 52" aria-hidden="true"><path d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z" fill="#78dec2"/></svg><svg class="o-pot" viewBox="0 0 50 52" aria-hidden="true"><path d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z" fill="#78dec2"/></svg></div>
+      <div class="o-stack" id="o-stack2"><svg class="o-pot" viewBox="0 0 50 52" aria-hidden="true"><path d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z" fill="#f0abd1"/></svg><svg class="o-pot" viewBox="0 0 50 52" aria-hidden="true"><path d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z" fill="#f0abd1"/></svg><svg class="o-pot" viewBox="0 0 50 52" aria-hidden="true"><path d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z" fill="#f0abd1"/></svg></div>
+      <div class="o-stack" id="o-stack3"><svg class="o-pot" viewBox="0 0 50 52" aria-hidden="true"><path d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z" fill="#fc9e59"/></svg><svg class="o-pot" viewBox="0 0 50 52" aria-hidden="true"><path d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z" fill="#fc9e59"/></svg></div>
+      <div class="o-stack" id="o-stack4"><svg class="o-pot" viewBox="0 0 50 52" aria-hidden="true"><path d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z" fill="#cfb0f0"/></svg><svg class="o-pot" viewBox="0 0 50 52" aria-hidden="true"><path d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z" fill="#cfb0f0"/></svg></div>
+      <div class="o-stack" id="o-stack5"><svg class="o-pot" viewBox="0 0 50 52" aria-hidden="true"><path d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z" fill="#a3def5"/></svg></div>
+    </div>
+    <p id="o-foot" class="inter"><span class="w" style="color: var(--gold); font-weight: 600">12 Pots.</span> <span class="w">That's</span> <span class="w">a</span> <span class="w">lot</span> <span class="w">of</span> <span class="w">cake.</span></p>
+    </div>
+    <div class="grain" data-layout-ignore></div>
+  </div>
+  <script>
+    // Scene clock: 0 = film 9.0 s.
+    const tl = gsap.timeline({ paused: true });
+
+    // Swipe in: label and the ranked rows, 60 ms apart.
+    tl.fromTo("#o-label", { opacity: 0.3, y: 140 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 0);
+    tl.fromTo(".o-row", { opacity: 0.25, y: 160 }, { opacity: 1, y: 0, duration: 0.55, ease: "expo.out", stagger: 0.06 }, 0.03);
+
+    // The Pots stack up, one column per half-beat (4, 3, 2, 2, 1), each Pot dropping onto the last.
+    for (let c = 1; c <= 5; c++) {
+      tl.fromTo("#o-stack" + c + " .o-pot", { opacity: 0, y: -150 }, { opacity: 1, y: 0, duration: 0.32, ease: "power4.out", stagger: 0.06 }, 0.5 + (c - 1) * 0.25);
+    }
+
+    // The punchline, word by word (blur in, no movement).
+    tl.fromTo("#o-foot .w", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power2.out", stagger: 0.067 }, 1.75);
+
+    // Exit: story swipe up.
+    tl.fromTo("#o-stage", { y: 0, opacity: 1 }, { y: -170, opacity: 0, duration: 0.15, ease: "power3.in", immediateRender: false }, 4.85);
+
+    window.__timelines["occasions"] = tl;
+  </script>
+</template>

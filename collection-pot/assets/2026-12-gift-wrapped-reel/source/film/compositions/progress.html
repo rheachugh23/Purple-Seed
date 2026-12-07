@@ -19,14 +19,14 @@
   </div>
   <script>
     // One tick per scene; each fills at constant speed while its scene plays.
-    const cuts = [0, 2.5, 5, 9, 13, 18, 22, 25, 29.5];
+    const cuts = [0, 2.5, 5.5, 10, 15, 21, 26, 29, 33.5];
     const tl = gsap.timeline({ paused: true });
     for (let i = 0; i < 8; i++) {
       tl.fromTo("#pg-" + (i + 1), { scaleX: 0 }, { scaleX: 1, duration: cuts[i + 1] - cuts[i], ease: "none" }, cuts[i]);
     }
     // Scenes 7 and 8 are on Gold: the ticks turn Work Bash Black once the flood has passed them.
-    tl.set(".pg-seg", { backgroundColor: "rgba(47, 47, 50, 0.22)" }, 22.3);
-    tl.set(".pg-fill", { backgroundColor: "#2f2f32" }, 22.3);
+    tl.set(".pg-seg", { backgroundColor: "rgba(47, 47, 50, 0.22)" }, 26.3);
+    tl.set(".pg-fill", { backgroundColor: "#2f2f32" }, 26.3);
     window.__timelines["progress"] = tl;
   </script>
 </template>

@@ -1,6 +1,6 @@
 # "Your 2026, gift-wrapped": script v1
 
-**Asset:** 2026-12-gift-wrapped-reel · **Length:** 29.5 s (cap 30 s) · **Format:** 9:16, 1080×1920, 30 fps
+**Asset:** 2026-12-gift-wrapped-reel · **Length:** 33.5 s (the 30 s cap was lifted on 7 Dec 2026 so the wordy cards hold long enough to read) · **Format:** 9:16, 1080×1920, 30 fps
 **Mascot:** 3D Chip only (official renders) · **Voiceover:** none (on-screen text, music and SFX) · **Status:** script v1.2, signed off 7 Dec 2026; scenes 1, 3, 4 and 6 refined at storyboard
 
 ---
@@ -20,13 +20,13 @@ All the numbers are made up for one fictional organiser's year, so none of them 
 | # | Time | On screen |
 |---|---|---|
 | 1 | 0:00.0–0:02.5 | THE ORGANISER'S EDITION · **Your 2026, gift-wrapped.** |
-| 2 | 0:02.5–0:05.0 | Your first Pot of 2026 · **Dan from Finance's leaving prezzie** |
-| 3 | 0:05.0–0:09.0 | **23 messages. / 9 GIFs. / 1 very emotional leaving do.** |
-| 4 | 0:09.0–0:13.0 | Your top occasions · **1 Leaving dos · 2 Birthdays · 3 Weddings · 4 Teacher thank-yous · 5 New babies** · 12 Pots. That's a lot of cake. |
-| 5 | 0:13.0–0:18.0 | **How many times did you share your bank details?** · A FEW / LOADS / EVERY POT → **Not quite.** · **0** · One link. Everyone chipped in. |
-| 6 | 0:18.0–0:22.0 | Your top Pot · **Aunt Su's big 50th** · MESSAGES 41 · CHIPPED IN 28 · HAPPY TEARS YES |
-| 7 | 0:22.0–0:25.0 | Your gifting status · **Sorted.** |
-| 8 | 0:25.0–0:29.5 | **Easy to sort. Impossible to forget.** · [logo] · CREATE A POT · collectionpot.com |
+| 2 | 0:02.5–0:05.5 | Your first Pot of 2026 · **Dan from Finance's leaving prezzie** |
+| 3 | 0:05.5–0:10.0 | **23 messages. / 9 GIFs. / 1 very emotional leaving do.** |
+| 4 | 0:10.0–0:15.0 | Your top occasions · **1 Leaving dos · 2 Birthdays · 3 Weddings · 4 Teacher thank-yous · 5 New babies** · 12 Pots. That's a lot of cake. |
+| 5 | 0:15.0–0:21.0 | **How many times did you share your bank details?** · A FEW / LOADS / EVERY POT → **Not quite.** · **0** · One link. Everyone chipped in. |
+| 6 | 0:21.0–0:26.0 | Your top Pot · **Aunt Su's big 50th** · MESSAGES 41 · CHIPPED IN 28 · HAPPY TEARS YES |
+| 7 | 0:26.0–0:29.0 | Your gifting status · **Sorted.** |
+| 8 | 0:29.0–0:33.5 | **Easy to sort. Impossible to forget.** · [logo] · CREATE A POT · collectionpot.com |
 
 Bold = Faro Display Lucky. Plain = Inter. UPPERCASE = Faro standfirst or Inter SemiBold button/sticker style.
 
@@ -74,21 +74,21 @@ Cuts land on a 0.5 s grid, so every cut falls on the beat at 120 BPM. Between ca
 - **Sound:** music starts on the downbeat as the Pot lands, with a soft "pop" SFX.
 - **Made with:** HyperFrames.
 
-### 2 · Your first Pot (0:02.5–0:05.0)
+### 2 · Your first Pot (0:02.5–0:05.5)
 - **On screen:** label *Your first Pot of 2026* (Inter SemiBold, Gold). Headline **Dan from Finance's leaving prezzie** (Faro, Turquoise tint).
 - **Visual:** a rounded story card. Its top half plays a **Higgs clip**: a slow push-in on an office desk at the end of the day, with a leaving box with a desk plant, a slice of cake with one candle, and a phone face-up glowing softly. Text sits in the bottom half on black.
 - **Motion:** card slides up, headline rises line by line from below the baseline.
 - **Sound:** card "swish".
 - **Made with:** Higgs (clip) + HyperFrames (card, type).
 
-### 3 · Dan's Pot in numbers (0:05.0–0:09.0)
+### 3 · Dan's Pot in numbers (0:05.5–0:10.0)
 - **On screen:** three lines, one per beat: **23 messages.** / **9 GIFs.** / **1 very emotional leaving do.** (straight from the copy bank). Numbers in Gold, words in Wedding White.
 - **Visual:** under the text, the real leaver demo Pot wall (`pot wall - leaver.jpg`) drops in as a leaning card and scrolls slowly, so viewers see the actual product. Turquoise and Gold Pot contours pulse once per line.
-- **Motion:** numbers count up as each line lands. All three lines are in by 0:07.0 and held 2 s.
+- **Motion:** numbers count up as each line lands. All three lines are in by 0:07.0 and held about 3 s.
 - **Sound:** soft counter ticks under each number.
 - **Made with:** HyperFrames + brand asset.
 
-### 4 · Your top occasions (0:09.0–0:13.0)
+### 4 · Your top occasions (0:10.0–0:15.0)
 - **On screen:** header *Your top occasions* (Inter SemiBold, Gold). Ranked rows (Faro), each in its occasion tint, with a small count on the right, receipt-style:
   1 Leaving dos (4) · 2 Birthdays (3) · 3 Weddings (2) · 4 Teacher thank-yous (2) · 5 New babies (1)
   Footer (Inter): *12 Pots. That's a lot of cake.*
@@ -97,31 +97,31 @@ Cuts land on a 0.5 s grid, so every cut falls on the beat at 120 BPM. Between ca
 - **Proposed occasion colours** (confirm with the brand team; loosely matched to the site): Leaving = Turquoise, Birthday = Pink, Wedding = Orange, Teacher = Purple, New baby = Blue.
 - **Made with:** HyperFrames.
 
-### 5 · The bank-details quiz (0:13.0–0:18.0)
-- **5a (0:13.0–0:15.5):** **How many times did you share your bank details?** (Faro, White) with three outlined Gold pills: A FEW / LOADS / EVERY POT. Gold contour arcs at the top and bottom of the frame. A tap ripple picks A FEW.
-- **5b (0:15.5–0:18.0):** the headline swaps to **Not quite.** A huge Gold Faro numeral rolls down fast from 12 (one per Pot) to **0**. Subline (Inter): *One link. Everyone chipped in.*
+### 5 · The bank-details quiz (0:15.0–0:21.0)
+- **5a (0:15.0–0:18.0):** **How many times did you share your bank details?** (Faro, White) with three outlined Gold pills: A FEW / LOADS / EVERY POT. Gold contour arcs at the top and bottom of the frame. A tap ripple picks A FEW.
+- **5b (0:18.0–0:21.0):** the headline swaps to **Not quite.** A huge Gold Faro numeral rolls down fast from 12 (one per Pot) to **0**. Subline (Inter): *One link. Everyone chipped in.*
 - **Sound:** a soft tap on the pick, a little "nope" note on "Not quite.", and the counter rolls down to a clean stop on the beat.
 - **Made with:** HyperFrames.
 
-### 6 · Your top Pot (0:18.0–0:22.0)
-- **6a (0:18.0–0:19.5):** a Gold-foil card pack with an embossed Pot shape rises into frame and tears open across the top. It has no words on it, so there's nothing to read. The card pops out above it, with a gap, so the pink band never sits on Gold.
-- **6b (0:19.5–0:22.0):** a card flips out. Card face in Wedding White with a Pink (birthday) frame band. Cover photo is the cupcakes from the birthday demo Pot. Label *Your top Pot*, title **Aunt Su's big 50th**, stat row in Inter SemiBold uppercase: MESSAGES 41 · CHIPPED IN 28 · HAPPY TEARS YES.
+### 6 · Your top Pot (0:21.0–0:26.0)
+- **6a (0:21.0–0:22.5):** a Gold-foil card pack with an embossed Pot shape rises into frame and tears open across the top. It has no words on it, so there's nothing to read. The card pops out above it, with a gap, so the pink band never sits on Gold.
+- **6b (0:22.5–0:26.0):** a card flips out. Card face in Wedding White with a Pink (birthday) frame band. Cover photo is the cupcakes from the birthday demo Pot. Label *Your top Pot*, title **Aunt Su's big 50th**, stat row in Inter SemiBold uppercase: MESSAGES 41 · CHIPPED IN 28 · HAPPY TEARS YES.
 - **Motion:** one calm card flip and a slow foil sheen across the pack (not the logo).
 - **Sound:** foil crinkle, then a card flip.
 - **Made with:** HyperFrames + brand asset (Higgs optional for a gold-foil texture plate).
 
-### 7 · Your gifting status (0:22.0–0:25.0)
+### 7 · Your gifting status (0:26.0–0:29.0)
 - **On screen:** label *Your gifting status* (Inter SemiBold, Black). **Sorted.** (Faro, Black, expressive setting: tilted, bouncing letters, which is fine for one word).
 - **Visual:** **hard cut to Pot of Gold**, the first Gold frame in the film. 3D Chip at his desk: we open on render `98 - Gifting admin` (piles of paperwork) for about 0.5 s, then match-cut to `99 - Gifting sorted` (desk clear, cuppa in hand). Same framing, so the paperwork simply vanishes.
 - **Motion:** Chip settles with one gentle bob; "Sorted." bounces in letter by letter.
 - **Sound:** the music drops out for a half-beat on the cut, then comes back in with a warm "ding".
 - **Made with:** HyperFrames + official renders.
 
-### 8 · End card (0:25.0–0:29.5)
+### 8 · End card (0:29.0–0:33.5)
 - **On screen:** **Easy to sort. Impossible to forget.** (Faro, Black, two lines). Below it: the linear logo (Black on Gold), a **CREATE A POT** pill (Work Bash Black pill, Wedding White Inter SemiBold), and *collectionpot.com* (Inter, small).
-- **Visual:** Gold. At 0:27.0 the logo plays its standard animation. At 0:27.5, 3D Chip's head (`116 - Headshot wink left`) pokes up from the bottom-right edge and winks: his sign-off.
+- **Visual:** Gold. At 0:29.6 the logo plays its standard animation. At 0:31.5, 3D Chip's head (`116 - Headshot wink left`) pokes up from the bottom-right edge and winks: his sign-off.
 - **Motion:** the promise rises line by line and stays up to the end (4.5 s on screen). The logo is clean, with no grain or shine.
-- **Sound:** soft "pop" as the Pot lands in the 'O'. The track ends on a clean button at 0:29.5.
+- **Sound:** soft "pop" as the Pot lands in the 'O'. The track ends on a clean button at 0:33.5.
 - **Safe zones:** the CTA and logo sit above the bottom 20% of the frame so TikTok and Reels UI don't cover them.
 - **Made with:** HyperFrames + official renders + logo.
 

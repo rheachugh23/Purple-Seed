@@ -59,15 +59,15 @@
 
     // The leaver Pot wall drops in like a dropped Polaroid, leaning 4 degrees, then the wall scrolls.
     tl.fromTo("#d-card", { y: 1150, rotation: 14 }, { y: 0, rotation: 4, duration: 0.7, ease: "expo.out" }, 1.5);
-    tl.fromTo("#d-wall", { scale: 1.12, y: 0 }, { scale: 1.12, y: -96, duration: 2.0, ease: "sine.inOut" }, 1.85);
+    tl.fromTo("#d-wall", { scale: 1.12, y: 0 }, { scale: 1.12, y: -96, duration: 2.5, ease: "sine.inOut" }, 1.85);
 
     // The terrain thumps on each kick (+3%, then settles).
-    for (let i = 0; i < 7; i++) {
+    for (let i = 0; i < 8; i++) {
       tl.fromTo("#d-contours", { scale: 1.03 }, { scale: 1, duration: 0.42, ease: "power2.out", immediateRender: false }, 0.5 + i * 0.5);
     }
 
     // Exit: story swipe up.
-    tl.fromTo("#d-stage", { y: 0, opacity: 1 }, { y: -170, opacity: 0, duration: 0.15, ease: "power3.in", immediateRender: false }, 3.85);
+    tl.fromTo("#d-stage", { y: 0, opacity: 1 }, { y: -170, opacity: 0, duration: 0.15, ease: "power3.in", immediateRender: false }, 4.35);
 
     window.__timelines["danspot"] = tl;
   </script>

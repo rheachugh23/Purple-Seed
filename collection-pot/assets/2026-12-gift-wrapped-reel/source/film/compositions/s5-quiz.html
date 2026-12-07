@@ -36,13 +36,13 @@
     <div id="q-stage">
       <div id="q-topw" data-layout-ignore><img id="q-top" src="assets/contours/quiz-top.svg" alt="" data-layout-ignore /></div>
       <div id="q-botw" data-layout-ignore><img id="q-bottom" src="assets/contours/quiz-bottom.svg" alt="" data-layout-ignore /></div>
-      <div id="q-ask" class="clip" data-start="0" data-duration="2.5">
+      <div id="q-ask" class="clip" data-start="0" data-duration="3">
         <h1 id="q-head" class="faro"><span class="w">How</span> <span class="w">many</span> <span class="w">times</span><br /><span class="w">did</span> <span class="w">you</span> <span class="w">share</span> <span class="w">your</span><br /><span class="w">bank</span> <span class="w">details?</span></h1>
         <div id="q-p1" class="q-pill caps">A few</div>
         <div id="q-p2" class="q-pill caps">Loads</div>
         <div id="q-p3" class="q-pill caps">Every Pot</div>
       </div>
-      <div id="q-answer" class="clip" data-start="2.5" data-duration="2.5">
+      <div id="q-answer" class="clip" data-start="3" data-duration="3">
         <h1 id="q-nope" class="faro">Not quite.</h1>
         <div id="q-zero" class="faro">0</div>
         <p id="q-sub" class="inter"><span class="ln"><span>One link.</span></span><span class="ln"><span>Everyone chipped in.</span></span></p>
@@ -64,31 +64,31 @@
     tl.fromTo(".q-pill", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out", stagger: 0.06 }, 0.65);
 
     // The tap: A FEW presses in and fills with Gold.
-    tl.fromTo("#q-p1", { scale: 1 }, { scale: 0.94, duration: 0.07, ease: "power2.in", immediateRender: false }, 1.6);
-    tl.fromTo("#q-p1", { backgroundColor: "rgba(249, 185, 16, 0)", color: "#fffcf8" }, { backgroundColor: "rgba(249, 185, 16, 1)", color: "#2f2f32", duration: 0.12, ease: "power2.out", immediateRender: false }, 1.64);
-    tl.fromTo("#q-p1", { scale: 0.94 }, { scale: 1, duration: 0.3, ease: "power3.out", immediateRender: false }, 1.67);
+    tl.fromTo("#q-p1", { scale: 1 }, { scale: 0.94, duration: 0.07, ease: "power2.in", immediateRender: false }, 2.1);
+    tl.fromTo("#q-p1", { backgroundColor: "rgba(249, 185, 16, 0)", color: "#fffcf8" }, { backgroundColor: "rgba(249, 185, 16, 1)", color: "#2f2f32", duration: 0.12, ease: "power2.out", immediateRender: false }, 2.14);
+    tl.fromTo("#q-p1", { scale: 0.94 }, { scale: 1, duration: 0.3, ease: "power3.out", immediateRender: false }, 2.17);
 
     // Blur swap on one stage: the question goes, the answer arrives.
-    tl.fromTo(["#q-head", ".q-pill"], { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(8px)", duration: 0.15, ease: "power2.in", immediateRender: false }, 2.35);
-    tl.fromTo("#q-nope", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, ease: "power2.out" }, 2.5);
+    tl.fromTo(["#q-head", ".q-pill"], { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(8px)", duration: 0.15, ease: "power2.in", immediateRender: false }, 2.85);
+    tl.fromTo("#q-nope", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, ease: "power2.out" }, 3.0);
 
     // The numeral rolls down from the guess to 0, slowing like a slot machine, stopping on the beat (film 16.5 s).
     const zero = document.querySelector("#q-zero");
     const roll = { v: GUESS };
-    tl.fromTo("#q-zero", { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "none" }, 2.62);
-    tl.fromTo(roll, { v: GUESS }, { v: 0, duration: 0.85, ease: "power2.out", onUpdate: () => { zero.textContent = Math.round(roll.v); } }, 2.65);
-    tl.fromTo("#q-zero", { scale: 1.08 }, { scale: 1, duration: 0.35, ease: "power3.out", immediateRender: false }, 3.5);
+    tl.fromTo("#q-zero", { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "none" }, 3.12);
+    tl.fromTo(roll, { v: GUESS }, { v: 0, duration: 0.85, ease: "power2.out", onUpdate: () => { zero.textContent = Math.round(roll.v); } }, 3.15);
+    tl.fromTo("#q-zero", { scale: 1.08 }, { scale: 1, duration: 0.35, ease: "power3.out", immediateRender: false }, 4.0);
 
     // The point, line by line.
-    tl.fromTo("#q-sub .ln > span", { yPercent: 110 }, { yPercent: 0, duration: 0.45, ease: "power4.out", stagger: 0.1 }, 3.0);
+    tl.fromTo("#q-sub .ln > span", { yPercent: 110 }, { yPercent: 0, duration: 0.45, ease: "power4.out", stagger: 0.1 }, 3.35);
 
     // The arcs thump on the kicks.
-    for (let i = 0; i < 8; i++) {
+    for (let i = 0; i < 10; i++) {
       tl.fromTo(["#q-top", "#q-bottom"], { scale: 1.03 }, { scale: 1, duration: 0.42, ease: "power2.out", immediateRender: false }, 1.0 + i * 0.5);
     }
 
     // Exit: story swipe up.
-    tl.fromTo("#q-stage", { y: 0, opacity: 1 }, { y: -170, opacity: 0, duration: 0.15, ease: "power3.in", immediateRender: false }, 4.85);
+    tl.fromTo("#q-stage", { y: 0, opacity: 1 }, { y: -170, opacity: 0, duration: 0.15, ease: "power3.in", immediateRender: false }, 5.85);
 
     window.__timelines["quiz"] = tl;
   </script>

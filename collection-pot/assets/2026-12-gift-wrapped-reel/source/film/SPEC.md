@@ -6,7 +6,7 @@ Script: `../script.md` (v1.1, signed off 7 Dec 2026). Brand: `collection-pot/bra
 GOAL:    An organiser smiles at their own year (12 Pots, zero bank details sent round) and
          remembers "Collection Pot: easy to sort, impossible to forget", then taps CREATE A POT.
 OUTPUT:  HyperFrames, 1080 x 1920, 30 fps. Reel size only.
-TIME:    29.5 s x 30 = 885 frames. Music 120 BPM = 15 frames a beat, 60 frames a bar.
+TIME:    33.5 s x 30 = 1005 frames (was 29.5 s; stretched 7 Dec 2026 for reading time). Music 120 BPM = 15 frames a beat, 60 frames a bar.
          Every cut on the 0.5 s grid (a beat).
 LOOK:    Two worlds.
          Story world (scenes 1-6): ground Work Bash Black #2F2F32, film grain 5% (tiled noise,

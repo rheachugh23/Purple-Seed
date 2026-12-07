@@ -1,0 +1,51 @@
+<template>
+  <style>
+    @font-face { font-family: "Faro Display Lucky"; src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype"); font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; --gold: #f9b910; --black: #2f2f32; --white: #fffcf8; }
+    #root .ground { position: absolute; inset: 0; }
+    #root .grain { position: absolute; inset: 0; background-image: url("assets/textures/grain.png"); background-size: 512px 512px; mix-blend-mode: soft-light; opacity: 0.5; }
+    #root .faro { font-family: "Faro Display Lucky", sans-serif; font-weight: 400; letter-spacing: -0.01em; line-height: 1; }
+    #root .inter { font-family: "Inter CP", sans-serif; letter-spacing: -0.025em; }
+    #root .label { font-family: "Inter CP", sans-serif; font-weight: 600; font-size: 44px; letter-spacing: -0.025em; line-height: 1.1; }
+    #root .caps { font-family: "Inter CP", sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 0.025em; line-height: 1; }
+
+    #f-ground { background: var(--black); }
+    #f-stage { position: absolute; inset: 0; }
+    #f-label { position: absolute; left: 120px; top: 318px; color: var(--gold); }
+    #f-head { position: absolute; left: 120px; top: 384px; width: 800px; color: #78dec2; font-size: 82px; }
+    #root .ln { display: block; overflow: hidden; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+    #root .ln > span { display: block; }
+    #f-card { position: absolute; left: 90px; top: 610px; width: 900px; height: 1150px; border-radius: 44px; overflow: hidden; }
+    #f-clip { position: absolute; left: 0; top: -250px; width: 900px; height: 1600px; object-fit: cover; }
+  </style>
+  <div id="root" data-composition-id="firstpot" data-width="1080" data-height="1920">
+    <div id="f-ground" class="ground"></div>
+    <div id="f-stage">
+      <div id="f-card" data-layout-allow-overflow>
+        <!-- Scene 2 plate: Higgs image-to-video (Seedance 2.5) from the Higgs desk still; its own slow push-in. -->
+        <video id="f-clip" class="clip" src="assets/footage/desk-pushin.mp4" data-start="0" data-duration="3" data-media-start="0.3" muted playsinline></video>
+      </div>
+      <div id="f-label" class="label"><span class="ln"><span>Your first Pot of 2026</span></span></div>
+      <h1 id="f-head" class="faro"><span class="ln"><span>Dan from Finance's</span></span><span class="ln"><span>leaving prezzie</span></span></h1>
+    </div>
+    <div class="grain" data-layout-ignore></div>
+  </div>
+  <script>
+    // Scene clock: 0 = film 2.5 s.
+    const tl = gsap.timeline({ paused: true });
+
+    // Story swipe in: the card rises from below, matching the intro's exit speed.
+    tl.fromTo("#f-card", { y: 520, opacity: 1 }, { y: 0, duration: 0.55, ease: "expo.out" }, 0);
+    // Longer copy: line by line from below the baseline.
+    tl.fromTo("#f-label .ln > span", { yPercent: 110 }, { yPercent: 0, duration: 0.45, ease: "power4.out" }, 0.0);
+    tl.fromTo("#f-head .ln > span", { yPercent: 110 }, { yPercent: 0, duration: 0.5, ease: "power4.out", stagger: 0.08 }, 0.06);
+
+    // Exit: everything slides up and out together.
+    tl.fromTo("#f-stage", { y: 0, opacity: 1 }, { y: -170, opacity: 0, duration: 0.15, ease: "power3.in", immediateRender: false }, 2.85);
+
+    window.__timelines["firstpot"] = tl;
+  </script>
+</template>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Gift-wrapped reel storyboard</title>
+<style>
+/* VOICE: a studio's storyboard handed to a brand team: calm, exact, nothing between them and the frames.
+   IDEA: the frames are the page; each is a card with its still above its words, like a pinned-up board.
+   PICTURE: nine 9:16 stills, as large as the width allows, in film order, grouped by act.
+   COLOUR and TYPE: Collection Pot's Wedding White ground, Work Bash Black ink, Pot of Gold only on act markers. Inter.
+   LAYOUT: modest title, the decisions in one line, then the grid (3 / 2 / 1 columns); notes after the frames. */
+:root{color-scheme:light dark;--bg:light-dark(#fffcf8,#232326);--card:light-dark(#ffffff,#2f2f32);--ink:light-dark(#2f2f32,#fffcf8);--soft:light-dark(#6b6b70,#b9b7b2);--line:light-dark(#ece7df,#3d3d41);--gold:#f9b910}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;margin:0 0 10px;letter-spacing:-0.02em;text-wrap:balance}
+.meta{color:var(--soft);margin:0 0 18px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0;padding:14px 0 0;border-top:1px solid var(--line);font-size:15px}
+.facts b{font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 24px;align-items:start}
+.act{grid-column:1/-1;display:flex;align-items:center;gap:10px;font-weight:600;font-size:20px;margin-top:14px}
+.act::before{content:"";width:22px;height:23px;background:var(--gold);clip-path:path("M14.7 0H6.9C5.3 0 5.1.5 4.7 1.4 4.5 1.9.6 9.4.2 10.2 0 10.6 0 11.1 0 11.6.1 19.2 5.5 22.9 10.8 22.9H10.8C16.1 22.9 21.4 19.2 21.6 11.6 21.6 11.1 21.6 10.6 21.4 10.2 21 9.4 17.1 1.9 16.9 1.4 16.5.5 16.3 0 14.7 0Z")}
+.frame{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px 14px 18px}
+.frame img{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:14px;background:#2f2f32}
+.title{font-weight:600;font-size:18px;margin:14px 2px 0}
+.time{color:var(--soft);font-size:14px;font-variant-numeric:tabular-nums;margin:0 2px 8px;white-space:nowrap}
+.words{margin:0 2px 8px;font-size:15px}
+.sound{margin:0 2px;font-size:14px;color:var(--soft)}
+.sound span{font-weight:600;color:var(--ink);margin-right:4px}
+.notes h2{font-size:24px;margin:0 0 12px;letter-spacing:-0.01em}
+.notes ul{margin:0 0 26px;padding-left:20px;max-width:70ch}
+.notes li{margin:6px 0}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}.frame{max-width:420px;width:100%;justify-self:center}}
+</style>
+</head>
+<body>
+  <header class="band">
+    <h1>Your 2026, gift-wrapped: storyboard</h1>
+    <p class="meta">Collection Pot reel · v1 · 7 December 2026 · one frame per beat, posed in HyperFrames with the real fonts, logo, Chip renders and Pot screens.</p>
+    <p class="facts"><span><b>Format</b> 9:16, 1080 × 1920, 30 fps</span><span><b>Length</b> 29.5 s</span><span><b>Music</b> generated in Higgs, 120 BPM; every cut on a beat</span><span><b>Numbers</b> made up for a fictional organiser; swap in the client's real ones later</span></p>
+  </header>
+  <main class="band grid" style="padding-top:0">
+    <section class="act">Act 1: The year opens</section>
+    <div class="frame">
+      <img src="stills/frame-00-at-2s.png" alt="Frame 01: Intro" loading="lazy" width="1080" height="1920" />
+      <div class="title">01: Intro</div>
+      <div class="time">0.0 to 2.5s</div>
+      <p class="words">The gold Pot drops in and lands with a soft bounce. Pot contours ripple out from it on the downbeat. The standfirst and headline slide in from the right and relax into place.</p>
+      <p class="sound"><span>Sound</span> Music starts as the Pot lands; soft pop.</p>
+    </div>
+    <div class="frame">
+      <img src="stills/frame-01-at-4.5s.png" alt="Frame 02: Your first Pot" loading="lazy" width="1080" height="1920" />
+      <div class="title">02: Your first Pot</div>
+      <div class="time">2.5 to 5.0s</div>
+      <p class="words">Slides up like the next story. The desk still becomes a Higgs clip: a slow push-in on Dan&#x27;s leaving box, cake and glowing phone. Label, then headline, rise line by line.</p>
+      <p class="sound"><span>Sound</span> Card swish.</p>
+    </div>
+    <div class="frame">
+      <img src="stills/frame-02-at-8.5s.png" alt="Frame 03: Dan&#x27;s Pot in numbers" loading="lazy" width="1080" height="1920" />
+      <div class="title">03: Dan&#x27;s Pot in numbers</div>
+      <div class="time">5.0 to 9.0s</div>
+      <p class="words">One line per beat, each number counting up. The real leaver Pot wall drops in at a lean and scrolls slowly. Turquoise and gold contours pulse once per line.</p>
+      <p class="sound"><span>Sound</span> Soft ticks under the counters.</p>
+    </div>
+    <section class="act">Act 2: The numbers</section>
+    <div class="frame">
+      <img src="stills/frame-03-at-12.5s.png" alt="Frame 04: Your top occasions" loading="lazy" width="1080" height="1920" />
+      <div class="title">04: Your top occasions</div>
+      <div class="time">9.0 to 13.0s</div>
+      <p class="words">Rows stagger in, each in its occasion colour. The Pot stacks build up from the bottom, one Pot per Pot run (4, 3, 2, 2, 1). The footer lands last.</p>
+      <p class="sound"><span>Sound</span> A soft pop per Pot, on the beat.</p>
+    </div>
+    <div class="frame">
+      <img src="stills/frame-04-at-15s.png" alt="Frame 05: The quiz" loading="lazy" width="1080" height="1920" />
+      <div class="title">05: The quiz</div>
+      <div class="time">13.0 to 15.5s</div>
+      <p class="words">The question lands and three pills appear. A tap fills A FEW with Gold. Gold contour arcs frame the top and bottom.</p>
+      <p class="sound"><span>Sound</span> Tap.</p>
+    </div>
+    <div class="frame">
+      <img src="stills/frame-05-at-17.5s.png" alt="Frame 06: Not quite" loading="lazy" width="1080" height="1920" />
+      <div class="title">06: Not quite</div>
+      <div class="time">15.5 to 18.0s</div>
+      <p class="words">Same stage: the headline swaps to Not quite. The numeral rolls down from 12 (one per Pot) to 0 and stops on the beat, then the subline lands.</p>
+      <p class="sound"><span>Sound</span> A short &quot;nope&quot; note, the counter roll, a clean stop.</p>
+    </div>
+    <section class="act">Act 3: The payoff</section>
+    <div class="frame">
+      <img src="stills/frame-06-at-21.5s.png" alt="Frame 07: Your top Pot" loading="lazy" width="1080" height="1920" />
+      <div class="title">07: Your top Pot</div>
+      <div class="time">18.0 to 22.0s</div>
+      <p class="words">A gold-foil pack rises and tears open across the top. The card slides out, flips once and settles at a lean, clear of the Gold so pink never touches it.</p>
+      <p class="sound"><span>Sound</span> Foil crinkle, then a card flip.</p>
+    </div>
+    <div class="frame">
+      <img src="stills/frame-07-at-24.5s.png" alt="Frame 08: Sorted" loading="lazy" width="1080" height="1920" />
+      <div class="title">08: Sorted</div>
+      <div class="time">22.0 to 25.0s</div>
+      <p class="words">Colour flood to Gold. Chip opens buried in paperwork (render 98), then match-cuts to render 99: desk clear, cuppa in hand. Sorted. bounces in letter by letter.</p>
+      <p class="sound"><span>Sound</span> The music drops out for half a beat, then a warm ding.</p>
+    </div>
+    <div class="frame">
+      <img src="stills/frame-08-at-29.3s.png" alt="Frame 09: End card" loading="lazy" width="1080" height="1920" />
+      <div class="title">09: End card</div>
+      <div class="time">25.0 to 29.5s</div>
+      <p class="words">The promise rises line by line. The Pot bounces, flips and lands in the logo&#x27;s O, then the letters reveal. CREATE A POT and the URL land, and Chip pokes his head up and winks.</p>
+      <p class="sound"><span>Sound</span> Pop as the Pot lands; the track ends on a clean button at 29.5 s.</p>
+    </div>
+  </main>
+  <section class="band notes">
+    <h2>Changed from the script</h2>
+    <ul>
+      <li>Frame 01: the headline sits above the Pot, so the words stay in the band that TikTok and Reels leave clear.</li>
+      <li>Frame 03: the leaver Pot wall is a leaning card under the stats, not a dimmed background behind them.</li>
+      <li>Frame 04: stacks of Pots, one per Pot run, fill the lower half and show the counts at a glance.</li>
+      <li>Frame 07: the card pops out of a gold-foil pack, with a gap between them so pink never sits on Gold.</li>
+    </ul>
+    <h2>What the stills can't show</h2>
+    <ul>
+      <li>The Pot contours pulse with the kick drum: our take on Wrapped 2026's audio-reactive visuals.</li>
+      <li>Frame 02's still is the first frame of the Higgs clip; the clip itself is made after sign-off.</li>
+      <li>Chip only moves as a whole render (pop-in, one settle bob, a 10° lean at most). He's never AI-generated or AI-animated.</li>
+      <li>All words sit inside the reels safe band (288 to 1248 px down; 120 to 888 px across, 780 px below 840 px down).</li>
+    </ul>
+  </section>
+</body>
+</html>

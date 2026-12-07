@@ -1,0 +1,74 @@
+<template>
+  <style>
+    @font-face { font-family: "Faro Display Lucky"; src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype"); font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: block; }
+    @font-face { font-family: "Inter CP"; src: url("assets/fonts/inter-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; --gold: #f9b910; --black: #2f2f32; --white: #fffcf8; }
+    #root .ground { position: absolute; inset: 0; }
+    #root .grain { position: absolute; inset: 0; background-image: url("assets/textures/grain.png"); background-size: 512px 512px; mix-blend-mode: soft-light; opacity: 0.5; }
+    #root .faro { font-family: "Faro Display Lucky", sans-serif; font-weight: 400; letter-spacing: -0.01em; line-height: 1; }
+    #root .inter { font-family: "Inter CP", sans-serif; letter-spacing: -0.025em; }
+    #root .label { font-family: "Inter CP", sans-serif; font-weight: 600; font-size: 44px; letter-spacing: -0.025em; line-height: 1.1; }
+    #root .caps { font-family: "Inter CP", sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 0.025em; line-height: 1; }
+
+    #d-ground { background: var(--black); }
+    #d-stage { position: absolute; inset: 0; }
+    #d-terrain { position: absolute; inset: 0; transform-origin: 860px 1560px; }
+    #d-contours { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 860px 1560px; }
+    #d-lines { position: absolute; left: 120px; top: 318px; width: 780px; color: var(--white); font-size: 96px; }
+    #d-lines .n { color: var(--gold); }
+    #d-lines p { margin: 0 0 10px 0; }
+    #d-card { position: absolute; left: 190px; top: 860px; width: 700px; height: 920px; border-radius: 32px; overflow: hidden; background: var(--white); box-shadow: 0 24px 60px rgba(10, 10, 10, 0.45); transform-origin: 50% 100%; }
+    #d-wall { position: absolute; left: 0; top: 0; width: 700px; height: auto; transform-origin: 50% 0; }
+  </style>
+  <div id="root" data-composition-id="danspot" data-width="1080" data-height="1920">
+    <div id="d-ground" class="ground"></div>
+    <div id="d-stage">
+      <div id="d-terrain" data-layout-ignore>
+        <img id="d-contours" src="assets/contours/leaving.svg" alt="" data-layout-ignore />
+      </div>
+      <div id="d-card" data-layout-allow-overflow>
+        <img id="d-wall" src="assets/pots/leaver-pot-wall.jpg" alt="" />
+      </div>
+      <div id="d-lines" class="faro">
+        <p id="d-l1"><span class="n" id="d-n1">23</span> messages.</p>
+        <p id="d-l2"><span class="n" id="d-n2">9</span> GIFs.</p>
+        <p id="d-l3"><span class="n">1</span> very emotional<br />leaving do.</p>
+      </div>
+    </div>
+    <div class="grain" data-layout-ignore></div>
+  </div>
+  <script>
+    // Scene clock: 0 = film 5.0 s.
+    const tl = gsap.timeline({ paused: true });
+    const N1 = 23, N2 = 9; // made-up numbers (swap for the client's)
+
+    // The terrain rises from the bottom right with the swipe.
+    tl.fromTo("#d-terrain", { y: 420, opacity: 0.5 }, { y: 0, opacity: 1, duration: 0.7, ease: "expo.out" }, 0);
+
+    // One line per beat, each blurring in whole while its number counts up.
+    const lines = ["#d-l1", "#d-l2", "#d-l3"];
+    lines.forEach((sel, i) => {
+      tl.fromTo(sel, { opacity: i === 0 ? 0.3 : 0, y: 60, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out" }, i * 0.5);
+    });
+    const c1 = { v: 0 }, c2 = { v: 0 };
+    const n1 = document.querySelector("#d-n1"), n2 = document.querySelector("#d-n2");
+    tl.fromTo(c1, { v: 0 }, { v: N1, duration: 0.45, ease: "power2.out", onUpdate: () => { n1.textContent = Math.round(c1.v); } }, 0.02);
+    tl.fromTo(c2, { v: 0 }, { v: N2, duration: 0.4, ease: "power2.out", immediateRender: false, onUpdate: () => { n2.textContent = Math.round(c2.v); } }, 0.52);
+
+    // The leaver Pot wall drops in like a dropped Polaroid, leaning 4 degrees, then the wall scrolls.
+    tl.fromTo("#d-card", { y: 1150, rotation: 14 }, { y: 0, rotation: 4, duration: 0.7, ease: "expo.out" }, 1.5);
+    tl.fromTo("#d-wall", { scale: 1.12, y: 0 }, { scale: 1.12, y: -96, duration: 2.5, ease: "sine.inOut" }, 1.85);
+
+    // The terrain thumps on each kick (+3%, then settles).
+    for (let i = 0; i < 8; i++) {
+      tl.fromTo("#d-contours", { scale: 1.03 }, { scale: 1, duration: 0.42, ease: "power2.out", immediateRender: false }, 0.5 + i * 0.5);
+    }
+
+    // Exit: story swipe up.
+    tl.fromTo("#d-stage", { y: 0, opacity: 1 }, { y: -170, opacity: 0, duration: 0.15, ease: "power3.in", immediateRender: false }, 4.35);
+
+    window.__timelines["danspot"] = tl;
+  </script>
+</template>

@@ -1,0 +1,32 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    #pg-bar { position: absolute; left: 60px; right: 60px; top: 96px; height: 6px; display: flex; gap: 10px; }
+    .pg-seg { position: relative; flex: 1; height: 6px; border-radius: 3px; overflow: hidden; background: rgba(255, 252, 248, 0.3); }
+    .pg-fill { position: absolute; inset: 0; border-radius: 3px; background: #fffcf8; transform-origin: 0 50%; }
+  </style>
+  <div id="root" data-composition-id="progress" data-width="1080" data-height="1920">
+    <div id="pg-bar" data-layout-ignore>
+      <div class="pg-seg"><div class="pg-fill" id="pg-1"></div></div>
+      <div class="pg-seg"><div class="pg-fill" id="pg-2"></div></div>
+      <div class="pg-seg"><div class="pg-fill" id="pg-3"></div></div>
+      <div class="pg-seg"><div class="pg-fill" id="pg-4"></div></div>
+      <div class="pg-seg"><div class="pg-fill" id="pg-5"></div></div>
+      <div class="pg-seg"><div class="pg-fill" id="pg-6"></div></div>
+      <div class="pg-seg"><div class="pg-fill" id="pg-7"></div></div>
+      <div class="pg-seg"><div class="pg-fill" id="pg-8"></div></div>
+    </div>
+  </div>
+  <script>
+    // One tick per scene; each fills at constant speed while its scene plays.
+    const cuts = [0, 2.5, 5.5, 10, 15, 21, 26, 29, 33.5];
+    const tl = gsap.timeline({ paused: true });
+    for (let i = 0; i < 8; i++) {
+      tl.fromTo("#pg-" + (i + 1), { scaleX: 0 }, { scaleX: 1, duration: cuts[i + 1] - cuts[i], ease: "none" }, cuts[i]);
+    }
+    // Scenes 7 and 8 are on Gold: the ticks turn Work Bash Black once the flood has passed them.
+    tl.set(".pg-seg", { backgroundColor: "rgba(47, 47, 50, 0.22)" }, 26.3);
+    tl.set(".pg-fill", { backgroundColor: "#2f2f32" }, 26.3);
+    window.__timelines["progress"] = tl;
+  </script>
+</template>

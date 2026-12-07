@@ -1,0 +1,121 @@
+<!doctype html>
+<html
+  lang="en"
+  data-resolution="portrait"
+  data-composition-variables='[
+    {"id":"gold","type":"color","label":"Pot of Gold","default":"#F9B910"},
+    {"id":"black","type":"color","label":"Work Bash Black","default":"#2F2F32"},
+    {"id":"white","type":"color","label":"Wedding White","default":"#FFFCF8"}
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Class gift from home: Christmas Reel</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      :root {
+        --gold: #f9b910;
+        --black: #2f2f32;
+        --white: #fffcf8;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #000;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="28.5"
+      data-width="1080"
+      data-height="1920"
+    >
+      <!-- Act 1: the old way, as stacked split screens -->
+      <div id="s01" data-composition-id="s01" data-composition-src="compositions/s01-split-cash.html"
+        data-start="0" data-duration="2.5" data-track-index="0" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+      <div id="s02" data-composition-id="s02" data-composition-src="compositions/s02-split-shops.html"
+        data-start="2.5" data-duration="2.5" data-track-index="0" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+      <div id="s03" data-composition-id="s03" data-composition-src="compositions/s03-split-sofa.html"
+        data-start="5" data-duration="2" data-track-index="0" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+      <!-- Act 2: the new way and the reveal -->
+      <div id="s04" data-composition-id="s04" data-composition-src="compositions/s04-sorted-sofa.html"
+        data-start="7" data-duration="3" data-track-index="0" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+      <div id="s05" data-composition-id="s05" data-composition-src="compositions/s05-reveal.html"
+        data-start="10" data-duration="2.5" data-track-index="0" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+      <!-- Act 3: the four steps -->
+      <div id="s06" data-composition-id="s06" data-composition-src="compositions/s06-step1-pot.html"
+        data-start="12.15" data-duration="2.85" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+      <div id="s07" data-composition-id="s07" data-composition-src="compositions/s07-step2-split.html"
+        data-start="15" data-duration="2.5" data-track-index="0" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+      <div id="s08" data-composition-id="s08" data-composition-src="compositions/s08-step3-cards.html"
+        data-start="17.5" data-duration="3" data-track-index="0" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+      <div id="s09" data-composition-id="s09" data-composition-src="compositions/s09-step4-print.html"
+        data-start="20.15" data-duration="2.85" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+      <!-- Act 4: payoff and sign-off -->
+      <div id="s10" data-composition-id="s10" data-composition-src="compositions/s10-payoff.html"
+        data-start="23" data-duration="2.5" data-track-index="0" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+      <div id="s11" data-composition-id="s11" data-composition-src="compositions/s11-end-card.html"
+        data-start="25.15" data-duration="3.35" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+
+      <!-- Music bed: warm festive pop, sparse for the old way, opening up at the new way -->
+      <audio id="bgm" class="clip" src="assets/music/bed.mp3" data-start="0" data-duration="28.5" data-track-index="5" data-volume="0.8" data-fade-out="0.8"
+        data-fx-chain="{&quot;version&quot;:1,&quot;nodes&quot;:[{&quot;type&quot;:&quot;lowpass&quot;,&quot;id&quot;:&quot;lp&quot;,&quot;label&quot;:&quot;Old way sounds muffled, opens at the new way&quot;,&quot;params&quot;:{&quot;frequency&quot;:18000}},{&quot;type&quot;:&quot;limiter&quot;,&quot;id&quot;:&quot;lim&quot;,&quot;label&quot;:&quot;No clipping&quot;,&quot;params&quot;:{&quot;limit&quot;:-1}}]}"
+        data-automation="{&quot;version&quot;:1,&quot;lanes&quot;:[{&quot;target&quot;:&quot;volume&quot;,&quot;points&quot;:[{&quot;t&quot;:0,&quot;v&quot;:0.7},{&quot;t&quot;:4.9,&quot;v&quot;:0.7},{&quot;t&quot;:5.15,&quot;v&quot;:0.25},{&quot;t&quot;:6.9,&quot;v&quot;:0.25},{&quot;t&quot;:7.25,&quot;v&quot;:1.0},{&quot;t&quot;:28.5,&quot;v&quot;:1.0}]},{&quot;target&quot;:&quot;fx.lp.frequency&quot;,&quot;points&quot;:[{&quot;t&quot;:0,&quot;v&quot;:1300},{&quot;t&quot;:6.9,&quot;v&quot;:1300},{&quot;t&quot;:7.35,&quot;v&quot;:18000},{&quot;t&quot;:28.5,&quot;v&quot;:18000}]}]}"></audio>
+
+      <!-- Sound on visible actions (two lanes so overlapping hits never share one) -->
+      <audio id="sfx-coins" class="clip" src="assets/sfx/coins.mp3" data-start="0.45" data-duration="1.5" data-track-index="6" data-volume="0.8"></audio>
+      <audio id="sfx-buzz" class="clip" src="assets/sfx/phone-buzz.mp3" data-start="0.95" data-duration="1.5" data-track-index="7" data-volume="0.55"></audio>
+      <audio id="sfx-street" class="clip" src="assets/sfx/street.mp3" data-start="2.45" data-duration="2.6" data-track-index="6" data-volume="0.55" data-fade-in="0.15" data-fade-out="0.3"></audio>
+      <audio id="sfx-whoosh-expand" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="6.95" data-duration="0.57" data-track-index="6" data-volume="0.5"></audio>
+      <audio id="sfx-pop-line1" class="clip" src="assets/sfx/pop.mp3" data-start="7.25" data-duration="0.72" data-track-index="7" data-volume="0.65"></audio>
+      <audio id="sfx-pop-line2" class="clip" src="assets/sfx/pop.mp3" data-start="7.95" data-duration="0.65" data-track-index="6" data-volume="0.65" data-playback-rate="1.1"></audio>
+      <audio id="sfx-pop-aside" class="clip" src="assets/sfx/pop.mp3" data-start="8.5" data-duration="0.57" data-track-index="7" data-volume="0.75" data-playback-rate="1.25"></audio>
+      <audio id="sfx-whoosh-match" class="clip" src="assets/sfx/whoosh.mp3" data-start="9.92" data-duration="0.57" data-track-index="6" data-volume="0.5"></audio>
+      <audio id="sfx-sparkle-reveal" class="clip" src="assets/sfx/sparkle.mp3" data-start="10.4" data-duration="1.8" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="sfx-whoosh-pot1" class="clip" src="assets/sfx/whoosh.mp3" data-start="12.1" data-duration="0.57" data-track-index="6" data-volume="0.5" data-playback-rate="0.9"></audio>
+      <audio id="sfx-pop-tile1" class="clip" src="assets/sfx/pop.mp3" data-start="12.7" data-duration="0.72" data-track-index="7" data-volume="0.55"></audio>
+      <audio id="sfx-pop-tile2" class="clip" src="assets/sfx/pop.mp3" data-start="12.85" data-duration="0.64" data-track-index="6" data-volume="0.55" data-playback-rate="1.12"></audio>
+      <audio id="sfx-pop-tile3" class="clip" src="assets/sfx/pop.mp3" data-start="13.0" data-duration="0.57" data-track-index="8" data-volume="0.55" data-playback-rate="1.25"></audio>
+      <audio id="sfx-whoosh-split" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="15.55" data-duration="0.57" data-track-index="6" data-volume="0.5" data-playback-rate="0.95"></audio>
+      <audio id="sfx-pop-split" class="clip" src="assets/sfx/pop.mp3" data-start="15.85" data-duration="0.72" data-track-index="7" data-volume="0.7" data-playback-rate="0.9"></audio>
+      <audio id="sfx-pop-label1" class="clip" src="assets/sfx/pop.mp3" data-start="18.0" data-duration="0.65" data-track-index="6" data-volume="0.5" data-playback-rate="1.1"></audio>
+      <audio id="sfx-pop-label2" class="clip" src="assets/sfx/pop.mp3" data-start="18.6" data-duration="0.6" data-track-index="7" data-volume="0.5" data-playback-rate="1.2"></audio>
+      <audio id="sfx-pop-label3" class="clip" src="assets/sfx/pop.mp3" data-start="19.2" data-duration="0.53" data-track-index="6" data-volume="0.5" data-playback-rate="1.35"></audio>
+      <audio id="sfx-whoosh-pot2" class="clip" src="assets/sfx/whoosh.mp3" data-start="20.1" data-duration="0.57" data-track-index="7" data-volume="0.5" data-playback-rate="0.85"></audio>
+      <audio id="sfx-paper" class="clip" src="assets/sfx/paper.mp3" data-start="20.6" data-duration="1.5" data-track-index="6" data-volume="0.7"></audio>
+      <audio id="sfx-pop-simple" class="clip" src="assets/sfx/pop.mp3" data-start="21.8" data-duration="0.72" data-track-index="7" data-volume="0.8"></audio>
+      <audio id="sfx-riser" class="clip" src="assets/sfx/riser.mp3" data-start="22.06" data-duration="3.6" data-track-index="8" data-volume="0.45" data-fade-out="0.15"></audio>
+      <audio id="sfx-sparkle-card" class="clip" src="assets/sfx/sparkle.mp3" data-start="23.45" data-duration="1.6" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-whoosh-pot3" class="clip" src="assets/sfx/whoosh.mp3" data-start="25.1" data-duration="0.57" data-track-index="7" data-volume="0.5" data-playback-rate="0.8"></audio>
+      <audio id="sfx-sparkle-end" class="clip" src="assets/sfx/sparkle.mp3" data-start="25.85" data-duration="1.8" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-pop-cta" class="clip" src="assets/sfx/pop.mp3" data-start="26.3" data-duration="0.72" data-track-index="7" data-volume="0.8" data-playback-rate="0.9"></audio>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

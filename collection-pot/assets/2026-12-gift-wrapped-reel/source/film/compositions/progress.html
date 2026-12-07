@@ -24,9 +24,9 @@
     for (let i = 0; i < 8; i++) {
       tl.fromTo("#pg-" + (i + 1), { scaleX: 0 }, { scaleX: 1, duration: cuts[i + 1] - cuts[i], ease: "none" }, cuts[i]);
     }
-    // Scenes 7 and 8 are on Gold: the ticks turn Work Bash Black.
-    tl.set(".pg-seg", { backgroundColor: "rgba(47, 47, 50, 0.22)" }, 22);
-    tl.set(".pg-fill", { backgroundColor: "#2f2f32" }, 22);
+    // Scenes 7 and 8 are on Gold: the ticks turn Work Bash Black once the flood has passed them.
+    tl.set(".pg-seg", { backgroundColor: "rgba(47, 47, 50, 0.22)" }, 22.3);
+    tl.set(".pg-fill", { backgroundColor: "#2f2f32" }, 22.3);
     window.__timelines["progress"] = tl;
   </script>
 </template>

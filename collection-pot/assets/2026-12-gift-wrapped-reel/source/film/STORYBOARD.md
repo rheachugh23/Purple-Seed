@@ -9,7 +9,7 @@ audience: group-gift organisers on Instagram Reels and TikTok, UK
 # Storyboard: Your 2026, gift-wrapped
 
 Board: `boards/storyboard.html` (stills in `boards/stills/`). Script: `../script.md`. Spec: `SPEC.md`.
-Posed film: `boards/.posed.html` (copy it over `index.html` once the board is approved).
+Built film: `index.html` and `compositions/` (approved 7 Dec 2026). Render: `../../export/gift-wrapped-reel_1080x1920.mp4`. Review: `REVIEW.md`.
 
 ## Frame 1: Intro (0-2.5s)
 

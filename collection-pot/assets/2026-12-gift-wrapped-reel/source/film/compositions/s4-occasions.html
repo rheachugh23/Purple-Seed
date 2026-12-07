@@ -23,11 +23,12 @@
     .o-stack { width: 112px; display: flex; flex-direction: column-reverse; align-items: center; gap: 12px; }
     .o-pot { width: 104px; height: 108px; display: block; }
     #o-foot { position: absolute; left: 120px; top: 896px; width: 660px; color: var(--white); font-size: 44px; font-weight: 400; }
-
+    #o-stage { position: absolute; inset: 0; }
+    #o-foot .w { display: inline-block; }
   </style>
   <div id="root" data-composition-id="occasions" data-width="1080" data-height="1920">
     <div id="o-ground" class="ground"></div>
-    <div class="grain" data-layout-ignore></div>
+        <div id="o-stage">
     <div id="o-label" class="label">Your top occasions</div>
     <div id="o-list">
       <div class="o-row" id="o-row1" style="--tint: #78dec2">
@@ -53,10 +54,28 @@
       <div class="o-stack" id="o-stack4"><svg class="o-pot" viewBox="0 0 50 52" aria-hidden="true"><path d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z" fill="#cfb0f0"/></svg><svg class="o-pot" viewBox="0 0 50 52" aria-hidden="true"><path d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z" fill="#cfb0f0"/></svg></div>
       <div class="o-stack" id="o-stack5"><svg class="o-pot" viewBox="0 0 50 52" aria-hidden="true"><path d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z" fill="#a3def5"/></svg></div>
     </div>
-    <p id="o-foot" class="inter"><span style="color: var(--gold); font-weight: 600">12 Pots.</span> That's a lot of cake.</p>
+    <p id="o-foot" class="inter"><span class="w" style="color: var(--gold); font-weight: 600">12 Pots.</span> <span class="w">That's</span> <span class="w">a</span> <span class="w">lot</span> <span class="w">of</span> <span class="w">cake.</span></p>
+    </div>
+    <div class="grain" data-layout-ignore></div>
   </div>
   <script>
+    // Scene clock: 0 = film 9.0 s.
     const tl = gsap.timeline({ paused: true });
+
+    // Swipe in: label and the ranked rows, 60 ms apart.
+    tl.fromTo("#o-label", { opacity: 0.3, y: 140 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 0);
+    tl.fromTo(".o-row", { opacity: 0.25, y: 160 }, { opacity: 1, y: 0, duration: 0.55, ease: "expo.out", stagger: 0.06 }, 0.03);
+
+    // The Pots stack up, one column per half-beat (4, 3, 2, 2, 1), each Pot dropping onto the last.
+    for (let c = 1; c <= 5; c++) {
+      tl.fromTo("#o-stack" + c + " .o-pot", { opacity: 0, y: -150 }, { opacity: 1, y: 0, duration: 0.32, ease: "power4.out", stagger: 0.06 }, 0.5 + (c - 1) * 0.25);
+    }
+
+    // The punchline, word by word (blur in, no movement).
+    tl.fromTo("#o-foot .w", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power2.out", stagger: 0.067 }, 1.75);
+
+    // Exit: story swipe up.
+    tl.fromTo("#o-stage", { y: 0, opacity: 1 }, { y: -170, opacity: 0, duration: 0.15, ease: "power3.in", immediateRender: false }, 3.85);
 
     window.__timelines["occasions"] = tl;
   </script>

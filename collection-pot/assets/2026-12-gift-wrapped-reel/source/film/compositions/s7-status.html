@@ -12,25 +12,55 @@
     #root .label { font-family: "Inter CP", sans-serif; font-weight: 600; font-size: 44px; letter-spacing: -0.025em; line-height: 1.1; }
     #root .caps { font-family: "Inter CP", sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 0.025em; line-height: 1; }
 
-    #s-ground { background: var(--gold); }
+    #s-ground { background: var(--black); }
+    #s-flood { position: absolute; left: 0; top: 0; width: 1080px; height: 2000px; background: var(--gold); clip-path: polygon(0 36px, 5% 0px, 10% 36px, 15% 0px, 20% 36px, 25% 0px, 30% 36px, 35% 0px, 40% 36px, 45% 0px, 50% 36px, 55% 0px, 60% 36px, 65% 0px, 70% 36px, 75% 0px, 80% 36px, 85% 0px, 90% 36px, 95% 0px, 100% 36px, 100% 100%, 0 100%); }
+    #s-stage { position: absolute; inset: 0; }
     #s-label { position: absolute; left: 192px; right: 192px; top: 318px; text-align: center; color: var(--black); }
     #s-word { position: absolute; left: 192px; right: 192px; top: 400px; text-align: center; color: var(--black); font-size: 180px; letter-spacing: 0.03em; }
-    .s-ch { display: inline-block; transform: translateY(var(--y)) rotate(var(--r)); }
-    #s-chip { position: absolute; left: -150px; top: 560px; width: 1380px; height: 1031px; }
+    .s-ch { display: inline-block; }
+    #s-chip { position: absolute; left: -150px; top: 560px; width: 1380px; height: 1031px; transform-origin: 50% 100%; }
     #s-chip img { position: absolute; inset: 0; width: 1380px; height: 1031px; }
-
   </style>
   <div id="root" data-composition-id="status" data-width="1080" data-height="1920">
     <div id="s-ground" class="ground"></div>
-    <div id="s-chip" data-layout-allow-overflow>
-      <img id="s-chip-admin" src="assets/chip/chip-gifting-admin.png" alt="" style="opacity: 0" />
-      <img id="s-chip-sorted" src="assets/chip/chip-gifting-sorted.png" alt="" />
+    <div id="s-flood" data-layout-ignore></div>
+    <div id="s-stage">
+      <!-- 3D Chip: official renders 98 (admin) and 99 (sorted), whole-render moves only, on Gold only. -->
+      <div id="s-chip" data-layout-allow-overflow>
+        <img id="s-chip-admin" src="assets/chip/chip-gifting-admin.png" alt="" />
+        <img id="s-chip-sorted" src="assets/chip/chip-gifting-sorted.png" alt="" />
+      </div>
+      <div id="s-label" class="label">Your gifting status</div>
+      <h1 id="s-word" class="faro" data-layout-allow-overflow data-layout-allow-overlap><span class="s-ch" data-r="-6" data-y="0">S</span><span class="s-ch" data-r="5" data-y="-16">o</span><span class="s-ch" data-r="-3" data-y="8">r</span><span class="s-ch" data-r="6" data-y="-10">t</span><span class="s-ch" data-r="-4" data-y="6">e</span><span class="s-ch" data-r="7" data-y="-12">d</span><span class="s-ch" data-r="0" data-y="0">.</span></h1>
     </div>
-    <div id="s-label" class="label">Your gifting status</div>
-    <h1 id="s-word" class="faro" data-layout-allow-overflow><span class="s-ch" style="--r:-6deg; --y:0px">S</span><span class="s-ch" style="--r:5deg; --y:-16px">o</span><span class="s-ch" style="--r:-3deg; --y:8px">r</span><span class="s-ch" style="--r:6deg; --y:-10px">t</span><span class="s-ch" style="--r:-4deg; --y:6px">e</span><span class="s-ch" style="--r:7deg; --y:-12px">d</span><span class="s-ch" style="--r:0deg; --y:0px">.</span></h1>
   </div>
   <script>
+    // Scene clock: 0 = film 22.0 s. The music dips for half a beat before the hit at 0.75 (film 22.75 s).
     const tl = gsap.timeline({ paused: true });
+
+    // Colour flood: the top Pot's gold pack rises into the whole ground.
+    tl.fromTo("#s-flood", { y: 1325 }, { y: -80, duration: 0.4, ease: "power2.inOut" }, 0);
+
+    // Chip, mid-admin (render 98), pops in once the ground is gold.
+    tl.set("#s-chip-sorted", { opacity: 0 }, 0);
+    tl.set("#s-chip-admin", { opacity: 1 }, 0);
+    tl.fromTo("#s-chip", { opacity: 0, y: 70, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.42, ease: "back.out(1.4)" }, 0.3);
+    tl.fromTo("#s-label", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power2.out" }, 0.35);
+
+    // The hit: match cut to Chip sorted (render 99), one settle bob.
+    tl.set("#s-chip-admin", { opacity: 0 }, 0.75);
+    tl.set("#s-chip-sorted", { opacity: 1 }, 0.75);
+    tl.fromTo("#s-chip", { y: -16 }, { y: 0, duration: 0.4, ease: "power2.out", immediateRender: false }, 0.75);
+
+    // "Sorted." in the expressive setting: each letter bounces in and lands tilted.
+    document.querySelectorAll("#s-word .s-ch").forEach((el, i) => {
+      const r = +el.dataset.r, y = +el.dataset.y;
+      tl.fromTo(el, { opacity: 0, y: y - 150, rotation: 0, scale: 0.6 }, { opacity: 1, y: y, rotation: r, scale: 1, duration: 0.5, ease: "back.out(2.2)" }, 0.75 + i * 0.06);
+    });
+
+    // Exit: blur swap on one stage (the ground stays gold); Chip sinks out of frame.
+    tl.fromTo(["#s-label", "#s-word"], { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(8px)", duration: 0.15, ease: "power2.in", immediateRender: false }, 2.85);
+    tl.fromTo("#s-chip", { y: 0, opacity: 1 }, { y: 300, opacity: 0, duration: 0.17, ease: "power3.in", immediateRender: false }, 2.83);
 
     window.__timelines["status"] = tl;
   </script>

@@ -131,6 +131,7 @@ Cuts land on a 0.5 s grid, so every cut falls on the beat at 120 BPM. Between ca
 
 - **Music:** generated in Higgs. Around 120 BPM, warm and bright but laid-back (calm, cool, collected, not frantic). Think mellow disco-house: rolling bass, soft claps, Rhodes chords, one clean button ending. The kick drives the Pot contours.
 - **SFX:** pop (Pot lands), swish (card change), ticks (counters), tap (quiz pick), foil crinkle and card flip, ding ("Sorted."). All soft; nothing harsh.
+  - *As built:* the foil crinkle is a short whoosh, the ding is a soft low impact under the half-beat music dip, and the "nope" note is dropped. See `film/REVIEW.md`.
 - **No voiceover.** Wrapped is read, not narrated, and Chip doesn't talk.
 
 ## Higgs prompt (scene 2 clip)

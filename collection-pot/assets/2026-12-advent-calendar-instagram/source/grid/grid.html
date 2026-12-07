@@ -397,7 +397,7 @@ function bgNumber(p, T) {
   if (!p.open) return "";
   const c = kindOf(p, T).num;
   return isWarm(p)
-    ? `<div class="num" style="color:${c}"><small>WARM-UP</small><b>${p.d.split(" ")[0]}</b><small class="after">DEC</small></div>`
+    ? `<div class="num" style="color:${c}"><small>BONUS</small><svg viewBox="0 0 33.88 35" style="width:44px;height:45.4px;margin-top:4px"><use href="#pot" fill="${GOLD}"/></svg></div>`
     : `<div class="num" style="color:${c}"><small>DOOR</small><b>${p.id}</b></div>`;
 }
 function tile(p, T) {

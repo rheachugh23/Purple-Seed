@@ -44,23 +44,37 @@ def tag(sid):
     return {"w1": "W1", "w2": "W2", "w3": "W3"}.get(sid, sid.replace("door-", ""))
 
 
+# Launch moved: Bonus 1, Bonus 2 and Door 01 go out together on launch day, with a launch Story.
+LAUNCH = "Launch day (Tue 8 or Wed 9 Dec)"
+SHOW = {"W1": "B1", "W2": "B2", "W3": "Story"}
+posts["w3"]["title"] = "Our advent calendar opens today"
+posts["w3"]["eyebrow"] = "LAUNCH STORY · LAUNCH DAY · STORY ONLY"
+posts["w3"]["idea"] = "Owns the late start with a joke on launch day. It lives in Stories, so the feed stays at exactly 15 posts."
+posts["w3"]["items"] = ["“Our advent calendar opens today.”", "“Yes, we know what the date is. Fashionably late, like Dave from Sales’ tenner.”",
+                        "Door 01, closed, with a tag: “Tap to open”, and a link sticker to the Door 01 post."]
+posts["w3"]["meta"] = [["FOR", "Everyone"], ["STICKER", "Link sticker: “Door 01 is open”"], ["CALL TO ACTION", "Tap through to Door 01"]]
+posts["w3"]["notes"] = "Introduces Dave from Sales, the running joke: always late with his tenner, illegible on cards. He returns in Doors 05, 06 and 08. Chip 2 (Christmas chilling with gift) sits on the White snow."
+posts["door-01"]["eyebrow"] = posts["door-01"]["eyebrow"].replace("MON 7 DEC", "LAUNCH DAY")
+
+
 # ---------- calendar table ----------
 order = ["w1", "w2", "w3"] + [f"door-{n:02d}" for n in range(1, 14)]
 dates = {r[0]: r[1] for r in C["rows"]}
+dates.update({"W1": LAUNCH, "W2": LAUNCH, "W3": LAUNCH, "01": LAUNCH})
 cal = ["| # | Date | Post | Format | Cover tile | For | Pot feature | Chip render |",
        "|---|---|---|---|---|---|---|---|"]
 for sid in order:
     p = posts[sid]
     meta = dict(p["meta"])
     feat = meta.get("POT FEATURE", meta.get("STICKER", ""))
-    cal.append(f"| {tag(sid)} | {dates[tag(sid)]} | {p['title']} | {fmt(p)} | {cover(sid)} | {meta.get('FOR', '')} | {feat} | {CHIP[sid]} |")
+    cal.append(f"| {SHOW.get(tag(sid), tag(sid))} | {dates[tag(sid)]} | {p['title']} | {fmt(p)} | {cover(sid)} | {meta.get('FOR', '')} | {feat} | {CHIP[sid]} |")
 
 # ---------- post briefs ----------
 briefs = []
 for sid in order:
     p = posts[sid]
     meta = p["meta"]
-    name = {"w1": "Warm-up 1", "w2": "Warm-up 2", "w3": "Teaser Story"}.get(sid, "Door " + tag(sid))
+    name = {"w1": "Bonus 1", "w2": "Bonus 2", "w3": "Launch Story"}.get(sid, "Door " + tag(sid))
     head = f"### {name} · {dates[tag(sid)]} · {p['title']}"
     lines = [head, "",
              f"**Format:** {fmt(p)} · **Cover:** {cover(sid)} · **Chip:** {CHIP[sid]} · **For:** {dict(meta).get('FOR', '')}", "",
@@ -81,8 +95,8 @@ for sid in order:
 md = f"""# Chip’s Advent Pot · Instagram, December 2026
 
 **Client:** Collection Pot · **Channel:** Instagram feed and Stories · **Run:** Thu 3 Dec to Thu 31 Dec 2026
-**Status:** concept, content calendar and look approved by the client. Look: **Black + White tiles, Gold doors**.
-**Still to do:** Stories calendar, captions and hashtags, production.
+**Status:** concept, content calendar and look approved by the client. Look: **Black + White tiles, Gold doors**. All statics, carousels, Reel covers and the launch Story are produced: see [`production/`](production/).
+**Still to do:** the five Reels (video), captions and hashtags, and the Stories calendar.
 
 > **Behind every door: one December headache, sorted.**
 
@@ -106,7 +120,7 @@ md = f"""# Chip’s Advent Pot · Instagram, December 2026
 
 ## 1. The campaign in brief
 
-- **What:** an advent calendar built on the Instagram grid. A new door every other day from Mon 7 Dec to Thu 31 Dec (13 doors), plus two warm-up posts and a teaser Story. Every feed post is one door. By New Year’s Eve, the profile grid is the finished calendar.
+- **What:** an advent calendar built on the Instagram grid. 13 doors from launch day to Thu 31 Dec, plus two bonus posts and a launch Story. Every feed post is one door. By New Year’s Eve, the profile grid is the finished calendar.
 - **Why:** December is packed with group-gifting moments: teacher gifts, office whip-rounds, team cards and last-minute presents. Each one is a reason to set up a Pot.
 - **Objectives** (proposed):
   1. Show the whole product, one feature per door, without hard selling every day.
@@ -139,12 +153,13 @@ The run follows the brand promise:
 
 | Phase | Dates | Posts | Job |
 |---|---|---|---|
-| Warm-up | 3–6 Dec | W1, W2 (feed), W3 (Story) | Catch the teacher-gift window early and own the late start (“Fashionably late, like Dave from Sales’ tenner”) |
-| Doors 01–09 | 7–23 Dec | 9 doors | Easy to sort |
+| Launch | Tue 8 or Wed 9 Dec | Bonus 1, Bonus 2 and Door 01 (feed), plus the launch Story | Fill the calendar’s first row in one go, catch the teacher-gift window and own the late start (“Fashionably late, like Dave from Sales’ tenner”) |
+| Doors 02–09 | 9–23 Dec | 8 doors | Easy to sort |
 | Doors 10–13 | 25–31 Dec | 4 doors | Impossible to forget |
 
-- **Every other day from the 7th** lands exactly on Christmas Day (Door 10) and New Year’s Eve (Door 13).
-- **Teacher gifts come first** (W1, Door 02). Most English schools break up on Fri 18 Dec, and class reps need time to collect. A last-call Story runs on Mon 14 Dec.
+- **Launch moved from 7 Dec.** The calendar now opens on Tue 8 or Wed 9 Dec. On launch day, Bonus 1, Bonus 2 and Door 01 go out together, in that order, so the first row of the grid appears complete. From Door 02 the doors keep their planned dates, every other day, landing on Christmas Day (Door 10) and New Year’s Eve (Door 13). If launch is Wed 9 Dec, Door 02 moves to Thu 10 Dec.
+- **The two warm-ups are now bonus posts.** Their tiles show “BONUS” and a Gold Pot instead of a date, so they work whatever day they go out.
+- **Teacher gifts come first** (Bonus 1, Door 02). Most English schools break up on Fri 18 Dec, and class reps need time to collect. A last-call Story runs on Mon 14 Dec.
 - **Secret Santa lands on Fri 11 Dec,** ahead of most office parties.
 - **Peak panic lands on Sat 19 Dec,** the last Saturday before Christmas.
 - **“Missed the last post?” lands on Wed 23 Dec,** expected to be Royal Mail’s last Special Delivery date (to confirm).
@@ -185,7 +200,7 @@ The run follows the brand promise:
 | Part | Closed door (Reels, carousels) | Open door (statics, warm-ups) |
 |---|---|---|
 | Door | The Gold Pot, flush in its frame with a perforated edge (a nod to cardboard advent calendars). A Black bow and knob, and a snow cap on top | The same frame as a White recess with a Gold rim and an inner shadow for depth |
-| Number | “DOOR” and the number on the door, in Black Faro Display Lucky | On the background, top-left: Gold on Black, Black on White. Warm-ups show their date |
+| Number | “DOOR” and the number on the door, in Black Faro Display Lucky | On the background, top-left: Gold on Black, Black on White. Bonus posts show “BONUS” and a Gold Pot |
 | Chip | Behind the door, revealed by the swipe or the Reel | Inside the opening, always on White |
 | Fairy lights | Pot-shaped bulbs in Gold and the secondary tints, edge to edge across the top | Same |
 | Snow | Small Pot shapes: White on Black, pale on White, never over Chip | Same |
@@ -212,8 +227,7 @@ The run follows the brand promise:
 The full Stories calendar is still to do. Planned so far:
 
 - **Every door day:** a Story with that day’s door, an interactive sticker and a link sticker (“Create a Pot”). Every door is saved to an **Advent** highlight.
-- **Sun 6 Dec (W3):** the teaser, with a countdown sticker to Mon 7 Dec, 7:30am.
-- **Thu 3 Dec (W1):** poll, “Class rep this year? Yes / Thankfully not”.
+- **Launch day:** the launch Story (“Our advent calendar opens today”) with a link sticker to Door 01, plus a poll for Bonus 1, “Class rep this year? Yes / Thankfully not”.
 - **Mon 14 Dec:** teacher-gift last call, “Term ends Friday. Class Pot sorted?”, with a link sticker.
 - **Sun 13 Dec (Door 04):** poll, “Ever bought a gift just because it was on offer? Guilty / Never (sure)”.
 - **Wed 23 Dec (Door 09):** poll, “Who’s sorting the family gift? Me / Someone else”.
@@ -242,12 +256,32 @@ The full Stories calendar is still to do. Planned so far:
 5. **Audio:** business accounts can only use commercially licensed audio, so no chart Christmas songs.
 6. **AI footage:** switch on Instagram’s AI label for photorealistic AI video (Reels 05, 07 and 12, if that route is chosen).
 
+### What’s in `production/`
+
+All feed files are 1080×1350 (4:5); Reel covers and the Story are 1080×1920. Slides in each carousel folder are numbered in posting order.
+
+| Post | Slides as built |
+|---|---|
+| Bonus 2 (carousel, 5) | 1 open tile · 2 “The coffee snob: a proper espresso setup.” · 3 “The homebody: a weekend away they’d never book for themselves.” · 4 “The one who really means it: let them choose” (60+ gift cards) · 5 Chip with a gift: “Save this…”, Create a Pot |
+| Door 02 (carousel, 6) | 1 closed door · 2 door opens on Chip (Stop) · 3 “We said don’t. Fine. 30 kids. 30 separate gifts.” · 4 “Pool it, and it’s one gift worth having” (bookshop haul, spa day, night out) · 5 “One class Pot.” with Chip and the teacher Pot on a phone · 6 Gold sign-off: “Save this. Send it to your class rep.” |
+| Door 03 (carousel, 5) | 1 closed door · 2 door opens on Chip buried in admin · 3 “Office Secret Santa: thrilling in theory, chaotic in practice.” · 4 a **Secret Santa receipt** graphic (20 people × £10, £200 total, “things anyone wanted: 0”), in place of the photo flat-lay · 5 Chip with his feet up: “This year, pool it.” |
+| Door 06 (carousel, 6) | 1 closed door · 2 door opens on Chip reading a card · 3 an **illustrated scrawled card**: “Is that ‘Merry Xmas’ or ‘Mary’s ex’?” · 4 a message-wall mock (Dave’s message is finally legible) · 5 “Lost for words? / Want it on paper?” (AI writing tool, printed cards) · 6 Gold sign-off: “Keep the words that actually meant something.” |
+| Door 08 (carousel, 3) | 1 closed door · 2 door opens on Chip on the sofa · 3 the TV guide, with “Chasing Dave for a tenner” highlighted |
+| Door 11 (carousel, 6) | 1 closed door · 2 door opens on the cosy couple · 3 “The honeymoon”: Amalfi, Kyoto, Santorini · 4 “Or a lazy beach week…” · 5 a Honeymoon Pot Wishlist mock: “Make it your registry.” · 6 Chip and partner, just married: “Save this for when you start your wedding list.” |
+| Statics | Doors 04, 09 (with a Gold “DEC 23” postmark), 10 and 13: the open-door tile |
+| Reel covers | Bonus 1, Doors 01, 05, 07 and 12: the tile centred in 9:16, ready to upload as each Reel’s custom cover |
+| Launch Story | “Our advent calendar opens today.”, with Door 01 closed and a “Door 01 is open” link sticker (add the real link sticker in Instagram) |
+
+The receipt (Door 03) and the scrawled card (Door 06) are drawn in brand style, so the posts are ready now. A real photo can replace either one later; no faces.
+
 ## 10. Files
 
 | What | Where |
 |---|---|
+| **Ready-to-post files** (carousels, statics, Reel covers, launch Story) | `production/`, with `production/_contact-sheet.png` for a quick look |
 | Approved visuals: grid, close-ups, build-up | `visuals/` |
 | Final tile references (1080×1440; W3 Story 1080×1920) | `visuals/tiles/`: `<door>_cover_…` is the grid tile, `<door>_inside-open_…` the opened door for Reels and carousels |
+| Production source: every post, re-rendered from one file | `source/posts.html` and `source/render-posts.js` (`node source/render-posts.js`) |
 | Working files, explorations and render scripts | `../../assets/2026-12-advent-calendar-instagram/` |
 | Tile source (approved look) | `../../assets/2026-12-advent-calendar-instagram/source/grid/grid.html?theme=black-white` (views: `option`, `profile`, `closeup`, `buildup`, `tile`, `story`) |
 | Client concept deck (online) | https://claude.ai/artifact/9DxksrHC7XHoMW1iVnqWeX. It still shows the earlier Red + White look |
@@ -261,17 +295,21 @@ The full Stories calendar is still to do. Planned so far:
 - [x] Look: Black + White tiles, Gold doors
 
 **To confirm:**
-- [ ] Warm-ups W1 (Thu 3 Dec) and W2 (Sat 5 Dec) went out. The grid only completes as five full rows with all 15 feed posts.
+- [ ] Launch day: Tue 8 or Wed 9 Dec. (If Wed 9, Door 02 moves to Thu 10.) The grid only completes as five full rows with all 15 feed posts.
 - [ ] Royal Mail’s 2026 last posting dates (Door 09).
 - [ ] “Dave from Sales” as the running character.
 - [ ] Footage route for Reels 05, 07 and 12: filmed, stock or AI.
 - [ ] The Faro Display Lucky licence covers Canva or other third-party tools, if the team builds there.
 
+**Done:**
+- [x] Production of every carousel (6), static (4), Reel cover (5) and the launch Story: `production/`.
+
 **Next:**
-1. Stories calendar.
-2. Captions and hashtags for every post.
-3. Production: the door sting, tile templates in the approved look, Reels and carousels.
-4. Update the client deck and the Canva PowerPoint to the approved look.
+1. Captions and hashtags for every post.
+2. The five Reels (video): Bonus 1, Doors 01, 05, 07 and 12, each opening with the door sting.
+3. Stories calendar.
+4. Optional: real photos to swap in for the illustrated Door 06 scrawled card and the Door 03 receipt.
+5. Update the client deck and the Canva PowerPoint to the approved look.
 """
 open(OUT, "w").write(md)
 print("wrote", OUT, len(md), "chars")

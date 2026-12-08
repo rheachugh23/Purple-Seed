@@ -2,7 +2,7 @@
 
 **Client:** Collection Pot · **Channel:** Instagram feed and Stories · **Run:** Thu 3 Dec to Thu 31 Dec 2026
 **Status:** concept, content calendar and look approved by the client. Look: **Black + White tiles, Gold doors**. All statics, carousels, Reel covers and the launch Story are produced: see [`production/`](production/).
-**Still to do:** the five Reels (video), captions and hashtags, and the Stories calendar.
+**Still to do:** the five Reels (video) and the Stories calendar. Captions are in [`captions.md`](captions.md).
 
 > **Behind every door: one December headache, sorted.**
 
@@ -468,6 +468,7 @@ The receipt (Door 03) and the scrawled card (Door 06) are drawn in brand style, 
 
 | What | Where |
 |---|---|
+| **Captions** for every post, with hashtags and alt text | [`captions.md`](captions.md) |
 | **Ready-to-post files** (carousels, statics, Reel covers, launch Story) | `production/`, with `production/_contact-sheet.png` for a quick look |
 | Approved visuals: grid, close-ups, build-up | `visuals/` |
 | Final tile references (1080×1440; W3 Story 1080×1920) | `visuals/tiles/`: `<door>_cover_…` is the grid tile, `<door>_inside-open_…` the opened door for Reels and carousels |
@@ -493,10 +494,10 @@ The receipt (Door 03) and the scrawled card (Door 06) are drawn in brand style, 
 
 **Done:**
 - [x] Production of every carousel (6), static (4), Reel cover (5) and the launch Story: `production/`.
+- [x] Captions, hashtags and alt text for every post: `captions.md`.
 
 **Next:**
-1. Captions and hashtags for every post.
-2. The five Reels (video): Bonus 1, Doors 01, 05, 07 and 12, each opening with the door sting.
-3. Stories calendar.
-4. Optional: a real photo to swap in for the illustrated Door 06 scrawled card.
-5. Update the client deck and the Canva PowerPoint to the approved look.
+1. The five Reels (video): Bonus 1, Doors 01, 05, 07 and 12, each opening with the door sting.
+2. Stories calendar.
+3. Optional: a real photo to swap in for the illustrated Door 06 scrawled card.
+4. Update the client deck and the Canva PowerPoint to the approved look.

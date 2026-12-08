@@ -42,7 +42,7 @@
 | The headache | The Pot fix |
 |---|---|
 | Nobody answers “who’s collecting for the teacher gift?” in the class chat | One link or QR code, no bank details |
-| Secret Santa: £200 of novelty socks and snow globes | One team Pot for the person who kept the place running |
+| The office whip-round envelope comes back with £3.47 and a button | One link or QR code: everyone chips in online, no cash, no envelope |
 | Half the team is out of office | No limit on who can chip in, or from where |
 | Nobody can read what Dave from Sales wrote on the card | The message wall, the AI writing tool, printed cards |
 | The last post has gone | Pots are digital: no stamps, no queues, no posting dates |
@@ -66,7 +66,7 @@ The run follows the brand promise:
 - **Launch moved from 7 Dec.** The calendar now opens on Tue 8 or Wed 9 Dec. On launch day, Bonus 1, Bonus 2 and Door 01 go out together, in that order, so the first row of the grid appears complete. From Door 02 the doors keep their planned dates, every other day, landing on Christmas Day (Door 10) and New Year’s Eve (Door 13). If launch is Wed 9 Dec, Door 02 moves to Thu 10 Dec.
 - **The two warm-ups are now bonus posts.** Their tiles show “BONUS” and a Gold Pot instead of a date, so they work whatever day they go out.
 - **Teacher gifts come first** (Bonus 1, Door 02). Most English schools break up on Fri 18 Dec, and class reps need time to collect. A last-call Story runs on Mon 14 Dec.
-- **Secret Santa lands on Fri 11 Dec,** ahead of most office parties.
+- **The office whip-round lands on Fri 11 Dec,** giving teams a week to collect before most offices break up.
 - **Peak panic lands on Sat 19 Dec,** the last Saturday before Christmas.
 - **“Missed the last post?” lands on Wed 23 Dec,** expected to be Royal Mail’s last Special Delivery date (to confirm).
 - **Posting time:** 7:30am, because advent doors get opened before school and work. Adjust once Insights shows when the audience is active.
@@ -130,7 +130,7 @@ The run follows the brand promise:
 | Story | Launch day (Tue 8 or Wed 9 Dec) | Our advent calendar opens today | Story only | Story (9:16), White | Everyone | Link sticker: “Door 01 is open” | 2 |
 | 01 | Launch day (Tue 8 or Wed 9 Dec) | December has entered the chat | Reel | Black · closed | Everyone | The series itself | 108 → 107 |
 | 02 | Wed 9 Dec | Teacher gifts: “Do NOT swipe.” | Carousel, 6 slides | White · closed | Parents | Class Pot with everyone’s messages | 85, 123 |
-| 03 | Fri 11 Dec | Secret Santa vs one team Pot | Carousel, 5 slides | Black · closed | Office teams | Link or QR code; alerts as people chip in | 98, 99 |
+| 03 | Fri 11 Dec | Who’s got the office envelope? | Carousel, 5 slides | Black · closed | Office teams | One link or QR code: no cash, no envelope | 98, 99 |
 | 04 | Sun 13 Dec | “It was 30% off” | Static | White · open | Everyone | They pick, you all get the credit | 11 |
 | 05 | Tue 15 Dec | Out of office, not out of the loop | Reel | Black · closed | Hybrid teams | No limit on contributors | 23 |
 | 06 | Thu 17 Dec | What did Dave from Sales write? | Carousel, 6 slides | White · closed | Office teams | Message wall, AI writing tool, printed cards | 141 |
@@ -221,7 +221,7 @@ Reverse psychology for the most time-critical Pot of December. A closed door tha
 
 **Behind the door (the cover is the closed door; this list starts when it opens)**
 
-1. Door opens on Chip, hand up: “Door 02: Do NOT swipe.”
+1. Door opens on Chip, hand up: “You swiped. Of course you did.”
 2. “We said don’t. Fine. 30 kids, 30 separate gifts: 14 mugs, 9 candles and enough chocolate to last till Easter.”
 3. “Pool it, and it’s one gift worth having: a bookshop haul, a spa day, a proper night out.”
 4. “One class Pot. Everyone chips in, adds a message, and Miss Patel picks her own treat.”
@@ -231,22 +231,22 @@ Reverse psychology for the most time-critical Pot of December. A closed door tha
 
 **Production notes:** Mugs and candles appear only as the pile-up of individual gifts a class Pot replaces. Slide 4 screen-records the teacher demo Pot, with the onboarding tooltip and chat widget hidden (it has no faces). Caption tip: some schools cap staff gift values, so check before setting a target. Last-call Story on Mon 14 Dec: “Term ends Friday. Class Pot sorted?”
 
-### Door 03 · Fri 11 Dec · Secret Santa vs one team Pot
+### Door 03 · Fri 11 Dec · Who’s got the office envelope?
 
 **Format:** Carousel, 5 slides · **Cover:** Black · closed · **Chip:** 98, 99 · **For:** Office teams
 
-Pool the Secret Santa money into one team Pot for the person who kept the place running.
+The office whip-round envelope does the rounds and comes back light. One team Pot fixes it: no cash, no envelope, and the person being thanked picks their own gift.
 
 **Behind the door (the cover is the closed door; this list starts when it opens)**
 
-1. Door opens on Chip at a desk buried in admin: “Office Secret Santa. Thrilling in theory. Chaotic in practice.”
-2. Photo flat-lay: “20 people. £10 each. £200 of novelty socks, scented candles and desk-sized snow globes.”
-3. “This year, pool it. One team Pot for the office manager, the IT hero, the one who never forgets a birthday.”
-4. Chip with his feet up: “One link, or a QR code on the kitchen fridge. Zero chasing. Happy holidays.”
+1. Door opens on Chip at a desk buried in admin: “It came back with £3.47 and a button.”
+2. “One brown envelope. 40 people. One very long week.” Half the office has ‘no cash on me’; the other half signed the card and forgot the envelope.
+3. The envelope, counted: a receipt for Sarah’s whip-round. Coins £3.47, one button, one euro cent, one IOU from Dave from Sales. Still to chase: 37 people.
+4. Chip with his feet up: “This year, one team Pot.” One link, or a QR code on the kitchen fridge. Everyone chips in online and adds a message, and Sarah picks her own thank-you.
 
-**Pot feature:** Link or QR code; alerts as people chip in · **Call to action:** Tag who deserves the team Pot
+**Pot feature:** One link or QR code: no cash, no envelope · **Caption hook:** “The envelope went round three floors. It came back with £3.47 and a button.”
 
-**Production notes:** Collection Pot doesn’t run Secret Santa, so the post doesn’t pretend to: it swaps the lottery for one meaningful team gift. The flat-lay shows typical £10 individual buys (socks, a candle, a ‘World’s Okayest Colleague’ mug), which is what the team Pot replaces. Caption hook: “No shade to Secret Santa. Just to the snow globe.”
+**Production notes:** A group gift at work: the end-of-year thank-you for the office manager (or whoever kept the place running), collected the old way with a brown envelope, then sorted with one team Pot. Chip 98 (gifting admin) opens the door; Chip 99 (gifting sorted) closes the carousel. The receipt is a brand-style graphic, so no photo is needed. Dave from Sales shows up again as the IOU.
 
 ### Door 04 · Sun 13 Dec · “It was 30% off”
 
@@ -288,7 +288,7 @@ The card nobody can read, against a card wall everyone can.
 
 **Behind the door (the cover is the closed door; this list starts when it opens)**
 
-1. Door opens on Chip reading a card: “Nobody knows what Dave from Sales wrote in 2019.”
+1. Door opens on Chip reading a card: “Even Chip can’t read it.”
 2. Photo of a scrawled card: “Is that ‘Merry Xmas’ or ‘Mary’s ex’?”
 3. “Neat messages. Proper photos. GIFs. Zero squinting.”
 4. “Lost for words? The AI writing tool’s got you. Want it on paper? Turn it into a printed card.”
@@ -324,7 +324,7 @@ A festive TV guide of what Christmas actually looks like.
 
 **Behind the door (the cover is the closed door; this list starts when it opens)**
 
-1. Door opens on Chip on the sofa: “Door 08: The real Christmas schedule.”
+1. Door opens on Chip on the sofa: “Spoiler: it’s mostly sofa.”
 2. TV guide: 24th, the Christmas film you’ve seen 14 times · 25th, nap (unofficial) · 26th, leftovers sandwich, round 1 · 27th, rounds 2 to 6 · 28th, chasing Dave for a tenner. “Next time, use a Pot and skip the 28th.”
 
 **Pot feature:** No chasing · **Alt headline:** “Shortest day of the year. Longest list of people who owe you a tenner.”
@@ -369,7 +369,7 @@ Christmas is peak proposal season. For newly engaged couples, a Honeymoon Pot wi
 
 **Behind the door (the cover is the closed door; this list starts when it opens)**
 
-1. Door opens on the cosy couple: “Engaged over Christmas? Congratulations!”
+1. Door opens on the cosy couple: “Congratulations, you two!”
 2. “Now for the fun bit: the honeymoon. Amalfi sunsets. Kyoto at night. Slow mornings in Santorini.”
 3. “Or a lazy beach week where the hardest decision is which cocktail to order.”
 4. “Make it your registry: a Honeymoon Pot with a Wishlist. Guests chip in towards the moments you’ll remember.”
@@ -432,7 +432,7 @@ The full Stories calendar is still to do. Planned so far:
   - Secondary tints appear only as fairy-light bulbs, never on Gold.
   - Nothing Gold sits on a secondary colour.
 - **No faces:** hands, objects, screens and point-of-view shots only. This covers filmed, stock and AI footage, message-wall photos (pets, places, food) and chat avatars (initials).
-- **Gifting:** mugs and candles appear only as the pile-up of individual gifts that one Pot replaces (Secret Santa, 30 separate teacher gifts), never as a group-gift idea.
+- **Gifting:** mugs and candles appear only as the pile-up of individual gifts that one Pot replaces (30 separate teacher gifts), never as a group-gift idea.
 - **Honeymoon Pots** talk to the couple, who set them up as their registry, not to their friends.
 - **Claims** match the website: “a few clicks” (not “60 seconds”), 60+ gift cards, printed cards, Wishlists, free group e-cards.
 - **Copy:** a capital P in Pot every time. No penguin puns. Never use “Chip in, chill out” in customer comms.
@@ -453,16 +453,16 @@ All feed files are 1080×1350 (4:5); Reel covers and the Story are 1080×1920. S
 | Post | Slides as built |
 |---|---|
 | Bonus 2 (carousel, 5) | 1 open tile · 2 “The coffee snob: a proper espresso setup.” · 3 “The homebody: a weekend away they’d never book for themselves.” · 4 “The one who really means it: let them choose” (60+ gift cards) · 5 Chip with a gift: “Save this…”, Create a Pot |
-| Door 02 (carousel, 6) | 1 closed door · 2 door opens on Chip (Stop) · 3 “We said don’t. Fine. 30 kids. 30 separate gifts.” · 4 “Pool it, and it’s one gift worth having” (bookshop haul, spa day, night out) · 5 “One class Pot.” with Chip and the teacher Pot on a phone · 6 Gold sign-off: “Save this. Send it to your class rep.” |
-| Door 03 (carousel, 5) | 1 closed door · 2 door opens on Chip buried in admin · 3 “Office Secret Santa: thrilling in theory, chaotic in practice.” · 4 a **Secret Santa receipt** graphic (20 people × £10, £200 total, “things anyone wanted: 0”), in place of the photo flat-lay · 5 Chip with his feet up: “This year, pool it.” |
-| Door 06 (carousel, 6) | 1 closed door · 2 door opens on Chip reading a card · 3 an **illustrated scrawled card**: “Is that ‘Merry Xmas’ or ‘Mary’s ex’?” · 4 a message-wall mock (Dave’s message is finally legible) · 5 “Lost for words? / Want it on paper?” (AI writing tool, printed cards) · 6 Gold sign-off: “Keep the words that actually meant something.” |
-| Door 08 (carousel, 3) | 1 closed door · 2 door opens on Chip on the sofa · 3 the TV guide, with “Chasing Dave for a tenner” highlighted |
-| Door 11 (carousel, 6) | 1 closed door · 2 door opens on the cosy couple · 3 “The honeymoon”: Amalfi, Kyoto, Santorini · 4 “Or a lazy beach week…” · 5 a Honeymoon Pot Wishlist mock: “Make it your registry.” · 6 Chip and partner, just married: “Save this for when you start your wedding list.” |
+| Door 02 (carousel, 6) | 1 closed door · 2 door opens on Chip (Stop): “You swiped. Of course you did.” · 3 “We said don’t. Fine. 30 kids. 30 separate gifts.” · 4 “Pool it, and it’s one gift worth having” (bookshop haul, spa day, night out) · 5 “One class Pot.” with Chip and the teacher Pot on a phone · 6 Gold sign-off: “Save this. Send it to your class rep.” |
+| Door 03 (carousel, 5) | 1 closed door: “Who’s got the office envelope?” · 2 door opens on Chip buried in admin: “It came back with £3.47 and a button.” · 3 “One brown envelope. 40 people. One very long week.” · 4 **the envelope, counted**: a receipt graphic (coins £3.47, a button, a euro cent, Dave’s IOU; still to chase: 37 people) · 5 Chip with his feet up: “This year, one team Pot.” |
+| Door 06 (carousel, 6) | 1 closed door · 2 door opens on Chip reading a card: “Even Chip can’t read it.” · 3 an **illustrated scrawled card**: “Is that ‘Merry Xmas’ or ‘Mary’s ex’?” · 4 a message-wall mock (Dave’s message is finally legible) · 5 “Lost for words? / Want it on paper?” (AI writing tool, printed cards) · 6 Gold sign-off: “Keep the words that actually meant something.” |
+| Door 08 (carousel, 3) | 1 closed door · 2 door opens on Chip on the sofa: “Spoiler: it’s mostly sofa.” · 3 the TV guide, with “Chasing Dave for a tenner” highlighted |
+| Door 11 (carousel, 6) | 1 closed door · 2 door opens on the cosy couple: “Congratulations, you two!” · 3 “The honeymoon”: Amalfi, Kyoto, Santorini · 4 “Or a lazy beach week…” · 5 a Honeymoon Pot Wishlist mock: “Make it your registry.” · 6 Chip and partner, just married: “Save this for when you start your wedding list.” |
 | Statics | Doors 04, 09 (with a Gold “DEC 23” postmark), 10 and 13: the open-door tile |
 | Reel covers | Bonus 1, Doors 01, 05, 07 and 12: the tile centred in 9:16, ready to upload as each Reel’s custom cover |
 | Launch Story | “Our advent calendar opens today.”, with Door 01 closed and a “Door 01 is open” link sticker (add the real link sticker in Instagram) |
 
-The receipt (Door 03) and the scrawled card (Door 06) are drawn in brand style, so the posts are ready now. A real photo can replace either one later; no faces.
+The receipt (Door 03) and the scrawled card (Door 06) are drawn in brand style, so no photos are needed. A real photo can replace the scrawled card later; no faces. On every carousel, slide 2 carries its own line rather than repeating the cover.
 
 ## 10. Files
 
@@ -498,5 +498,5 @@ The receipt (Door 03) and the scrawled card (Door 06) are drawn in brand style, 
 1. Captions and hashtags for every post.
 2. The five Reels (video): Bonus 1, Doors 01, 05, 07 and 12, each opening with the door sting.
 3. Stories calendar.
-4. Optional: real photos to swap in for the illustrated Door 06 scrawled card and the Door 03 receipt.
+4. Optional: a real photo to swap in for the illustrated Door 06 scrawled card.
 5. Update the client deck and the Canva PowerPoint to the approved look.

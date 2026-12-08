@@ -12,8 +12,8 @@
     .grp small { font: 400 28px/1 "Inter"; color: #6b665f; }
     .b { position: absolute; padding: 26px 32px; border-radius: 40px; font: 400 42px/1.22 "Inter", sans-serif; letter-spacing: -0.015em; color: #2F2F32;
       background: #FFFCF8; box-shadow: 0 14px 40px rgba(0,0,0,.28); }
-    .b.me { background: #F9B910; border-bottom-right-radius: 12px; }
-    .b.them { border-bottom-left-radius: 12px; }
+    .b.me { background: #007AFF; color: #FFFFFF; border-bottom-right-radius: 12px; }
+    .b.them { background: #E9E9EB; color: #000000; border-bottom-left-radius: 12px; }
     .b .meta { display: block; margin-top: 8px; text-align: right; font: 500 28px/1 "Inter"; color: rgba(47,47,50,.62); }
     .who { position: absolute; display: flex; gap: 16px; align-items: flex-end; }
     .who .av { flex: none; width: 76px; height: 76px; border-radius: 50%; font: 700 28px/76px "Inter", sans-serif; text-align: center; color: #2F2F32;
@@ -21,28 +21,28 @@
     .who .b { position: relative; }
     .seen { position: absolute; font: 600 30px/1 "Inter", sans-serif; color: #FFFCF8; text-shadow: 0 3px 14px rgba(0,0,0,.55); }
     .dots { display: inline-flex; gap: 12px; padding: 6px 4px; }
-    .dots span { width: 18px; height: 18px; border-radius: 50%; background: #8a857e; }
+    .dots span { width: 18px; height: 18px; border-radius: 50%; background: #8E8E93; }
 
-    .lk { display: flex; gap: 22px; align-items: center; background: #FFFCF8; border-radius: 28px; padding: 16px; }
-    .lk-img { flex: none; width: 190px; height: 190px; border-radius: 20px; background: url("assets/card/no1-teacher-card.png") 50% 32% / 132% auto no-repeat; }
-    .lk-t { font: 600 36px/1.15 "Inter", sans-serif; letter-spacing: -0.02em; }
-    .lk-t small { display: block; margin-top: 10px; font: 400 28px/1 "Inter"; color: #6b665f; letter-spacing: 0; }
+    .lk { position: absolute; right: 180px; top: 430px; width: 600px; border-radius: 40px; border-bottom-right-radius: 12px; overflow: hidden;
+      background: #E9E9EB; box-shadow: 0 14px 40px rgba(0,0,0,.28); }
+    .lk-img { height: 260px; background: url("assets/card/no1-teacher-card.png") 50% 20% / 112% auto no-repeat; }
+    .lk-t { padding: 22px 30px 26px; font: 600 36px/1.15 "Inter", sans-serif; letter-spacing: -0.02em; color: #000; }
+    .lk-t small { display: block; margin-top: 8px; font: 400 28px/1 "Inter"; color: #6C6C70; letter-spacing: 0; }
   </style>
   <div id="root" data-composition-id="s4" data-width="1080" data-height="1920">
     <h2 class="hl" id="s4-hl" data-var-text="fix">One Pot link.</h2>
-    <div class="b me" id="s4-link" style="right:180px;top:440px;width:640px;padding:18px">
-      <div class="lk"><div class="lk-img"></div><div class="lk-t">Miss Patel's end-of-term gift<small>app.collectionpot.com</small></div></div>
-      <span class="meta" style="margin-right:12px">07:34 ✓✓</span></div>
-    <div class="who s4-rep" id="s4-rep-0" style="left:120px;top:790px"><div class="av" style="background:#F0ABD1">AB</div><div class="b them" style="padding:20px 28px;font-size:36px">In! 💛</div></div>
-    <div class="who s4-rep" id="s4-rep-1" style="left:120px;top:900px"><div class="av" style="background:#78DEC2">RK</div><div class="b them" style="padding:20px 28px;font-size:36px">Chipped in + signed ✍️</div></div>
-    <div class="who s4-rep" id="s4-rep-2" style="left:120px;top:1010px"><div class="av" style="background:#FC9E59">JT</div><div class="b them" style="padding:20px 28px;font-size:36px">Done 🙌</div></div>
+    <div class="lk" id="s4-link"><div class="lk-img"></div><div class="lk-t">Miss Patel's end-of-term gift<small>app.collectionpot.com</small></div></div>
+    <div class="who s4-rep" id="s4-rep-0" style="left:120px;top:840px"><div class="av" style="background:#F0ABD1">AB</div><div class="b them" style="padding:20px 28px;font-size:36px">In! 💛</div></div>
+    <div class="who s4-rep" id="s4-rep-1" style="left:120px;top:930px"><div class="av" style="background:#A3DEF5">RK</div><div class="b them" style="padding:20px 28px;font-size:36px">Chipped in + signed ✍️</div></div>
+    <div class="who s4-rep" id="s4-rep-2" style="left:120px;top:1020px"><div class="av" style="background:#FC9E59">JT</div><div class="b them" style="padding:20px 28px;font-size:36px">Done 🙌</div></div>
   </div>
   <script>
     (function () {
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
       tl.from("#s4-hl", { y: 40, opacity: 0, duration: 0.45, ease: "expo.out" }, 0.05);
-      tl.from("#s4-link", { y: 300, scale: 0.4, opacity: 0, transformOrigin: "70% 100%", duration: 0.5, ease: "back.out(1.4)" }, 0.15);
+      // the link lands with the tap on the phone (film 5.6); replies at film 5.9, 6.1, 6.3, as on the phone
+      tl.from("#s4-link", { y: 300, scale: 0.4, opacity: 0, transformOrigin: "70% 100%", duration: 0.45, ease: "back.out(1.4)" }, 0.3);
       tl.from(".s4-rep", { x: -60, opacity: 0, duration: 0.3, ease: "expo.out", stagger: 0.2 }, 0.6);
       window.__timelines["s4"] = tl;
     })();

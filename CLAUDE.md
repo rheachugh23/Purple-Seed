@@ -36,6 +36,10 @@ Every script or storyline names its territory at the top. When offering options,
 - **Open with the hook.** Put it in the first line, the part that shows before "…more". Close on a CTA or a tag/comment prompt.
 - **Keep the campaign line out of the body.** It can go in a hashtag (e.g. #TeachersGiftMadeEasy) instead.
 
+### Chat screens (feedback, Dec 2026)
+- **Sent messages in iMessage blue, received in iMessage grey** (`#007AFF` with white text; `#E9E9EB` with black text), on the phone and in the big pop-out bubbles. Avatars show initials only.
+- **The phone screen updates with the story.** Every new message, typing indicator or link that pops out also lands on the phone, which scrolls like a real chat. Never one static screenshot across frames.
+
 ### Hard rules
 - **No people's faces** in any video. Hands, objects and places only.
 - **Never recreate a brand asset** (logo, Chip, the Pot icon, printed cards, fonts). Always use the files in `collection-pot/brand/` as they are. Chip is never AI-generated, re-drawn or animated by an AI video model.

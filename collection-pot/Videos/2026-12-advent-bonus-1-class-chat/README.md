@@ -10,17 +10,20 @@
 | **Look** | The approved advent look: Black + White tiles, Gold Pot doors, Pot-shaped lights and snow |
 | **Tools** | Higgsfield (one live-action plate, music bed) + HyperFrames (door sting, chat, Chip, logo, edit, render) |
 | **Chip** | 3D only: official render 106 (Teacher Pot phone), matching the Reel cover |
-| **Status** | **Step 2: storyboard v1, waiting for the go.** Nothing has been generated yet (quoted: 104 + 1.75 credits). |
+| **Status** | **Step 3: first cut delivered** (`export/advent-bonus-1-class-chat_1080x1920.mp4`), waiting for feedback. Storyboard v1.1 (iMessage colours, the chat updates on the phone). Spent: 105.75 credits (plate 104, music 1.75). |
 
 ## Files
-- `SCRIPT.md`: script v1 in the four-column format, with sound and production notes
+- `SCRIPT.md`: script v1.1 in the four-column format, with sound and production notes
+- `CAPTION.md`: the Instagram caption and post settings
 - `higgsfield/PROMPTS.md`: the plate prompt and the music prompt, quotes, and the generation log
 - `project/`: the HyperFrames project
   - `STORYBOARD.md`: the frame list
   - `boards/storyboard-onepager.png`: the one-page storyboard; stills in `boards/stills/`
-  - `index.html` + `compositions/`: the posed scenes (`plate-sketch.html` stands in for the Higgsfield plate)
-  - `assets/`: copies of the brand files used (fonts, `pot.svg`, Chip 106, logos, No.1 Teacher card art) and the approved Reel cover
-- `export/`: the renders (none yet)
+  - `index.html` + `compositions/`: the film (plate video, camera, sound) and its scenes; `phone-chat.html` is the chat on the phone
+  - `REVIEW.md`: the review notes, what was measured, the weakest shot
+  - `assets/`: copies of the brand files used (fonts, `pot.svg`, Chip 106, logos, No.1 Teacher card art), the Reel cover, the composited plate, music and sound effects
+- `tools/`: `gen_scenes.py` writes the scene files; `gen_phone.py` writes the phone chat and has the screen render and comp commands
+- `export/`: the render, `advent-bonus-1-class-chat_1080x1920.mp4` (10 s, −15 LUFS)
 
 ## Rules for this piece
 - No faces: one hand and forearm only. Chat avatars are initials.

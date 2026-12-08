@@ -1,20 +1,32 @@
 #!/usr/bin/env python3
-"""Place a real product screenshot onto a green-screen phone in a locked-off plate.
+"""Place a real product screenshot, or a screen recording, onto a green-screen phone in a locked-off plate.
 
     python3 phone_screen_comp.py --plate plate.mp4 --screen screen.png --seed 540,1035 --out plate-comp.mp4
         [--probe-time 0.5] [--tint 0.97,0.93,0.86] [--margin 16] [--crf 15]
+    python3 phone_screen_comp.py --plate plate.mp4 --screen-video screen.mp4 --seed 540,1035 --out plate-comp.mp4
+
+- --screen-video: a screen that changes over time (e.g. a chat filling up), rendered at the plate's frame rate.
+  Frame n of the screen goes onto frame n of the plate; when the screen video ends, its last frame holds.
 
 - --seed: any pixel inside the green screen (x,y) on the probe frame.
 - The green region connected to the seed is found, its four corners fitted, and the screenshot is
   perspective-warped into that quad. Green is keyed only inside the phone's box, so hands in front stay
-  in front; green spill on fingertips is removed. --tint multiplies the screen's RGB to sit it in the
-  plate's light (1,1,1 = untouched).
+  in front. The key is additive: the backing green (measured on the probe frame) is subtracted from each
+  part-green pixel before the screen is added, so motion-blurred and soft finger edges show the screen
+  through them instead of an olive fringe. --key-low is the green excess
+  (g - max(r, b)) below which a pixel counts as fully foreground; --key-high (0 = auto, 85% of the
+  backing's excess) is where it counts as fully screen. Skin sits well below zero excess, so a soft
+  edge of a hand reads near zero: inside the screen and within --edge-px of clear green, --edge-low
+  (the foreground's excess, about -40 for skin) is used instead, which keys those edges in proportion.
+  The bezel and anything away from the green keep the strict --key-low. Leftover spill is held to
+  max(r, b) on the bezel and to the mean of r and b over the screen. --tint multiplies the screen's RGB to sit it in
+  the plate's light (1,1,1 = untouched).
 Needs numpy, Pillow and ffmpeg/ffprobe on PATH. The phone must not move during the take.
 """
 import argparse, json, subprocess, sys
 from collections import deque
 import numpy as np
-from PIL import Image, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter
 
 
 def probe(path):
@@ -88,31 +100,55 @@ def persp_coeffs(dst, src):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--plate", required=True)
-    ap.add_argument("--screen", required=True)
+    src = ap.add_mutually_exclusive_group(required=True)
+    src.add_argument("--screen", help="a still screenshot")
+    src.add_argument("--screen-video", help="a screen video, same fps as the plate")
     ap.add_argument("--out", required=True)
     ap.add_argument("--seed", required=True, help="x,y inside the green screen")
     ap.add_argument("--probe-time", type=float, default=0.5)
     ap.add_argument("--tint", default="0.97,0.93,0.86")
     ap.add_argument("--margin", type=int, default=16)
     ap.add_argument("--crf", type=int, default=15)
-    ap.add_argument("--key-low", type=float, default=25)
-    ap.add_argument("--key-high", type=float, default=70)
+    ap.add_argument("--key-low", type=float, default=8)
+    ap.add_argument("--key-high", type=float, default=0, help="0 = auto from the backing green")
+    ap.add_argument("--edge-low", type=float, default=-40, help="foreground excess at soft edges over the screen")
+    ap.add_argument("--edge-px", type=int, default=7, help="how far from clear green a soft edge can be")
     a = ap.parse_args()
 
     W, H, fps, rate = probe(a.plate)
     seed = tuple(int(v) for v in a.seed.split(","))
-    mask = green_region(frame_at(a.plate, a.probe_time, W, H), seed)
+    probe_frame = frame_at(a.plate, a.probe_time, W, H)
+    mask = green_region(probe_frame, seed)
     quad, (x0, y0, x1, y1) = corners(mask)
-    print("screen quad TL,TR,BR,BL:", quad, "green px:", int(mask.sum()))
+    backing = np.median(probe_frame[mask], axis=0).astype(np.float32)   # the screen's green, r g b
+    excess = float(backing[1] - max(backing[0], backing[2]))
+    key_high = a.key_high or 0.85 * excess
+    print("screen quad TL,TR,BR,BL:", quad, "green px:", int(mask.sum()), "backing rgb:", backing.round().tolist(),
+          f"key {a.key_low:.0f}..{key_high:.0f}")
     X0, Y0 = max(0, x0 - a.margin), max(0, y0 - a.margin)
     X1, Y1 = min(W, x1 + a.margin + 1), min(H, y1 + a.margin + 1)
 
-    scr = Image.open(a.screen).convert("RGB")
-    sw, sh = scr.size
-    warped = scr.transform((W, H), Image.PERSPECTIVE, persp_coeffs(quad, [(0, 0), (sw, 0), (sw, sh), (0, sh)]),
-                           Image.BICUBIC).filter(ImageFilter.GaussianBlur(0.6))
     tint = np.array([float(v) for v in a.tint.split(",")], np.float32)
-    wbox = (np.asarray(warped).astype(np.float32) * tint)[Y0:Y1, X0:X1]
+    # the screen itself, 2 px in from the bezel: soft edges are only keyed in proportion here
+    inner = Image.new("L", (X1 - X0, Y1 - Y0), 0)
+    ImageDraw.Draw(inner).polygon([(x - X0, y - Y0) for x, y in quad], fill=255)
+    inner = np.asarray(inner.filter(ImageFilter.MinFilter(5))) > 127
+    local = [(x - X0, y - Y0) for x, y in quad]          # warp straight into the phone's box
+
+    def warp(img):
+        sw, sh = img.size
+        out = img.transform((X1 - X0, Y1 - Y0), Image.PERSPECTIVE, persp_coeffs(local, [(0, 0), (sw, 0), (sw, sh), (0, sh)]),
+                            Image.BICUBIC).filter(ImageFilter.GaussianBlur(0.6))
+        return np.asarray(out).astype(np.float32) * tint
+
+    sdec = None
+    if a.screen_video:
+        SW, SH, _, _ = probe(a.screen_video)
+        sdec = subprocess.Popen(["ffmpeg", "-v", "error", "-i", a.screen_video, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                                stdout=subprocess.PIPE)
+        wbox = None
+    else:
+        wbox = warp(Image.open(a.screen).convert("RGB"))
 
     dec = subprocess.Popen(["ffmpeg", "-v", "error", "-i", a.plate, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
                            stdout=subprocess.PIPE)
@@ -125,16 +161,31 @@ def main():
         if len(buf) < W * H * 3:
             break
         f = np.frombuffer(buf, np.uint8).reshape(H, W, 3).copy()
+        if sdec is not None:
+            sbuf = sdec.stdout.read(SW * SH * 3)
+            if len(sbuf) == SW * SH * 3:                  # else the last screen frame holds
+                wbox = warp(Image.frombuffer("RGB", (SW, SH), sbuf, "raw", "RGB", 0, 1))
         box = f[Y0:Y1, X0:X1].astype(np.float32)
         r, g, b = box[..., 0], box[..., 1], box[..., 2]
-        k = np.clip((g - np.maximum(r, b) - a.key_low) / (a.key_high - a.key_low), 0, 1)[..., None]
-        box[..., 1] = np.where(g > np.maximum(r, b), np.maximum(r, b), g)  # spill suppression
-        f[Y0:Y1, X0:X1] = np.clip(box * (1 - k) + wbox * k, 0, 255).astype(np.uint8)
+        d = g - np.maximum(r, b)
+        clear = Image.fromarray(((d > 0.4 * excess) * 255).astype(np.uint8))
+        near = np.asarray(clear.filter(ImageFilter.MaxFilter(2 * a.edge_px + 1))) > 127
+        low = np.where(inner & near, a.edge_low, a.key_low)
+        k = np.clip((d - low) / (key_high - low), 0, 1)[..., None]
+        fg = np.maximum(box - k * backing, 0)                     # unmix: what is left of the hand or bezel
+        # clamp leftover spill: to max(r, b) on the bezel and table, harder (mean of r and b) over the screen,
+        # where a blurred hand over green otherwise comes out olive
+        cap = np.where(inner, (fg[..., 0] + fg[..., 2]) / 2, np.maximum(fg[..., 0], fg[..., 2]))
+        fg[..., 1] = np.minimum(fg[..., 1], cap)
+        f[Y0:Y1, X0:X1] = np.clip(fg + wbox * k, 0, 255).astype(np.uint8)
         enc.stdin.write(f.tobytes())
         n += 1
     enc.stdin.close()
     enc.wait()
     dec.wait()
+    if sdec is not None:
+        sdec.stdout.close()
+        sdec.wait()
     print(f"wrote {a.out}: {n} frames at {fps:.3f} fps")
 
 

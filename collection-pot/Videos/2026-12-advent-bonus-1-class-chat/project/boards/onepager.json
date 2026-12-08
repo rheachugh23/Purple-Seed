@@ -1,17 +1,19 @@
 {
-  "title": "The class chat · Collection Pot · storyboard",
-  "subtitle": "Chip's Advent Pot · Bonus 1 · 9:16 · 10 s · no VO · frames 3–5 show Higgsfield plate 1 as a sketch; brand frames are final",
+  "title": "The class chat · Collection Pot · storyboard v1.1",
+  "subtitle": "Chip's Advent Pot · Bonus 1 · 9:16 · 10 s · no VO · final frames from the render · inset: the phone screen at that moment (iMessage blue sent, grey received)",
   "accent": "#F9B910",
   "ink": "#2F2F32",
   "background": "#FBFAF6",
-  "columns": 6,
+  "columns": 4,
   "width": 2100,
   "frames": [
-    { "image": "stills/frame-00-at-0.12s.png", "time": "0:00.0", "speaker": "TEXT", "cue": "The class chat" },
-    { "image": "stills/frame-01-at-0.7s.png", "time": "0:00.6", "speaker": "TEXT", "cue": "The class chat (door opens)" },
-    { "image": "stills/frame-02-at-2.9s.png", "time": "0:01.0", "speaker": "TEXT", "cue": "Quick q: who's collecting for Miss Patel's gift this year?" },
-    { "image": "stills/frame-03-at-4.9s.png", "time": "0:03.3", "speaker": "TEXT", "cue": "Cue tumbleweed." },
-    { "image": "stills/frame-04-at-7.25s.png", "time": "0:05.3", "speaker": "TEXT", "cue": "One Pot link." },
-    { "image": "stills/frame-05-at-9.5s.png", "time": "0:07.5", "speaker": "TEXT", "cue": "Everyone chips in. No bank details." }
+    { "image": "stills/frame-00-at-0.15s.png", "time": "0:00.0", "speaker": "TEXT", "cue": "The class chat" },
+    { "image": "stills/frame-01-at-0.7s.png", "time": "0:00.6", "speaker": "TEXT", "cue": "The class chat (door opens, push through)" },
+    { "image": "stills/frame-02-at-1.45s.png", "time": "0:01.25", "speaker": "TEXT", "cue": "Quick q: who's collecting for Miss Patel's gift this year? (sent: lands on the phone)" },
+    { "image": "stills/frame-03-at-2.8s.png", "time": "0:02.6", "speaker": "TEXT", "cue": "typing… (on the phone too)" },
+    { "image": "stills/frame-04-at-4.2s.png", "time": "0:03.3", "speaker": "TEXT", "cue": "Cue tumbleweed. · Seen by 31" },
+    { "image": "stills/frame-05-at-5.8s.png", "time": "0:05.6", "speaker": "TEXT", "cue": "One Pot link. (the link lands on the phone)" },
+    { "image": "stills/frame-06-at-7.2s.png", "time": "0:05.9", "speaker": "TEXT", "cue": "In! · Chipped in + signed · Done (the phone scrolls)" },
+    { "image": "stills/frame-07-at-8.8s.png", "time": "0:07.5", "speaker": "TEXT", "cue": "Everyone chips in. No bank details." }
   ]
 }

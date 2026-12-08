@@ -16,8 +16,10 @@ python3 <skill>/scripts/phone_screen_comp.py \
 
 - `--seed` is any point inside the green screen, measured on the plate's first frame.
 - The script finds the green region connected to the seed and fits its four corners. It then perspective-warps the screenshot into that quad and keys the green only inside the phone's box, so the hands and fingers stay in front.
-- It also suppresses green spill on fingertips, and warms or dims the screen to the plate's light (`--tint 0.97,0.93,0.86` is warm late-afternoon; `--tint 1,1,1` is neutral).
-- It prints the quad it found. Check a few frames, especially where hands pass close to the phone.
+- The key is additive: it measures the screen's green, subtracts it from every part-green pixel and adds the screen in its place, so soft and motion-blurred finger edges show the screen through them instead of an olive fringe. Over the screen, near clear green, it reads soft edges against skin (`--edge-low -40`); the bezel and table keep the strict key (`--key-low 8`). Leftover spill is clamped.
+- It warms or dims the screen to the plate's light (`--tint 0.97,0.93,0.86` is warm late-afternoon; `--tint 1,1,1` is neutral).
+- It prints the quad and the backing green it found. Check a few frames, especially where hands pass close to the phone or move fast over it: crop at native size and look for green or olive on the edges.
+- **A screen that changes during the shot** (a chat filling up, a link landing): build the screen as its own HyperFrames composition at the phone's aspect ratio, render it at the plate's frame rate on the plate's clock, and pass it with `--screen-video` instead of `--screen`. Frame n goes onto frame n of the plate; the last frame holds if it runs short. Keep the render-only root out of the project folder afterwards: two root compositions confuse the runtime.
 - Capture the product screen from the real product: a Playwright screenshot at the device size, with tours, cookie banners and chat widgets hidden by CSS. Crop it to the phone's aspect ratio (usually about 0.49).
 
 ## Cut-outs from flat-background images

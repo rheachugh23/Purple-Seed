@@ -1,6 +1,6 @@
 # Higgsfield prompts · Bonus 1 · "The class chat"
 
-One live-action plate, used for 1.0–7.5 s of the film. The sting looks through the open door into it from 0.3 s. Nothing is generated until the storyboard is approved.
+One live-action plate, used for 1.0–7.5 s of the film. The sting looks through the open door into it from 0.3 s. Generated after the storyboard go (Dec 2026), one take each, nothing regenerated.
 
 ## Plate 1: kitchen table from above, 7:30am (one take, used for three beats)
 
@@ -29,9 +29,20 @@ The stop at 3.3 s and the return at 5.3 s are cut in the edit, on the beat, not 
 - **Logo:** `brand/logos/collection-pot-logo-linear-white.svg`.
 - **The Pot shape** (door, lights, snow): `potYellow.svg`, recoloured.
 - **Link preview art:** the real No.1 Teacher printed card (`site-assets/PrintedCards/HIPPY_NO1LARGE.png`).
-- **The chat:** built in HyperFrames (Inter, brand colours) and placed on the phone.
+- **The chat:** built in HyperFrames (Inter; iMessage blue for sent, iMessage grey for received) and placed on the phone, message by message (`../tools/gen_phone.py`).
+- **Sound effects:** Epidemic Sound (door creak, cricket, wind gust) through the Higgsfield sound-effect library, no credits; Pixabay for the rest. See `../project/assets/sfx/CREDITS.md`.
 
 ## Generation log
-| File | Model | Settings | Credits | Used? |
-|---|---|---|---|---|
-| (nothing generated yet: waiting for the storyboard go) | | | | |
+| File | Model | Settings | Job | Credits | Used? |
+|---|---|---|---|---|---|
+| `plate-1-kitchen-table.mp4` | Cinema Studio Video 3.0 | 9:16 · 1080p · 8 s · drama · no audio | `a5db15f6-3709-42ee-9104-b7f521a5e849` | 104 | Yes, re-cut (below) |
+| `music-bed-festive.mp3` | ElevenLabs Music v2.5 | 12 s · instrumental | `36d238ec-e02a-4d96-b743-f74749ba59c5` | 1.75 | Yes: 0–3.3 s and 5.3–10 s of the film |
+| **Total** | | | | **105.75** | |
+
+**Plate review:** overhead dark wood table, fairy lights and a lamp top left, a white mug with steam, the green phone lower left, one hand in a cream knitted sleeve. No face, no text. The phone holds still through the take, so one fitted screen quad works for every frame.
+
+**How the plate is used.** The model put the second tap at ~6.6 s, not the ~5 s asked for, so the take is cut in two (`work/plate-1-edit.mp4`, 7.2 s at 30 fps):
+- plate 0.15–5.15 s → film 0.3–5.3 s (first tap lands on the send at film ~1.25 s; the hand waits at the mug through the silence);
+- jump cut at film 5.3 s (covered by a camera punch-in), then plate 6.35 s onwards at 0.85× speed → film 5.3–7.5 s, so the second tap lands on the link drop at film ~5.6 s.
+
+The chat screen (`work/phone-screen.mp4`, rendered from `project/compositions/phone-chat.html`) is placed on the green phone with `phone_screen_comp.py --screen-video` (additive key, so the hand stays in front and its motion-blurred edges don't go green). Result: `project/assets/plates/plate-1-comp.mp4`. The commands are in `../tools/gen_phone.py`.

@@ -1,0 +1,84 @@
+<template id="phone-template">
+  <style>
+    @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-VariableFont_opszwght.ttf") format("truetype"); font-weight: 100 900; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #FFFFFF; font-family: "Inter", sans-serif; color: #000000; }
+    .pc-status { position: absolute; left: 0; right: 0; top: 0; height: 54px; padding: 16px 34px 0; background: #F6F6F6; z-index: 3; font: 600 22px/1 "Inter"; display: flex; justify-content: space-between; }
+    .pc-status i { display: inline-block; width: 40px; height: 18px; border: 2px solid #000000; border-radius: 5px; position: relative; }
+    .pc-status i::after { content: ""; position: absolute; inset: 2px 8px 2px 2px; background: #000000; border-radius: 2px; }
+    .pc-head { position: absolute; left: 0; right: 0; top: 54px; height: 150px; background: rgba(246,246,246,.97); border-bottom: 1px solid #D8D8DC;
+      text-align: center; z-index: 2; }
+    .pc-head .gav { width: 62px; height: 62px; margin: 8px auto 6px; border-radius: 50%; background: linear-gradient(#A5A9B4, #858994); color: #fff;
+      font: 600 24px/62px "Inter"; }
+    .pc-head b { display: block; font: 600 21px/1.2 "Inter"; }
+    .pc-head span { display: block; font: 400 17px/1.3 "Inter"; color: #8E8E93; }
+    .pc-input { position: absolute; left: 0; right: 0; bottom: 0; height: 104px; background: #FFFFFF; z-index: 2; padding: 16px 22px; display: flex; gap: 14px; }
+    .pc-input .plus { flex: none; width: 46px; height: 46px; border-radius: 50%; background: #EDEDF0; color: #7B7B80; font: 300 34px/44px "Inter"; text-align: center; }
+    .pc-input .field { flex: 1; height: 46px; border: 1.5px solid #D1D1D6; border-radius: 23px; padding: 0 18px; font: 400 21px/43px "Inter"; color: #B0B0B5; }
+    #pc-list { position: absolute; left: 0; right: 0; top: 0; }
+    .it > * { position: absolute; }
+    .stamp { left: 0; right: 0; text-align: center; font: 500 17px/26px "Inter"; color: #8E8E93; }
+    .nm { left: 82px; font: 400 17px/24px "Inter"; color: #8E8E93; }
+    .av { left: 16px; width: 44px; height: 44px; border-radius: 50%; font: 700 17px/44px "Inter"; text-align: center; color: #2F2F32; }
+    .b { max-width: 408px; padding: 13px 20px; border-radius: 26px; font: 400 25px/31px "Inter"; letter-spacing: -0.01em; white-space: nowrap; }
+    .b.out { right: 18px; background: #007AFF; color: #fff; border-bottom-right-radius: 8px; }
+    .b.in { left: 70px; background: #E9E9EB; color: #000000; border-bottom-left-radius: 8px; }
+    .seen { right: 24px; font: 500 17px/24px "Inter"; color: #8E8E93; }
+    .link { right: 18px; width: 408px; height: 330px; border-radius: 26px; overflow: hidden; background: #E9E9EB; border-bottom-right-radius: 8px; }
+    .link-img { height: 236px; background: url("assets/card/no1-teacher-card.png") 50% 30% / 112% auto no-repeat; }
+    .link-foot { padding: 14px 20px; }
+    .link-foot b { display: block; font: 600 21px/1.25 "Inter"; }
+    .link-foot span { display: block; font: 400 18px/1.4 "Inter"; color: #8E8E93; }
+    #pc-typing { position: absolute; left: 0; right: 0; top: 1076px; }
+    #pc-typing .nm { top: 0; }
+    #pc-typing .av { top: 42px; background: #78DEC2; }
+    #pc-typing .bub { position: absolute; left: 70px; top: 26px; width: 96px; height: 60px; border-radius: 30px; background: #E9E9EB;
+      display: flex; gap: 9px; align-items: center; justify-content: center; }
+    .pc-dot { width: 15px; height: 15px; border-radius: 50%; background: #8E8E93; }
+  </style>
+  <div id="root" data-composition-id="phone" data-width="600" data-height="1280" data-layout-ignore>
+    <div id="pc-list">
+      <div class="it"><div class="stamp" style="top:0px">Yesterday 20:41</div></div><div class="it"><div class="nm" style="top:40px">Sam K.</div><div class="b in" style="top:64px">Does anyone have the PE<br>kit list? 🙈</div><div class="av" style="top:108px;background:#78DEC2">SK</div></div><div class="it"><div class="nm" style="top:160px">Jo T.</div><div class="b in" style="top:184px">It's on the school app<br>under letters 👍</div><div class="av" style="top:228px;background:#FC9E59">JT</div></div><div class="it"><div class="nm" style="top:280px">Sam K.</div><div class="b in" style="top:304px">Lifesaver, thank you!</div><div class="av" style="top:317px;background:#78DEC2">SK</div></div><div class="it"><div class="nm" style="top:369px">Raj K.</div><div class="b in" style="top:393px">Who's on cake duty for<br>the fair? 🍰</div><div class="av" style="top:437px;background:#A3DEF5">RK</div></div><div class="it"><div class="nm" style="top:489px">Lucy M.</div><div class="b in" style="top:513px">Me! Lemon drizzle x2 🍋</div><div class="av" style="top:526px;background:#CFB0F0">LM</div></div><div class="it"><div class="stamp" style="top:592px">Today 07:29</div></div><div class="it"><div class="nm" style="top:632px">Lucy M.</div><div class="b in" style="top:656px">Reminder: Christmas jumper<br>day is Thursday! 🎄</div><div class="av" style="top:700px;background:#CFB0F0">LM</div></div><div class="it"><div class="nm" style="top:752px">Amira B.</div><div class="b in" style="top:776px">Thanks for the heads up 🙏</div><div class="av" style="top:789px;background:#F0ABD1">AB</div></div><div class="it" id="pc-i9"><div class="b out" style="top:841px">Quick q: who's collecting<br>for Miss Patel's gift<br>this year? 🙏</div></div><div class="it" id="pc-i10"><div class="seen" style="top:964px">Seen by 31</div></div><div class="it" id="pc-i11"><div class="link" style="top:1000px"><div class="link-img"></div>
+        <div class="link-foot"><b>Miss Patel's end-of-term gift</b><span>app.collectionpot.com</span></div></div></div><div class="it" id="pc-i12"><div class="nm" style="top:1342px">Amira B.</div><div class="b in" style="top:1366px">In! 💛</div><div class="av" style="top:1379px;background:#F0ABD1">AB</div></div><div class="it" id="pc-i13"><div class="nm" style="top:1431px">Raj K.</div><div class="b in" style="top:1455px">Chipped in + signed ✍️</div><div class="av" style="top:1468px;background:#A3DEF5">RK</div></div><div class="it" id="pc-i14"><div class="nm" style="top:1520px">Jo T.</div><div class="b in" style="top:1544px">Done 🙌</div><div class="av" style="top:1557px;background:#FC9E59">JT</div></div>
+    </div>
+    <div id="pc-typing"><div class="nm">Sam K.</div><div class="bub"><span class="pc-dot"></span><span class="pc-dot"></span><span class="pc-dot"></span></div><div class="av">SK</div></div>
+    <div class="pc-status"><span>7:31</span><i></i></div>
+    <div class="pc-head"><div class="gav">Y4</div><b>Year 4 Parents 🎄</b><span>31 people</span></div>
+    <div class="pc-input"><div class="plus">+</div><div class="field">Message</div></div>
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#pc-list", { y: 329 }, 0);
+      tl.set("#pc-i9", { opacity: 0 }, 0);
+      tl.fromTo("#pc-i9", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out" }, 0.95);
+      tl.set("#pc-i10", { opacity: 0 }, 0);
+      tl.fromTo("#pc-i10", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out" }, 3.6);
+      tl.set("#pc-i11", { opacity: 0 }, 0);
+      tl.fromTo("#pc-i11", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out" }, 5.3);
+      tl.set("#pc-i12", { opacity: 0 }, 0);
+      tl.fromTo("#pc-i12", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out" }, 5.6);
+      tl.set("#pc-i13", { opacity: 0 }, 0);
+      tl.fromTo("#pc-i13", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out" }, 5.8);
+      tl.set("#pc-i14", { opacity: 0 }, 0);
+      tl.fromTo("#pc-i14", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out" }, 6.0);
+      tl.to("#pc-list", { y: 202, duration: 0.24, ease: "power2.out" }, 0.95);
+      tl.to("#pc-list", { y: 108, duration: 0.24, ease: "power2.out" }, 2.3);
+      tl.to("#pc-list", { y: 202, duration: 0.24, ease: "power2.out" }, 2.8);
+      tl.to("#pc-list", { y: 108, duration: 0.24, ease: "power2.out" }, 3.15);
+      tl.to("#pc-list", { y: 80, duration: 0.24, ease: "power2.out" }, 3.6);
+      tl.to("#pc-list", { y: 174, duration: 0.24, ease: "power2.out" }, 3.7);
+      tl.to("#pc-list", { y: -168, duration: 0.24, ease: "power2.out" }, 5.3);
+      tl.to("#pc-list", { y: -261, duration: 0.24, ease: "power2.out" }, 5.6);
+      tl.to("#pc-list", { y: -350, duration: 0.24, ease: "power2.out" }, 5.8);
+      tl.to("#pc-list", { y: -439, duration: 0.24, ease: "power2.out" }, 6.0);
+      tl.set("#pc-typing", { opacity: 0 }, 0);
+      tl.to("#pc-typing", { opacity: 1, duration: 0.12 }, 2.3);
+      tl.to("#pc-typing", { opacity: 0, duration: 0.12 }, 2.8);
+      tl.to("#pc-typing", { opacity: 1, duration: 0.12 }, 3.15);
+      tl.to("#pc-typing", { opacity: 0, duration: 0.12 }, 3.7);
+      tl.fromTo(".pc-dot", { opacity: 0.35 }, { opacity: 1, duration: 0.3, ease: "sine.inOut", stagger: 0.12, yoyo: true, repeat: 9 }, 2.3);
+      window.__timelines["phone"] = tl;
+    })();
+  </script>
+</template>

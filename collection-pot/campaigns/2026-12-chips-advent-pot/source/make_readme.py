@@ -136,7 +136,7 @@ md = f"""# Chip’s Advent Pot · Instagram, December 2026
 | The headache | The Pot fix |
 |---|---|
 | Nobody answers “who’s collecting for the teacher gift?” in the class chat | One link or QR code, no bank details |
-| The office whip-round envelope comes back with £3.47 and a button | One link or QR code: everyone chips in online, no cash, no envelope |
+| The office whip-round envelope goes round 40 people and comes back with £3.47 | One link or QR code: everyone chips in online, no cash, no envelope |
 | Half the team is out of office | No limit on who can chip in, or from where |
 | Nobody can read what Dave from Sales wrote on the card | The message wall, the AI writing tool, printed cards |
 | The last post has gone | Pots are digital: no stamps, no queues, no posting dates |
@@ -264,7 +264,7 @@ All feed files are 1080×1350 (4:5); Reel covers and the Story are 1080×1920. S
 |---|---|
 | Bonus 2 (carousel, 5) | 1 open tile · 2 “The coffee snob: a proper espresso setup.” · 3 “The homebody: a weekend away they’d never book for themselves.” · 4 “The one who really means it: let them choose” (60+ gift cards) · 5 Chip with a gift: “Save this…”, Create a Pot |
 | Door 02 (carousel, 6) | 1 closed door · 2 door opens on Chip (Stop): “You swiped, didn’t you.” · 3 “We said don’t. Fine. 30 kids. 30 separate gifts.” · 4 “Pool it, and it’s one gift worth having” (bookshop haul, spa day, night out) · 5 “One class Pot.” with Chip and the teacher Pot on a phone · 6 Gold sign-off: “Save this. Send it to your class rep.” |
-| Door 03 (carousel, 5) | 1 closed door: “Who’s got the office envelope?” · 2 door opens on Chip buried in admin: “It came back with £3.47 and a button.” · 3 “One brown envelope. 40 people. One very long week.” · 4 **the envelope, counted**: a receipt graphic (coins £3.47, a button, a euro cent, Dave’s IOU; still to chase: 37 people) · 5 Chip with his feet up: “This year, one team Pot.” |
+| Door 03 (carousel, 5) | 1 closed door: “Who’s got the office envelope?” · 2 door opens on Chip buried in admin: “40 people. It came back with £3.47.” · 3 “One brown envelope. 40 people. One very long week.” · 4 **the envelope, counted**: a receipt graphic (coins £3.47, Dave’s IOU, six “I’ll pay you Friday”, thirty “No cash on me”; still to chase: 37 people) · 5 Chip with his feet up: “This year, one team Pot.” |
 | Door 06 (carousel, 6) | 1 closed door · 2 door opens on Chip reading a card: “Even Chip can’t read it.” · 3 an **illustrated scrawled card**: “Is that ‘Merry Xmas’ or ‘Mary’s ex’?” · 4 a message-wall mock (Dave’s message is finally legible) · 5 “Lost for words? / Want it on paper?” (AI writing tool, printed cards) · 6 Gold sign-off: “Keep the words that actually meant something.” |
 | Door 08 (carousel, 3) | 1 closed door · 2 door opens on Chip on the sofa: “Spoiler: it’s mostly sofa.” · 3 the TV guide, with “Chasing Dave for a tenner” highlighted |
 | Door 11 (carousel, 6) | 1 closed door · 2 door opens on the cosy couple: “Congratulations, you two!” · 3 “The honeymoon”: Amalfi, Kyoto, Santorini · 4 “Or a lazy beach week…” · 5 a Honeymoon Pot Wishlist mock: “Make it your registry.” · 6 Chip and partner, just married: “Save this for when you start your wedding list.” |

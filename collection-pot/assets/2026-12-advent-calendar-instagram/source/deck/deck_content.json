@@ -237,12 +237,12 @@
    "inside": "03o",
    "eyebrow": "DOOR 03 · FRI 11 DEC · CAROUSEL, 5 SLIDES",
    "title": "Who’s got the office envelope?",
-   "idea": "The office whip-round envelope does the rounds and comes back light. One team Pot fixes it: no cash, no envelope, and the person being thanked picks their own gift.",
+   "idea": "The office whip-round envelope does the rounds and comes back with almost nothing. One team Pot fixes it: no cash, no envelope, and the person being thanked picks their own gift.",
    "label": "BEHIND THE DOOR",
    "items": [
-    "Door opens on Chip at a desk buried in admin: “It came back with £3.47 and a button.”",
+    "Door opens on Chip at a desk buried in admin: “40 people. It came back with £3.47.”",
     "“One brown envelope. 40 people. One very long week.” Half the office has ‘no cash on me’; the other half signed the card and forgot the envelope.",
-    "The envelope, counted: a receipt for Sarah’s whip-round. Coins £3.47, one button, one euro cent, one IOU from Dave from Sales. Still to chase: 37 people.",
+    "The envelope, counted: a receipt for Sarah’s whip-round. Coins £3.47, one IOU from Dave from Sales, six ‘I’ll pay you Friday’, thirty ‘No cash on me’. Still to chase: 37 people.",
     "Chip with his feet up: “This year, one team Pot.” One link, or a QR code on the kitchen fridge. Everyone chips in online and adds a message, and Sarah picks her own thank-you."
    ],
    "meta": [
@@ -256,7 +256,7 @@
     ],
     [
      "CAPTION HOOK",
-     "“The envelope went round three floors. It came back with £3.47 and a button.”"
+     "“The envelope went round 40 people. It came back with £3.47.”"
     ]
    ],
    "vlabel": "Cover · swipe to open",

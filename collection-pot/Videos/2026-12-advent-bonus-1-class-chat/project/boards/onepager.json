@@ -1,0 +1,17 @@
+{
+  "title": "The class chat · Collection Pot · storyboard",
+  "subtitle": "Chip's Advent Pot · Bonus 1 · 9:16 · 10 s · no VO · frames 3–5 show Higgsfield plate 1 as a sketch; brand frames are final",
+  "accent": "#F9B910",
+  "ink": "#2F2F32",
+  "background": "#FBFAF6",
+  "columns": 6,
+  "width": 2100,
+  "frames": [
+    { "image": "stills/frame-00-at-0.12s.png", "time": "0:00.0", "speaker": "TEXT", "cue": "The class chat" },
+    { "image": "stills/frame-01-at-0.7s.png", "time": "0:00.6", "speaker": "TEXT", "cue": "The class chat (door opens)" },
+    { "image": "stills/frame-02-at-2.9s.png", "time": "0:01.0", "speaker": "TEXT", "cue": "Quick q: who's collecting for Miss Patel's gift this year?" },
+    { "image": "stills/frame-03-at-4.9s.png", "time": "0:03.3", "speaker": "TEXT", "cue": "Cue tumbleweed." },
+    { "image": "stills/frame-04-at-7.25s.png", "time": "0:05.3", "speaker": "TEXT", "cue": "One Pot link." },
+    { "image": "stills/frame-05-at-9.5s.png", "time": "0:07.5", "speaker": "TEXT", "cue": "Everyone chips in. No bank details." }
+  ]
+}

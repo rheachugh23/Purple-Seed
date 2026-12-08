@@ -1,0 +1,53 @@
+<template id="plate-template">
+  <style>
+    @font-face { font-family: "Faro Display Lucky"; src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype"); }
+    @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-VariableFont_opszwght.ttf") format("truetype"); font-weight: 100 900; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #93623F; }
+    #plate-cam { position: absolute; inset: 0; transform-origin: 540px 1000px; }
+    #plate-cam svg { position: absolute; inset: 0; }
+    .plate-phone { position: absolute; left: 318px; top: 1110px; width: 444px; height: 900px; border-radius: 64px; background: #151517;
+      box-shadow: 0 30px 60px rgba(0,0,0,.35); }
+    .plate-screen { position: absolute; left: 16px; top: 16px; right: 16px; bottom: 16px; border-radius: 50px; overflow: hidden;
+      background: #F4F1EC; font-family: "Inter", sans-serif; color: #2F2F32; }
+    .ps-head { height: 118px; padding: 50px 22px 0; background: #fff; border-bottom: 1px solid #e6e1d9; display: flex; gap: 12px; align-items: center; }
+    .ps-av { width: 44px; height: 44px; border-radius: 50%; background: #CFB0F0; font: 700 16px/44px "Inter"; text-align: center; }
+    .ps-name { font: 700 19px/1.1 "Inter"; }
+    .ps-name small { display: block; font: 400 14px/1.3 "Inter"; color: #8a857e; }
+    .ps-msg { margin: 16px 18px 0; padding: 12px 16px; border-radius: 20px; font: 400 17px/1.3 "Inter"; max-width: 300px; background: #fff; }
+    .ps-msg.me { margin-left: auto; background: #F9B910; }
+    .sketch-tag { position: absolute; left: 24px; top: 34px; padding: 12px 22px; border-radius: 999px; background: rgba(47,47,50,.86); color: #FFFCF8;
+      font: 600 24px/1 "Inter", sans-serif; letter-spacing: .04em; }
+  </style>
+  <div id="root" data-composition-id="plate" data-width="1080" data-height="1920">
+    <div id="plate-cam">
+      <svg viewBox="0 0 1080 1920" width="1080" height="1920">
+        <rect width="1080" height="1920" fill="#93623F"/><rect x="170" y="0" width="4" height="1920" fill="#7E5233" opacity=".55"/><rect x="395" y="0" width="4" height="1920" fill="#7E5233" opacity=".55"/><rect x="640" y="0" width="4" height="1920" fill="#7E5233" opacity=".55"/><rect x="905" y="0" width="4" height="1920" fill="#7E5233" opacity=".55"/><path d="M90 260 q 40 30 0 120" fill="none" stroke="#86593A" stroke-width="3" opacity=".5"/><path d="M300 820 q 40 30 0 120" fill="none" stroke="#86593A" stroke-width="3" opacity=".5"/><path d="M520 400 q 40 30 0 120" fill="none" stroke="#86593A" stroke-width="3" opacity=".5"/><path d="M760 1180 q 40 30 0 120" fill="none" stroke="#86593A" stroke-width="3" opacity=".5"/><path d="M980 600 q 40 30 0 120" fill="none" stroke="#86593A" stroke-width="3" opacity=".5"/><path d="M240 1500 q 40 30 0 120" fill="none" stroke="#86593A" stroke-width="3" opacity=".5"/><path d="M840 300 q 40 30 0 120" fill="none" stroke="#86593A" stroke-width="3" opacity=".5"/>
+        <path d="M40 100 Q 70 80 40 180 Q 10 280 61 380 Q 70 480 51 580 Q 10 680 25 780 Q 70 880 21 980 Q 10 1080 45 1180 Q 70 1280 62 1380 Q 10 1480 47 1580 Q 70 1680 22 1780" fill="none" stroke="#3A2A1E" stroke-width="3"/><circle cx="40" cy="180" r="34" fill="#FFD27A" opacity=".28"/><circle cx="40" cy="180" r="11" fill="#FFE9B0"/><circle cx="61" cy="380" r="34" fill="#FFD27A" opacity=".28"/><circle cx="61" cy="380" r="11" fill="#FFE9B0"/><circle cx="51" cy="580" r="34" fill="#FFD27A" opacity=".28"/><circle cx="51" cy="580" r="11" fill="#FFE9B0"/><circle cx="25" cy="780" r="34" fill="#FFD27A" opacity=".28"/><circle cx="25" cy="780" r="11" fill="#FFE9B0"/><circle cx="21" cy="980" r="34" fill="#FFD27A" opacity=".28"/><circle cx="21" cy="980" r="11" fill="#FFE9B0"/><circle cx="45" cy="1180" r="34" fill="#FFD27A" opacity=".28"/><circle cx="45" cy="1180" r="11" fill="#FFE9B0"/><circle cx="62" cy="1380" r="34" fill="#FFD27A" opacity=".28"/><circle cx="62" cy="1380" r="11" fill="#FFE9B0"/><circle cx="47" cy="1580" r="34" fill="#FFD27A" opacity=".28"/><circle cx="47" cy="1580" r="11" fill="#FFE9B0"/><circle cx="22" cy="1780" r="34" fill="#FFD27A" opacity=".28"/><circle cx="22" cy="1780" r="11" fill="#FFE9B0"/>
+        
+        <circle cx="850" cy="1180" r="128" fill="#EFE9E0"/><circle cx="850" cy="1180" r="98" fill="#6B4026"/>
+        <path d="M972 1140 a 52 52 0 1 1 0 80" fill="none" stroke="#EFE9E0" stroke-width="24"/>
+        <path d="M820 1110 q -30 -40 0 -80 t 0 -80" fill="none" stroke="#FFFCF8" stroke-width="10" opacity=".45" stroke-linecap="round"/>
+        <path d="M880 1120 q -30 -40 0 -80 t 0 -80" fill="none" stroke="#FFFCF8" stroke-width="10" opacity=".35" stroke-linecap="round"/>
+        <path d="M1080 1560 L860 1640 L830 1780 L1080 1840Z" fill="#E7D9C2"/>
+        <path d="M860 1640 C 800 1610 760 1560 790 1520 C 820 1490 880 1540 900 1590 C 905 1620 880 1650 860 1640Z" fill="#D7A07D"/>
+        <path d="M790 1520 C 760 1490 770 1460 800 1470 L 830 1500" fill="none" stroke="#C48A66" stroke-width="22" stroke-linecap="round"/>
+      </svg>
+      <div class="plate-phone"><div class="plate-screen" data-layout-ignore>
+        <div class="ps-head"><div class="ps-av">Y4</div><div class="ps-name">Year 4 Parents 🎄<small>31 members</small></div></div>
+        <div class="ps-msg">Reminder: Christmas jumper day is Thursday!</div>
+        <div class="ps-msg">Thanks for the heads up 🙏</div>
+        <div class="ps-msg me">Quick q: who's collecting for Miss Patel's gift this year? 🙏</div>
+      </div></div>
+    </div>
+    <div class="sketch-tag" data-layout-ignore>SKETCH · Higgsfield plate 1 · kitchen table from above, 7:30am</div>
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#plate-cam", { scale: 1.22 }, { scale: 1.0, duration: 1.1, ease: "power2.out" }, 0);
+      tl.to("#plate-cam", { scale: 1.06, duration: 6.2, ease: "sine.inOut" }, 1.1);
+      window.__timelines["plate"] = tl;
+    })();
+  </script>
+</template>

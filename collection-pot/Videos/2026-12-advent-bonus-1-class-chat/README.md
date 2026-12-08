@@ -10,10 +10,10 @@
 | **Look** | The approved advent look: Black + White tiles, Gold Pot doors, Pot-shaped lights and snow |
 | **Tools** | Higgsfield (one live-action plate, music bed) + HyperFrames (door sting, chat, Chip, logo, edit, render) |
 | **Chip** | 3D only: official render 106 (Teacher Pot phone), matching the Reel cover |
-| **Status** | **v1.3 storyboard, waiting for the go.** After the v1.2 feedback (hold the phone, type with thumbs, show the tap on send), a new plate is planned: Higgsfield 2, quoted at 104 credits. `project/boards/storyboard-onepager.png` shows it as a sketch. The last delivered cut (v1.2) is still `export/advent-bonus-1-class-chat_1080x1920.mp4`. Spent so far: 105.75 credits (plate 1: 104, music: 1.75). |
+| **Status** | **v1.3 delivered** (the phone held in both hands, thumbs type and tap send): `export/advent-bonus-1-class-chat_1080x1920.mp4`, waiting for feedback. Spent: 209.75 credits (plate 1: 104, used to v1.2; plate 2: 104; music: 1.75). |
 
 ## Files
-- `SCRIPT.md`: script v1.3 (for approval) in the four-column format, with sound and production notes
+- `SCRIPT.md`: script v1.3 in the four-column format, with sound and production notes
 - `CAPTION.md`: the Instagram caption and post settings
 - `higgsfield/PROMPTS.md`: the plate prompt and the music prompt, quotes, and the generation log
 - `project/`: the HyperFrames project

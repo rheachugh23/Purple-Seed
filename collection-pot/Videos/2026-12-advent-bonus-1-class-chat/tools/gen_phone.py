@@ -3,16 +3,19 @@
 plus a render-only root, screen.html, to render it on its own. screen.html must not stay in the project
 (two root compositions confuse the runtime), so render it and delete it:
 
-    cd project && python3 ../tools/gen_phone.py . 600 1280
+    cd project && python3 ../tools/gen_phone.py . 600 1372
     node <skills>/hyperframes/scripts/plugin-cli.mjs render -c screen.html -f 30 --quality delivery -o ../higgsfield/work/phone-screen.mp4
     rm screen.html
-    cd .. && python3 <skills>/brand-reel/scripts/phone_screen_comp.py --plate higgsfield/work/plate-1-edit.mp4 \
-        --screen-video higgsfield/work/phone-screen.mp4 --seed 416,1500 --tint 0.96,0.93,0.87 --out project/assets/plates/plate-1-comp.mp4
+    cd .. && python3 <skills>/brand-reel/scripts/phone_screen_comp.py --plate higgsfield/work/plate-2-edit.mp4 \
+        --screen-video higgsfield/work/phone-screen.mp4 --track --seed 507,1000 --probe-time 3.5 \
+        --tint 0.96,0.93,0.87 --out project/assets/plates/plate-2-comp.mp4
 
 Times are EDIT time: the plate edit starts at film 0.3 s, so edit time = film time - 0.3 s.
-v1.3 (thumbs on the phone): the question is typed into the field 0.95-1.55, the send arrow is tapped 1.6 and the bubble lands 1.65;
-typing 2.5-3.0, seen 3.3; the Pot link sits in the field from the cut (4.8), send is tapped 5.05 and the link lands 5.1;
-replies 5.95 / 6.11 / 6.27. Sent = iMessage blue, received = iMessage grey. A keyboard is up throughout, as when typing.
+v1.3 (plate 2, thumbs on the phone): the question is typed into the field 0.92-1.5, the thumb taps the send arrow at 1.8
+(its contact in the plate edit) and the bubble lands 1.85; typing 2.5-3.0, seen 3.3; the Pot link sits in the field from
+the cut (4.8), the thumb taps send at 5.21 and the link lands 5.26; replies 6.0 / 6.16 / 6.32. The screen is 600 x 1372
+(the plate's screen is 0.437 wide to tall). The keyboard is a little taller than a real one, so the send arrow sits where
+the thumb lands in the plate (about half-way down the right edge). Sent = iMessage blue, received = iMessage grey. A keyboard is up throughout, as when typing.
 Layout is computed here (fixed line counts) so the scroll is pure transforms."""
 import sys, os
 
@@ -24,13 +27,13 @@ TINT = {"LM": "#CFB0F0", "AB": "#F0ABD1", "SK": "#78DEC2", "RK": "#A3DEF5", "JT"
 NAME = {"LM": "Lucy M.", "AB": "Amira B.", "SK": "Sam K.", "RK": "Raj K.", "JT": "Jo T."}
 
 FS, LH, PADV, PADH = 25, 31, 13, 20           # bubble type
-STATUS_H, HEAD_H, INPUT_H, KB_H = 54, 150, 74, 470
+STATUS_H, HEAD_H, INPUT_H, KB_H = 100, 150, 74, 630
 BOTTOM = H - KB_H - INPUT_H - 14               # where the newest item's bottom sits (one-line field)
 
 ASK = ["Quick q: who's collecting for Miss", "Patel's gift this year? 🙏"]   # as typed in the field (two lines)
-TYPE_AT, TYPE_END = 0.95, 1.55                 # thumbs type
-SEND_1 = 1.6                                   # thumb taps send: the bubble lands at SEND_1 + 0.05
-LINK_AT, SEND_2 = 4.8, 5.05                    # the Pot link is in the field from the cut; send tapped
+TYPE_AT, TYPE_END = 0.92, 1.5                  # thumbs type
+SEND_1 = 1.8                                   # thumb taps send: the bubble lands at SEND_1 + 0.05
+LINK_AT, SEND_2 = 4.8, 5.21                    # the Pot link is in the field from the cut; send tapped
 FIELD_GROW = {"ask2": 28, "link": 96}          # how much taller the field is with two lines / the link preview
 BW = int(W * 0.68)                             # max bubble width
 
@@ -49,9 +52,9 @@ ITEMS = [
     ("out", None, "Quick q: who's collecting<br>for Miss Patel's gift<br>this year? 🙏", 3, SEND_1 + 0.05, None),
     ("seen", None, "Seen by 31", 1, 3.3, None),
     ("link", None, "", 0, SEND_2 + 0.05, None),
-    ("in", "AB", "In! 💛", 1, 5.95, None),
-    ("in", "RK", "Chipped in + signed ✍️", 1, 6.11, None),
-    ("in", "JT", "Done 🙌", 1, 6.27, None),
+    ("in", "AB", "In! 💛", 1, 6.0, None),
+    ("in", "RK", "Chipped in + signed ✍️", 1, 6.16, None),
+    ("in", "JT", "Done 🙌", 1, 6.32, None),
 ]
 TYPING = [(2.5, 3.0)]                          # "SK is typing" once, then gone
 
@@ -156,11 +159,13 @@ script.append(f'      tl.set(".pc-input", {{ height: {INPUT_H + FIELD_GROW["link
 script.append(f'      tl.fromTo(".pc-dot", {{ opacity: 0.35 }}, {{ opacity: 1, duration: 0.25, ease: "sine.inOut", stagger: 0.08, yoyo: true, repeat: 1 }}, {TYPING[0][0]});')
 
 KEYS = ["QWERTYUIOP", "ASDFGHJKL", "ZXCVBNM"]
-kb_html = ('<div class="pc-kb">'
+kb_html = ('<div class="pc-kb"><div class="sug"><span>I</span><span>Thanks</span><span>The</span></div>'
     + '<div class="row">' + "".join(f'<div class="k">{c}</div>' for c in KEYS[0]) + '</div>'
     + '<div class="row">' + "".join(f'<div class="k">{c}</div>' for c in KEYS[1]) + '</div>'
     + '<div class="row"><div class="k f w">⇧</div>' + "".join(f'<div class="k">{c}</div>' for c in KEYS[2]) + '<div class="k f w">⌫</div></div>'
-    + '<div class="row"><div class="k f w">123</div><div class="k f w">🙂</div><div class="k sp"></div><div class="k f rt">return</div></div>'
+    + '<div class="row"><div class="k f w">123</div><div class="k sp"></div><div class="k f rt">return</div></div>'
+    + '<div class="zone"><span>🙂</span><svg viewBox="0 0 28 40"><rect x="8" y="2" width="12" height="22" rx="6" fill="#5F6066"/>'
+    + '<path d="M3 18a11 11 0 0 0 22 0M14 29v8" fill="none" stroke="#5F6066" stroke-width="2.6" stroke-linecap="round"/></svg></div>'
     + '</div>')
 chars = []
 n = 0
@@ -175,7 +180,7 @@ html = f"""<template id="phone-template">
   <style>
     @font-face {{ font-family: "Inter"; src: url("assets/fonts/Inter-VariableFont_opszwght.ttf") format("truetype"); font-weight: 100 900; }}
     #root {{ position: absolute; inset: 0; overflow: hidden; background: #FFFFFF; font-family: "Inter", sans-serif; color: {INK}; }}
-    .pc-status {{ position: absolute; left: 0; right: 0; top: 0; height: {STATUS_H}px; padding: 16px 34px 0; background: #F6F6F6; z-index: 3; font: 600 22px/1 "Inter"; display: flex; justify-content: space-between; }}
+    .pc-status {{ position: absolute; left: 0; right: 0; top: 0; height: {STATUS_H}px; padding: 50px 40px 0; background: #F6F6F6; z-index: 3; font: 600 22px/1 "Inter"; display: flex; justify-content: space-between; }}
     .pc-status i {{ display: inline-block; width: 40px; height: 18px; border: 2px solid {INK}; border-radius: 5px; position: relative; }}
     .pc-status i::after {{ content: ""; position: absolute; inset: 2px 8px 2px 2px; background: {INK}; border-radius: 2px; }}
     .pc-head {{ position: absolute; left: 0; right: 0; top: {STATUS_H}px; height: {HEAD_H}px; background: rgba(246,246,246,.97); border-bottom: 1px solid #D8D8DC;
@@ -195,12 +200,17 @@ html = f"""<template id="phone-template">
     #pc-flink span {{ display: block; padding: 4px 14px; font: 400 16px/1.3 "Inter"; color: {SUB}; }}
     #pc-send {{ position: absolute; right: 5px; bottom: 5px; width: 36px; height: 36px; border-radius: 50%; background: {BLUE}; }}
     #pc-send svg {{ position: absolute; inset: 7px; width: 22px; height: 22px; }}
-    .pc-kb {{ position: absolute; left: 0; right: 0; bottom: 0; height: {KB_H}px; background: #D1D4DA; z-index: 2; padding: 16px 6px 0; }}
+    .pc-kb {{ position: absolute; left: 0; right: 0; bottom: 0; height: {KB_H}px; background: #D1D4DA; z-index: 2; padding: 0 6px; }}
+    .pc-kb .sug {{ display: flex; height: 70px; margin: 0 -6px 10px; font: 400 25px/70px "Inter"; color: {INK}; text-align: center; }}
+    .pc-kb .sug span {{ flex: 1; }}
+    .pc-kb .sug span + span {{ border-left: 1.5px solid #B4B7BE; margin: 16px 0; line-height: 38px; }}
     .pc-kb .row {{ display: flex; justify-content: center; gap: 10px; margin-bottom: 22px; }}
-    .pc-kb .k {{ width: 49px; height: 84px; border-radius: 9px; background: #FFFFFF; box-shadow: 0 2px 0 #898A8D; font: 400 30px/84px "Inter"; text-align: center; color: {INK}; }}
+    .pc-kb .k {{ width: 49px; height: 90px; border-radius: 9px; background: #FFFFFF; box-shadow: 0 2px 0 #898A8D; font: 400 31px/90px "Inter"; text-align: center; color: {INK}; }}
+    .pc-kb .zone {{ display: flex; justify-content: space-between; padding: 0 30px; font: 400 34px/60px "Inter"; color: #5F6066; }}
+    .pc-kb .zone svg {{ width: 28px; height: 40px; margin-top: 10px; }}
     .pc-kb .k.f {{ background: #ABB0BA; font-size: 22px; }}
     .pc-kb .k.w {{ width: 74px; }}
-    .pc-kb .k.sp {{ width: 300px; }}
+    .pc-kb .k.sp {{ width: 330px; }}
     .pc-kb .k.rt {{ width: 120px; }}
     #pc-list {{ position: absolute; left: 0; right: 0; top: 0; }}
     .it > * {{ position: absolute; }}

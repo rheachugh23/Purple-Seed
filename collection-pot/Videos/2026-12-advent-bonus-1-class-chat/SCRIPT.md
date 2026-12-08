@@ -1,4 +1,4 @@
-# Script v1.3 (for approval) · Bonus 1 · "The class chat"
+# Script v1.3 · Bonus 1 · "The class chat"
 
 **Territory:** 1. Awkwardness of a gift organiser
 **Series:** Chip's Advent Pot · Bonus 1 (launch day, posted before Door 01)
@@ -9,26 +9,27 @@
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
 | 0.0–1.2s | **Door sting.** The Black advent tile from the grid: Pot-shaped fairy lights, Pot snow (still), "BONUS" and a Gold Pot top-left. The title holds. Then the Gold Pot door swings open (0.3 s), showing the table through the opening, and only then do we push through the door (0.8 s). | | **The class chat** (on the snowy ledge, as on the Reel cover) |
-| 1.2–2.8s | **[Higgsfield 2]** First-person view: two hands in cream knitted sleeves hold the phone over the kitchen table at 7:30am in December (mug and fairy lights soft behind). Both thumbs type (1.25 s); the question fills the message field on the phone. The right thumb taps the blue send arrow (1.9 s); the message lands in the chat, then pops out, big (2.0 s), and holds. | | "Quick q: who's collecting for Miss Patel's gift this year? 🙏" |
+| 1.2–2.8s | **[Higgsfield 2]** First-person view: two hands in cream knitted sleeves hold the phone over the kitchen table at 7:30am in December (mug and fairy lights soft behind). Both thumbs type (1.2 s); the question fills the message field on the phone. The right thumb taps the blue send arrow (2.1 s); the message lands in the chat, then pops out, big (2.2 s), and holds. | | "Quick q: who's collecting for Miss Patel's gift this year? 🙏" |
 | 2.8–3.3s | **[Higgsfield 2]** Same shot, the hands still. "typing…" appears once, on the phone and popped out (2.8 s), then vanishes (3.3 s). | | typing… |
 | 3.3–5.1s | **[Higgsfield 2]** Same still shot. The music stops dead. "Seen by 31" (3.6 s). Then the headline lands on its own (3.95 s). The hands just hold the phone and wait. | | Seen by 31 · **Cue tumbleweed.** |
-| 5.1–7.8s | **[Higgsfield 2]** Punch in on a cut; the music comes back. The headline lands first. The Pot link is already in the message field; the right thumb taps the send arrow (5.35 s), and the link with the real No.1 Teacher card art lands and pops out (5.45 s). The thumb goes back to rest; three grey replies arrive (6.25, 6.4, 6.55 s) and the phone scrolls with them. | | **One Pot link.** · "Miss Patel's end-of-term gift" link · "In! 💛" · "Chipped in + signed ✍️" · "Done 🙌" |
+| 5.1–7.8s | **[Higgsfield 2]** Punch in on a cut; the music comes back. The headline lands first. The Pot link is already in the message field; the right thumb taps the send arrow (5.5 s), and the link with the real No.1 Teacher card art lands and pops out (5.6 s). The thumb goes back to rest; three grey replies arrive (6.3, 6.45, 6.6 s) and the phone scrolls with them. | | **One Pot link.** · "Miss Patel's end-of-term gift" link · "In! 💛" · "Chipped in + signed ✍️" · "Done 🙌" |
 | 7.8–10.0s | Cut on the beat to the advent tile, door open, empty White window. The line lands first; then Chip (official render 106, waving beside the Teacher Pot on a phone) pops up inside the window (8.2 s); then the logo above the door (8.65 s). | | **Everyone chips in. No bank details.** · Logo |
 
 **Music:** a short, cheeky festive bed (pizzicato strings, sleigh bells, glockenspiel, ~112 bpm), ElevenLabs Music on Higgsfield. It **stops dead at 3.3 s**, as "typing…" vanishes, and comes back fuller on the cut at 5.1 s. It resolves on the end card.
 
 **Sound effects** (each one peaks a frame after its picture):
 - 0.3 s: a soft door creak and a bell shimmer as the door opens.
-- 2.0 s: the send whoosh, as the message pops out after the tap on send.
+- 2.2 s: the send whoosh, as the message pops out after the tap on send.
 - 2.8 s: one soft tick as "typing…" appears.
 - 3.95–5.0 s: two cricket chirps as "Cue tumbleweed." lands, then a dry gust of wind.
-- 5.45 s: a pop as the link lands after the tap on send; then three pings, one per reply.
+- 5.6 s: a pop as the link lands after the tap on send; then three pings, one per reply.
 - 8.2 s: a sparkle as Chip pops up.
 
 **Changes in v1.3 (feedback on v1.2: "the hand on the phone looks unnatural; people hold the phone and type with their thumbs"; "show her tapping the send button" for the link)**
 - A new live-action plate, Higgsfield 2: a first-person view of two hands holding the phone over the table, thumbs typing, the right thumb tapping send. It replaces plate 1 (a phone flat on the table, tapped with a finger).
 - The phone screen now has a keyboard and a message field. The question is typed into the field, the send arrow is tapped, and only then does the bubble land. The link sits in the field (as pasted) until the thumb taps send.
-- Everything after the first send keeps v1.2's timing. The first pop-out moves from 1.6 s to 2.0 s, to leave room for the typing.
+- The first pop-out moves from 1.6 s to 2.2 s, to leave room for the typing, and the link from 5.35 s to 5.6 s, after the tap. The silence keeps v1.2's timing.
+- The phone sits mid-frame in the new plate, so the pop-outs sit above it, and the camera scales about the top edge (the phone moves down, clear of them).
 
 **Changes in v1.2 (feedback on the first cut: "confusing, I don't know where to concentrate")**
 - One thing moves at a time. The door opens, then we push through, with the snow still and the table still behind it. On the table the camera is still, with one punch-in on the cut at 5.1 s.

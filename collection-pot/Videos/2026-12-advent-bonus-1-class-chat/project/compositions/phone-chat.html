@@ -2,16 +2,16 @@
   <style>
     @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-VariableFont_opszwght.ttf") format("truetype"); font-weight: 100 900; }
     #root { position: absolute; inset: 0; overflow: hidden; background: #FFFFFF; font-family: "Inter", sans-serif; color: #000000; }
-    .pc-status { position: absolute; left: 0; right: 0; top: 0; height: 54px; padding: 16px 34px 0; background: #F6F6F6; z-index: 3; font: 600 22px/1 "Inter"; display: flex; justify-content: space-between; }
+    .pc-status { position: absolute; left: 0; right: 0; top: 0; height: 100px; padding: 50px 40px 0; background: #F6F6F6; z-index: 3; font: 600 22px/1 "Inter"; display: flex; justify-content: space-between; }
     .pc-status i { display: inline-block; width: 40px; height: 18px; border: 2px solid #000000; border-radius: 5px; position: relative; }
     .pc-status i::after { content: ""; position: absolute; inset: 2px 8px 2px 2px; background: #000000; border-radius: 2px; }
-    .pc-head { position: absolute; left: 0; right: 0; top: 54px; height: 150px; background: rgba(246,246,246,.97); border-bottom: 1px solid #D8D8DC;
+    .pc-head { position: absolute; left: 0; right: 0; top: 100px; height: 150px; background: rgba(246,246,246,.97); border-bottom: 1px solid #D8D8DC;
       text-align: center; z-index: 2; }
     .pc-head .gav { width: 62px; height: 62px; margin: 8px auto 6px; border-radius: 50%; background: linear-gradient(#A5A9B4, #858994); color: #fff;
       font: 600 24px/62px "Inter"; }
     .pc-head b { display: block; font: 600 21px/1.2 "Inter"; }
     .pc-head span { display: block; font: 400 17px/1.3 "Inter"; color: #8E8E93; }
-    .pc-input { position: absolute; left: 0; right: 0; bottom: 470px; height: 74px; background: #FFFFFF; z-index: 2; padding: 14px 22px 0; display: flex; gap: 14px; align-items: flex-start; }
+    .pc-input { position: absolute; left: 0; right: 0; bottom: 630px; height: 74px; background: #FFFFFF; z-index: 2; padding: 14px 22px 0; display: flex; gap: 14px; align-items: flex-start; }
     .pc-input .plus { flex: none; width: 46px; height: 46px; border-radius: 50%; background: #EDEDF0; color: #7B7B80; font: 300 34px/44px "Inter"; text-align: center; }
     .pc-input .field { position: relative; flex: 1; align-self: stretch; margin-bottom: 14px; border: 1.5px solid #D1D1D6; border-radius: 23px; padding: 0 58px 0 18px; font: 400 21px/28px "Inter"; color: #000000; }
     #pc-ph { position: absolute; left: 18px; top: 7px; color: #B0B0B5; }
@@ -22,12 +22,17 @@
     #pc-flink span { display: block; padding: 4px 14px; font: 400 16px/1.3 "Inter"; color: #8E8E93; }
     #pc-send { position: absolute; right: 5px; bottom: 5px; width: 36px; height: 36px; border-radius: 50%; background: #007AFF; }
     #pc-send svg { position: absolute; inset: 7px; width: 22px; height: 22px; }
-    .pc-kb { position: absolute; left: 0; right: 0; bottom: 0; height: 470px; background: #D1D4DA; z-index: 2; padding: 16px 6px 0; }
+    .pc-kb { position: absolute; left: 0; right: 0; bottom: 0; height: 630px; background: #D1D4DA; z-index: 2; padding: 0 6px; }
+    .pc-kb .sug { display: flex; height: 70px; margin: 0 -6px 10px; font: 400 25px/70px "Inter"; color: #000000; text-align: center; }
+    .pc-kb .sug span { flex: 1; }
+    .pc-kb .sug span + span { border-left: 1.5px solid #B4B7BE; margin: 16px 0; line-height: 38px; }
     .pc-kb .row { display: flex; justify-content: center; gap: 10px; margin-bottom: 22px; }
-    .pc-kb .k { width: 49px; height: 84px; border-radius: 9px; background: #FFFFFF; box-shadow: 0 2px 0 #898A8D; font: 400 30px/84px "Inter"; text-align: center; color: #000000; }
+    .pc-kb .k { width: 49px; height: 90px; border-radius: 9px; background: #FFFFFF; box-shadow: 0 2px 0 #898A8D; font: 400 31px/90px "Inter"; text-align: center; color: #000000; }
+    .pc-kb .zone { display: flex; justify-content: space-between; padding: 0 30px; font: 400 34px/60px "Inter"; color: #5F6066; }
+    .pc-kb .zone svg { width: 28px; height: 40px; margin-top: 10px; }
     .pc-kb .k.f { background: #ABB0BA; font-size: 22px; }
     .pc-kb .k.w { width: 74px; }
-    .pc-kb .k.sp { width: 300px; }
+    .pc-kb .k.sp { width: 330px; }
     .pc-kb .k.rt { width: 120px; }
     #pc-list { position: absolute; left: 0; right: 0; top: 0; }
     .it > * { position: absolute; }
@@ -43,14 +48,14 @@
     .link-foot { padding: 14px 20px; }
     .link-foot b { display: block; font: 600 21px/1.25 "Inter"; }
     .link-foot span { display: block; font: 400 18px/1.4 "Inter"; color: #8E8E93; }
-    #pc-typing { position: absolute; left: 0; right: 0; top: 636px; }
+    #pc-typing { position: absolute; left: 0; right: 0; top: 568px; }
     #pc-typing .nm { top: 0; }
     #pc-typing .av { top: 42px; background: #78DEC2; }
     #pc-typing .bub { position: absolute; left: 70px; top: 26px; width: 96px; height: 60px; border-radius: 30px; background: #E9E9EB;
       display: flex; gap: 9px; align-items: center; justify-content: center; }
     .pc-dot { width: 15px; height: 15px; border-radius: 50%; background: #8E8E93; }
   </style>
-  <div id="root" data-composition-id="phone" data-width="600" data-height="1280" data-layout-ignore>
+  <div id="root" data-composition-id="phone" data-width="600" data-height="1372" data-layout-ignore>
     <div id="pc-list">
       <div class="it"><div class="stamp" style="top:0px">Yesterday 20:41</div></div><div class="it"><div class="nm" style="top:40px">Sam K.</div><div class="b in" style="top:64px">Does anyone have the PE<br>kit list? 🙈</div><div class="av" style="top:108px;background:#78DEC2">SK</div></div><div class="it"><div class="nm" style="top:160px">Jo T.</div><div class="b in" style="top:184px">It's on the school app<br>under letters 👍</div><div class="av" style="top:228px;background:#FC9E59">JT</div></div><div class="it"><div class="nm" style="top:280px">Sam K.</div><div class="b in" style="top:304px">Lifesaver, thank you!</div><div class="av" style="top:317px;background:#78DEC2">SK</div></div><div class="it"><div class="nm" style="top:369px">Raj K.</div><div class="b in" style="top:393px">Who's on cake duty for<br>the fair? 🍰</div><div class="av" style="top:437px;background:#A3DEF5">RK</div></div><div class="it"><div class="nm" style="top:489px">Lucy M.</div><div class="b in" style="top:513px">Me! Lemon drizzle x2 🍋</div><div class="av" style="top:526px;background:#CFB0F0">LM</div></div><div class="it"><div class="stamp" style="top:592px">Today 07:29</div></div><div class="it"><div class="nm" style="top:632px">Lucy M.</div><div class="b in" style="top:656px">Reminder: Christmas jumper<br>day is Thursday! 🎄</div><div class="av" style="top:700px;background:#CFB0F0">LM</div></div><div class="it"><div class="nm" style="top:752px">Amira B.</div><div class="b in" style="top:776px">Thanks for the heads up 🙏</div><div class="av" style="top:789px;background:#F0ABD1">AB</div></div><div class="it" id="pc-i9"><div class="b out" style="top:841px">Quick q: who's collecting<br>for Miss Patel's gift<br>this year? 🙏</div></div><div class="it" id="pc-i10"><div class="seen" style="top:964px">Seen by 31</div></div><div class="it" id="pc-i11"><div class="link" style="top:1000px"><div class="link-img"></div>
         <div class="link-foot"><b>Miss Patel's end-of-term gift</b><span>app.collectionpot.com</span></div></div></div><div class="it" id="pc-i12"><div class="nm" style="top:1342px">Amira B.</div><div class="b in" style="top:1366px">In! 💛</div><div class="av" style="top:1379px;background:#F0ABD1">AB</div></div><div class="it" id="pc-i13"><div class="nm" style="top:1431px">Raj K.</div><div class="b in" style="top:1455px">Chipped in + signed ✍️</div><div class="av" style="top:1468px;background:#A3DEF5">RK</div></div><div class="it" id="pc-i14"><div class="nm" style="top:1520px">Jo T.</div><div class="b in" style="top:1544px">Done 🙌</div><div class="av" style="top:1557px;background:#FC9E59">JT</div></div>
@@ -59,113 +64,113 @@
     <div class="pc-status"><span>7:31</span><i></i></div>
     <div class="pc-head"><div class="gav">Y4</div><b>Year 4 Parents 🎄</b><span>31 people</span></div>
     <div class="pc-input"><div class="plus">+</div><div class="field"><span id="pc-ph">Message</span><div class="pc-typed"><div><span class="pc-ch" id="pc-c0">Q</span><span class="pc-ch" id="pc-c1">u</span><span class="pc-ch" id="pc-c2">i</span><span class="pc-ch" id="pc-c3">c</span><span class="pc-ch" id="pc-c4">k</span><span class="pc-ch" id="pc-c5"> </span><span class="pc-ch" id="pc-c6">q</span><span class="pc-ch" id="pc-c7">:</span><span class="pc-ch" id="pc-c8"> </span><span class="pc-ch" id="pc-c9">w</span><span class="pc-ch" id="pc-c10">h</span><span class="pc-ch" id="pc-c11">o</span><span class="pc-ch" id="pc-c12">'</span><span class="pc-ch" id="pc-c13">s</span><span class="pc-ch" id="pc-c14"> </span><span class="pc-ch" id="pc-c15">c</span><span class="pc-ch" id="pc-c16">o</span><span class="pc-ch" id="pc-c17">l</span><span class="pc-ch" id="pc-c18">l</span><span class="pc-ch" id="pc-c19">e</span><span class="pc-ch" id="pc-c20">c</span><span class="pc-ch" id="pc-c21">t</span><span class="pc-ch" id="pc-c22">i</span><span class="pc-ch" id="pc-c23">n</span><span class="pc-ch" id="pc-c24">g</span><span class="pc-ch" id="pc-c25"> </span><span class="pc-ch" id="pc-c26">f</span><span class="pc-ch" id="pc-c27">o</span><span class="pc-ch" id="pc-c28">r</span><span class="pc-ch" id="pc-c29"> </span><span class="pc-ch" id="pc-c30">M</span><span class="pc-ch" id="pc-c31">i</span><span class="pc-ch" id="pc-c32">s</span><span class="pc-ch" id="pc-c33">s</span></div><div><span class="pc-ch" id="pc-c34">P</span><span class="pc-ch" id="pc-c35">a</span><span class="pc-ch" id="pc-c36">t</span><span class="pc-ch" id="pc-c37">e</span><span class="pc-ch" id="pc-c38">l</span><span class="pc-ch" id="pc-c39">'</span><span class="pc-ch" id="pc-c40">s</span><span class="pc-ch" id="pc-c41"> </span><span class="pc-ch" id="pc-c42">g</span><span class="pc-ch" id="pc-c43">i</span><span class="pc-ch" id="pc-c44">f</span><span class="pc-ch" id="pc-c45">t</span><span class="pc-ch" id="pc-c46"> </span><span class="pc-ch" id="pc-c47">t</span><span class="pc-ch" id="pc-c48">h</span><span class="pc-ch" id="pc-c49">i</span><span class="pc-ch" id="pc-c50">s</span><span class="pc-ch" id="pc-c51"> </span><span class="pc-ch" id="pc-c52">y</span><span class="pc-ch" id="pc-c53">e</span><span class="pc-ch" id="pc-c54">a</span><span class="pc-ch" id="pc-c55">r</span><span class="pc-ch" id="pc-c56">?</span><span class="pc-ch" id="pc-c57"> </span><span class="pc-ch" id="pc-c58">🙏</span></div></div><div id="pc-flink"><i></i><div><b>Miss Patel's end-of-term gift</b><span>app.collectionpot.com</span></div></div><div id="pc-send"><svg viewBox="0 0 22 22"><path d="M11 18V4M4.5 10.5 11 4l6.5 6.5" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div></div>
-    <div class="pc-kb"><div class="row"><div class="k">Q</div><div class="k">W</div><div class="k">E</div><div class="k">R</div><div class="k">T</div><div class="k">Y</div><div class="k">U</div><div class="k">I</div><div class="k">O</div><div class="k">P</div></div><div class="row"><div class="k">A</div><div class="k">S</div><div class="k">D</div><div class="k">F</div><div class="k">G</div><div class="k">H</div><div class="k">J</div><div class="k">K</div><div class="k">L</div></div><div class="row"><div class="k f w">⇧</div><div class="k">Z</div><div class="k">X</div><div class="k">C</div><div class="k">V</div><div class="k">B</div><div class="k">N</div><div class="k">M</div><div class="k f w">⌫</div></div><div class="row"><div class="k f w">123</div><div class="k f w">🙂</div><div class="k sp"></div><div class="k f rt">return</div></div></div>
+    <div class="pc-kb"><div class="sug"><span>I</span><span>Thanks</span><span>The</span></div><div class="row"><div class="k">Q</div><div class="k">W</div><div class="k">E</div><div class="k">R</div><div class="k">T</div><div class="k">Y</div><div class="k">U</div><div class="k">I</div><div class="k">O</div><div class="k">P</div></div><div class="row"><div class="k">A</div><div class="k">S</div><div class="k">D</div><div class="k">F</div><div class="k">G</div><div class="k">H</div><div class="k">J</div><div class="k">K</div><div class="k">L</div></div><div class="row"><div class="k f w">⇧</div><div class="k">Z</div><div class="k">X</div><div class="k">C</div><div class="k">V</div><div class="k">B</div><div class="k">N</div><div class="k">M</div><div class="k f w">⌫</div></div><div class="row"><div class="k f w">123</div><div class="k sp"></div><div class="k f rt">return</div></div><div class="zone"><span>🙂</span><svg viewBox="0 0 28 40"><rect x="8" y="2" width="12" height="22" rx="6" fill="#5F6066"/><path d="M3 18a11 11 0 0 0 22 0M14 29v8" fill="none" stroke="#5F6066" stroke-width="2.6" stroke-linecap="round"/></svg></div></div>
   </div>
   <script>
     (function () {
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      tl.set("#pc-list", { y: -111 }, 0);
+      tl.set("#pc-list", { y: -179 }, 0);
       tl.set("#pc-i9", { opacity: 0 }, 0);
-      tl.fromTo("#pc-i9", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out" }, 1.6500000000000001);
+      tl.fromTo("#pc-i9", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out" }, 1.85);
       tl.set("#pc-i10", { opacity: 0 }, 0);
       tl.fromTo("#pc-i10", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out" }, 3.3);
       tl.set("#pc-i11", { opacity: 0 }, 0);
-      tl.fromTo("#pc-i11", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out" }, 5.1);
+      tl.fromTo("#pc-i11", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out" }, 5.26);
       tl.set("#pc-i12", { opacity: 0 }, 0);
-      tl.fromTo("#pc-i12", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out" }, 5.95);
+      tl.fromTo("#pc-i12", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out" }, 6.0);
       tl.set("#pc-i13", { opacity: 0 }, 0);
-      tl.fromTo("#pc-i13", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out" }, 6.11);
+      tl.fromTo("#pc-i13", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out" }, 6.16);
       tl.set("#pc-i14", { opacity: 0 }, 0);
-      tl.fromTo("#pc-i14", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out" }, 6.27);
-      tl.set("#pc-list", { y: -139 }, 1.296);
-      tl.to("#pc-list", { y: -238, duration: 0.24, ease: "power2.out" }, 1.650);
-      tl.to("#pc-list", { y: -332, duration: 0.24, ease: "power2.out" }, 2.500);
-      tl.to("#pc-list", { y: -238, duration: 0.24, ease: "power2.out" }, 3.000);
-      tl.to("#pc-list", { y: -266, duration: 0.24, ease: "power2.out" }, 3.300);
-      tl.set("#pc-list", { y: -362 }, 4.800);
-      tl.to("#pc-list", { y: -608, duration: 0.24, ease: "power2.out" }, 5.100);
-      tl.to("#pc-list", { y: -701, duration: 0.24, ease: "power2.out" }, 5.950);
-      tl.to("#pc-list", { y: -790, duration: 0.24, ease: "power2.out" }, 6.110);
-      tl.to("#pc-list", { y: -879, duration: 0.24, ease: "power2.out" }, 6.270);
+      tl.fromTo("#pc-i14", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out" }, 6.32);
+      tl.set("#pc-list", { y: -207 }, 1.254);
+      tl.to("#pc-list", { y: -306, duration: 0.24, ease: "power2.out" }, 1.850);
+      tl.to("#pc-list", { y: -400, duration: 0.24, ease: "power2.out" }, 2.500);
+      tl.to("#pc-list", { y: -306, duration: 0.24, ease: "power2.out" }, 3.000);
+      tl.to("#pc-list", { y: -334, duration: 0.24, ease: "power2.out" }, 3.300);
+      tl.set("#pc-list", { y: -430 }, 4.800);
+      tl.to("#pc-list", { y: -676, duration: 0.24, ease: "power2.out" }, 5.260);
+      tl.to("#pc-list", { y: -769, duration: 0.24, ease: "power2.out" }, 6.000);
+      tl.to("#pc-list", { y: -858, duration: 0.24, ease: "power2.out" }, 6.160);
+      tl.to("#pc-list", { y: -947, duration: 0.24, ease: "power2.out" }, 6.320);
       tl.set("#pc-typing", { opacity: 0 }, 0);
       tl.to("#pc-typing", { opacity: 1, duration: 0.12 }, 2.5);
       tl.to("#pc-typing", { opacity: 0, duration: 0.12 }, 3.0);
       tl.set(".pc-ch, #pc-flink, #pc-send", { opacity: 0 }, 0);
-      tl.set("#pc-c0", { opacity: 1 }, 0.950);
-      tl.set("#pc-c1", { opacity: 1 }, 0.960);
-      tl.set("#pc-c2", { opacity: 1 }, 0.970);
-      tl.set("#pc-c3", { opacity: 1 }, 0.981);
-      tl.set("#pc-c4", { opacity: 1 }, 0.991);
-      tl.set("#pc-c5", { opacity: 1 }, 1.001);
-      tl.set("#pc-c6", { opacity: 1 }, 1.011);
-      tl.set("#pc-c7", { opacity: 1 }, 1.021);
-      tl.set("#pc-c8", { opacity: 1 }, 1.031);
-      tl.set("#pc-c9", { opacity: 1 }, 1.042);
-      tl.set("#pc-c10", { opacity: 1 }, 1.052);
-      tl.set("#pc-c11", { opacity: 1 }, 1.062);
-      tl.set("#pc-c12", { opacity: 1 }, 1.072);
-      tl.set("#pc-c13", { opacity: 1 }, 1.082);
-      tl.set("#pc-c14", { opacity: 1 }, 1.092);
-      tl.set("#pc-c15", { opacity: 1 }, 1.103);
-      tl.set("#pc-c16", { opacity: 1 }, 1.113);
-      tl.set("#pc-c17", { opacity: 1 }, 1.123);
-      tl.set("#pc-c18", { opacity: 1 }, 1.133);
-      tl.set("#pc-c19", { opacity: 1 }, 1.143);
-      tl.set("#pc-c20", { opacity: 1 }, 1.153);
-      tl.set("#pc-c21", { opacity: 1 }, 1.164);
-      tl.set("#pc-c22", { opacity: 1 }, 1.174);
-      tl.set("#pc-c23", { opacity: 1 }, 1.184);
-      tl.set("#pc-c24", { opacity: 1 }, 1.194);
-      tl.set("#pc-c25", { opacity: 1 }, 1.204);
-      tl.set("#pc-c26", { opacity: 1 }, 1.214);
-      tl.set("#pc-c27", { opacity: 1 }, 1.225);
-      tl.set("#pc-c28", { opacity: 1 }, 1.235);
-      tl.set("#pc-c29", { opacity: 1 }, 1.245);
-      tl.set("#pc-c30", { opacity: 1 }, 1.255);
-      tl.set("#pc-c31", { opacity: 1 }, 1.265);
-      tl.set("#pc-c32", { opacity: 1 }, 1.275);
-      tl.set("#pc-c33", { opacity: 1 }, 1.286);
-      tl.set("#pc-c34", { opacity: 1 }, 1.296);
-      tl.set("#pc-c35", { opacity: 1 }, 1.306);
-      tl.set("#pc-c36", { opacity: 1 }, 1.316);
-      tl.set("#pc-c37", { opacity: 1 }, 1.326);
-      tl.set("#pc-c38", { opacity: 1 }, 1.336);
-      tl.set("#pc-c39", { opacity: 1 }, 1.347);
-      tl.set("#pc-c40", { opacity: 1 }, 1.357);
-      tl.set("#pc-c41", { opacity: 1 }, 1.367);
-      tl.set("#pc-c42", { opacity: 1 }, 1.377);
-      tl.set("#pc-c43", { opacity: 1 }, 1.387);
-      tl.set("#pc-c44", { opacity: 1 }, 1.397);
-      tl.set("#pc-c45", { opacity: 1 }, 1.408);
-      tl.set("#pc-c46", { opacity: 1 }, 1.418);
-      tl.set("#pc-c47", { opacity: 1 }, 1.428);
-      tl.set("#pc-c48", { opacity: 1 }, 1.438);
-      tl.set("#pc-c49", { opacity: 1 }, 1.448);
-      tl.set("#pc-c50", { opacity: 1 }, 1.458);
-      tl.set("#pc-c51", { opacity: 1 }, 1.469);
-      tl.set("#pc-c52", { opacity: 1 }, 1.479);
-      tl.set("#pc-c53", { opacity: 1 }, 1.489);
-      tl.set("#pc-c54", { opacity: 1 }, 1.499);
-      tl.set("#pc-c55", { opacity: 1 }, 1.509);
-      tl.set("#pc-c56", { opacity: 1 }, 1.519);
-      tl.set("#pc-c57", { opacity: 1 }, 1.530);
-      tl.set("#pc-c58", { opacity: 1 }, 1.540);
-      tl.set("#pc-ph", { opacity: 0 }, 0.950);
-      tl.set("#pc-send", { opacity: 1 }, 0.950);
-      tl.set(".pc-input", { height: 102 }, 1.296);
-      tl.to("#pc-send", { scale: 0.82, backgroundColor: "#0060D0", duration: 0.05 }, 1.600);
-      tl.to("#pc-send", { scale: 1, backgroundColor: "#007AFF", duration: 0.08 }, 1.650);
-      tl.set("#pc-send", { opacity: 0 }, 1.650);
-      tl.set(".pc-input", { height: 74 }, 1.650);
-      tl.set("#pc-ph", { opacity: 1 }, 1.650);
-      tl.set(".pc-ch", { opacity: 0 }, 1.650);
-      tl.to("#pc-send", { scale: 0.82, backgroundColor: "#0060D0", duration: 0.05 }, 5.050);
-      tl.to("#pc-send", { scale: 1, backgroundColor: "#007AFF", duration: 0.08 }, 5.100);
-      tl.set("#pc-send", { opacity: 0 }, 5.100);
-      tl.set(".pc-input", { height: 74 }, 5.100);
-      tl.set("#pc-ph", { opacity: 1 }, 5.100);
-      tl.set("#pc-flink", { opacity: 0 }, 5.100);
+      tl.set("#pc-c0", { opacity: 1 }, 0.920);
+      tl.set("#pc-c1", { opacity: 1 }, 0.930);
+      tl.set("#pc-c2", { opacity: 1 }, 0.940);
+      tl.set("#pc-c3", { opacity: 1 }, 0.949);
+      tl.set("#pc-c4", { opacity: 1 }, 0.959);
+      tl.set("#pc-c5", { opacity: 1 }, 0.969);
+      tl.set("#pc-c6", { opacity: 1 }, 0.979);
+      tl.set("#pc-c7", { opacity: 1 }, 0.989);
+      tl.set("#pc-c8", { opacity: 1 }, 0.999);
+      tl.set("#pc-c9", { opacity: 1 }, 1.008);
+      tl.set("#pc-c10", { opacity: 1 }, 1.018);
+      tl.set("#pc-c11", { opacity: 1 }, 1.028);
+      tl.set("#pc-c12", { opacity: 1 }, 1.038);
+      tl.set("#pc-c13", { opacity: 1 }, 1.048);
+      tl.set("#pc-c14", { opacity: 1 }, 1.058);
+      tl.set("#pc-c15", { opacity: 1 }, 1.067);
+      tl.set("#pc-c16", { opacity: 1 }, 1.077);
+      tl.set("#pc-c17", { opacity: 1 }, 1.087);
+      tl.set("#pc-c18", { opacity: 1 }, 1.097);
+      tl.set("#pc-c19", { opacity: 1 }, 1.107);
+      tl.set("#pc-c20", { opacity: 1 }, 1.117);
+      tl.set("#pc-c21", { opacity: 1 }, 1.126);
+      tl.set("#pc-c22", { opacity: 1 }, 1.136);
+      tl.set("#pc-c23", { opacity: 1 }, 1.146);
+      tl.set("#pc-c24", { opacity: 1 }, 1.156);
+      tl.set("#pc-c25", { opacity: 1 }, 1.166);
+      tl.set("#pc-c26", { opacity: 1 }, 1.176);
+      tl.set("#pc-c27", { opacity: 1 }, 1.185);
+      tl.set("#pc-c28", { opacity: 1 }, 1.195);
+      tl.set("#pc-c29", { opacity: 1 }, 1.205);
+      tl.set("#pc-c30", { opacity: 1 }, 1.215);
+      tl.set("#pc-c31", { opacity: 1 }, 1.225);
+      tl.set("#pc-c32", { opacity: 1 }, 1.235);
+      tl.set("#pc-c33", { opacity: 1 }, 1.244);
+      tl.set("#pc-c34", { opacity: 1 }, 1.254);
+      tl.set("#pc-c35", { opacity: 1 }, 1.264);
+      tl.set("#pc-c36", { opacity: 1 }, 1.274);
+      tl.set("#pc-c37", { opacity: 1 }, 1.284);
+      tl.set("#pc-c38", { opacity: 1 }, 1.294);
+      tl.set("#pc-c39", { opacity: 1 }, 1.303);
+      tl.set("#pc-c40", { opacity: 1 }, 1.313);
+      tl.set("#pc-c41", { opacity: 1 }, 1.323);
+      tl.set("#pc-c42", { opacity: 1 }, 1.333);
+      tl.set("#pc-c43", { opacity: 1 }, 1.343);
+      tl.set("#pc-c44", { opacity: 1 }, 1.353);
+      tl.set("#pc-c45", { opacity: 1 }, 1.362);
+      tl.set("#pc-c46", { opacity: 1 }, 1.372);
+      tl.set("#pc-c47", { opacity: 1 }, 1.382);
+      tl.set("#pc-c48", { opacity: 1 }, 1.392);
+      tl.set("#pc-c49", { opacity: 1 }, 1.402);
+      tl.set("#pc-c50", { opacity: 1 }, 1.412);
+      tl.set("#pc-c51", { opacity: 1 }, 1.421);
+      tl.set("#pc-c52", { opacity: 1 }, 1.431);
+      tl.set("#pc-c53", { opacity: 1 }, 1.441);
+      tl.set("#pc-c54", { opacity: 1 }, 1.451);
+      tl.set("#pc-c55", { opacity: 1 }, 1.461);
+      tl.set("#pc-c56", { opacity: 1 }, 1.471);
+      tl.set("#pc-c57", { opacity: 1 }, 1.480);
+      tl.set("#pc-c58", { opacity: 1 }, 1.490);
+      tl.set("#pc-ph", { opacity: 0 }, 0.920);
+      tl.set("#pc-send", { opacity: 1 }, 0.920);
+      tl.set(".pc-input", { height: 102 }, 1.254);
+      tl.to("#pc-send", { scale: 0.82, backgroundColor: "#0060D0", duration: 0.05 }, 1.800);
+      tl.to("#pc-send", { scale: 1, backgroundColor: "#007AFF", duration: 0.08 }, 1.850);
+      tl.set("#pc-send", { opacity: 0 }, 1.850);
+      tl.set(".pc-input", { height: 74 }, 1.850);
+      tl.set("#pc-ph", { opacity: 1 }, 1.850);
+      tl.set(".pc-ch", { opacity: 0 }, 1.850);
+      tl.to("#pc-send", { scale: 0.82, backgroundColor: "#0060D0", duration: 0.05 }, 5.210);
+      tl.to("#pc-send", { scale: 1, backgroundColor: "#007AFF", duration: 0.08 }, 5.260);
+      tl.set("#pc-send", { opacity: 0 }, 5.260);
+      tl.set(".pc-input", { height: 74 }, 5.260);
+      tl.set("#pc-ph", { opacity: 1 }, 5.260);
+      tl.set("#pc-flink", { opacity: 0 }, 5.260);
       tl.set("#pc-ph", { opacity: 0 }, 4.800);
       tl.set("#pc-flink, #pc-send", { opacity: 1 }, 4.800);
       tl.set(".pc-input", { height: 170 }, 4.800);

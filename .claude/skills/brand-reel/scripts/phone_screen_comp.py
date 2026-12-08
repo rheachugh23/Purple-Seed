@@ -19,9 +19,16 @@
   edge of a hand reads near zero: inside the screen and within --edge-px of clear green, --edge-low
   (the foreground's excess, about -40 for skin) is used instead, which keys those edges in proportion.
   The bezel and anything away from the green keep the strict --key-low. Leftover spill is held to
-  max(r, b) on the bezel and to the mean of r and b over the screen. --tint multiplies the screen's RGB to sit it in
+  max(r, b) on the bezel and to the mean of r and b over the screen; on soft edges over the screen, green is
+  kept at least at min(r, b), so a part-hand, part-screen pixel doesn't turn lilac. --tint multiplies the screen's RGB to sit it in
   the plate's light (1,1,1 = untouched).
-Needs numpy, Pillow and ffmpeg/ffprobe on PATH. The phone must not move during the take.
+Needs numpy, Pillow and ffmpeg/ffprobe on PATH. Without --track, the phone must not move during the take.
+
+- --track: for a phone held in the hand, at any angle. The screen's quad is fitted on every frame: a line through
+  the middle of each side of the green region (clear of the rounded corners and of thumbs that cut into a side),
+  intersected. A 5-frame median removes the odd frame a thumb throws off, then --smooth frames each side are
+  averaged. --seed and --probe-time pick the green region and measure the backing. --quads-out writes the
+  tracked quads (JSON) to check or reuse. Needs opencv-python-headless.
 """
 import argparse, json, subprocess, sys
 from collections import deque
@@ -113,7 +120,12 @@ def main():
     ap.add_argument("--key-high", type=float, default=0, help="0 = auto from the backing green")
     ap.add_argument("--edge-low", type=float, default=-40, help="foreground excess at soft edges over the screen")
     ap.add_argument("--edge-px", type=int, default=7, help="how far from clear green a soft edge can be")
+    ap.add_argument("--track", action="store_true", help="follow a hand-held phone frame by frame")
+    ap.add_argument("--smooth", type=int, default=1, help="frames each side to average the tracked corners over")
+    ap.add_argument("--quads-out", default="", help="write the tracked quads here (JSON)")
     a = ap.parse_args()
+    if a.track:
+        return track_main(a)
 
     W, H, fps, rate = probe(a.plate)
     seed = tuple(int(v) for v in a.seed.split(","))
@@ -177,7 +189,12 @@ def main():
         # where a blurred hand over green otherwise comes out olive
         cap = np.where(inner, (fg[..., 0] + fg[..., 2]) / 2, np.maximum(fg[..., 0], fg[..., 2]))
         fg[..., 1] = np.minimum(fg[..., 1], cap)
-        f[Y0:Y1, X0:X1] = np.clip(fg + wbox * k, 0, 255).astype(np.uint8)
+        out = fg + wbox * k
+        # on soft edges over the screen, the unmix can take too much green and leave a lilac rim:
+        # where the pixel is part hand, part screen, keep green at least at the lower of red and blue
+        soft = inner & (k[..., 0] > 0.02) & (k[..., 0] < 0.98)
+        out[..., 1] = np.where(soft, np.maximum(out[..., 1], np.minimum(out[..., 0], out[..., 2])), out[..., 1])
+        f[Y0:Y1, X0:X1] = np.clip(out, 0, 255).astype(np.uint8)
         enc.stdin.write(f.tobytes())
         n += 1
     enc.stdin.close()
@@ -187,6 +204,145 @@ def main():
         sdec.stdout.close()
         sdec.wait()
     print(f"wrote {a.out}: {n} frames at {fps:.3f} fps")
+
+
+def decode(path, W, H):
+    p = subprocess.Popen(["ffmpeg", "-v", "error", "-i", path, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+    while True:
+        buf = p.stdout.read(W * H * 3)
+        if len(buf) < W * H * 3:
+            break
+        yield np.frombuffer(buf, np.uint8).reshape(H, W, 3)
+    p.stdout.close()
+    p.wait()
+
+
+def corners_rot(mask, band=8, mid=0.7):
+    """Quad of a green screen at any angle: fit a line to the middle of each side (away from the rounded corners
+    and from thumbs that cut into a side), refit on the points close to that line, and intersect the four lines."""
+    import cv2
+    cs, _ = cv2.findContours(mask.astype(np.uint8), cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+    c = max(cs, key=cv2.contourArea).reshape(-1, 2).astype(np.float32)
+    (cx, cy), (w, h), ang = cv2.minAreaRect(c)
+    a = np.deg2rad(ang)
+    u, v = np.array([np.cos(a), np.sin(a)]), np.array([-np.sin(a), np.cos(a)])
+    if w > h:
+        u, v, w, h = v, u, h, w
+    if v[1] < 0:
+        v = -v                                         # v runs down the screen
+    u = np.array([-v[1], v[0]]) if -v[1] > 0 else np.array([v[1], -v[0]])   # u runs across, to the right
+    d = c - [cx, cy]
+    s_, t_ = d @ u, d @ v
+    lines = {}
+    for side, coord, other, sign, half, ohalf in (("L", s_, t_, -1, w / 2, h / 2), ("R", s_, t_, 1, w / 2, h / 2),
+                                                  ("T", t_, s_, -1, h / 2, w / 2), ("B", t_, s_, 1, h / 2, w / 2)):
+        sel = (np.abs(coord - sign * half) < band) & (np.abs(other) < mid * ohalf)
+        if sel.sum() < 15:
+            return None
+        for _ in range(2):                              # refit on the points that sit on the line
+            vx, vy, x0, y0 = cv2.fitLine(c[sel], cv2.DIST_HUBER, 0, 0.01, 0.01).ravel()
+            dist = np.abs((c[:, 0] - x0) * vy - (c[:, 1] - y0) * vx)
+            near = (dist < 3) & (np.abs(other) < mid * ohalf)
+            if near.sum() >= 15:
+                sel = near
+        lines[side] = (np.array([x0, y0]), np.array([vx, vy]))
+
+    def meet(A, B):
+        k = np.linalg.solve(np.array([A[1], -B[1]]).T, B[0] - A[0])
+        return A[0] + k[0] * A[1]
+    return np.array([meet(lines["T"], lines["L"]), meet(lines["T"], lines["R"]),
+                     meet(lines["B"], lines["R"]), meet(lines["B"], lines["L"])], np.float32)
+
+
+def track_main(a):
+    import cv2
+    W, H, fps, rate = probe(a.plate)
+    seed = tuple(int(v) for v in a.seed.split(","))
+    ref = frame_at(a.plate, a.probe_time, W, H)
+    mask = green_region(ref, seed)
+    backing = np.median(ref[mask], axis=0).astype(np.float32)
+    excess = float(backing[1] - max(backing[0], backing[2]))
+    key_high = a.key_high or 0.85 * excess
+    print("reference quad TL,TR,BR,BL:", corners_rot(mask).round().tolist(), "backing rgb:", backing.round().tolist(),
+          f"key {a.key_low:.0f}..{key_high:.0f}")
+
+    # pass 1: fit the screen's quad on every frame (the green region nearest the last quad's centre)
+    raw, centre = [], np.array(seed, np.float32)
+    for f in decode(a.plate, W, H):
+        f = f.astype(np.int16)
+        g = (f[..., 1] - np.maximum(f[..., 0], f[..., 2])) > 0.4 * excess
+        n, lab, st, cen = cv2.connectedComponentsWithStats(g.astype(np.uint8), 8)
+        big = [j for j in range(1, n) if st[j, cv2.CC_STAT_AREA] > 0.25 * mask.sum()]
+        q = None
+        if big:
+            j = min(big, key=lambda j: np.hypot(*(cen[j] - centre)))
+            q = corners_rot(lab == j)
+        raw.append(q if q is not None else (raw[-1] if raw else corners_rot(mask)))
+        centre = raw[-1].mean(axis=0)
+    raw = np.array(raw)
+    # a thumb across a side can throw one frame's fit: take the median over 5 frames, then a light average
+    k = 2
+    pad = np.concatenate([raw[:1].repeat(k, 0), raw, raw[-1:].repeat(k, 0)])
+    med = np.array([np.median(pad[i:i + 2 * k + 1], axis=0) for i in range(len(raw))])
+    k = a.smooth
+    pad = np.concatenate([med[:1].repeat(k, 0), med, med[-1:].repeat(k, 0)])
+    quads = np.array([pad[i:i + 2 * k + 1].mean(axis=0) for i in range(len(raw))]) if k else med
+    print(f"tracked {len(quads)} frames; corner travel {np.abs(quads - quads[0]).max():.1f} px; "
+          f"largest frame-to-frame step {np.abs(np.diff(quads, axis=0)).max():.1f} px")
+    if a.quads_out:
+        json.dump({"fps": fps, "quads": quads.round(2).tolist()}, open(a.quads_out, "w"))
+
+    # pass 2: composite on each frame's quad
+    tint = np.array([float(v) for v in a.tint.split(",")], np.float32)
+    sdec = None
+    still = None
+    if a.screen_video:
+        SW, SH, _, _ = probe(a.screen_video)
+        sdec = decode(a.screen_video, SW, SH)
+    else:
+        still = Image.open(a.screen).convert("RGB")
+    enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+                            "-r", rate, "-i", "-", "-c:v", "libx264", "-crf", str(a.crf), "-preset", "slow",
+                            "-pix_fmt", "yuv420p", "-movflags", "+faststart", a.out], stdin=subprocess.PIPE)
+    scr = still
+    for n, f in enumerate(decode(a.plate, W, H)):
+        f = f.copy()
+        if sdec is not None:
+            s_ = next(sdec, None)
+            if s_ is not None:
+                scr = Image.fromarray(s_)
+        qd = quads[min(n, len(quads) - 1)]
+        x0, y0 = qd.min(axis=0); x1, y1 = qd.max(axis=0)
+        X0, Y0 = max(0, int(x0) - a.margin), max(0, int(y0) - a.margin)
+        X1, Y1 = min(W, int(x1) + a.margin + 1), min(H, int(y1) + a.margin + 1)
+        local = [(float(x - X0), float(y - Y0)) for x, y in qd]
+        sw, sh = scr.size
+        wbox = np.asarray(scr.transform((X1 - X0, Y1 - Y0), Image.PERSPECTIVE,
+                                        persp_coeffs(local, [(0, 0), (sw, 0), (sw, sh), (0, sh)]), Image.BICUBIC)
+                          .filter(ImageFilter.GaussianBlur(0.6))).astype(np.float32) * tint
+        inner = Image.new("L", (X1 - X0, Y1 - Y0), 0)
+        ImageDraw.Draw(inner).polygon(local, fill=255)
+        inner = np.asarray(inner.filter(ImageFilter.MinFilter(5))) > 127
+        box = f[Y0:Y1, X0:X1].astype(np.float32)
+        r, g, b = box[..., 0], box[..., 1], box[..., 2]
+        d = g - np.maximum(r, b)
+        clear = Image.fromarray(((d > 0.4 * excess) * 255).astype(np.uint8))
+        near = np.asarray(clear.filter(ImageFilter.MaxFilter(2 * a.edge_px + 1))) > 127
+        low = np.where(inner & near, a.edge_low, a.key_low)
+        k = np.clip((d - low) / (key_high - low), 0, 1)[..., None]
+        fg = np.maximum(box - k * backing, 0)
+        cap = np.where(inner, (fg[..., 0] + fg[..., 2]) / 2, np.maximum(fg[..., 0], fg[..., 2]))
+        fg[..., 1] = np.minimum(fg[..., 1], cap)
+        out = fg + wbox * k
+        # on soft edges over the screen, the unmix can take too much green and leave a lilac rim:
+        # where the pixel is part hand, part screen, keep green at least at the lower of red and blue
+        soft = inner & (k[..., 0] > 0.02) & (k[..., 0] < 0.98)
+        out[..., 1] = np.where(soft, np.maximum(out[..., 1], np.minimum(out[..., 0], out[..., 2])), out[..., 1])
+        f[Y0:Y1, X0:X1] = np.clip(out, 0, 255).astype(np.uint8)
+        enc.stdin.write(f.tobytes())
+    enc.stdin.close()
+    enc.wait()
+    print(f"wrote {a.out}: {n + 1} frames at {fps:.3f} fps (tracked)")
 
 
 if __name__ == "__main__":

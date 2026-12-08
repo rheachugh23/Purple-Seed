@@ -166,8 +166,8 @@ def s1():
 
 # ---------------------------------------------------------------- chat overlays (s2 to s4)
 CHAT_CSS = f"""
-    .hl {{ position: absolute; left: 120px; top: 300px; width: 780px; margin: 0; font-family: "Faro Display Lucky", sans-serif; font-weight: 400;
-      font-size: 112px; line-height: 1; letter-spacing: -0.01em; color: {WHITE}; text-shadow: 0 6px 28px rgba(0,0,0,.45); }}
+    .hl {{ position: absolute; left: 120px; top: 285px; width: 860px; margin: 0; font-family: "Faro Display Lucky", sans-serif; font-weight: 400;
+      font-size: 100px; line-height: 1; letter-spacing: -0.01em; color: {WHITE}; text-shadow: 0 6px 28px rgba(0,0,0,.45); }}
     .grp {{ position: absolute; left: 120px; padding: 14px 26px 14px 14px; border-radius: 999px; background: rgba(255,252,248,.94); display: flex; gap: 14px; align-items: center;
       font: 600 30px/1 "Inter", sans-serif; color: {BLACK}; box-shadow: 0 10px 30px rgba(0,0,0,.25); }}
     .grp i {{ width: 56px; height: 56px; border-radius: 50%; background: {SEC[4]}; font: 700 28px/56px "Inter"; font-style: normal; text-align: center; }}
@@ -211,14 +211,14 @@ def scene(sid, body, script, extra_css=""):
 
 def s2():
     body = f"""    <h2 class="hl" id="s2-hl" data-var-text="silence">Cue tumbleweed.</h2>
-    <div class="b me" id="s2-ask" style="right:180px;top:580px;width:700px" data-var-text="ask">Quick q: who's collecting for Miss Patel's gift this year? 🙏</div>
-    <div class="seen" id="s2-seen" style="right:186px;top:750px">Seen by 31</div>
-    <div class="who" id="s2-typing" style="left:120px;top:780px"><div class="av" style="background:{SEC[1]}">SK</div>
+    <div class="b me" id="s2-ask" style="right:180px;top:415px;width:720px" data-var-text="ask">Quick q: who's collecting for Miss Patel's gift this year? 🙏</div>
+    <div class="seen" id="s2-seen" style="right:186px;top:586px">Seen by 31</div>
+    <div class="who" id="s2-typing" style="left:120px;top:582px"><div class="av" style="background:{SEC[1]}">SK</div>
       <div class="b them"><span class="dots"><span></span><span></span><span></span></span></div></div>"""
-    # one thing at a time (film = local + 1.2): the thumbs type, the thumb taps send (1.9), then the question (2.0);
-    # typing once; silence; Seen; the headline (3.95)
-    script = """      // the ask pops out just after the send arrow is tapped on the phone (film 2.0), then holds to be read
-      tl.from("#s2-ask", { y: 50, scale: 0.94, opacity: 0, transformOrigin: "100% 100%", duration: 0.35, ease: "power3.out" }, 0.8);
+    # one thing at a time (film = local + 1.2): the thumbs type, the thumb taps send (2.1), then the question (2.2);
+    # typing once; silence; Seen; the headline (3.95). Everything sits above the phone (plate 2 holds it mid-frame).
+    script = """      // the ask pops out just after the thumb taps the send arrow on the phone (film 2.2), then holds to be read
+      tl.from("#s2-ask", { y: 50, scale: 0.94, opacity: 0, transformOrigin: "100% 100%", duration: 0.35, ease: "power3.out" }, 1.0);
       // typing... once (film 2.8 to 3.3); it vanishes and the music stops
       tl.fromTo("#s2-typing", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 1.6);
       tl.fromTo("#s2-typing .dots span", { opacity: 0.35 }, { opacity: 1, duration: 0.25, ease: "sine.inOut", stagger: 0.08, yoyo: true, repeat: 1 }, 1.7);
@@ -230,22 +230,22 @@ def s2():
 
 
 def s4():
-    replies = [("AB", SEC[0], "In! 💛", 778), ("RK", SEC[3], "Chipped in + signed ✍️", 864), ("JT", SEC[2], "Done 🙌", 950)]
+    replies = [("AB", SEC[0], "In! 💛", 715), ("RK", SEC[3], "Chipped in + signed ✍️", 791), ("JT", SEC[2], "Done 🙌", 867)]
     rep = "".join(f"""
-    <div class="who s4-rep" id="s4-rep-{i}" style="left:120px;top:{y}px"><div class="av" style="background:{c}">{ini}</div><div class="b them" style="padding:20px 28px;font-size:36px">{t}</div></div>"""
+    <div class="who s4-rep" id="s4-rep-{i}" style="left:120px;top:{y}px"><div class="av" style="background:{c}">{ini}</div><div class="b them" style="padding:16px 26px;font-size:34px">{t}</div></div>"""
                   for i, (ini, c, t, y) in enumerate(replies))
     body = f"""    <h2 class="hl" id="s4-hl" data-var-text="fix">One Pot link.</h2>
     <div class="lk" id="s4-link"><div class="lk-img"></div><div class="lk-t">Miss Patel's end-of-term gift<small>app.collectionpot.com</small></div></div>{rep}"""
     css = f"""
-    .lk {{ position: absolute; right: 180px; top: 430px; width: 600px; border-radius: 40px; border-bottom-right-radius: 12px; overflow: hidden;
+    .lk {{ position: absolute; right: 180px; top: 410px; width: 560px; border-radius: 40px; border-bottom-right-radius: 12px; overflow: hidden;
       background: #E9E9EB; box-shadow: 0 14px 40px rgba(0,0,0,.28); }}
-    .lk-img {{ height: 220px; background: url("assets/card/no1-teacher-card.png") 50% 20% / 112% auto no-repeat; }}
-    .lk-t {{ padding: 22px 30px 26px; font: 600 36px/1.15 "Inter", sans-serif; letter-spacing: -0.02em; color: #000; }}
+    .lk-img {{ height: 170px; background: url("assets/card/no1-teacher-card.png") 50% 20% / 112% auto no-repeat; }}
+    .lk-t {{ padding: 18px 28px 22px; font: 600 34px/1.15 "Inter", sans-serif; letter-spacing: -0.02em; color: #000; }}
     .lk-t small {{ display: block; margin-top: 8px; font: 400 28px/1 "Inter"; color: #6C6C70; letter-spacing: 0; }}"""
-    # film = local + 5.1: the headline on the cut, the thumb taps send (5.35), the link pops out (5.45), the replies (6.25, 6.41, 6.57)
+    # film = local + 5.1: the headline on the cut, the thumb taps send (5.51), the link pops out (5.6), the replies (6.3, 6.46, 6.62)
     script = """      tl.from("#s4-hl", { y: 30, opacity: 0, duration: 0.4, ease: "expo.out" }, 0.05);
-      tl.from("#s4-link", { y: 40, scale: 0.94, opacity: 0, transformOrigin: "100% 0%", duration: 0.35, ease: "power3.out" }, 0.35);
-      tl.from(".s4-rep", { x: -30, opacity: 0, duration: 0.3, ease: "power3.out", stagger: 0.16 }, 1.15);"""
+      tl.from("#s4-link", { y: 40, scale: 0.94, opacity: 0, transformOrigin: "100% 0%", duration: 0.35, ease: "power3.out" }, 0.5);
+      tl.from(".s4-rep", { x: -30, opacity: 0, duration: 0.3, ease: "power3.out", stagger: 0.16 }, 1.2);"""
     return scene("s4", body, script, css)
 
 

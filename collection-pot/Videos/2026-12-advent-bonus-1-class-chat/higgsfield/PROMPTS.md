@@ -41,8 +41,9 @@ The stop at 3.3 s and the return at 5.3 s are cut in the edit, on the beat, not 
 
 **Plate review:** overhead dark wood table, fairy lights and a lamp top left, a white mug with steam, the green phone lower left, one hand in a cream knitted sleeve. No face, no text. The phone holds still through the take, so one fitted screen quad works for every frame.
 
-**How the plate is used.** The model put the second tap at ~6.6 s, not the ~5 s asked for, so the take is cut in two (`work/plate-1-edit.mp4`, 7.2 s at 30 fps):
-- plate 0.15–5.15 s → film 0.3–5.3 s (first tap lands on the send at film ~1.25 s; the hand waits at the mug through the silence);
-- jump cut at film 5.3 s (covered by a camera punch-in), then plate 6.35 s onwards at 0.85× speed → film 5.3–7.5 s, so the second tap lands on the link drop at film ~5.6 s.
+**How the plate is used (v1.2, the calmer cut).** The model put the second tap at ~6.6 s, not the ~5 s asked for, so the take is cut in two (`work/plate-1-edit.mp4`, 7.5 s at 30 fps, film 0.3–7.8 s):
+- the first frame held 0.2 s, then plate 0.0–4.6 s → film 0.3–5.1 s. The first tap lands at film ~1.5 s, after the push through the door; the hand waits at the mug through the silence;
+- a jump cut at film 5.1 s, covered by the one camera punch-in. Then plate 6.3–7.5 s at normal speed → film 5.1–6.3 s: the second tap lands at film ~5.3 s, then the hand moves off the phone;
+- plate 7.5–8.04 s at 0.4× → film 6.3–7.65 s, with the last frame held to 7.8 s. The hand is resting, so the slow motion doesn't show, and the replies land on a still frame.
 
 The chat screen (`work/phone-screen.mp4`, rendered from `project/compositions/phone-chat.html`) is placed on the green phone with `phone_screen_comp.py --screen-video` (additive key, so the hand stays in front and its motion-blurred edges don't go green). Result: `project/assets/plates/plate-1-comp.mp4`. The commands are in `../tools/gen_phone.py`.

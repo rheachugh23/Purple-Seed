@@ -9,7 +9,8 @@ plus a render-only root, screen.html, to render it on its own. screen.html must 
     cd .. && python3 <skills>/brand-reel/scripts/phone_screen_comp.py --plate higgsfield/work/plate-1-edit.mp4 \
         --screen-video higgsfield/work/phone-screen.mp4 --seed 416,1500 --tint 0.96,0.93,0.87 --out project/assets/plates/plate-1-comp.mp4
 
-Times are EDIT time: the plate edit starts at film 0.3 s, so edit time = film time - 0.3 s. Sent = iMessage blue, received = iMessage grey.
+Times are EDIT time: the plate edit starts at film 0.3 s, so edit time = film time - 0.3 s.
+v1.2 (calmer cut): sent 1.25, typing 2.5-3.0, seen 3.3, link 5.05, replies 5.95 / 6.11 / 6.27. Sent = iMessage blue, received = iMessage grey.
 Layout is computed here (fixed line counts) so the scroll is pure transforms."""
 import sys, os
 
@@ -37,14 +38,14 @@ ITEMS = [
     ("stamp", None, "Today 07:29", 1, None, None),
     ("in", "LM", "Reminder: Christmas jumper<br>day is Thursday! 🎄", 2, None, None),
     ("in", "AB", "Thanks for the heads up 🙏", 1, None, None),
-    ("out", None, "Quick q: who's collecting<br>for Miss Patel's gift<br>this year? 🙏", 3, 0.95, None),
-    ("seen", None, "Seen by 31", 1, 3.6, None),
-    ("link", None, "", 0, 5.3, None),
-    ("in", "AB", "In! 💛", 1, 5.6, None),
-    ("in", "RK", "Chipped in + signed ✍️", 1, 5.8, None),
-    ("in", "JT", "Done 🙌", 1, 6.0, None),
+    ("out", None, "Quick q: who's collecting<br>for Miss Patel's gift<br>this year? 🙏", 3, 1.25, None),
+    ("seen", None, "Seen by 31", 1, 3.3, None),
+    ("link", None, "", 0, 5.05, None),
+    ("in", "AB", "In! 💛", 1, 5.95, None),
+    ("in", "RK", "Chipped in + signed ✍️", 1, 6.11, None),
+    ("in", "JT", "Done 🙌", 1, 6.27, None),
 ]
-TYPING = [(2.3, 2.8), (3.15, 3.7)]             # "SK is typing" on, off, on, off
+TYPING = [(2.5, 3.0)]                          # "SK is typing" once, then gone
 
 y = 0; prev_who = None; rows = []; tops = []
 for kind, who, text, lines, t_in, _ in ITEMS:
@@ -114,7 +115,7 @@ script.append('      tl.set("#pc-typing", { opacity: 0 }, 0);')
 for a, b in TYPING:
     script.append(f'      tl.to("#pc-typing", {{ opacity: 1, duration: 0.12 }}, {a});')
     script.append(f'      tl.to("#pc-typing", {{ opacity: 0, duration: 0.12 }}, {b});')
-script.append('      tl.fromTo(".pc-dot", { opacity: 0.35 }, { opacity: 1, duration: 0.3, ease: "sine.inOut", stagger: 0.12, yoyo: true, repeat: 9 }, 2.3);')
+script.append(f'      tl.fromTo(".pc-dot", {{ opacity: 0.35 }}, {{ opacity: 1, duration: 0.25, ease: "sine.inOut", stagger: 0.08, yoyo: true, repeat: 1 }}, {TYPING[0][0]});')
 
 html = f"""<template id="phone-template">
   <style>
@@ -187,8 +188,8 @@ screen = f"""<!doctype html>
   <body>
     <!-- Render-only root: the phone screen on its own, in plate time, for compositing onto the green phone.
          node plugin-cli.mjs render -c screen.html -f 30 -o ../higgsfield/work/phone-screen.mp4 -->
-    <div id="root" data-composition-id="screen" data-start="0" data-duration="7.2" data-width="{W}" data-height="{H}">
-      <div id="phone" data-composition-id="phone" data-composition-src="compositions/phone-chat.html" data-start="0" data-duration="7.2" data-track-index="1" data-width="{W}" data-height="{H}"></div>
+    <div id="root" data-composition-id="screen" data-start="0" data-duration="7.5" data-width="{W}" data-height="{H}">
+      <div id="phone" data-composition-id="phone" data-composition-src="compositions/phone-chat.html" data-start="0" data-duration="7.5" data-track-index="1" data-width="{W}" data-height="{H}"></div>
     </div>
     <script>
       window.__timelines = window.__timelines || {{}};

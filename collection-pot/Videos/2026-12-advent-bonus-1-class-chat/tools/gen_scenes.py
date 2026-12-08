@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Writes the posed storyboard scenes for Bonus 1 (The class chat) into the HyperFrames project.
 One-off generator: after this, the HTML files are the source and are edited by hand."""
-import math, os, sys
+import os, sys
 
 OUT = sys.argv[1]
 GOLD, BLACK, WHITE = "#F9B910", "#2F2F32", "#FFFCF8"
@@ -153,79 +153,10 @@ def s1():
     (function () {{
       window.__timelines = window.__timelines || {{}};
       const tl = gsap.timeline({{ paused: true }});
-      // the Gold door swings open on its left hinge
-      tl.fromTo("#s1-door", {{ rotationY: 0 }}, {{ rotationY: -112, duration: 0.42, ease: "power2.inOut" }}, 0.22);
-      // push through the open door into the plate
-      tl.fromTo("#s1-tile", {{ scale: 1 }}, {{ scale: 9, duration: 0.36, ease: "power3.in" }}, 0.62);
-      tl.fromTo("#s1-snow", {{ y: 0 }}, {{ y: 60, duration: 1, ease: "none" }}, 0);
+      // one move at a time: the title holds, the Gold door swings open, then we push through it (snow holds still)
+      tl.fromTo("#s1-door", {{ rotationY: 0 }}, {{ rotationY: -112, duration: 0.4, ease: "power2.inOut" }}, 0.3);
+      tl.fromTo("#s1-tile", {{ scale: 1 }}, {{ scale: 9, duration: 0.4, ease: "power3.in" }}, 0.8);
       window.__timelines["s1"] = tl;
-    }})();
-  </script>
-</template>
-"""
-    return html
-
-
-# ---------------------------------------------------------------- plate sketch (0.3 to 7.6 s): stands in for Higgsfield plate 1
-def plate_sketch():
-    planks = "".join(f'<rect x="{x}" y="0" width="4" height="1920" fill="#7E5233" opacity=".55"/>' for x in (170, 395, 640, 905))
-    grain = "".join(f'<path d="M{x} {y} q 40 30 0 120" fill="none" stroke="#86593A" stroke-width="3" opacity=".5"/>'
-                    for x, y in ((90, 260), (300, 820), (520, 400), (760, 1180), (980, 600), (240, 1500), (840, 300)))
-    bulbs = ""
-    for i in range(9):
-        y = 180 + i * 200
-        x = 40 + 22 * math.sin(i * 1.3)
-        bulbs += f'<circle cx="{x:.0f}" cy="{y}" r="34" fill="#FFD27A" opacity=".28"/><circle cx="{x:.0f}" cy="{y}" r="11" fill="#FFE9B0"/>'
-    wire = "M40 100 " + " ".join(f"Q {70 if i%2==0 else 10} {180 + i*200 - 100} {40 + 22*math.sin(i*1.3):.0f} {180 + i*200}" for i in range(9))
-    html = f"""<template id="plate-template">
-  <style>
-{FONTS}
-    #root {{ position: absolute; inset: 0; overflow: hidden; background: #93623F; }}
-    #plate-cam {{ position: absolute; inset: 0; transform-origin: 540px 1000px; }}
-    #plate-cam svg {{ position: absolute; inset: 0; }}
-    .plate-phone {{ position: absolute; left: 318px; top: 1110px; width: 444px; height: 900px; border-radius: 64px; background: #151517;
-      box-shadow: 0 30px 60px rgba(0,0,0,.35); }}
-    .plate-screen {{ position: absolute; left: 16px; top: 16px; right: 16px; bottom: 16px; border-radius: 50px; overflow: hidden;
-      background: #F4F1EC; font-family: "Inter", sans-serif; color: {BLACK}; }}
-    .ps-head {{ height: 118px; padding: 50px 22px 0; background: #fff; border-bottom: 1px solid #e6e1d9; display: flex; gap: 12px; align-items: center; }}
-    .ps-av {{ width: 44px; height: 44px; border-radius: 50%; background: {SEC[4]}; font: 700 16px/44px "Inter"; text-align: center; }}
-    .ps-name {{ font: 700 19px/1.1 "Inter"; }}
-    .ps-name small {{ display: block; font: 400 14px/1.3 "Inter"; color: #8a857e; }}
-    .ps-msg {{ margin: 16px 18px 0; padding: 12px 16px; border-radius: 20px; font: 400 17px/1.3 "Inter"; max-width: 300px; background: #fff; }}
-    .ps-msg.me {{ margin-left: auto; background: {GOLD}; }}
-    .sketch-tag {{ position: absolute; left: 24px; top: 34px; padding: 12px 22px; border-radius: 999px; background: rgba(47,47,50,.86); color: {WHITE};
-      font: 600 24px/1 "Inter", sans-serif; letter-spacing: .04em; }}
-  </style>
-  <div id="root" data-composition-id="plate" data-width="1080" data-height="1920">
-    <div id="plate-cam">
-      <svg viewBox="0 0 1080 1920" width="1080" height="1920">
-        <rect width="1080" height="1920" fill="#93623F"/>{planks}{grain}
-        <path d="{wire}" fill="none" stroke="#3A2A1E" stroke-width="3"/>{bulbs}
-        
-        <circle cx="850" cy="1180" r="128" fill="#EFE9E0"/><circle cx="850" cy="1180" r="98" fill="#6B4026"/>
-        <path d="M972 1140 a 52 52 0 1 1 0 80" fill="none" stroke="#EFE9E0" stroke-width="24"/>
-        <path d="M820 1110 q -30 -40 0 -80 t 0 -80" fill="none" stroke="#FFFCF8" stroke-width="10" opacity=".45" stroke-linecap="round"/>
-        <path d="M880 1120 q -30 -40 0 -80 t 0 -80" fill="none" stroke="#FFFCF8" stroke-width="10" opacity=".35" stroke-linecap="round"/>
-        <path d="M1080 1560 L860 1640 L830 1780 L1080 1840Z" fill="#E7D9C2"/>
-        <path d="M860 1640 C 800 1610 760 1560 790 1520 C 820 1490 880 1540 900 1590 C 905 1620 880 1650 860 1640Z" fill="#D7A07D"/>
-        <path d="M790 1520 C 760 1490 770 1460 800 1470 L 830 1500" fill="none" stroke="#C48A66" stroke-width="22" stroke-linecap="round"/>
-      </svg>
-      <div class="plate-phone"><div class="plate-screen" data-layout-ignore>
-        <div class="ps-head"><div class="ps-av">Y4</div><div class="ps-name">Year 4 Parents 🎄<small>31 members</small></div></div>
-        <div class="ps-msg">Reminder: Christmas jumper day is Thursday!</div>
-        <div class="ps-msg">Thanks for the heads up 🙏</div>
-        <div class="ps-msg me">Quick q: who's collecting for Miss Patel's gift this year? 🙏</div>
-      </div></div>
-    </div>
-    <div class="sketch-tag" data-layout-ignore>SKETCH · Higgsfield plate 1 · kitchen table from above, 7:30am</div>
-  </div>
-  <script>
-    (function () {{
-      window.__timelines = window.__timelines || {{}};
-      const tl = gsap.timeline({{ paused: true }});
-      tl.fromTo("#plate-cam", {{ scale: 1.22 }}, {{ scale: 1.0, duration: 1.1, ease: "power2.out" }}, 0);
-      tl.to("#plate-cam", {{ scale: 1.06, duration: 6.2, ease: "sine.inOut" }}, 1.1);
-      window.__timelines["plate"] = tl;
     }})();
   </script>
 </template>
@@ -280,22 +211,20 @@ def scene(sid, body, script, extra_css=""):
 
 def s2():
     body = f"""    <h2 class="hl" id="s2-hl" data-var-text="silence">Cue tumbleweed.</h2>
-    <div class="grp" id="s2-grp" style="top:470px"><i>Y4</i>Year 4 Parents 🎄 <small>· 31</small></div>
     <div class="b me" id="s2-ask" style="right:180px;top:580px;width:700px" data-var-text="ask">Quick q: who's collecting for Miss Patel's gift this year? 🙏</div>
-    <div class="seen" id="s2-seen" style="right:186px;top:752px">Seen by 31</div>
-    <div class="who" id="s2-typing" style="left:120px;top:806px"><div class="av" style="background:{SEC[1]}">SK</div>
+    <div class="seen" id="s2-seen" style="right:186px;top:750px">Seen by 31</div>
+    <div class="who" id="s2-typing" style="left:120px;top:780px"><div class="av" style="background:{SEC[1]}">SK</div>
       <div class="b them"><span class="dots"><span></span><span></span><span></span></span></div></div>"""
-    script = """      // the ask (film 1.0 to 3.3)
-      tl.from("#s2-grp", { y: 30, opacity: 0, duration: 0.4, ease: "expo.out" }, 0.05);
-      tl.from("#s2-ask", { y: 260, scale: 0.42, opacity: 0, transformOrigin: "70% 100%", duration: 0.5, ease: "back.out(1.4)" }, 0.25);
-      // the silence (film 3.3 to 5.3): typing... appears, vanishes, appears, vanishes; Seen by 31
-      tl.to("#s2-grp", { opacity: 0, y: -20, duration: 0.25, ease: "power2.in" }, 2.05);
-      tl.from("#s2-hl", { y: 40, opacity: 0, duration: 0.45, ease: "expo.out" }, 2.35);
-      tl.fromTo("#s2-typing", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.2 }, 1.6);
-      tl.to("#s2-typing", { opacity: 0, duration: 0.15 }, 2.1);
-      tl.to("#s2-typing", { opacity: 1, duration: 0.15 }, 2.45);
-      tl.to("#s2-typing", { opacity: 0, duration: 0.15 }, 3.0);
-      tl.from("#s2-seen", { opacity: 0, duration: 0.25 }, 2.9);"""
+    # one thing at a time (film = local + 1.2): the tap, then the question; typing once; silence; Seen; the headline (3.95)
+    script = """      // the ask lands just after the tap on the phone (film 1.6), then holds to be read
+      tl.from("#s2-ask", { y: 50, scale: 0.94, opacity: 0, transformOrigin: "100% 100%", duration: 0.35, ease: "power3.out" }, 0.4);
+      // typing... once (film 2.8 to 3.3); it vanishes and the music stops
+      tl.fromTo("#s2-typing", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 1.6);
+      tl.fromTo("#s2-typing .dots span", { opacity: 0.35 }, { opacity: 1, duration: 0.25, ease: "sine.inOut", stagger: 0.08, yoyo: true, repeat: 1 }, 1.7);
+      tl.to("#s2-typing", { opacity: 0, duration: 0.12 }, 2.1);
+      // the silence: Seen by 31 (film 3.6), then the headline alone (film 3.95)
+      tl.from("#s2-seen", { opacity: 0, duration: 0.3 }, 2.4);
+      tl.from("#s2-hl", { y: 30, opacity: 0, duration: 0.45, ease: "expo.out" }, 2.75);"""
     return scene("s2", body, script)
 
 
@@ -312,10 +241,10 @@ def s4():
     .lk-img {{ height: 260px; background: url("assets/card/no1-teacher-card.png") 50% 20% / 112% auto no-repeat; }}
     .lk-t {{ padding: 22px 30px 26px; font: 600 36px/1.15 "Inter", sans-serif; letter-spacing: -0.02em; color: #000; }}
     .lk-t small {{ display: block; margin-top: 8px; font: 400 28px/1 "Inter"; color: #6C6C70; letter-spacing: 0; }}"""
-    script = """      tl.from("#s4-hl", { y: 40, opacity: 0, duration: 0.45, ease: "expo.out" }, 0.05);
-      // the link lands with the tap on the phone (film 5.6); replies at film 5.9, 6.1, 6.3, as on the phone
-      tl.from("#s4-link", { y: 300, scale: 0.4, opacity: 0, transformOrigin: "70% 100%", duration: 0.45, ease: "back.out(1.4)" }, 0.3);
-      tl.from(".s4-rep", { x: -60, opacity: 0, duration: 0.3, ease: "expo.out", stagger: 0.2 }, 0.6);"""
+    # film = local + 5.1: the headline on the cut, the link with the tap (5.35), the replies as the hand settles (6.25, 6.41, 6.57)
+    script = """      tl.from("#s4-hl", { y: 30, opacity: 0, duration: 0.4, ease: "expo.out" }, 0.05);
+      tl.from("#s4-link", { y: 40, scale: 0.94, opacity: 0, transformOrigin: "100% 0%", duration: 0.35, ease: "power3.out" }, 0.25);
+      tl.from(".s4-rep", { x: -30, opacity: 0, duration: 0.3, ease: "power3.out", stagger: 0.16 }, 1.15);"""
     return scene("s4", body, script, css)
 
 
@@ -354,11 +283,10 @@ def s5():
     (function () {{
       window.__timelines = window.__timelines || {{}};
       const tl = gsap.timeline({{ paused: true }});
-      tl.from("#s5-chip", {{ y: 120, scale: 0.85, transformOrigin: "50% 100%", duration: 0.4, ease: "back.out(1.6)" }}, 0.15);
-      tl.to("#s5-chip", {{ rotation: 1.5, transformOrigin: "50% 100%", duration: 0.9, ease: "sine.inOut", yoyo: true, repeat: 1 }}, 0.6);
-      tl.from("#s5-logo", {{ y: -20, opacity: 0, duration: 0.4, ease: "expo.out" }}, 0.35);
-      tl.from("#s5-hl", {{ y: 40, opacity: 0, duration: 0.4, ease: "expo.out" }}, 0.08);
-      tl.fromTo("#s5-snow", {{ y: 0 }}, {{ y: 40, duration: 2.4, ease: "none" }}, 0);
+      // one at a time: the line lands on the cut, then Chip pops up, then the logo; the snow holds still
+      tl.from("#s5-hl", {{ y: 30, opacity: 0, duration: 0.4, ease: "expo.out" }}, 0.05);
+      tl.from("#s5-chip", {{ y: 640, transformOrigin: "50% 100%", duration: 0.45, ease: "back.out(1.2)" }}, 0.4);  // hidden below the window until it pops
+      tl.from("#s5-logo", {{ y: -15, opacity: 0, duration: 0.4, ease: "expo.out" }}, 0.85);
       window.__timelines["s5"] = tl;
     }})();
   </script>

@@ -40,6 +40,12 @@ Every script or storyline names its territory at the top. When offering options,
 - **Sent messages in iMessage blue, received in iMessage grey** (`#007AFF` with white text; `#E9E9EB` with black text), on the phone and in the big pop-out bubbles. Avatars show initials only.
 - **The phone screen updates with the story.** Every new message, typing indicator or link that pops out also lands on the phone, which scrolls like a real chat. Never one static screenshot across frames.
 
+### Pacing (feedback, Dec 2026)
+- **One thing moves at a time.** The client found a cut confusing when the door, the zoom, the snow, the camera and the chat all moved together. Each beat lands, then holds long enough to read before the next one starts.
+- **Cause, then effect.** The live-action action comes first (the tap), then the graphic it causes (the message). Keep the camera still on a plate while graphics animate; one punch-in on a cut is fine.
+- **Few elements per beat.** Drop anything that doesn't carry the message (e.g. a group-name pill when the title already says "class chat"). Decorative motion (snow drift, mascot sway) only when nothing else is moving, or not at all.
+- **Short Reels (≤10 s):** give the closing line about 2 s, and lead the end card with the line, then Chip, then the logo.
+
 ### Hard rules
 - **No people's faces** in any video. Hands, objects and places only.
 - **Never recreate a brand asset** (logo, Chip, the Pot icon, printed cards, fonts). Always use the files in `collection-pot/brand/` as they are. Chip is never AI-generated, re-drawn or animated by an AI video model.

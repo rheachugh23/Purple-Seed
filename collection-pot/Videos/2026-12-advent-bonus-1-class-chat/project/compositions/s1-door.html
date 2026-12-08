@@ -61,11 +61,9 @@
     (function () {
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      // the Gold door swings open on its left hinge
-      tl.fromTo("#s1-door", { rotationY: 0 }, { rotationY: -112, duration: 0.42, ease: "power2.inOut" }, 0.22);
-      // push through the open door into the plate
-      tl.fromTo("#s1-tile", { scale: 1 }, { scale: 9, duration: 0.36, ease: "power3.in" }, 0.62);
-      tl.fromTo("#s1-snow", { y: 0 }, { y: 60, duration: 1, ease: "none" }, 0);
+      // one move at a time: the title holds, the Gold door swings open, then we push through it (snow holds still)
+      tl.fromTo("#s1-door", { rotationY: 0 }, { rotationY: -112, duration: 0.4, ease: "power2.inOut" }, 0.3);
+      tl.fromTo("#s1-tile", { scale: 1 }, { scale: 9, duration: 0.4, ease: "power3.in" }, 0.8);
       window.__timelines["s1"] = tl;
     })();
   </script>

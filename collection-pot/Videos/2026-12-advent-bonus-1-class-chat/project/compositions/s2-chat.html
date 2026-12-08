@@ -26,27 +26,24 @@
   </style>
   <div id="root" data-composition-id="s2" data-width="1080" data-height="1920">
     <h2 class="hl" id="s2-hl" data-var-text="silence">Cue tumbleweed.</h2>
-    <div class="grp" id="s2-grp" style="top:470px"><i>Y4</i>Year 4 Parents 🎄 <small>· 31</small></div>
     <div class="b me" id="s2-ask" style="right:180px;top:580px;width:700px" data-var-text="ask">Quick q: who's collecting for Miss Patel's gift this year? 🙏</div>
-    <div class="seen" id="s2-seen" style="right:186px;top:752px">Seen by 31</div>
-    <div class="who" id="s2-typing" style="left:120px;top:806px"><div class="av" style="background:#78DEC2">SK</div>
+    <div class="seen" id="s2-seen" style="right:186px;top:750px">Seen by 31</div>
+    <div class="who" id="s2-typing" style="left:120px;top:780px"><div class="av" style="background:#78DEC2">SK</div>
       <div class="b them"><span class="dots"><span></span><span></span><span></span></span></div></div>
   </div>
   <script>
     (function () {
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      // the ask (film 1.0 to 3.3)
-      tl.from("#s2-grp", { y: 30, opacity: 0, duration: 0.4, ease: "expo.out" }, 0.05);
-      tl.from("#s2-ask", { y: 260, scale: 0.42, opacity: 0, transformOrigin: "70% 100%", duration: 0.5, ease: "back.out(1.4)" }, 0.25);
-      // the silence (film 3.3 to 5.3): typing... appears, vanishes, appears, vanishes; Seen by 31
-      tl.to("#s2-grp", { opacity: 0, y: -20, duration: 0.25, ease: "power2.in" }, 2.05);
-      tl.from("#s2-hl", { y: 40, opacity: 0, duration: 0.45, ease: "expo.out" }, 2.35);
-      tl.fromTo("#s2-typing", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.2 }, 1.6);
-      tl.to("#s2-typing", { opacity: 0, duration: 0.15 }, 2.1);
-      tl.to("#s2-typing", { opacity: 1, duration: 0.15 }, 2.45);
-      tl.to("#s2-typing", { opacity: 0, duration: 0.15 }, 3.0);
-      tl.from("#s2-seen", { opacity: 0, duration: 0.25 }, 2.9);
+      // the ask lands just after the tap on the phone (film 1.6), then holds to be read
+      tl.from("#s2-ask", { y: 50, scale: 0.94, opacity: 0, transformOrigin: "100% 100%", duration: 0.35, ease: "power3.out" }, 0.4);
+      // typing... once (film 2.8 to 3.3); it vanishes and the music stops
+      tl.fromTo("#s2-typing", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 1.6);
+      tl.fromTo("#s2-typing .dots span", { opacity: 0.35 }, { opacity: 1, duration: 0.25, ease: "sine.inOut", stagger: 0.08, yoyo: true, repeat: 1 }, 1.7);
+      tl.to("#s2-typing", { opacity: 0, duration: 0.12 }, 2.1);
+      // the silence: Seen by 31 (film 3.6), then the headline alone (film 3.95)
+      tl.from("#s2-seen", { opacity: 0, duration: 0.3 }, 2.4);
+      tl.from("#s2-hl", { y: 30, opacity: 0, duration: 0.45, ease: "expo.out" }, 2.75);
       window.__timelines["s2"] = tl;
     })();
   </script>

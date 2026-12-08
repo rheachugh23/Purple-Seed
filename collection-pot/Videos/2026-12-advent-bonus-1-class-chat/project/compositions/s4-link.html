@@ -40,10 +40,9 @@
     (function () {
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      tl.from("#s4-hl", { y: 40, opacity: 0, duration: 0.45, ease: "expo.out" }, 0.05);
-      // the link lands with the tap on the phone (film 5.6); replies at film 5.9, 6.1, 6.3, as on the phone
-      tl.from("#s4-link", { y: 300, scale: 0.4, opacity: 0, transformOrigin: "70% 100%", duration: 0.45, ease: "back.out(1.4)" }, 0.3);
-      tl.from(".s4-rep", { x: -60, opacity: 0, duration: 0.3, ease: "expo.out", stagger: 0.2 }, 0.6);
+      tl.from("#s4-hl", { y: 30, opacity: 0, duration: 0.4, ease: "expo.out" }, 0.05);
+      tl.from("#s4-link", { y: 40, scale: 0.94, opacity: 0, transformOrigin: "100% 0%", duration: 0.35, ease: "power3.out" }, 0.25);
+      tl.from(".s4-rep", { x: -30, opacity: 0, duration: 0.3, ease: "power3.out", stagger: 0.16 }, 1.15);
       window.__timelines["s4"] = tl;
     })();
   </script>

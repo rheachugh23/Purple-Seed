@@ -37,11 +37,10 @@
     (function () {
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      tl.from("#s5-chip", { y: 120, scale: 0.85, transformOrigin: "50% 100%", duration: 0.4, ease: "back.out(1.6)" }, 0.15);
-      tl.to("#s5-chip", { rotation: 1.5, transformOrigin: "50% 100%", duration: 0.9, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0.6);
-      tl.from("#s5-logo", { y: -20, opacity: 0, duration: 0.4, ease: "expo.out" }, 0.35);
-      tl.from("#s5-hl", { y: 40, opacity: 0, duration: 0.4, ease: "expo.out" }, 0.08);
-      tl.fromTo("#s5-snow", { y: 0 }, { y: 40, duration: 2.4, ease: "none" }, 0);
+      // one at a time: the line lands on the cut, then Chip pops up, then the logo; the snow holds still
+      tl.from("#s5-hl", { y: 30, opacity: 0, duration: 0.4, ease: "expo.out" }, 0.05);
+      tl.from("#s5-chip", { y: 640, transformOrigin: "50% 100%", duration: 0.45, ease: "back.out(1.2)" }, 0.4);  // hidden below the window until it pops
+      tl.from("#s5-logo", { y: -15, opacity: 0, duration: 0.4, ease: "expo.out" }, 0.85);
       window.__timelines["s5"] = tl;
     })();
   </script>

@@ -1,4 +1,4 @@
-# Script v1.1 · Bonus 1 · "The class chat"
+# Script v1.2 · Bonus 1 · "The class chat"
 
 **Territory:** 1. Awkwardness of a gift organiser
 **Series:** Chip's Advent Pot · Bonus 1 (launch day, posted before Door 01)
@@ -8,20 +8,27 @@
 
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
-| 0.0–1.0s | **Door sting.** The Black advent tile from the grid: Pot-shaped fairy lights, Pot snow, "BONUS" and a Gold Pot top-left. The closed Gold Pot door (bow, knob, perforated edge, "BONUS") swings open on its hinge. Through the opening we see a kitchen table, and we push through the door into it. | | **The class chat** (on the snowy ledge, as on the Reel cover) |
-| 1.0–3.3s | **[Higgsfield 1]** Overhead: a kitchen table at 7:30am in December. Fairy lights, a steaming mug of tea, a phone face up, the group chat open. A hand in a knitted sleeve taps send: the blue message lands on the phone and pops out of it, big. | | Chat: **Year 4 Parents 🎄 · 31** · "Quick q: who's collecting for Miss Patel's gift this year? 🙏" |
-| 3.3–5.3s | **[Higgsfield 1]** Same shot, slow push in. "typing…" appears, vanishes, appears, vanishes (on the phone and popped out). "Seen by 31". The hand waits at the mug. Nothing. | | **Cue tumbleweed.** Chat: typing… · Seen by 31 |
-| 5.3–7.5s | **[Higgsfield 1]** Punch in. The hand taps again (5.6 s) and a Pot link drops into the chat, with the real No.1 Teacher card art. Replies flood in one after another (grey, initials, no photos), and the phone scrolls with them. | | **One Pot link.** Chat: "Miss Patel's end-of-term gift" link · "In! 💛" · "Chipped in + signed ✍️" · "Done 🙌" |
-| 7.5–10.0s | Cut on the beat back to the advent tile, door open. Chip (official render 106, waving beside the Teacher Pot on a phone) pops up inside the White opening. Pot snow falls. The logo sits above the door. | | Logo · **Everyone chips in. No bank details.** |
+| 0.0–1.2s | **Door sting.** The Black advent tile from the grid: Pot-shaped fairy lights, Pot snow (still), "BONUS" and a Gold Pot top-left. The title holds. Then the Gold Pot door swings open (0.3 s), showing a kitchen table through the opening, and only then do we push through the door (0.8 s). | | **The class chat** (on the snowy ledge, as on the Reel cover) |
+| 1.2–3.3s | **[Higgsfield 1]** Overhead, still camera: a kitchen table at 7:30am in December, fairy lights, a steaming mug, a phone with the group chat open. A hand in a knitted sleeve taps send (1.5 s); the blue message lands on the phone, then pops out, big (1.6 s), and holds. "typing…" appears once (2.8 s) and vanishes (3.3 s). | | "Quick q: who's collecting for Miss Patel's gift this year? 🙏" · typing… |
+| 3.3–5.1s | **[Higgsfield 1]** Same still shot. The music stops dead. "Seen by 31" (3.6 s). Then the headline lands on its own (3.95 s). The hand waits at the mug. | | Seen by 31 · **Cue tumbleweed.** |
+| 5.1–7.8s | **[Higgsfield 1]** Punch in on a cut; the music comes back. The headline lands first, then the hand taps and the Pot link with the real No.1 Teacher card art drops in (5.35 s). The hand moves away and settles; then three grey replies arrive (6.25, 6.4, 6.55 s) and the phone scrolls with them. | | **One Pot link.** · "Miss Patel's end-of-term gift" link · "In! 💛" · "Chipped in + signed ✍️" · "Done 🙌" |
+| 7.8–10.0s | Cut on the beat to the advent tile, door open, empty White window. The line lands first; then Chip (official render 106, waving beside the Teacher Pot on a phone) pops up inside the window (8.2 s); then the logo above the door (8.65 s). | | **Everyone chips in. No bank details.** · Logo |
 
-**Music:** a short, cheeky festive bed (pizzicato strings, sleigh bells, glockenspiel, ~112 bpm), ElevenLabs Music on Higgsfield. It **stops dead at 3.3 s** for the silence and comes back fuller at 5.3 s, when the link lands. It resolves on the end card.
+**Music:** a short, cheeky festive bed (pizzicato strings, sleigh bells, glockenspiel, ~112 bpm), ElevenLabs Music on Higgsfield. It **stops dead at 3.3 s**, as "typing…" vanishes, and comes back fuller on the cut at 5.1 s. It resolves on the end card.
 
-**Sound effects:**
-- 0.2 s: a soft door creak, plus a bell shimmer as the door opens.
-- 1.25 s: the send whoosh.
-- 3.3–5.3 s: room tone, a typing tick each time "typing…" shows, one cricket and a dry gust of wind ("tumbleweed").
-- 5.6 s: a pop as the link lands, then three pings (5.9, 6.1, 6.3 s), one per reply.
-- 7.6 s: a sparkle as Chip pops in.
+**Sound effects** (each one peaks a frame after its picture):
+- 0.3 s: a soft door creak and a bell shimmer as the door opens.
+- 1.6 s: the send whoosh, as the message pops out.
+- 2.8 s: one soft tick as "typing…" appears.
+- 3.95–5.0 s: two cricket chirps as "Cue tumbleweed." lands, then a dry gust of wind.
+- 5.35 s: a pop as the link lands; then three pings, one per reply.
+- 8.2 s: a sparkle as Chip pops up.
+
+**Changes in v1.2 (feedback on the first cut: "confusing, I don't know where to concentrate")**
+- One thing moves at a time. The door opens, then we push through, with the snow still and the table still behind it. On the table the camera is still, with one punch-in on the cut at 5.1 s.
+- Cause, then effect: the tap, then the message; the tap, then the link; the hand settles, then the replies.
+- Fewer elements: no "Year 4 Parents" pill (the title and "Seen by 31" carry it), one "typing…" instead of two, no snow drift and no Chip sway on the end card.
+- Each line holds long enough to read. The silence is 0.2 s shorter, so the replies and the closing line get their full time. The end card leads with the line, then Chip, then the logo.
 
 **Changes in v1.1 (storyboard feedback, Dec 2026)**
 - Sent messages are iMessage blue and received ones iMessage grey, on the phone and in the pop-outs.

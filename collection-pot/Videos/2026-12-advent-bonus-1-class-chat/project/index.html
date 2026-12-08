@@ -47,8 +47,9 @@
   <body>
     <!--
       Paint order: plate (z 1) < chat pop-outs (z 5) < door sting and end tile (z 10).
-      The plate is Higgsfield plate 1, re-cut (jump cut at film 5.1) with the chat screen composited onto the green phone
-      (higgsfield/work/plate-1-edit.mp4 + phone-screen.mp4 via phone_screen_comp.py). The phone and the pop-outs share one clock.
+      v1.3 storyboard: the plate is a labelled sketch of Higgsfield plate 2 (hands hold the phone, thumbs type and tap send),
+      made by ../tools/sketch_plate.py with the real phone screen on it, until plate 2 is approved and generated.
+      v1.2 used Higgsfield plate 1 (assets/plates/plate-1-comp.mp4). The phone and the pop-outs share one clock.
       Pacing (v1.2): one thing moves at a time, and each beat lands, then holds. The camera on the plate is still,
       with one punch-in on the jump cut at 5.1; graphics never animate while the camera moves.
     -->
@@ -61,7 +62,7 @@
       data-height="1920"
     >
       <div id="cam">
-        <video id="plate" class="clip" src="assets/plates/plate-1-comp.mp4" data-start="0.3" data-duration="7.5" data-track-index="1" muted playsinline></video>
+        <video id="plate" class="clip" src="assets/plates/plate-2-sketch.mp4" data-start="0.3" data-duration="7.5" data-track-index="1" muted playsinline></video>
       </div>
       <div id="s2" data-composition-id="s2" data-composition-src="compositions/s2-chat.html" data-start="1.2" data-duration="3.9" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 5"></div>
       <div id="s4" data-composition-id="s4" data-composition-src="compositions/s4-link.html" data-start="5.1" data-duration="2.7" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 5"></div>
@@ -74,11 +75,11 @@
       <audio id="music-b" src="assets/audio/music-bed.mp3" data-start="5.1" data-duration="4.9" data-track-index="10" data-volume="0.9" data-media-start="5.405" data-fade-in="0.02" data-fade-out="0.4" data-timeline-role="music"></audio>
       <audio id="sfx-creak" src="assets/sfx/es-door-creak.mp3" data-start="0.28" data-duration="1.2" data-track-index="11" data-volume="0.9"></audio>
       <audio id="sfx-chime" src="assets/sfx/chime.mp3" data-start="0.3" data-duration="2" data-track-index="12" data-volume="0.4" data-fade-out="0.4"></audio>
-      <audio id="sfx-send" src="assets/sfx/whoosh-short.mp3" data-start="1.47" data-duration="0.575" data-track-index="13" data-volume="0.55"></audio>
+      <audio id="sfx-send" src="assets/sfx/whoosh-short.mp3" data-start="1.87" data-duration="0.575" data-track-index="13" data-volume="0.55"></audio>
       <audio id="sfx-tick" src="assets/sfx/click-soft.mp3" data-start="2.76" data-duration="0.366" data-track-index="11" data-volume="0.6"></audio>
       <audio id="sfx-gust" src="assets/sfx/es-wind-gust.mp3" data-start="3.62" data-duration="1.45" data-track-index="13" data-volume="0.8" data-fade-out="0.35"></audio>
       <audio id="sfx-cricket" src="assets/sfx/es-cricket-chirps.mp3" data-start="4.0" data-duration="1.03" data-track-index="12" data-volume="1"></audio>
-      <audio id="sfx-link-pop" src="assets/sfx/pop.mp3" data-start="5.26" data-duration="0.72" data-track-index="11" data-volume="0.8"></audio>
+      <audio id="sfx-link-pop" src="assets/sfx/pop.mp3" data-start="5.36" data-duration="0.72" data-track-index="11" data-volume="0.8"></audio>
       <audio id="sfx-ping-1" src="assets/sfx/notification.mp3" data-start="6.05" data-duration="0.9" data-track-index="12" data-volume="0.35" data-fade-out="0.3"></audio>
       <audio id="sfx-ping-2" src="assets/sfx/pop-high.mp3" data-start="6.32" data-duration="0.73" data-track-index="13" data-volume="0.55"></audio>
       <audio id="sfx-ping-3" src="assets/sfx/notification.mp3" data-start="6.37" data-duration="0.8" data-track-index="14" data-volume="0.3" data-fade-out="0.3"></audio>
@@ -87,8 +88,8 @@
     <script>
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      // a still camera on the plate, scaled about the bottom edge under the phone; one punch-in on the jump cut
-      tl.set("#cam", { transformOrigin: "415px 1920px", scale: 1.08 }, 0);
+      // a still camera on the plate, scaled about the top of the phone (so it never grows up into the pop-outs); one punch-in on the cut
+      tl.set("#cam", { transformOrigin: "540px 1040px", scale: 1.08 }, 0);
       tl.set("#cam", { scale: 1.22 }, 5.1);
       window.__timelines["main"] = tl;
     </script>

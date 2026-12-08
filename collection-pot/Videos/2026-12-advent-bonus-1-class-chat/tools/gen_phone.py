@@ -10,7 +10,9 @@ plus a render-only root, screen.html, to render it on its own. screen.html must 
         --screen-video higgsfield/work/phone-screen.mp4 --seed 416,1500 --tint 0.96,0.93,0.87 --out project/assets/plates/plate-1-comp.mp4
 
 Times are EDIT time: the plate edit starts at film 0.3 s, so edit time = film time - 0.3 s.
-v1.2 (calmer cut): sent 1.25, typing 2.5-3.0, seen 3.3, link 5.05, replies 5.95 / 6.11 / 6.27. Sent = iMessage blue, received = iMessage grey.
+v1.3 (thumbs on the phone): the question is typed into the field 0.95-1.55, the send arrow is tapped 1.6 and the bubble lands 1.65;
+typing 2.5-3.0, seen 3.3; the Pot link sits in the field from the cut (4.8), send is tapped 5.05 and the link lands 5.1;
+replies 5.95 / 6.11 / 6.27. Sent = iMessage blue, received = iMessage grey. A keyboard is up throughout, as when typing.
 Layout is computed here (fixed line counts) so the scroll is pure transforms."""
 import sys, os
 
@@ -22,8 +24,14 @@ TINT = {"LM": "#CFB0F0", "AB": "#F0ABD1", "SK": "#78DEC2", "RK": "#A3DEF5", "JT"
 NAME = {"LM": "Lucy M.", "AB": "Amira B.", "SK": "Sam K.", "RK": "Raj K.", "JT": "Jo T."}
 
 FS, LH, PADV, PADH = 25, 31, 13, 20           # bubble type
-STATUS_H, HEAD_H, INPUT_H = 54, 150, 104
-BOTTOM = H - INPUT_H - 14                      # where the newest item's bottom sits
+STATUS_H, HEAD_H, INPUT_H, KB_H = 54, 150, 74, 470
+BOTTOM = H - KB_H - INPUT_H - 14               # where the newest item's bottom sits (one-line field)
+
+ASK = ["Quick q: who's collecting for Miss", "Patel's gift this year? 🙏"]   # as typed in the field (two lines)
+TYPE_AT, TYPE_END = 0.95, 1.55                 # thumbs type
+SEND_1 = 1.6                                   # thumb taps send: the bubble lands at SEND_1 + 0.05
+LINK_AT, SEND_2 = 4.8, 5.05                    # the Pot link is in the field from the cut; send tapped
+FIELD_GROW = {"ask2": 28, "link": 96}          # how much taller the field is with two lines / the link preview
 BW = int(W * 0.68)                             # max bubble width
 
 # (kind, who, text-with-<br>, lines, appears_at, leaves_at)
@@ -38,9 +46,9 @@ ITEMS = [
     ("stamp", None, "Today 07:29", 1, None, None),
     ("in", "LM", "Reminder: Christmas jumper<br>day is Thursday! 🎄", 2, None, None),
     ("in", "AB", "Thanks for the heads up 🙏", 1, None, None),
-    ("out", None, "Quick q: who's collecting<br>for Miss Patel's gift<br>this year? 🙏", 3, 1.25, None),
+    ("out", None, "Quick q: who's collecting<br>for Miss Patel's gift<br>this year? 🙏", 3, SEND_1 + 0.05, None),
     ("seen", None, "Seen by 31", 1, 3.3, None),
-    ("link", None, "", 0, 5.05, None),
+    ("link", None, "", 0, SEND_2 + 0.05, None),
     ("in", "AB", "In! 💛", 1, 5.95, None),
     ("in", "RK", "Chipped in + signed ✍️", 1, 6.11, None),
     ("in", "JT", "Done 🙌", 1, 6.27, None),
@@ -86,10 +94,20 @@ def content_bottom(t):
 def typing_top(t):
     return content_bottom(t) + 26  # name label room above it
 
+# the field grows when the question wraps to its second line, and when the link preview is in it
+N1 = len(ASK[0]); NCH = N1 + len(ASK[1])
+LINE2_AT = TYPE_AT + (TYPE_END - TYPE_AT) * N1 / NCH
+def field_grow(t):
+    if LINE2_AT <= t < SEND_1 + 0.05:
+        return FIELD_GROW["ask2"]
+    if LINK_AT <= t < SEND_2 + 0.05:
+        return FIELD_GROW["link"]
+    return 0
+
 # scroll keyframes: list y so that the newest bottom sits at BOTTOM
-events = sorted({0.0} | {r[2] for r in rows if r[2] is not None} | {a for a, _ in TYPING} | {b for _, b in TYPING})
+events = sorted({0.0, LINE2_AT, LINK_AT} | {r[2] for r in rows if r[2] is not None} | {a for a, _ in TYPING} | {b for _, b in TYPING})
 def target(t):
-    extra = 0
+    extra = field_grow(t)
     for a, b in TYPING:
         if a <= t < b:
             extra = 26 + TYP_H + 8
@@ -110,12 +128,48 @@ for i, (kind, html, t_in, top, h) in enumerate(rows):
 for e in events:
     if e == 0.0:
         continue
-    script.append(f'      tl.to("#pc-list", {{ y: {target(e):.0f}, duration: 0.24, ease: "power2.out" }}, {e});')
+    if e in (LINE2_AT, LINK_AT):
+        script.append(f'      tl.set("#pc-list", {{ y: {target(e):.0f} }}, {e:.3f});')
+    else:
+        script.append(f'      tl.to("#pc-list", {{ y: {target(e):.0f}, duration: 0.24, ease: "power2.out" }}, {e:.3f});')
 script.append('      tl.set("#pc-typing", { opacity: 0 }, 0);')
 for a, b in TYPING:
     script.append(f'      tl.to("#pc-typing", {{ opacity: 1, duration: 0.12 }}, {a});')
     script.append(f'      tl.to("#pc-typing", {{ opacity: 0, duration: 0.12 }}, {b});')
+# the field: placeholder, the typed question (one span per character), the link preview, the send arrow
+script.append('      tl.set(".pc-ch, #pc-flink, #pc-send", { opacity: 0 }, 0);')
+for i in range(NCH):
+    script.append(f'      tl.set("#pc-c{i}", {{ opacity: 1 }}, {TYPE_AT + (TYPE_END - TYPE_AT) * i / NCH:.3f});')
+script.append(f'      tl.set("#pc-ph", {{ opacity: 0 }}, {TYPE_AT:.3f});')
+script.append(f'      tl.set("#pc-send", {{ opacity: 1 }}, {TYPE_AT:.3f});')
+script.append(f'      tl.set(".pc-input", {{ height: {INPUT_H + FIELD_GROW["ask2"]} }}, {LINE2_AT:.3f});')
+for t_tap, after in ((SEND_1, "ask"), (SEND_2, "link")):
+    script.append(f'      tl.to("#pc-send", {{ scale: 0.82, backgroundColor: "#0060D0", duration: 0.05 }}, {t_tap:.3f});')
+    script.append(f'      tl.to("#pc-send", {{ scale: 1, backgroundColor: "{BLUE}", duration: 0.08 }}, {t_tap + 0.05:.3f});')
+    script.append(f'      tl.set("#pc-send", {{ opacity: 0 }}, {t_tap + 0.05:.3f});')
+    script.append(f'      tl.set(".pc-input", {{ height: {INPUT_H} }}, {t_tap + 0.05:.3f});')
+    script.append(f'      tl.set("#pc-ph", {{ opacity: 1 }}, {t_tap + 0.05:.3f});')
+    script.append(f'      tl.set("{".pc-ch" if after == "ask" else "#pc-flink"}", {{ opacity: 0 }}, {t_tap + 0.05:.3f});')
+script.append(f'      tl.set("#pc-ph", {{ opacity: 0 }}, {LINK_AT:.3f});')
+script.append(f'      tl.set("#pc-flink, #pc-send", {{ opacity: 1 }}, {LINK_AT:.3f});')
+script.append(f'      tl.set(".pc-input", {{ height: {INPUT_H + FIELD_GROW["link"]} }}, {LINK_AT:.3f});')
 script.append(f'      tl.fromTo(".pc-dot", {{ opacity: 0.35 }}, {{ opacity: 1, duration: 0.25, ease: "sine.inOut", stagger: 0.08, yoyo: true, repeat: 1 }}, {TYPING[0][0]});')
+
+KEYS = ["QWERTYUIOP", "ASDFGHJKL", "ZXCVBNM"]
+kb_html = ('<div class="pc-kb">'
+    + '<div class="row">' + "".join(f'<div class="k">{c}</div>' for c in KEYS[0]) + '</div>'
+    + '<div class="row">' + "".join(f'<div class="k">{c}</div>' for c in KEYS[1]) + '</div>'
+    + '<div class="row"><div class="k f w">⇧</div>' + "".join(f'<div class="k">{c}</div>' for c in KEYS[2]) + '<div class="k f w">⌫</div></div>'
+    + '<div class="row"><div class="k f w">123</div><div class="k f w">🙂</div><div class="k sp"></div><div class="k f rt">return</div></div>'
+    + '</div>')
+chars = []
+n = 0
+for li, line in enumerate(ASK):
+    chars.append('<div>' + "".join(f'<span class="pc-ch" id="pc-c{n + j}">{c}</span>' for j, c in enumerate(line)) + '</div>')
+    n += len(line)
+field_html = ('<div class="field"><span id="pc-ph">Message</span><div class="pc-typed">' + "".join(chars) + '</div>'
+    + '<div id="pc-flink"><i></i><div><b>Miss Patel\'s end-of-term gift</b><span>app.collectionpot.com</span></div></div>'
+    + '<div id="pc-send"><svg viewBox="0 0 22 22"><path d="M11 18V4M4.5 10.5 11 4l6.5 6.5" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>')
 
 html = f"""<template id="phone-template">
   <style>
@@ -130,9 +184,24 @@ html = f"""<template id="phone-template">
       font: 600 24px/62px "Inter"; }}
     .pc-head b {{ display: block; font: 600 21px/1.2 "Inter"; }}
     .pc-head span {{ display: block; font: 400 17px/1.3 "Inter"; color: {SUB}; }}
-    .pc-input {{ position: absolute; left: 0; right: 0; bottom: 0; height: {INPUT_H}px; background: #FFFFFF; z-index: 2; padding: 16px 22px; display: flex; gap: 14px; }}
+    .pc-input {{ position: absolute; left: 0; right: 0; bottom: {KB_H}px; height: {INPUT_H}px; background: #FFFFFF; z-index: 2; padding: 14px 22px 0; display: flex; gap: 14px; align-items: flex-start; }}
     .pc-input .plus {{ flex: none; width: 46px; height: 46px; border-radius: 50%; background: #EDEDF0; color: #7B7B80; font: 300 34px/44px "Inter"; text-align: center; }}
-    .pc-input .field {{ flex: 1; height: 46px; border: 1.5px solid #D1D1D6; border-radius: 23px; padding: 0 18px; font: 400 21px/43px "Inter"; color: #B0B0B5; }}
+    .pc-input .field {{ position: relative; flex: 1; align-self: stretch; margin-bottom: 14px; border: 1.5px solid #D1D1D6; border-radius: 23px; padding: 0 58px 0 18px; font: 400 21px/28px "Inter"; color: {INK}; }}
+    #pc-ph {{ position: absolute; left: 18px; top: 7px; color: #B0B0B5; }}
+    .pc-typed {{ padding-top: 7px; white-space: nowrap; }}
+    #pc-flink {{ position: absolute; left: 6px; right: 52px; top: 6px; height: 112px; border-radius: 18px; background: {GREY}; overflow: hidden; display: flex; }}
+    #pc-flink i {{ flex: none; width: 112px; background: url("assets/card/no1-teacher-card.png") 50% 22% / 190% auto no-repeat; }}
+    #pc-flink b {{ display: block; padding: 22px 14px 0; font: 600 19px/1.25 "Inter"; }}
+    #pc-flink span {{ display: block; padding: 4px 14px; font: 400 16px/1.3 "Inter"; color: {SUB}; }}
+    #pc-send {{ position: absolute; right: 5px; bottom: 5px; width: 36px; height: 36px; border-radius: 50%; background: {BLUE}; }}
+    #pc-send svg {{ position: absolute; inset: 7px; width: 22px; height: 22px; }}
+    .pc-kb {{ position: absolute; left: 0; right: 0; bottom: 0; height: {KB_H}px; background: #D1D4DA; z-index: 2; padding: 16px 6px 0; }}
+    .pc-kb .row {{ display: flex; justify-content: center; gap: 10px; margin-bottom: 22px; }}
+    .pc-kb .k {{ width: 49px; height: 84px; border-radius: 9px; background: #FFFFFF; box-shadow: 0 2px 0 #898A8D; font: 400 30px/84px "Inter"; text-align: center; color: {INK}; }}
+    .pc-kb .k.f {{ background: #ABB0BA; font-size: 22px; }}
+    .pc-kb .k.w {{ width: 74px; }}
+    .pc-kb .k.sp {{ width: 300px; }}
+    .pc-kb .k.rt {{ width: 120px; }}
     #pc-list {{ position: absolute; left: 0; right: 0; top: 0; }}
     .it > * {{ position: absolute; }}
     .stamp {{ left: 0; right: 0; text-align: center; font: 500 17px/26px "Inter"; color: {SUB}; }}
@@ -161,7 +230,8 @@ html = f"""<template id="phone-template">
     <div id="pc-typing"><div class="nm">{NAME["SK"]}</div><div class="bub"><span class="pc-dot"></span><span class="pc-dot"></span><span class="pc-dot"></span></div><div class="av">SK</div></div>
     <div class="pc-status"><span>7:31</span><i></i></div>
     <div class="pc-head"><div class="gav">Y4</div><b>Year 4 Parents 🎄</b><span>31 people</span></div>
-    <div class="pc-input"><div class="plus">+</div><div class="field">Message</div></div>
+    <div class="pc-input"><div class="plus">+</div>{field_html}</div>
+    {kb_html}
   </div>
   <script>
     (function () {{

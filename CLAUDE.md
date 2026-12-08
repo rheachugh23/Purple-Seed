@@ -39,6 +39,8 @@ Every script or storyline names its territory at the top. When offering options,
 ### Chat screens (feedback, Dec 2026)
 - **Sent messages in iMessage blue, received in iMessage grey** (`#007AFF` with white text; `#E9E9EB` with black text), on the phone and in the big pop-out bubbles. Avatars show initials only.
 - **The phone screen updates with the story.** Every new message, typing indicator or link that pops out also lands on the phone, which scrolls like a real chat. Never one static screenshot across frames.
+- **Phones are held and typed on with thumbs** (feedback, Dec 2026): a finger tapping a phone that lies on a table looked unnatural. Show the phone in the hand(s), with a keyboard up on screen.
+- **Every sent message shows the send.** The text (or the pasted link) sits in the message field, the thumb taps the blue send arrow, and only then does the bubble land and pop out.
 
 ### Pacing (feedback, Dec 2026)
 - **One thing moves at a time.** The client found a cut confusing when the door, the zoom, the snow, the camera and the chat all moved together. Each beat lands, then holds long enough to read before the next one starts.

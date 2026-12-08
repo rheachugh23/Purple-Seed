@@ -1,19 +1,21 @@
 {
-  "title": "The class chat · Collection Pot · storyboard v1.2",
-  "subtitle": "Chip's Advent Pot · Bonus 1 · 9:16 · 10 s · no VO · frames from the v1.2 render · one change per beat · inset: the phone screen at that moment",
+  "title": "The class chat · Collection Pot · storyboard v1.3",
+  "subtitle": "Chip's Advent Pot · Bonus 1 · 9:16 · 10 s · no VO · the phone is held in both hands, thumbs type and tap send · Higgsfield 2 shown as a labelled sketch (not generated yet) with the real phone screen",
   "accent": "#F9B910",
   "ink": "#2F2F32",
   "background": "#FBFAF6",
-  "columns": 4,
+  "columns": 5,
   "width": 2100,
   "frames": [
-    { "image": "stills/frame-00-at-0.15s.png", "time": "0:00.0", "speaker": "TEXT", "cue": "The class chat (the title holds on the closed door)" },
-    { "image": "stills/frame-01-at-0.6s.png", "time": "0:00.3", "speaker": "TEXT", "cue": "The door opens, then we push through (0.8 s)" },
-    { "image": "stills/frame-02-at-1.9s.png", "time": "0:01.5", "speaker": "TEXT", "cue": "The tap, then: Quick q: who's collecting for Miss Patel's gift this year?" },
-    { "image": "stills/frame-03-at-3.05s.png", "time": "0:02.8", "speaker": "TEXT", "cue": "typing… once, then it vanishes and the music stops" },
-    { "image": "stills/frame-04-at-4.5s.png", "time": "0:03.6", "speaker": "TEXT", "cue": "Seen by 31, then: Cue tumbleweed." },
-    { "image": "stills/frame-05-at-5.7s.png", "time": "0:05.1", "speaker": "TEXT", "cue": "Punch-in. One Pot link. Then the tap and the link card" },
-    { "image": "stills/frame-06-at-6.9s.png", "time": "0:06.25", "speaker": "TEXT", "cue": "The hand settles, then: In! · Chipped in + signed · Done" },
-    { "image": "stills/frame-07-at-9.2s.png", "time": "0:07.8", "speaker": "TEXT", "cue": "Everyone chips in. No bank details. Then Chip, then the logo" }
+    { "image": "stills/frame-00-at-0.15s.png", "time": "0:00.0", "speaker": "TEXT", "cue": "The class chat (door sting, as before)" },
+    { "image": "stills/frame-01-at-1.5s.png", "time": "0:01.25", "speaker": "TEXT", "cue": "Both thumbs type; the question fills the message field" },
+    { "image": "stills/frame-02-at-1.92s.png", "time": "0:01.9", "speaker": "TEXT", "cue": "The right thumb taps the blue send arrow" },
+    { "image": "stills/frame-03-at-2.4s.png", "time": "0:02.0", "speaker": "TEXT", "cue": "Quick q: who's collecting for Miss Patel's gift this year?" },
+    { "image": "stills/frame-04-at-3.05s.png", "time": "0:02.8", "speaker": "TEXT", "cue": "typing… once, then it vanishes and the music stops" },
+    { "image": "stills/frame-05-at-4.5s.png", "time": "0:03.6", "speaker": "TEXT", "cue": "Seen by 31, then: Cue tumbleweed. The hands just wait" },
+    { "image": "stills/frame-06-at-5.3s.png", "time": "0:05.1", "speaker": "TEXT", "cue": "Punch-in. One Pot link. The link is in the field; the thumb taps send" },
+    { "image": "stills/frame-07-at-5.9s.png", "time": "0:05.45", "speaker": "TEXT", "cue": "The link card pops out (and lands on the phone)" },
+    { "image": "stills/frame-08-at-6.9s.png", "time": "0:06.25", "speaker": "TEXT", "cue": "In! · Chipped in + signed · Done" },
+    { "image": "stills/frame-09-at-9.2s.png", "time": "0:07.8", "speaker": "TEXT", "cue": "Everyone chips in. No bank details. Then Chip, then the logo" }
   ]
 }

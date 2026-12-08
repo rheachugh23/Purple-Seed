@@ -1,8 +1,22 @@
 # Higgsfield prompts · Bonus 1 · "The class chat"
 
-One live-action plate, used for 1.0–7.5 s of the film. The sting looks through the open door into it from 0.3 s. Generated after the storyboard go (Dec 2026), one take each, nothing regenerated.
+**v1.3 (waiting for the go):** plate 2 below replaces plate 1, after the feedback that a finger tapping a phone on the table looks unnatural.
 
-## Plate 1: kitchen table from above, 7:30am (one take, used for three beats)
+v1.2 used one live-action plate, for 1.0–7.5 s of the film. The sting looks through the open door into it from 0.3 s. Generated after the storyboard go (Dec 2026), one take each, nothing regenerated.
+
+## Plate 2 (planned, not generated): hands hold the phone, thumbs type and tap send
+
+- **Model:** Cinema Studio Video 3.0 (`cinematic_studio_3_0`), the same as plate 1, so the look and the knitted sleeves carry over
+- **Settings:** 9:16 · 1080p · 8 s · genre drama · no audio
+- **Quoted:** 104 credits (`estimate_video_cost`, Dec 2026). One take.
+- **Film use:** plate time ≈ film time − 0.3 s, re-cut to the beats: thumbs type at film 1.25 s, the first tap on send at 1.9 s, the hands still through the silence, the second tap on send at 5.35 s (after a cut at 5.1 s). The first frame holds behind the door.
+- **Compositing:** the phone moves a little in the hands, so the screen quad is tracked frame by frame (an extension of `phone_screen_comp.py`), and the thumbs are keyed in front of the screen.
+- **Storyboard stand-in:** `../project/assets/plates/plate-2-sketch.mp4`, drawn by `../tools/sketch_plate.py`.
+
+**Prompt:**
+> First-person view looking down at a smartphone held upright in both hands, above a wooden kitchen table on a dark December school morning, about 7:30am. Warm, cosy, low light from a lamp above left; out of focus on the table beyond, a string of small warm-white fairy lights glows softly and a white mug of tea gives off gentle steam. The phone is held in the lower half of the frame, centred, screen facing the camera, with a plain bright green screen edge to edge. The hands are in the sleeves of a cosy cream knitted jumper; the fingers wrap around the back and sides of the phone and both thumbs rest on the lower part of the screen. At about half a second, both thumbs type quickly and naturally on the lower part of the screen for about one second, then the right thumb lifts and taps once, firmly, near the right edge of the screen just above where it was typing, as if pressing send. Then both thumbs rest on the edges of the phone and the hands hold it still, waiting, for about four seconds. At about six seconds, the right thumb taps once more on the same spot near the right edge, then the hands hold still again. The upper half of the frame is calm, softly out-of-focus tabletop with nothing on it, to leave room for titles. Only the two hands and forearms are ever in frame, never a face, head or body. No text, letters, logos or writing anywhere, and nothing on the green screen. The camera is still; the phone moves only with the gentle natural sway of hands holding it. Realistic skin, five fingers on each hand, natural thumb joints, shallow depth of field, gentle film grain.
+
+## Plate 1 (v1 to v1.2): kitchen table from above, 7:30am (one take, used for three beats)
 
 - **Model:** Cinema Studio Video 3.0 (`cinematic_studio_3_0`)
 - **Settings:** 9:16 · 1080p · 8 s · genre drama · no audio (we add our own sound)

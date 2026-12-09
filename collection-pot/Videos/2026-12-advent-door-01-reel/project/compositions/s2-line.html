@@ -1,0 +1,21 @@
+<template id="s2-template">
+  <style>
+    @font-face { font-family: "Faro Display Lucky"; src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype"); }
+    @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-VariableFont_opszwght.ttf") format("truetype"); font-weight: 100 900; }
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .hl { position: absolute; left: 120px; top: 300px; width: 800px; margin: 0; font-family: "Faro Display Lucky", sans-serif; font-weight: 400;
+      font-size: 96px; line-height: 1; letter-spacing: -0.01em; color: #FFFCF8; text-shadow: 0 6px 28px rgba(0,0,0,.45); }
+  </style>
+  <div id="root" data-composition-id="s2" data-width="1080" data-height="1920">
+    <h2 class="hl" id="s2-hl" data-var-text="line1">December has officially entered the chat.</h2>
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // cause, then effect: the push through the door settles on the snowy window, then the line lands (film 1.55) and holds
+      tl.from("#s2-hl", { y: 30, opacity: 0, duration: 0.45, ease: "expo.out" }, 0.35);
+      window.__timelines["s2"] = tl;
+    })();
+  </script>
+</template>

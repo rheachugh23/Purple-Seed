@@ -1,19 +1,24 @@
 <!doctype html>
 <!--
-  The phone screens for the calm beat (storyboard v1). Rendered to PNG by tools/render_screens.mjs.
-  Both are the real Collection Pot app, from the two app screenshots embedded in the website's own phone graphic
+  The phone screen for plate 4 (the calm beat), at the plate phone's own shape: 404 x 957 css (the tracked screen is
+  305 x 723 px on the plate). Rendered frame by frame on the plate's clock by tools/render_screens.mjs, then keyed onto
+  the green screen with the brand-reel skill's phone_screen_comp.py --track --screen-video.
+
+  Both pages are the real Collection Pot app: the two app screenshots embedded in the website's own phone graphic
   (brand/references/website/site-assets/Marketing Website/mobile app/both phones.svg), extracted unchanged to
-  project/assets/screen/app-*-from-site.png.
+  project/assets/screen/app-*-from-site.png. Nothing is redrawn; the screenshots are cut into slices and restacked.
 
-  ?screen=mypots   "My Pots" exactly as in the screenshot; ?pressed=1 shows CREATE A POT pressed.
-  ?screen=newpot   The Pot page as in the screenshot, with the made-up parts swapped for a Christmas family Pot
-                   (as Door 05 put a made-up title on the real Pot card): the cover photo becomes a plain panel, the
-                   title and note are new, the total is £0.00 and the creator is "Sam". Toolbar, "14 days, 4 hours
-                   left", "Invite others" and ADD TO THIS POT are the app's own.
-  ?time=16:12      the status-bar clock.
+  My Pots  The header, tabs and Pot cards as in the screenshot, without the "Congrats! You've received a Collection
+           Pot" banner (the app only shows it after you receive a Pot), so the first card sits where the plate's
+           thumb lands. The first card is the family's Christmas Pot: made-up title and £0 (as Door 05 put a made-up
+           title on the real Pot card); its avatars, dates and buttons are the app's own. The second card's foot
+           (hidden behind the tab bar in the screenshot) is the first card's foot.
+  Pot page The Pot page as in the screenshot, with the made-up parts swapped for that Pot: a plain festive photo panel,
+           the title and note, £0.00 and "Created by Sam". Toolbar, "14 days, 4 hours left", "Invite others" and
+           ADD TO THIS POT are the app's own.
+  Motion   (plate seconds) the thumb presses the card 0.40-0.58, then the Pot page pushes in from the right 0.60-0.94.
 
-  For the build, a real screen recording of creating a Christmas Pot on a phone (asked of the client) replaces both.
-  Screen: 404 x 864 css (the storyboard sketch's phone); the screenshots are scaled to the width and cropped at the foot.
+  ?t=<seconds> renders one moment; window.setT(t) is used by the renderer.
 -->
 <html lang="en-GB">
 <head>
@@ -22,19 +27,26 @@
   @font-face { font-family: "Faro Display Lucky"; src: url("../project/assets/fonts/Faro-DisplayLucky.otf") format("opentype"); }
   @font-face { font-family: "Inter"; src: url("../project/assets/fonts/Inter-VariableFont_opszwght.ttf") format("truetype"); font-weight: 100 900; }
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  html, body { width: 404px; height: 864px; overflow: hidden; background: #fff; }
+  html, body { width: 404px; height: 957px; overflow: hidden; background: #f2f2f2; }
   body { position: relative; font-family: "Inter", sans-serif; color: #2f2f32; }
-  .shot { position: absolute; left: 0; top: 0; width: 404px; display: none; }
-  body.mypots #mypots, body.newpot #newpot { display: block; }
-  .newpot-only, .mypots-only { display: none; }
-  body.newpot .newpot-only, body.mypots .mypots-only { display: block; }
+  .page { position: absolute; left: 0; top: 0; width: 404px; height: 957px; overflow: hidden; }
+  .sl { position: absolute; left: 0; width: 404px; background-repeat: no-repeat; background-size: 404px auto; }
+  #mypots { background: #f2f2f2; }
+  #mypots .sl { background-image: url("../project/assets/screen/app-my-pots-from-site.png"); }
+  #pot { background: #fffbf8; }
+  #pot .sl { background-image: url("../project/assets/screen/app-pot-page-from-site.png"); }
+  #pot-top { position: absolute; left: 0; top: 0; width: 404px; height: 30px; background: #fffffd; }
+  #dim { position: absolute; inset: 0; background: #000; opacity: 0; }
   #status { position: absolute; left: 30px; top: 16px; font-weight: 600; font-size: 15px; letter-spacing: -0.01em; color: #000; }
   #bat { position: absolute; right: 26px; top: 18px; width: 25px; height: 12px; border: 1.5px solid #000; border-radius: 3.5px; }
   #bat::after { content: ""; position: absolute; left: 1.5px; top: 1.5px; width: 15px; height: 6px; background: #000; border-radius: 1.5px; }
-  /* My Pots: CREATE A POT pressed */
-  #press { position: absolute; left: 254.4px; top: 71.2px; width: 137.4px; height: 51.2px; border-radius: 26px; background: rgba(10,10,10,.18); opacity: 0; }
-  body.pressed #press { opacity: 1; }
-  /* the Pot page: the made-up parts */
+  /* My Pots, first card: the made-up parts and the press */
+  .cover { position: absolute; background: #fff; }
+  #c-title { position: absolute; font-family: "Faro Display Lucky", sans-serif; color: #000; white-space: nowrap; }
+  #c-amount { position: absolute; font-family: "Faro Display Lucky", sans-serif; color: #000; white-space: nowrap; }
+  #c-press { position: absolute; background: #000; opacity: 0; }
+  /* the Pot page: the made-up parts (in the screenshot's own coordinates, scaled to 404 wide) */
+  #pot-over { position: absolute; left: 0; top: 30px; width: 404px; }
   #photo { position: absolute; left: 14.7px; top: 203.6px; width: 372.9px; height: 167.7px;
     background: radial-gradient(circle at 78% 40%, #f6d9a0 0 6%, transparent 7%), radial-gradient(circle at 64% 62%, #f6d9a0 0 4%, transparent 5%),
       radial-gradient(circle at 86% 70%, #f3c97e 0 5%, transparent 6%), linear-gradient(160deg, #3d5a48, #24372c 60%, #5b3b2c); }
@@ -48,24 +60,65 @@
 </style>
 </head>
 <body>
-  <img id="mypots" class="shot" src="../project/assets/screen/app-my-pots-from-site.png" alt="">
-  <img id="newpot" class="shot" src="../project/assets/screen/app-pot-page-from-site.png" alt="">
+  <div id="mypots" class="page"></div>
+  <div id="dim"></div>
+  <div id="pot" class="page"></div>
   <div id="status">16:12</div><div id="bat"></div>
-  <div id="press" class="mypots-only"></div>
-  <div class="newpot-only">
-    <div id="photo"></div>
-    <div id="panel"></div>
-    <div id="title">Mum and Dad’s Christmas Pot.</div>
-    <div id="note">They said “nothing this year”. We all know that means a really nice weekend away.</div>
-    <div id="amount-cover"></div>
-    <div id="amount">£0.00</div>
-    <div id="creator">Created by <b>Sam</b></div>
-  </div>
   <script>
+    // Layout, in css px. My Pots screenshot scaled to 404 wide (x 0.41909): header+tabs 0-188, banner 190-336,
+    // card 1 336-600 (its foot 535-600), card 2 from 619, tab bar 789.6-875. Pot page (x 0.40891): page 0-779.4,
+    // bottom bar 779.4-878.7. TOP is the status-bar band the plate phone's taller screen adds above both pages.
+    const H = 957, TOP = 30;
+    const MP = { head: [0, 188], cards: [336, 782], foot: [535, 600], tab: [789.6, 875.06] };
+    const PP = { page: [0, 779.4], bar: [779.4, 878.7] };
+    const SHIFT = MP.cards[0] - MP.head[1]; // card 1 moves up by the banner's height (148)
+    function slice(parent, src, top) {
+      const d = document.createElement("div");
+      d.className = "sl";
+      d.style.top = top + "px";
+      d.style.height = src[1] - src[0] + "px";
+      d.style.backgroundPosition = "0 " + -src[0] + "px";
+      parent.appendChild(d);
+      return d;
+    }
+    const mp = document.getElementById("mypots");
+    slice(mp, MP.head, TOP);
+    slice(mp, MP.cards, TOP + MP.head[1]);
+    slice(mp, MP.foot, TOP + MP.head[1] + (MP.cards[1] - MP.cards[0]));
+    slice(mp, MP.tab, H - (MP.tab[1] - MP.tab[0]));
+    // card 1 in page coordinates: screenshot y - SHIFT + TOP
+    const y1 = (y) => y - SHIFT + TOP;
+    const add = (html) => mp.insertAdjacentHTML("beforeend", html);
+    add(`<div class="cover" style="left:84px;top:${y1(380)}px;width:300px;height:52px"></div>`);
+    add(`<div id="c-title" style="left:86.6px;top:${y1(378.6)}px;font-size:21.6px;line-height:24.1px">Mum and Dad’s Christmas<br>Pot.</div>`);
+    add(`<div class="cover" style="left:112px;top:${y1(508)}px;width:56px;height:24px"></div>`);
+    add(`<div id="c-amount" style="left:115.2px;top:${y1(506.8)}px;font-size:21.6px;line-height:24.1px">£0</div>`);
+    add(`<div id="c-press" style="left:12.6px;top:${y1(338.6)}px;width:378px;height:${595.1 - 338.6}px;border-radius:12px"></div>`);
+    const pp = document.getElementById("pot");
+    pp.insertAdjacentHTML("beforeend", '<div id="pot-top"></div>');
+    slice(pp, PP.page, TOP);
+    slice(pp, PP.bar, TOP + PP.page[1]);
+    pp.insertAdjacentHTML("beforeend", `<div id="pot-over">
+      <div id="photo"></div><div id="panel"></div>
+      <div id="title">Mum and Dad’s Christmas Pot.</div>
+      <div id="note">They said “nothing this year”. We all know that means a really nice weekend away.</div>
+      <div id="amount-cover"></div><div id="amount">£0.00</div>
+      <div id="creator">Created by <b>Sam</b></div></div>`);
+
+    const press = document.getElementById("c-press"), dim = document.getElementById("dim");
+    const clamp = (v) => Math.max(0, Math.min(1, v));
+    const outCubic = (p) => 1 - Math.pow(1 - p, 3);
+    window.setT = function (t) {
+      // the press: on as the thumb lands, off as it lifts
+      press.style.opacity = (0.07 * clamp((t - 0.38) / 0.06) * (1 - clamp((t - 0.58) / 0.06))).toFixed(3);
+      // the push: the Pot page slides in from the right, My Pots slides a third of the way left under a light dim
+      const p = outCubic(clamp((t - 0.6) / 0.34));
+      pp.style.transform = `translateX(${(404 * (1 - p)).toFixed(2)}px)`;
+      mp.style.transform = `translateX(${(-120 * p).toFixed(2)}px)`;
+      dim.style.opacity = (0.12 * p).toFixed(3);
+    };
     const q = new URLSearchParams(location.search);
-    document.body.classList.add(q.get("screen") || "mypots");
-    if (q.get("pressed")) document.body.classList.add("pressed");
-    if (q.get("time")) document.getElementById("status").textContent = q.get("time");
+    window.setT(parseFloat(q.get("t") || "0"));
   </script>
 </body>
 </html>

@@ -44,9 +44,9 @@
     (function () {
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      // film = local + 7.6: a cut on the beat to the open Door 07 window, empty. Short-Reel end card order:
-      // the line first (7.68, so it holds 2.3 s), then Chip pops up with his hot cocoa (8.2), then the logo (8.8). Hold.
-      tl.from("#s3-hl", { y: 30, opacity: 0, duration: 0.4, ease: "expo.out" }, 0.08);
+      // film = local + 7.9: a cut to the open Door 07 window, empty. Short-Reel end card order:
+      // the line first (7.92, so it holds 2 s), then Chip pops up with his hot cocoa (8.5), then the logo (9.1). Hold.
+      tl.from("#s3-hl", { y: 30, opacity: 0, duration: 0.4, ease: "expo.out" }, 0.02);
       tl.from("#s3-chip", { y: 582, duration: 0.45, ease: "back.out(1.2)" }, 0.6);
       tl.from("#s3-logo", { y: -15, opacity: 0, duration: 0.4, ease: "expo.out" }, 1.2);
       window.__timelines["s3"] = tl;

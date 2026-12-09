@@ -176,15 +176,15 @@ def s1():
 """
 
 
-# ---------------------------------------------------------------- s2: the checklist (1.2 to 5.4 s)
+# ---------------------------------------------------------------- s2: the checklist (1.2 to 5.96 s)
 # Over the three chaos plates, a checklist builds one line per plate, top of frame. Each line lands just after its cut,
 # then its Pot-shaped box ticks on the VO's "Check." (the third, "Sellotape: gone", ticks on the empty roll, no VO).
 # Every row is its own White strip, so nothing resizes: the cut, the line, the tick. One thing moves at a time.
 ROWS = ["Fairy lights: tangled", "Food shop: not done", "Sellotape: gone"]
 RX, RY, RW, RH, RGAP = 80, 318, 920, 104, 14   # the strips (rows at 318, 436, 554; the last ends at 658)
 BOXW = 58                                       # the Pot-shaped tick box
-LAND = [0.08, 1.48, 2.88]                       # local time each line lands (film 1.28, 2.68, 4.08: just after each cut)
-TICK = [0.95, 2.35, 3.65]                       # local time each box ticks (film 2.15, 3.55, 4.85: on "Check.", "Check." and the empty roll)
+LAND = [0.08, 1.52, 3.42]                       # local time each line lands (film 1.28, 2.72, 4.62: just after each cut)
+TICK = [0.82, 2.84, 4.25]                       # local time each box ticks (film 2.02, 4.04, 5.45: on "Check.", "Check." and the empty roll)
 TICK_PATH = "M13 28 L21.5 36 L37.5 18"          # a tick inside the Pot box (viewBox 50 x 52); ~36 long
 
 
@@ -226,7 +226,7 @@ def s2():
     (function () {{
       window.__timelines = window.__timelines || {{}};
       const tl = gsap.timeline({{ paused: true }});
-      // film = local + 1.2. Each plate: the cut, then its line lands, then its box ticks. The rows hold until the calm cut (5.4)
+      // film = local + 1.2. Each plate: the cut, then its line lands, then its box ticks. The rows hold until the calm cut (5.96)
 {timeline}
       window.__timelines["s2"] = tl;
     }})();
@@ -235,7 +235,7 @@ def s2():
 """
 
 
-# ---------------------------------------------------------------- s3: the open door, Chip with hot cocoa (7.6 to 10.0 s)
+# ---------------------------------------------------------------- s3: the open door, Chip with hot cocoa (7.9 to 10.0 s)
 WX, WY, WW = 260, 392, 560                       # the open window (as Door 05)
 WH = WW * PH / PW
 LEDGE_Y = 998
@@ -284,9 +284,9 @@ def s3():
     (function () {{
       window.__timelines = window.__timelines || {{}};
       const tl = gsap.timeline({{ paused: true }});
-      // film = local + 7.6: a cut on the beat to the open Door 07 window, empty. Short-Reel end card order:
-      // the line first (7.68, so it holds 2.3 s), then Chip pops up with his hot cocoa (8.2), then the logo (8.8). Hold.
-      tl.from("#s3-hl", {{ y: 30, opacity: 0, duration: 0.4, ease: "expo.out" }}, 0.08);
+      // film = local + 7.9: a cut to the open Door 07 window, empty. Short-Reel end card order:
+      // the line first (7.92, so it holds 2 s), then Chip pops up with his hot cocoa (8.5), then the logo (9.1). Hold.
+      tl.from("#s3-hl", {{ y: 30, opacity: 0, duration: 0.4, ease: "expo.out" }}, 0.02);
       tl.from("#s3-chip", {{ y: {WH:.0f}, duration: 0.45, ease: "back.out(1.2)" }}, 0.6);
       tl.from("#s3-logo", {{ y: -15, opacity: 0, duration: 0.4, ease: "expo.out" }}, 1.2);
       window.__timelines["s3"] = tl;

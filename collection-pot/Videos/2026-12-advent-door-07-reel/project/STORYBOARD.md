@@ -1,5 +1,7 @@
 # Storyboard v1 · Door 07 · "Peak December panic"
 
+**As approved.** The film was built from this storyboard with new timings and one change on the phone (the thumb opens the family's Christmas Pot instead of pressing CREATE A POT): see `../SCRIPT.md` (v2, as built) and `REVIEW.md`.
+
 9:16 · 1080×1920 · 30 fps · 10 s · VO. One page: `boards/storyboard-onepager.png`. Stills: `boards/stills/`. Frames 2–8 show labelled sketches of Higgsfield plates 1–4 (`../tools/sketch_plates.py`), with the real app on the phone (`../tools/app-screen.html`). Every brand frame is posed with the real fonts, the Pot shape, Chip 67 and the logo.
 
 | # | Time | Scene | VO | On screen text | Sound | Asset or plate |

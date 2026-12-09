@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en-GB" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Peak December panic · Chip's Advent Pot · Door 07</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      :root {
+        --cp-gold: #f9b910;
+        --cp-black: #2f2f32;
+        --cp-white: #fffcf8;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--cp-black);
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+      }
+      #cam {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        overflow: hidden;
+      }
+      #cam img,
+      #cam video {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+  <body>
+    <!--
+      Door 07 film, storyboard v1. Paint order: plates (z 1) < the checklist (z 5) < door sting and end card (z 10).
+      Plates: labelled sketches of Higgsfield plates 1-4 (tools/sketch_plates.py) until the go. Plate 1 shows through
+      the opening door from 0.3 s. Plate 4 is one take in the build; here it is two poses (the tap on CREATE A POT,
+      then the new Pot), with the real app screens on the phone (tools/app-screen.html).
+      Pacing (Dec 2026 feedback): one thing moves at a time, and each beat lands, then holds.
+      Sound goes in after the go: the voiceover, a cosy percussion bed that drops to calm at 5.4 s, and effects.
+    -->
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="10"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="cam">
+        <img id="plate-1" class="clip" src="assets/plates/plate-1-sketch.png" alt="Sketch: hands holding up a tangled ball of fairy lights" data-start="0.3" data-duration="2.3" data-track-index="1" />
+        <img id="plate-2" class="clip" src="assets/plates/plate-2-sketch.png" alt="Sketch: a fridge door opening on almost empty shelves" data-start="2.6" data-duration="1.4" data-track-index="1" />
+        <img id="plate-3" class="clip" src="assets/plates/plate-3-sketch.png" alt="Sketch: a hand holding up an empty sellotape core" data-start="4" data-duration="1.4" data-track-index="1" />
+        <img id="plate-4a" class="clip" src="assets/plates/plate-4a-sketch.png" alt="Sketch: thumb tapping Create a Pot on a phone" data-start="5.4" data-duration="1.2" data-track-index="1" />
+        <img id="plate-4b" class="clip" src="assets/plates/plate-4b-sketch.png" alt="Sketch: the new Christmas Pot on the phone" data-start="6.6" data-duration="1" data-track-index="1" />
+      </div>
+      <div id="s2" data-composition-id="s2" data-composition-src="compositions/s2-list.html" data-start="1.2" data-duration="4.2" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 5"></div>
+      <div id="s1" data-composition-id="s1" data-composition-src="compositions/s1-door.html" data-start="0" data-duration="1.2" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10"></div>
+      <div id="s3" data-composition-id="s3" data-composition-src="compositions/s3-end.html" data-start="7.6" data-duration="2.4" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10"></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<!--
+  The phone screens for the calm beat (storyboard v1). Rendered to PNG by tools/render_screens.mjs.
+  Both are the real Collection Pot app, from the two app screenshots embedded in the website's own phone graphic
+  (brand/references/website/site-assets/Marketing Website/mobile app/both phones.svg), extracted unchanged to
+  project/assets/screen/app-*-from-site.png.
+
+  ?screen=mypots   "My Pots" exactly as in the screenshot; ?pressed=1 shows CREATE A POT pressed.
+  ?screen=newpot   The Pot page as in the screenshot, with the made-up parts swapped for a Christmas family Pot
+                   (as Door 05 put a made-up title on the real Pot card): the cover photo becomes a plain panel, the
+                   title and note are new, the total is £0.00 and the creator is "Sam". Toolbar, "14 days, 4 hours
+                   left", "Invite others" and ADD TO THIS POT are the app's own.
+  ?time=16:12      the status-bar clock.
+
+  For the build, a real screen recording of creating a Christmas Pot on a phone (asked of the client) replaces both.
+  Screen: 404 x 864 css (the storyboard sketch's phone); the screenshots are scaled to the width and cropped at the foot.
+-->
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<style>
+  @font-face { font-family: "Faro Display Lucky"; src: url("../project/assets/fonts/Faro-DisplayLucky.otf") format("opentype"); }
+  @font-face { font-family: "Inter"; src: url("../project/assets/fonts/Inter-VariableFont_opszwght.ttf") format("truetype"); font-weight: 100 900; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 404px; height: 864px; overflow: hidden; background: #fff; }
+  body { position: relative; font-family: "Inter", sans-serif; color: #2f2f32; }
+  .shot { position: absolute; left: 0; top: 0; width: 404px; display: none; }
+  body.mypots #mypots, body.newpot #newpot { display: block; }
+  .newpot-only, .mypots-only { display: none; }
+  body.newpot .newpot-only, body.mypots .mypots-only { display: block; }
+  #status { position: absolute; left: 30px; top: 16px; font-weight: 600; font-size: 15px; letter-spacing: -0.01em; color: #000; }
+  #bat { position: absolute; right: 26px; top: 18px; width: 25px; height: 12px; border: 1.5px solid #000; border-radius: 3.5px; }
+  #bat::after { content: ""; position: absolute; left: 1.5px; top: 1.5px; width: 15px; height: 6px; background: #000; border-radius: 1.5px; }
+  /* My Pots: CREATE A POT pressed */
+  #press { position: absolute; left: 254.4px; top: 71.2px; width: 137.4px; height: 51.2px; border-radius: 26px; background: rgba(10,10,10,.18); opacity: 0; }
+  body.pressed #press { opacity: 1; }
+  /* the Pot page: the made-up parts */
+  #photo { position: absolute; left: 14.7px; top: 203.6px; width: 372.9px; height: 167.7px;
+    background: radial-gradient(circle at 78% 40%, #f6d9a0 0 6%, transparent 7%), radial-gradient(circle at 64% 62%, #f6d9a0 0 4%, transparent 5%),
+      radial-gradient(circle at 86% 70%, #f3c97e 0 5%, transparent 6%), linear-gradient(160deg, #3d5a48, #24372c 60%, #5b3b2c); }
+  #panel { position: absolute; left: 14.7px; top: 371.3px; width: 372.9px; height: 156px; background: #fffaf7; }
+  #title { position: absolute; left: 31.9px; top: 380px; width: 330px; font-family: "Faro Display Lucky", sans-serif; font-size: 30.5px; line-height: 32.7px; letter-spacing: -0.01em; color: #2a2a2e; }
+  #note { position: absolute; left: 31.9px; top: 460px; width: 320px; font-size: 14.7px; line-height: 20px; color: #2f2f32; }
+  #amount-cover { position: absolute; left: 60px; top: 568px; width: 284px; height: 90px; background: #fff; }
+  #amount { position: absolute; left: 0; right: 0; top: 572px; text-align: center; font-family: "Faro Display Lucky", sans-serif; font-size: 49px; line-height: 1; color: #2a2a2e; }
+  #creator { position: absolute; left: 0; right: 0; top: 634px; text-align: center; font-size: 15.5px; line-height: 20px; color: #2a2a2e; }
+  #creator b { font-weight: 700; }
+</style>
+</head>
+<body>
+  <img id="mypots" class="shot" src="../project/assets/screen/app-my-pots-from-site.png" alt="">
+  <img id="newpot" class="shot" src="../project/assets/screen/app-pot-page-from-site.png" alt="">
+  <div id="status">16:12</div><div id="bat"></div>
+  <div id="press" class="mypots-only"></div>
+  <div class="newpot-only">
+    <div id="photo"></div>
+    <div id="panel"></div>
+    <div id="title">Mum and Dad’s Christmas Pot.</div>
+    <div id="note">They said “nothing this year”. We all know that means a really nice weekend away.</div>
+    <div id="amount-cover"></div>
+    <div id="amount">£0.00</div>
+    <div id="creator">Created by <b>Sam</b></div>
+  </div>
+  <script>
+    const q = new URLSearchParams(location.search);
+    document.body.classList.add(q.get("screen") || "mypots");
+    if (q.get("pressed")) document.body.classList.add("pressed");
+    if (q.get("time")) document.getElementById("status").textContent = q.get("time");
+  </script>
+</body>
+</html>

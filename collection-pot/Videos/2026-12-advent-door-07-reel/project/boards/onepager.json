@@ -1,0 +1,21 @@
+{
+  "title": "Peak December panic · Collection Pot · storyboard v1",
+  "subtitle": "Chip's Advent Pot · Door 07 · 9:16 · 10 s · VO · frames 2–8 are Higgsfield plate sketches; brand frames and app screens are real",
+  "accent": "#F9B910",
+  "ink": "#2F2F32",
+  "background": "#FBFAF6",
+  "columns": 5,
+  "width": 2000,
+  "frames": [
+    { "image": "stills/frame-00-at-0.1s.png", "time": "0:00.0", "speaker": "TEXT", "cue": "Peak December panic (door sting, from the Reel cover)" },
+    { "image": "stills/frame-01-at-0.733s.png", "time": "0:00.3", "speaker": "TEXT", "cue": "The Gold door swings open on the tangled lights; then we push through" },
+    { "image": "stills/frame-02-at-1.9s.png", "time": "0:01.2", "speaker": "VO", "cue": "Fairy lights tangled?" },
+    { "image": "stills/frame-03-at-2.45s.png", "time": "0:02.15", "speaker": "VO", "cue": "Check." },
+    { "image": "stills/frame-04-at-3.85s.png", "time": "0:02.6", "speaker": "VO", "cue": "Food shop still to do? Check." },
+    { "image": "stills/frame-05-at-5.2s.png", "time": "0:04.0", "speaker": "TEXT", "cue": "Sellotape: gone (the empty roll ticks the last box, no VO)" },
+    { "image": "stills/frame-06-at-5.9s.png", "time": "0:05.4", "speaker": "VO", "cue": "At least the group gift…" },
+    { "image": "stills/frame-07-at-7.2s.png", "time": "0:06.6", "speaker": "VO", "cue": "…only takes a few clicks." },
+    { "image": "stills/frame-08-at-8.1s.png", "time": "0:07.6", "speaker": "TEXT", "cue": "Group gift: sorted in a few clicks." },
+    { "image": "stills/frame-09-at-9.4s.png", "time": "0:08.2", "speaker": "TEXT", "cue": "Chip pops up with his hot cocoa, then the logo. Hold to 10 s" }
+  ]
+}

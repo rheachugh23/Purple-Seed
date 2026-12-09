@@ -181,7 +181,10 @@ def s1():
 # After the third tap it's full and glows. A location sticker names each place.
 BX, BY, BW = 440, 318, 200                      # the big Pot
 BH = BW * PH / PW
-BUTTON = (540, 1126)                            # ADD TO THIS POT on the plate's phone (tools/sketch_plates.py)
+# ADD TO THIS POT on each plate's phone, in film px, at the moment its Pot pops (film 1.80, 3.80, 5.80): the button's
+# centre in screen space (404 x 929 css, tools/pot-screen.html) mapped through that frame's tracked quad
+# (higgsfield/comp/plate-N-quads.json).
+BUTTONS = [(669, 954), (544, 1236), (543, 1325)]
 SW = 84                                         # a small Pot
 SH = SW * PH / PW
 PLACES = ["Parents’ sofa", "Last train home", "Working from home"]
@@ -191,8 +194,9 @@ SCENE = 2.0                                     # each place holds 2.0 s (film 1
 def s2():
     k = BW / PW
     smalls = "".join(
-        f'<div class="s2-small" id="s2-small-{i}"><svg viewBox="0 0 {PW:.0f} {PH:.0f}">{pot_at(0, 0, PW, GOLD)}</svg></div>'
-        for i in (1, 2, 3))
+        f'<div class="s2-small" id="s2-small-{i}" style="left:{bx - SW / 2:.0f}px;top:{by - SH / 2:.0f}px">'
+        f'<svg viewBox="0 0 {PW:.0f} {PH:.0f}">{pot_at(0, 0, PW, GOLD)}</svg></div>'
+        for i, (bx, by) in enumerate(BUTTONS, 1))
     tags = "".join(f'<div class="s2-tag-row"><div class="s2-tag" id="s2-tag-{i}" data-var-text="place{i}">{p}</div></div>'
                    for i, p in enumerate(PLACES, 1))
     tl = []
@@ -203,7 +207,8 @@ def s2():
             tl.append(f'      tl.set("#s2-tag-{i - 1}", {{ opacity: 0 }}, {t0:.2f});')
         tl.append(f'      tl.fromTo("#s2-tag-{i}", {{ opacity: 0, y: 12 }}, {{ opacity: 1, y: 0, duration: 0.25, ease: "power2.out" }}, {t0 + (0.3 if i == 1 else 0.08):.2f});')
         tl.append(f'      tl.fromTo("#s2-small-{i}", {{ scale: 0 }}, {{ scale: 1, duration: 0.15, ease: "back.out(2)" }}, {t0 + 0.6:.2f});')
-        tl.append(f'      tl.to("#s2-small-{i}", {{ y: {BY + BH * 0.42 - BUTTON[1]:.0f}, scale: 0.7, duration: 0.5, ease: "power2.inOut" }}, {t0 + 0.75:.2f});')
+        bx, by = BUTTONS[i - 1]
+        tl.append(f'      tl.to("#s2-small-{i}", {{ x: {BX + BW / 2 - bx:.0f}, y: {BY + BH * 0.42 - by:.0f}, scale: 0.7, duration: 0.5, ease: "power2.inOut" }}, {t0 + 0.75:.2f});')
         tl.append(f'      tl.set("#s2-small-{i}", {{ opacity: 0 }}, {t0 + 1.25:.2f});')
         tl.append(f'      tl.to("#s2-fill", {{ yPercent: {100 - 100 * i / 3:.3f}, duration: 0.25, ease: "power2.out" }}, {t0 + 1.25:.2f});')
     tl.append('      // full: the Pot glows and holds until the cut to the end card')
@@ -221,7 +226,7 @@ def s2():
     #s2-fill-clip {{ overflow: hidden; -webkit-mask: url("assets/pot/pot.svg") center / 100% 100% no-repeat; mask: url("assets/pot/pot.svg") center / 100% 100% no-repeat; }}
     #s2-fill {{ position: absolute; inset: 0; background: {GOLD}; }}
     #s2-pot svg {{ overflow: visible; }}
-    .s2-small {{ position: absolute; left: {BUTTON[0] - SW / 2:.0f}px; top: {BUTTON[1] - SH / 2:.0f}px; width: {SW}px; height: {SH:.1f}px;
+    .s2-small {{ position: absolute; width: {SW}px; height: {SH:.1f}px;
       filter: drop-shadow(0 6px 10px rgba(10, 10, 10, .35)); }}
     .s2-small svg {{ display: block; width: 100%; height: 100%; }}
     .s2-tag-row {{ position: absolute; left: 0; right: 0; top: {BY + BH + 30:.0f}px; display: flex; justify-content: center; }}
@@ -278,6 +283,7 @@ def s3():
       -webkit-mask: url("assets/pot/pot.svg") center / 100% 100% no-repeat; mask: url("assets/pot/pot.svg") center / 100% 100% no-repeat; }}
     #s3-chip {{ position: absolute; left: 3px; bottom: 5px; width: {chip_w}px; height: {chip_w}px; }}
     #s3-chip img {{ position: absolute; inset: 0; width: 100%; height: 100%; }}
+    #s3-chip img + img {{ inset: auto; }}   /* the Santa-hat layer from render 108 (as on Door 01), sized to Chip 23's head */
     #s3-logo {{ position: absolute; left: 340px; top: 292px; width: 400px; }}
     #s3-hl {{ position: absolute; left: 120px; top: {LEDGE_Y + 22}px; width: 840px; margin: 0; font-family: "Faro Display Lucky", sans-serif; font-weight: 400;
       font-size: 72px; line-height: 1; letter-spacing: -0.01em; color: {BLACK}; }}
@@ -287,7 +293,10 @@ def s3():
       <g id="s3-snow">{snow(31, 16, WHITE, tile_accept)}</g>
     </svg>
     <div id="s3-inside">
-      <div id="s3-chip"><img src="assets/chip/23-share-a-pot.png" alt="Chip sharing a Pot on his phone"></div>
+      <div id="s3-chip">
+        <img src="assets/chip/23-share-a-pot.png" alt="Chip in a Santa hat, sharing a Pot on his phone">
+        <img src="assets/chip/santa-hat-from-108.png" alt="" style="left:29.687%;top:-1.64%;width:40.527%;height:24.59%">
+      </div>
     </div>
     <svg class="layer" viewBox="0 0 1080 1920">
       <g filter="url(#{sid}-inset)">{pot_at(WX, WY, WW, "#fff")}</g>

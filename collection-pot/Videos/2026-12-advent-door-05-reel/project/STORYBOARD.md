@@ -1,6 +1,6 @@
-# Storyboard v1 · Door 05 · "Out of office, not out of the loop"
+# Storyboard v1.1 · Door 05 · "Out of office, not out of the loop"
 
-9:16 · 1080×1920 · 30 fps · 10 s · VO. One page: `boards/storyboard-onepager.png`. Stills: `boards/stills/`. Frames 3–7 show labelled sketches of Higgsfield plates 1–3 (`../tools/sketch_plates.py`), with the real Pot page on the phones (`../tools/pot-screen.html`). Every brand frame is posed with the real fonts, the Pot shape, Chip 23 and the logo.
+9:16 · 1080×1920 · 30 fps · 10 s · VO. One page: `boards/storyboard-onepager.png`. Stills: `boards/stills/`. v1.1 adds the Santa hat (approved 9 Dec 2026). The final cut swaps the sketches for the real plates; see `REVIEW.md`. Frames 3–7 show labelled sketches of Higgsfield plates 1–3 (`../tools/sketch_plates.py`), with the real Pot page on the phones (`../tools/pot-screen.html`). Every brand frame is posed with the real fonts, the Pot shape, Chip 23 and the logo.
 
 | # | Time | Scene | VO | On screen text | Sound | Asset or plate |
 |---|---|---|---|---|---|---|
@@ -12,11 +12,11 @@
 | 6 | 5.2–6.45 | Cut: working from home by a snowy window. The sticker changes, the thumb taps (5.75 s), and the third Pot rises. | nobody gets left off the card. | WORKING FROM HOME | Tap, pop | Higgsfield 3 (sketch) + `s2-pot.html` |
 | 7 | 6.45–7.2 | The big Pot fills to the top (6.45 s) and glows (6.7 s). Hold. | | WORKING FROM HOME | Plink, shimmer | Higgsfield 3 (sketch) + `s2-pot.html` |
 | 8 | 7.2–7.8 | Cut on the beat to the open Door 05 tile: an empty White window with a Gold rim. The line lands on the ledge (7.28 s). | Or the gift. | **No limit on who can chip in. Or where from.** | | `compositions/s3-end.html` |
-| 9 | 7.8–8.4 | Chip pops up inside the window, sharing a Pot on his phone, and holds. | | (the same line) | Sparkle | `s3-end.html` · Chip 23 |
+| 9 | 7.8–8.4 | Chip pops up inside the window in a Santa hat, sharing a Pot on his phone, and holds. | | (the same line) | Sparkle | `s3-end.html` · Chip 23 |
 | 10 | 8.4–10.0 | The logo lands above the door. Hold to the end. | | (the same line) · Logo | Final chord | `s3-end.html` · linear White logo |
 
 **Composition rules kept**
-- **Chip:** only on Wedding White inside the window, never on Black. Render 23 as supplied, as on the approved Door 05 inside tile.
+- **Chip:** only on Wedding White inside the window, never on Black. Render 23 as supplied, as on the approved Door 05 inside tile, with the Santa-hat layer lifted from render 108 (as on Door 01), added at the client's request in v1.1.
 - **Colour:** Black, White and Gold share every brand frame, and Gold appears only as the door, the rim, the bulbs and the Pots. Secondary tints appear only in the fairy-light bulbs. Over the plates, the big Pot is a White outline round a dark glass that fills with Gold, so it reads on dark and bright plates alike.
 - **Type:** headlines in standard Faro Display Lucky, sentence case. Stickers in Inter SemiBold, uppercase. No expressive letters, no Pot full stops.
 - **Pacing:** one thing moves at a time. Door, then push. In each place: the cut, the sticker, the tap, the rising Pot, the fill. On the end card: the line, then Chip, then the logo. The snow holds still on every brand frame.

@@ -1,14 +1,14 @@
 # Higgsfield prompts · Door 05 · "Out of office, not out of the loop"
 
-**Status:** planned with storyboard v1 (9 Dec 2026). **Nothing is generated yet.** The plates are submitted together, one take each, only after the go on the storyboard.
+**Status:** generated 9 Dec 2026 after the go on the storyboard: one take of each plate and the music, all used. 157.75 credits, as quoted (balance 410.78 → 253.03).
 
 Three short plates, one per place, all on Cinema Studio Video 3.0 (`cinematic_studio_3_0`), the model used for Bonus 1 and Door 01, so the light and the grain match across the series. Each plate is a first-person view of hands holding a phone with a plain green screen; the team's Pot page is placed on the screen afterwards (`phone_screen_comp.py --track`), so the thumb's tap lands on the real ADD TO THIS POT button. Different sleeves and hands in each place, so it reads as three people from one team.
 
 | Plate | Place | Settings | Quoted | Film use |
 |---|---|---|---|---|
-| 1 | Parents' sofa, evening | 9:16 · 1080p · 4 s · drama · no audio | 52 (`quote:9nrPKvy1wceTHpnE-KiqeQ`) | Film 0.3–3.2 s (plate 0–2.9 s): through the opening door, then full frame from 1.2 s. The tap at plate ~1.5 s lands at film 1.75 s. |
-| 2 | The last train home, dusk | 9:16 · 1080p · 4 s · drama · no audio | 52 (`quote:F-rtnc7QeBT3ZmMONFGvOg`) | Film 3.2–5.2 s (plate ~0.95–2.95 s, trimmed so the tap lands at film 3.75 s) |
-| 3 | Working from home, snowy window | 9:16 · 1080p · 4 s · drama · no audio | 52 (`quote:lnsRXHGB_wHxkH4DSyLb7Q`) | Film 5.2–7.2 s (plate ~0.95–2.95 s, the tap at film 5.75 s) |
+| 1 | Parents' sofa, evening | 9:16 · 1080p · 4 s · drama · no audio | 52 (`quote:9nrPKvy1wceTHpnE-KiqeQ`) | Film 0.3–3.2 s = plate 1.05–3.95 s: through the opening door, then full frame from 1.2 s. The thumb presses at plate 2.50 s = film 1.75 s. |
+| 2 | The last train home, dusk | 9:16 · 1080p · 4 s · drama · no audio | 52 (`quote:F-rtnc7QeBT3ZmMONFGvOg`) | Film 3.2–5.2 s = plate 1.24–3.24 s. The thumb presses at plate 1.79 s = film 3.75 s. |
+| 3 | Working from home, snowy window | 9:16 · 1080p · 4 s · drama · no audio | 52 (`quote:lnsRXHGB_wHxkH4DSyLb7Q`) | Film 5.2–7.2 s = plate 1.12–3.12 s. The thumb presses at plate 1.67 s = film 5.75 s. |
 | Music | ElevenLabs Music v2.5 | 12 s · instrumental | 1.75 (`quote:tR1Prfe_lrbRtb4qdfJaig`) | The whole film |
 | **Total** | | | **157.75** | Balance on 9 Dec 2026: 410.78 → 253.03 after |
 
@@ -37,16 +37,36 @@ Three short plates, one per place, all on Cinema Studio Video 3.0 (`cinematic_st
 At 90 bpm a beat is 0.667 s, so each 2 s place is exactly three beats and the cuts at 1.2, 3.2, 5.2 and 7.2 s can all land on beats.
 
 ## Voiceover (not Higgsfield)
-ElevenLabs, the same voice as Door 01 ("Lynarya", `v7uYkDmNwcM5BMLxmhqF`, eleven_v4), so the series sounds like one presenter. One take of the brief's line, verbatim, cut at its pauses. 131 characters. Door 01's VO was made on the free plan, which has no commercial licence: make this one on a paid plan, or upgrade before posting.
+ElevenLabs, the same voice as Door 01 ("Lynarya", `v7uYkDmNwcM5BMLxmhqF`, eleven_v4), so the series sounds like one presenter. One take of the brief's line, verbatim, cut at its pauses. Made on the account's free plan; the client is fine with that (9 Dec 2026). Details in `../project/assets/audio/vo/VO.md`.
 
 ## Not from Higgsfield (by brand rule)
-- **Chip:** official 3D render 23, "Share a Pot" (`brand/mascot-3d/renders/23 - Share a Pot.png`), as on the approved Door 05 inside tile. No hat (the approved tile has none); the Santa-hat layer from render 108 can go on if wanted.
+- **Chip:** official 3D render 23, "Share a Pot" (`brand/mascot-3d/renders/23 - Share a Pot.png`), as on the approved Door 05 inside tile, with the Santa-hat layer lifted from render 108 (as on Door 01), added on 9 Dec 2026 at the client's request.
 - **Logo:** `brand/logos/collection-pot-logo-linear-white.svg` (end card) and `-black.svg` (the Pot page header on the phones).
 - **The Pot shape** (door, window, lights, snow, the big Pot and the rising Pots): `potYellow.svg`, recoloured or as an outline, never redrawn.
-- **The phone screen:** the real ADD TO THIS POT card from the live demo Pot page (`brand/references/demo-pots/leaver/mobile.png`), with a made-up Pot title. Swap in a clean capture of a real team Pot page before the build if the client can send one.
+- **The phone screen:** the real ADD TO THIS POT card from the live demo Pot page (`brand/references/demo-pots/leaver/mobile.png`), with a made-up Pot title (approved as is, 9 Dec 2026).
 - **Sound effects:** the series sting sounds (door creak, bell shimmer, whoosh) from Bonus 1 and Door 01, plus a soft tap and a pop per Pot.
 
 ## Generation log
 | File | Model | Settings | Job | Credits | Used? |
 |---|---|---|---|---|---|
-| (none yet) | | | | | |
+| `plate-1-take-a.mp4` | cinematic_studio_3_0 | 9:16 · 1080p · 4 s · drama · no audio | `e43728f9-8578-4305-835e-f8e0b80bdea1` | 52 | Yes, take A |
+| `plate-2-take-a.mp4` | cinematic_studio_3_0 | 9:16 · 1080p · 4 s · drama · no audio | `405a0add-d9f5-4d31-9e8a-b904190a8477` | 52 | Yes, take A |
+| `plate-3-take-a.mp4` | cinematic_studio_3_0 | 9:16 · 1080p · 4 s · drama · no audio | `00822b40-2c39-49b6-bc15-3c43bdd6a08f` | 52 | Yes, take A |
+| `music-take-a.mp3` | elevenlabs_music_v2_5 | 12 s · instrumental | `c36865c0-36b4-4450-b3d4-b9cf1b20e4e2` | 1.75 | Yes (`../project/assets/audio/music-bed.mp3`) |
+
+All four came back as 1080×1920, 24 fps, 97 frames (the music 12.04 s).
+
+## Review of the takes (9 Dec 2026)
+Checked on contact sheets at 6 fps and on every frame round each tap, with the screen rectified to its own coordinates.
+- **No faces, heads or bodies,** and no reflection of a person in the train window or the snowy window, in any frame. Hands and sleeves only: cream knit (sofa), navy coat (train), grey sweatshirt (WFH).
+- **Plate 1 (sofa):** the phone is tilted about 40° and moves up to 23 px over the take. The right thumb leaves the edge at about 2.1 s, presses mid-screen at 2.50 s and lifts by 2.8 s. The left hand holds the mug throughout. The AI lit the palm next to the screen with green bounce, and a lighter sheen sits on the green; both are fixed in the comp (see below).
+- **Plate 2 (train):** both hands; the landscape and two poles slide past. The thumb comes in at 1.38 s, presses at 1.79 s and lifts by 2.4 s. Steady (9 px of travel).
+- **Plate 3 (WFH):** both hands; snow falls outside. The thumb comes in at 1.17 s, presses at 1.67 s and lifts by 2.0 s. Steady (6 px).
+- **Every thumb pressed halfway down the screen, not a third of the way** (in screen space the pad is at 52%, 55% and 60% of the height). The phone screens were laid out so the button sits under each thumb instead.
+
+## The phone comp
+The tracker's quads, the button positions and the rendered screens are kept so the comp can be re-run:
+- `comp/plate-N-quads.json`: the phone screen's four corners on every frame (`phone_screen_comp.py --track --smooth 2 --probe-time 0.5`). The screens are 0.435 wide to tall, so the Pot page renders at 404 × 929 css.
+- Screens: `../tools/render_screens.mjs` renders `../project/assets/screen/screen-{sofa,train,wfh}.png` and their `-pressed` versions, with ADD TO THIS POT centred at 478, 516 and 562 css px from the top. `../tools/build_plates.sh` makes a 97-frame screen video per plate (pressed on frames 60–65, 43–51 and 39–45) and runs the comp.
+- Comp options: `--neutral-sheen` (a sheen on the green turns grey instead of pink) and `--despill-band 30 --margin 40` (green bounce on the hand over and just beside the screen is removed). Tints 0.98/0.95/0.90 (sofa), 0.94/0.95/0.98 (train) and 0.98/0.96/0.93 (WFH), so each screen sits in its light without going cream.
+- Output: `../project/assets/plates/plate-{1,2,3}.mp4`.

@@ -1,11 +1,15 @@
 <!doctype html>
 <!--
-  Layout follows the live Pot page: header, the ADD TO THIS POT card, then the Pot title, the note and the photo.
+  The live Pot page puts the ADD TO THIS POT card under the header; here the title and note sit above it, so the
+  button can sit under each plate's thumb, about halfway down the screen.
   The team's Pot page as it shows on each phone (storyboard v1). Rendered to PNG by tools/render_screens.mjs.
   Brand parts are real: the linear Black logo and the "ADD TO THIS POT" card, cropped from the live demo Pot page
   capture (brand/references/demo-pots/leaver/mobile.png). The Pot title and the note are made up.
   Before the build, swap the card for a clean capture of a real team Pot page (asked of the client).
   ?time=19:42 sets the status-bar clock; ?pressed=1 shows the button pressed.
+  ?h=929 sets the screen height (the plates' screens are 0.435 wide to tall: 404 x 929 css).
+  ?btn=478 sets where the centre of ADD TO THIS POT sits, in css px from the top, so it lands under each plate's thumb
+  (measured in screen space from the tracked quads). The title, note, card and photo move with it; the header stays put.
 -->
 <html lang="en-GB">
 <head>
@@ -14,7 +18,7 @@
   @font-face { font-family: "Faro Display Lucky"; src: url("../project/assets/fonts/Faro-DisplayLucky.otf") format("opentype"); }
   @font-face { font-family: "Inter"; src: url("../project/assets/fonts/Inter-VariableFont_opszwght.ttf") format("truetype"); font-weight: 100 900; }
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  html, body { width: 404px; height: 864px; overflow: hidden; background: #fff; }
+  html, body { width: 404px; height: 929px; overflow: hidden; background: #fff; }
   body { position: relative; font-family: "Inter", sans-serif; color: #2f2f32; }
   #status { position: absolute; left: 30px; top: 16px; font-weight: 600; font-size: 15px; letter-spacing: -0.01em; color: #000; }
   #bat { position: absolute; right: 26px; top: 18px; width: 25px; height: 12px; border: 1.5px solid #000; border-radius: 3.5px; }
@@ -44,6 +48,13 @@
     const q = new URLSearchParams(location.search);
     if (q.get("time")) document.getElementById("status").textContent = q.get("time");
     if (q.get("pressed")) document.body.classList.add("pressed");
+    const h = +(q.get("h") || 929), btn = +(q.get("btn") || 478);
+    document.documentElement.style.height = document.body.style.height = h + "px";
+    const cardTop = btn - 108;                       // the button's centre sits 108 px below the card's top edge
+    const at = (id, top) => { document.getElementById(id).style.top = top + "px"; };
+    at("card", cardTop); at("press", btn - 26);
+    at("title", cardTop - 200); at("note", cardTop - 108);
+    at("photo", cardTop + 259 + 32);
   </script>
 </body>
 </html>

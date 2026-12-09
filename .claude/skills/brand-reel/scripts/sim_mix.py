@@ -3,7 +3,7 @@
 
     python3 sim_mix.py index.html -o /tmp/mix.wav [--only "vo-"] [--duration 30]
 
-It reads every <audio> in the file: src, data-start, data-duration, data-volume and data-fade-in/out,
+It reads every <audio> in the file: src, data-start, data-duration, data-media-start, data-volume and data-fade-in/out,
 plus the `volume` lane of data-automation. It delays each clip, mixes them without normalising, and
 writes a WAV. Effects chains and carves are ignored, so the music comes out slightly louder than it
 will in the render: a conservative estimate.
@@ -37,7 +37,8 @@ def main():
         st, du = float(c["data-start"]), float(c["data-duration"])
         end = max(end, st + du)
         inputs += ["-i", c["src"]]
-        f = f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{du},asetpts=PTS-STARTPTS"
+        ms = float(c.get("data-media-start", 0) or 0)   # where in its file the clip starts
+        f = f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,atrim={ms}:{ms + du},asetpts=PTS-STARTPTS"
         if "data-automation" in c:
             lanes = json.loads(html.unescape(c["data-automation"])).get("lanes", [])
             vol = [l for l in lanes if l.get("target") == "volume"]

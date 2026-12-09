@@ -173,7 +173,7 @@ def s1():
 """
 
 
-# ---------------------------------------------------------------- s2: the line over the window plate (1.2 to 4.4 s)
+# ---------------------------------------------------------------- s2: the line over the window plate (1.2 to 5.18 s)
 def s2():
     return """<template id="s2-template">
   <style>
@@ -198,7 +198,7 @@ def s2():
 """
 
 
-# ---------------------------------------------------------------- s3: the open door, then the calendar (4.4 to 10.0 s)
+# ---------------------------------------------------------------- s3: the open door, then the calendar (5.18 to 10.0 s)
 # The open Door 01 tile sits on top of the calendar at full size; the pull-back shrinks it into Door 01's slot.
 # Both grounds are Work Bash Black, so it reads as the camera pulling back. The lights and the ledge stay put.
 WX, WY, WW = 260, 370, 560                       # the open window, full size
@@ -280,15 +280,18 @@ def s3():
     (function () {{
       window.__timelines = window.__timelines || {{}};
       const tl = gsap.timeline({{ paused: true }});
-      // film = local + 4.4. One thing at a time: the open door holds, empty; Chip pops up inside it (4.75) and holds.
-      tl.from("#s3-chip", {{ y: {WH:.0f}, duration: 0.45, ease: "back.out(1.2)" }}, 0.35);
-      // the pull-back (6.6 to 7.2): the open door shrinks into Door 01's slot on the calendar; its Black ground
-      // fades in the second half of the move, so the other twelve doors come into view around it
-      tl.to("#s3-tile", {{ scale: {PULL:.4f}, duration: 0.6, ease: "power2.inOut" }}, 2.2);
-      tl.to(["#s3-tile-bg", "#s3-tile-snow"], {{ opacity: 0, duration: 0.4, ease: "none" }}, 2.35);
-      // then the line (7.25), then the logo (7.75); the snow holds still
-      tl.from("#s3-hl", {{ y: 30, opacity: 0, duration: 0.4, ease: "expo.out" }}, 2.85);
-      tl.from("#s3-logo", {{ y: -15, opacity: 0, duration: 0.4, ease: "expo.out" }}, 3.35);
+      // film = local + 5.18 (the cut lands on a music beat). One thing at a time: the open door holds, empty;
+      // Chip pops up inside it on the next beat (lands about 5.85, under "is it Friday yet?") and holds.
+      tl.from("#s3-chip", {{ y: {WH:.0f}, duration: 0.45, ease: "back.out(1.2)" }}, 0.45);
+      // the pull-back (7.055 to 7.655, from a beat): the open door shrinks into Door 01's slot on the calendar; its
+      // Black ground fades in the second half of the move, so the other twelve doors come into view around it.
+      // The VO says "here's Chip to kick things off" over it.
+      tl.to("#s3-tile", {{ scale: {PULL:.4f}, duration: 0.6, ease: "power2.inOut" }}, 1.875);
+      tl.to(["#s3-tile-bg", "#s3-tile-snow"], {{ opacity: 0, duration: 0.4, ease: "none" }}, 2.025);
+      // then the line (7.56, as the pull-back settles, so the closing line holds 2.4 s), then the logo (8.305, a beat);
+      // the snow holds still
+      tl.from("#s3-hl", {{ y: 30, opacity: 0, duration: 0.4, ease: "expo.out" }}, 2.38);
+      tl.from("#s3-logo", {{ y: -15, opacity: 0, duration: 0.4, ease: "expo.out" }}, 3.125);
       window.__timelines["s3"] = tl;
     }})();
   </script>

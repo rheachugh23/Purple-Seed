@@ -1,5 +1,7 @@
 # Storyboard v1 · Door 01 · "December has entered the chat"
 
+**Approved on 9 Dec 2026, with the VO added.** The final cut keeps these six frames, re-timed to the VO and the music's beats: the window shot runs 1.2–5.18 s, Chip pops at about 5.85 s, the pull-back runs 7.05–7.65 s, the line lands at 7.56 s and the logo at 8.3 s. `../SCRIPT.md` (v2) has the final timings. The times below are the storyboard's.
+
 9:16 · 1080×1920 · 30 fps · 10 s · no VO. One page: `boards/storyboard-onepager.png`. Stills: `boards/stills/`. Frame 3 is a labelled sketch of Higgsfield plate 1 (`tools/sketch_plate.py`); every brand frame is posed with the real fonts, the Pot shape, Chip 139 and the logo.
 
 | # | Time | Scene | On screen text | Sound | Asset or plate |

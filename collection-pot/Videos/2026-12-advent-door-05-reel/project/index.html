@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en-GB" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Out of office, not out of the loop · Chip's Advent Pot · Door 05</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      :root {
+        --cp-gold: #f9b910;
+        --cp-black: #2f2f32;
+        --cp-white: #fffcf8;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--cp-black);
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+      }
+      #cam {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        overflow: hidden;
+      }
+      #cam img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+  <body>
+    <!--
+      Storyboard v1. Paint order: plates (z 1) < the Pot, stickers and rising Pots (z 5) < door sting and end card (z 10).
+      The plates are labelled sketches until the storyboard is approved; each becomes a Higgsfield <video> after the go.
+      Plate 1 shows through the opening door from 0.3 s. Each place holds 2.0 s, and the thumb taps 0.55 s after its cut.
+      Pacing (Dec 2026 feedback): one thing moves at a time, and each beat lands, then holds.
+    -->
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="10"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="cam">
+        <img id="plate-1" class="clip" src="assets/plates/plate-1-sketch.png" alt="Sketch of plate 1: parents' sofa" data-start="0.3" data-duration="2.9" data-track-index="1" />
+        <img id="plate-2" class="clip" src="assets/plates/plate-2-sketch.png" alt="Sketch of plate 2: the last train home" data-start="3.2" data-duration="2" data-track-index="1" />
+        <img id="plate-3" class="clip" src="assets/plates/plate-3-sketch.png" alt="Sketch of plate 3: working from home" data-start="5.2" data-duration="2" data-track-index="1" />
+      </div>
+      <div id="s2" data-composition-id="s2" data-composition-src="compositions/s2-pot.html" data-start="1.2" data-duration="6" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 5"></div>
+      <div id="s1" data-composition-id="s1" data-composition-src="compositions/s1-door.html" data-start="0" data-duration="1.2" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10"></div>
+      <div id="s3" data-composition-id="s3" data-composition-src="compositions/s3-end.html" data-start="7.2" data-duration="2.8" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10"></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

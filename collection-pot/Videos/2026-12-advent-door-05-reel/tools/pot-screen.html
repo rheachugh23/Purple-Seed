@@ -1,0 +1,49 @@
+<!doctype html>
+<!--
+  Layout follows the live Pot page: header, the ADD TO THIS POT card, then the Pot title, the note and the photo.
+  The team's Pot page as it shows on each phone (storyboard v1). Rendered to PNG by tools/render_screens.mjs.
+  Brand parts are real: the linear Black logo and the "ADD TO THIS POT" card, cropped from the live demo Pot page
+  capture (brand/references/demo-pots/leaver/mobile.png). The Pot title and the note are made up.
+  Before the build, swap the card for a clean capture of a real team Pot page (asked of the client).
+  ?time=19:42 sets the status-bar clock; ?pressed=1 shows the button pressed.
+-->
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<style>
+  @font-face { font-family: "Faro Display Lucky"; src: url("../project/assets/fonts/Faro-DisplayLucky.otf") format("opentype"); }
+  @font-face { font-family: "Inter"; src: url("../project/assets/fonts/Inter-VariableFont_opszwght.ttf") format("truetype"); font-weight: 100 900; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 404px; height: 864px; overflow: hidden; background: #fff; }
+  body { position: relative; font-family: "Inter", sans-serif; color: #2f2f32; }
+  #status { position: absolute; left: 30px; top: 16px; font-weight: 600; font-size: 15px; letter-spacing: -0.01em; color: #000; }
+  #bat { position: absolute; right: 26px; top: 18px; width: 25px; height: 12px; border: 1.5px solid #000; border-radius: 3.5px; }
+  #bat::after { content: ""; position: absolute; left: 1.5px; top: 1.5px; width: 15px; height: 6px; background: #000; border-radius: 1.5px; }
+  #logo { position: absolute; left: 50%; top: 56px; width: 172px; transform: translateX(-50%); }
+  #title { position: absolute; left: 26px; top: 474px; width: 352px; font-family: "Faro Display Lucky", sans-serif; font-weight: 400;
+    font-size: 41px; line-height: 1; letter-spacing: -0.01em; }
+  #note { position: absolute; left: 26px; top: 566px; width: 340px; font-size: 16px; line-height: 1.25; letter-spacing: -0.02em; color: #55555a; }
+  #card { position: absolute; left: 50%; top: 150px; width: 372px; transform: translateX(-50%); border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(10,10,10,.08); overflow: hidden; }
+  #card img { display: block; width: 100%; }
+  #press { position: absolute; left: 50%; top: 232px; width: 308px; height: 52px; transform: translateX(-50%); border-radius: 26px;
+    background: rgba(10,10,10,.16); opacity: 0; }
+  body.pressed #press { opacity: 1; }
+  #photo { position: absolute; left: 16px; right: 16px; top: 640px; height: 260px; border-radius: 18px; background: #f3efe8; }
+</style>
+</head>
+<body>
+  <div id="status">19:42</div><div id="bat"></div>
+  <img id="logo" src="../project/assets/logo/collection-pot-logo-linear-black.svg" alt="Collection Pot">
+  <div id="title">Merry Christmas, Priya!</div>
+  <div id="note">From all of us in the team. Have the loveliest break.</div>
+  <div id="card"><img src="../project/assets/screen/pot-card-from-demo.png" alt=""></div>
+  <div id="press"></div>
+  <div id="photo"></div>
+  <script>
+    const q = new URLSearchParams(location.search);
+    if (q.get("time")) document.getElementById("status").textContent = q.get("time");
+    if (q.get("pressed")) document.body.classList.add("pressed");
+  </script>
+</body>
+</html>

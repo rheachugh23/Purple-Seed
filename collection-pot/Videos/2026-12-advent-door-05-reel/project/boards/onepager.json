@@ -1,0 +1,71 @@
+{
+  "title": "Out of office, not out of the loop · Collection Pot · storyboard v1",
+  "subtitle": "Chip's Advent Pot · Door 05 · 9:16 · 10 s · VO · frames 3–7 are sketches of Higgsfield plates 1–3; the brand frames are final",
+  "accent": "#F9B910",
+  "ink": "#2F2F32",
+  "background": "#FBFAF6",
+  "columns": 5,
+  "width": 2000,
+  "frames": [
+    {
+      "image": "stills/frame-00-at-0.1s.png",
+      "time": "0:00.0",
+      "speaker": "TEXT",
+      "cue": "Out of office, not out of the loop (door sting, from the Reel cover)"
+    },
+    {
+      "image": "stills/frame-01-at-0.733s.png",
+      "time": "0:00.3",
+      "speaker": "TEXT",
+      "cue": "The Gold door swings open on the parents' sofa; then we push through"
+    },
+    {
+      "image": "stills/frame-02-at-1.767s.png",
+      "time": "0:01.2",
+      "speaker": "VO",
+      "cue": "Whether half the team's already…"
+    },
+    {
+      "image": "stills/frame-03-at-2.2s.png",
+      "time": "0:01.75",
+      "speaker": "VO",
+      "cue": "…on their parents' sofa"
+    },
+    {
+      "image": "stills/frame-04-at-4.2s.png",
+      "time": "0:03.2",
+      "speaker": "VO",
+      "cue": "…or chasing the last train home,"
+    },
+    {
+      "image": "stills/frame-05-at-6.2s.png",
+      "time": "0:05.2",
+      "speaker": "VO",
+      "cue": "nobody gets left off the card."
+    },
+    {
+      "image": "stills/frame-06-at-6.967s.png",
+      "time": "0:06.45",
+      "speaker": "TEXT",
+      "cue": "The third Pot lands: the big Pot is full and glows"
+    },
+    {
+      "image": "stills/frame-07-at-7.6s.png",
+      "time": "0:07.2",
+      "speaker": "VO",
+      "cue": "Or the gift."
+    },
+    {
+      "image": "stills/frame-08-at-8.2s.png",
+      "time": "0:07.8",
+      "speaker": "TEXT",
+      "cue": "Chip pops up in the open door, sharing a Pot"
+    },
+    {
+      "image": "stills/frame-09-at-9s.png",
+      "time": "0:08.4",
+      "speaker": "TEXT",
+      "cue": "Then the logo. Hold to 10 s"
+    }
+  ]
+}

@@ -29,6 +29,12 @@ Needs numpy, Pillow and ffmpeg/ffprobe on PATH. Without --track, the phone must 
   intersected. A 5-frame median removes the odd frame a thumb throws off, then --smooth frames each side are
   averaged. --seed and --probe-time pick the green region and measure the backing. --quads-out writes the
   tracked quads (JSON) to check or reuse. Needs opencv-python-headless.
+- --neutral-sheen (with --track): what the key leaves over a fully keyed screen (a sheen or a lighter patch in
+  the plate's green) turns grey instead of pink. Over the screen, green is capped harder than red and blue, so a
+  lighter patch of green leaves a pink cast; this keeps only its brightness.
+- --despill-band N (with --track): green bounce light on skin and sleeves over the screen and within N px outside it
+  is held to the mean of red and blue, fading out over the second half of the band. Use it when a hand by the screen looks
+  olive. Normal skin (red over blue, green between) is untouched; set --margin at least N.
 """
 import argparse, json, subprocess, sys
 from collections import deque
@@ -123,6 +129,8 @@ def main():
     ap.add_argument("--track", action="store_true", help="follow a hand-held phone frame by frame")
     ap.add_argument("--smooth", type=int, default=1, help="frames each side to average the tracked corners over")
     ap.add_argument("--quads-out", default="", help="write the tracked quads here (JSON)")
+    ap.add_argument("--neutral-sheen", action="store_true", help="grey, not pink, residual over the keyed screen (--track)")
+    ap.add_argument("--despill-band", type=int, default=0, help="px outside the screen where green bounce is removed (--track)")
     a = ap.parse_args()
     if a.track:
         return track_main(a)
@@ -333,6 +341,16 @@ def track_main(a):
         fg = np.maximum(box - k * backing, 0)
         cap = np.where(inner, (fg[..., 0] + fg[..., 2]) / 2, np.maximum(fg[..., 0], fg[..., 2]))
         fg[..., 1] = np.minimum(fg[..., 1], cap)
+        if a.neutral_sheen:  # mostly-screen pixels keep the residual's brightness only, not its (pink) colour
+            wn = (np.clip((k[..., 0] - 0.6) / 0.3, 0, 1) * inner)[..., None]
+            fg = fg * (1 - wn) + fg.min(axis=2, keepdims=True) * wn
+        if a.despill_band > 0:  # green bounce on skin over the screen and just outside it
+            outside = Image.new("L", (X1 - X0, Y1 - Y0), 0)
+            ImageDraw.Draw(outside).polygon(local, fill=255)
+            dist = cv2.distanceTransform((np.asarray(outside) == 0).astype(np.uint8), cv2.DIST_L2, 3)
+            wb = np.clip(2 * (1 - dist / a.despill_band), 0, 1)  # 1 over the screen and the first half of the band
+            lim = (fg[..., 0] + fg[..., 2]) / 2
+            fg[..., 1] = np.where(wb > 0, np.minimum(fg[..., 1], lim * wb + fg[..., 1] * (1 - wb)), fg[..., 1])
         out = fg + wbox * k
         # on soft edges over the screen, the unmix can take too much green and leave a lilac rim:
         # where the pixel is part hand, part screen, keep green at least at the lower of red and blue

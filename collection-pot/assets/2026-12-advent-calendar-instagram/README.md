@@ -1,6 +1,6 @@
 # Chip's Advent Pot: Instagram, December 2026
 
-**Status:** Concepts v3, calendar approved. Grid v3 locked: Red + White (section 4). Client deck: https://claude.ai/artifact/9DxksrHC7XHoMW1iVnqWeX (private until shared). Stories calendar next, then captions and production.
+**Status:** working folder. The approved campaign (concept, Black + White tiles with Gold doors, content calendar, post briefs) lives in [`campaigns/2026-12-chips-advent-pot/`](../../campaigns/2026-12-chips-advent-pot/README.md), which supersedes the Red + White look described below.
 **Channel:** Instagram feed (Reels, carousels, statics) and Stories.
 **Chip:** 3D only, existing renders from `brand/mascot-3d/renders/`. No 2D Chip anywhere in the series.
 **Run:** 2 warm-up posts (Thu 3 and Sat 5 Dec) and a teaser Story (Sun 6), then 13 doors every other day (Mon 7 Dec to Thu 31 Dec). That's 15 feed posts in total.

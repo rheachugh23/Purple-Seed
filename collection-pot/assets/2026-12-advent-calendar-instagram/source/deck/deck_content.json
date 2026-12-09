@@ -191,7 +191,7 @@
    "idea": "Reverse psychology for the most time-critical Pot of December. A closed door that says “don’t swipe” is the perfect tease.",
    "label": "BEHIND THE DOOR",
    "items": [
-    "Door opens on Chip, hand up: “Door 02: Do NOT swipe.”",
+    "Door opens on Chip, hand up: “You swiped, didn’t you.”",
     "“We said don’t. Fine. 30 kids, 30 separate gifts: 14 mugs, 9 candles and enough chocolate to last till Easter.”",
     "“Pool it, and it’s one gift worth having: a bookshop haul, a spa day, a proper night out.”",
     "“One class Pot. Everyone chips in, adds a message, and Miss Patel picks her own treat.”",
@@ -236,14 +236,14 @@
    "img": "03",
    "inside": "03o",
    "eyebrow": "DOOR 03 · FRI 11 DEC · CAROUSEL, 5 SLIDES",
-   "title": "Secret Santa vs one team Pot",
-   "idea": "Pool the Secret Santa money into one team Pot for the person who kept the place running.",
+   "title": "Who’s got the office envelope?",
+   "idea": "The office whip-round envelope does the rounds and comes back with almost nothing. One team Pot fixes it: no cash, no envelope, and the person being thanked picks their own gift.",
    "label": "BEHIND THE DOOR",
    "items": [
-    "Door opens on Chip at a desk buried in admin: “Office Secret Santa. Thrilling in theory. Chaotic in practice.”",
-    "Photo flat-lay: “20 people. £10 each. £200 of novelty socks, scented candles and desk-sized snow globes.”",
-    "“This year, pool it. One team Pot for the office manager, the IT hero, the one who never forgets a birthday.”",
-    "Chip with his feet up: “One link, or a QR code on the kitchen fridge. Zero chasing. Happy holidays.”"
+    "Door opens on Chip at a desk buried in admin: “40 people. It came back with £3.47.”",
+    "“One brown envelope. 40 people. One very long week.” Half the office has ‘no cash on me’; the other half signed the card and forgot the envelope.",
+    "The envelope, counted: a receipt for Sarah’s whip-round. Coins £3.47, one IOU from Dave from Sales, six ‘I’ll pay you Friday’, thirty ‘No cash on me’. Still to chase: 37 people.",
+    "Chip with his feet up: “This year, one team Pot.” One link, or a QR code on the kitchen fridge. Everyone chips in online and adds a message, and Sarah picks her own thank-you."
    ],
    "meta": [
     [
@@ -252,15 +252,15 @@
     ],
     [
      "POT FEATURE",
-     "Link or QR code; alerts as people chip in"
+     "One link or QR code: no cash, no envelope"
     ],
     [
-     "CALL TO ACTION",
-     "Tag who deserves the team Pot"
+     "CAPTION HOOK",
+     "“The envelope went round 40 people. It came back with £3.47.”"
     ]
    ],
    "vlabel": "Cover · swipe to open",
-   "notes": "Collection Pot doesn’t run Secret Santa, so the post doesn’t pretend to: it swaps the lottery for one meaningful team gift. The flat-lay shows typical £10 individual buys (socks, a candle, a ‘World’s Okayest Colleague’ mug), which is what the team Pot replaces. Caption hook: “No shade to Secret Santa. Just to the snow globe.”",
+   "notes": "A group gift at work: the end-of-year thank-you for the office manager (or whoever kept the place running), collected the old way with a brown envelope, then sorted with one team Pot. Chip 98 (gifting admin) opens the door; Chip 99 (gifting sorted) closes the carousel. The receipt is a brand-style graphic, so no photo is needed. Dave from Sales shows up again as the IOU.",
    "L": {
     "title": 1,
     "idea": 2,
@@ -373,7 +373,7 @@
    "idea": "The card nobody can read, against a card wall everyone can.",
    "label": "BEHIND THE DOOR",
    "items": [
-    "Door opens on Chip reading a card: “Nobody knows what Dave from Sales wrote in 2019.”",
+    "Door opens on Chip reading a card: “Even Chip can’t read it.”",
     "Photo of a scrawled card: “Is that ‘Merry Xmas’ or ‘Mary’s ex’?”",
     "“Neat messages. Proper photos. GIFs. Zero squinting.”",
     "“Lost for words? The AI writing tool’s got you. Want it on paper? Turn it into a printed card.”",
@@ -468,7 +468,7 @@
    "idea": "A festive TV guide of what Christmas actually looks like.",
    "label": "BEHIND THE DOOR",
    "items": [
-    "Door opens on Chip on the sofa: “Door 08: The real Christmas schedule.”",
+    "Door opens on Chip on the sofa: “Spoiler: it’s mostly sofa.”",
     "TV guide: 24th, the Christmas film you’ve seen 14 times · 25th, nap (unofficial) · 26th, leftovers sandwich, round 1 · 27th, rounds 2 to 6 · 28th, chasing Dave for a tenner. “Next time, use a Pot and skip the 28th.”"
    ],
    "meta": [
@@ -595,7 +595,7 @@
    "idea": "Christmas is peak proposal season. For newly engaged couples, a Honeymoon Pot with a Wishlist is an easy first registry.",
    "label": "BEHIND THE DOOR",
    "items": [
-    "Door opens on the cosy couple: “Engaged over Christmas? Congratulations!”",
+    "Door opens on the cosy couple: “Congratulations, you two!”",
     "“Now for the fun bit: the honeymoon. Amalfi sunsets. Kyoto at night. Slow mornings in Santorini.”",
     "“Or a lazy beach week where the hardest decision is which cocktail to order.”",
     "“Make it your registry: a Honeymoon Pot with a Wishlist. Guests chip in towards the moments you’ll remember.”",
@@ -758,7 +758,7 @@
   [
    "03",
    "Fri 11 Dec",
-   "Secret Santa vs one team Pot",
+   "Who’s got the office envelope?",
    "Carousel"
   ],
   [

@@ -42,5 +42,5 @@
 - **Safe zone:** every word sits 288–1248 px down.
 - **Muted viewing:** the on-screen lines and the calendar carry the film without the VO.
 - **AI label:** switch on Instagram's AI label (photorealistic AI footage).
-- **VO licence:** the ElevenLabs account is on the free plan, which has no commercial licence. Regenerate the same prompt on a paid plan before posting (see `VO.md`).
+- **VO licence:** made on ElevenLabs’ free plan. The client is fine with that for this Reel (9 Dec 2026), as for Door 05, so it posts as is.
 - **Caption (for later):** the approved caption opens with "Door 01 is open. December has officially entered the chat.", which repeats line 1 of the film. Under the caption rule, the first line should change before posting, e.g. to a hook with "sound on".

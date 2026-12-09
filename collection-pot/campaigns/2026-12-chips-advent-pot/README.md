@@ -496,7 +496,6 @@ The receipt (Door 03) and the scrawled card (Door 06) are drawn in brand style, 
 
 **To confirm:**
 - [ ] Launch day: Tue 8 or Wed 9 Dec. (If Wed 9, Door 02 moves to Thu 10.) The grid only completes as five full rows with all 15 feed posts.
-- [ ] Door 01’s voiceover was made on ElevenLabs’ free plan, which has no commercial licence. Regenerate it on a paid plan before posting (see `../../Videos/2026-12-advent-door-01-reel/project/assets/audio/vo/VO.md`). The client has OK’d the free-plan voiceover on Door 05.
 - [ ] Royal Mail’s 2026 last posting dates (Door 09).
 - [ ] “Dave from Sales” as the running character.
 - [ ] Footage route for Reels 05, 07 and 12: filmed, stock or AI.
@@ -505,7 +504,7 @@ The receipt (Door 03) and the scrawled card (Door 06) are drawn in brand style, 
 **Done:**
 - [x] Production of every carousel (6), static (4), Reel cover (5) and the launch Story: `production/`.
 - [x] Captions, hashtags and alt text for every post: `captions.md`, following the caption rules (never repeat the creative; hook first; campaign line only as a hashtag).
-- [x] Reels built: Bonus 1, Door 01 and Door 05, in `../../Videos/`.
+- [x] Reels built: Bonus 1, Door 01 and Door 05, in `../../Videos/`. The client is fine with the free-plan ElevenLabs voiceovers on Doors 01 and 05 (9 Dec 2026).
 
 **Next:**
 1. Reels for Doors 07 and 12, built the same way as the other three (the door sting, then the film).

@@ -10,7 +10,7 @@
 | **Look** | The approved advent look: Black + White tiles, Gold Pot doors, Pot-shaped lights and snow. Reel cover: `project/assets/cover/door-01_reel-cover_1080x1920.png` (final) |
 | **Tools** | Higgsfield (one live-action plate, music bed) + ElevenLabs (VO) + HyperFrames (door sting, Chip, calendar, logo, edit, render) |
 | **Chip** | 3D only: official render 139 (wink) with the Santa-hat layer lifted from render 108 |
-| **Status** | **Final cut v1, with VO (9 Dec 2026):** `export/advent-door-01-reel_1080x1920.mp4`. Higgsfield: 66.75 credits (plate 65 + music 1.75). ElevenLabs: 316 characters on the free plan; regenerate the VO on a paid plan before posting (`project/assets/audio/vo/VO.md`). |
+| **Status** | **Final cut v1, with VO (9 Dec 2026):** `export/advent-door-01-reel_1080x1920.mp4`. Higgsfield: 66.75 credits (plate 65 + music 1.75). ElevenLabs: 316 characters on the free plan; the client is fine with the free-plan VO for this Reel (9 Dec 2026), so it posts as is. |
 
 ## Files
 - `SCRIPT.md`: script v2 (the final cut, with VO) in the four-column format, with sound and production notes and the changes from the brief

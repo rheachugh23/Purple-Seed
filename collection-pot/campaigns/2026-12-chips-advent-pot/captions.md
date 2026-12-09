@@ -151,6 +151,7 @@ Who has the most unreadable handwriting in your office? Tag them 👇 Create a P
 *Alt text:* An advent door marked 06 asks “What did Dave from Sales write?” A card covered in illegible scribbles is followed by a neat digital message wall, and Chip the penguin winks on the final slide.
 
 ### Door 07 · Peak December panic · Reel · Sat 19 Dec
+*Source: `Videos/2026-12-advent-door-07-reel/CAPTION.md`*
 
 ```text
 Sound on 🔊 Last Saturday before Christmas. You know the drill.
@@ -164,7 +165,7 @@ Then back to the shops. Create a Pot, link in bio.
 
 #ChipsAdventPot #ChristmasPrep #LastMinuteGifts #GroupGift
 ```
-*Alt text:* Quick cuts of tangled fairy lights, an overflowing trolley and an empty sellotape roll slow down to a phone setting up a Collection Pot in a few taps. Chip the penguin relaxes with hot cocoa.
+*Alt text:* Quick cuts of tangled fairy lights, a fridge opening on almost empty shelves and an empty sellotape roll, each ticked off a checklist, slow down to a thumb opening a family Christmas Pot in the Collection Pot app. Chip the penguin relaxes with hot cocoa.
 
 ### Door 08 · The real Christmas schedule · Carousel · Mon 21 Dec
 

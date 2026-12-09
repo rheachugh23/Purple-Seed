@@ -2,7 +2,7 @@
 
 **Client:** Collection Pot · **Channel:** Instagram feed and Stories · **Run:** Thu 3 Dec to Thu 31 Dec 2026
 **Status:** concept, content calendar and look approved by the client. Look: **Black + White tiles, Gold doors**. All statics, carousels, Reel covers and the launch Story are produced: see [`production/`](production/).
-**Reels:** Bonus 1, Door 01 and Door 05 are built (in [`../../Videos/`](../../Videos/)); Doors 07 and 12 are still to do. **Still to do:** those two Reels and the Stories calendar. Final captions are in [`captions.md`](captions.md).
+**Reels:** Bonus 1, Doors 01, 05 and 07 are built (in [`../../Videos/`](../../Videos/)); Door 12 is still to do. **Still to do:** that Reel and the Stories calendar. Final captions are in [`captions.md`](captions.md).
 
 > **Behind every door: one December headache, sorted.**
 
@@ -324,6 +324,8 @@ The last Saturday before Christmas: fast chaos cuts, then calm as a Pot is set u
 
 **Production notes:** Hands and objects only, no faces. Cosy percussion that slows at the switch to a calm screen recording. Ends on Chip with hot cocoa. “A few clicks” is the website’s own claim; a timed claim such as “60 seconds” would need proof under UK advertising rules.
 
+**Built:** [`Videos/2026-12-advent-door-07-reel/`](../../Videos/2026-12-advent-door-07-reel/): script, storyboard and the final film in `export/`.
+
 ### Door 08 · Mon 21 Dec · The real Christmas schedule
 
 **Format:** Carousel, 3 slides · **Cover:** White · closed · **Chip:** 64 · **For:** Everyone
@@ -477,7 +479,7 @@ The receipt (Door 03) and the scrawled card (Door 06) are drawn in brand style, 
 | What | Where |
 |---|---|
 | **Captions** for every post, with hashtags and alt text | [`captions.md`](captions.md) |
-| **Built Reels** (script, storyboard, final MP4, caption) | [`Bonus 1`](../../Videos/2026-12-advent-bonus-1-class-chat/) · [`Door 01`](../../Videos/2026-12-advent-door-01-reel/) · [`Door 05`](../../Videos/2026-12-advent-door-05-reel/), each with its film in `export/` |
+| **Built Reels** (script, storyboard, final MP4, caption) | [`Bonus 1`](../../Videos/2026-12-advent-bonus-1-class-chat/) · [`Door 01`](../../Videos/2026-12-advent-door-01-reel/) · [`Door 05`](../../Videos/2026-12-advent-door-05-reel/) · [`Door 07`](../../Videos/2026-12-advent-door-07-reel/), each with its film in `export/` |
 | **Ready-to-post files** (carousels, statics, Reel covers, launch Story) | `production/`, with `production/_contact-sheet.png` for a quick look |
 | Approved visuals: grid, close-ups, build-up | `visuals/` |
 | Final tile references (1080×1440; W3 Story 1080×1920) | `visuals/tiles/`: `<door>_cover_…` is the grid tile, `<door>_inside-open_…` the opened door for Reels and carousels |
@@ -504,7 +506,7 @@ The receipt (Door 03) and the scrawled card (Door 06) are drawn in brand style, 
 **Done:**
 - [x] Production of every carousel (6), static (4), Reel cover (5) and the launch Story: `production/`.
 - [x] Captions, hashtags and alt text for every post: `captions.md`, following the caption rules (never repeat the creative; hook first; campaign line only as a hashtag).
-- [x] Reels built: Bonus 1, Door 01 and Door 05, in `../../Videos/`. The client is fine with the free-plan ElevenLabs voiceovers on Doors 01 and 05 (9 Dec 2026).
+- [x] Reels built: Bonus 1, Doors 01, 05 and 07, in `../../Videos/`. The client is fine with the free-plan ElevenLabs voiceovers on Doors 01 and 05 (9 Dec 2026); Door 07's (also free plan) still needs the same OK.
 
 **Next:**
 1. Reels for Doors 07 and 12, built the same way as the other three (the door sting, then the film).

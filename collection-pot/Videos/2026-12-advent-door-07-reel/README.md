@@ -14,7 +14,7 @@
 
 ## Files
 - `SCRIPT.md`: the script as built (v2) in the four-column format, with sound and production notes, the changes from v1 and from the brief
-- `CAPTION.md`: the caption (rewritten so it doesn't repeat the film), alt text, cover and AI label
+- `CAPTION.md`: the caption (the campaign's rewrite, the same as in `../../campaigns/2026-12-chips-advent-pot/captions.md`), alt text, cover and AI label
 - `higgsfield/PROMPTS.md`: the four plate prompts and the music prompt, the generation log with job IDs, and the plate review. The takes (`plate-N-take-a.mp4`, `music-take-a.mp3`) and the phone comp's working files (`comp/`) sit beside it
 - `elevenlabs/`: both VO takes
 - `project/`: the HyperFrames project

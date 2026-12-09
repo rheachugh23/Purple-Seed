@@ -58,4 +58,4 @@
 - **Safe zone:** every word sits 288–1248 px down (`check --safe-zone reels`: 0 errors).
 - **Reel cover:** the approved `door-07_reel-cover_1080x1920.png`, uploaded as the custom cover. The sting is the same tile lifted, so its title clears Instagram's caption area.
 - **AI label:** switch on Instagram's AI label (photorealistic AI footage).
-- **Caption:** rewritten in `CAPTION.md`. The approved caption opened with "Fairy lights: tangled. Food shop: not done. Sellotape: gone.", which repeats the film's checklist; the new one opens with a hook and keeps the "share the link" how-to.
+- **Caption:** `CAPTION.md`, the same as the campaign's `captions.md`. The approved caption opened with "Fairy lights: tangled. Food shop: not done. Sellotape: gone.", which repeats the film's checklist; the campaign's caption pass rewrote it to open with "Sound on 🔊" and give a three-step how-to.

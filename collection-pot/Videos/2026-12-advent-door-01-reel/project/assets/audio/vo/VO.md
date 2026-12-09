@@ -6,7 +6,7 @@
 | **Model** | eleven_v4 |
 | **Voice** | "Lynarya" (`v7uYkDmNwcM5BMLxmhqF`), an ElevenLabs library voice: warm, young, friendly British female ("vlog voice"). Chosen to be chatty rather than announcer-like, for a cosy Instagram Reel. |
 | **Takes** | 2 from one request (the MCP default). Take B is used (`vo-take.mp3`). Take A, a near-identical read, is in `../../../../elevenlabs/vo-take-a.mp3`. |
-| **Cost** | 316 characters (158 a take) on the account's free plan, 9 Dec 2026 |
+| **Cost** | 316 characters (158 a take) on the account's free plan, 9 Dec 2026. The client is fine with the free plan for this Reel. |
 | **ElevenLabs flow** | `4rVsmmSBKLLepxrmJYqp` |
 
 **Prompt (sent exactly as written):**
@@ -32,4 +32,4 @@ This is the brief's VO with "hot chocolate in hand" taken out. The person chose 
 - **Effects:** turned down under the voice. Creak 0.55, chime 0.3, push whoosh 0.35, sparkle 0.25, pull whoosh 0.3.
 - **Measured offline** with `sim_mix.py`: the voice sits 10.3–11.6 dB above the music in each line, and the whole mix is −15.9 LUFS, peaking at −3.1 dBFS.
 
-**Licence:** ElevenLabs's free plan doesn't include a commercial licence. Upgrade the account (Starter or above) and regenerate the same prompt with the same voice before the Reel is posted. That costs about 160 characters, and the cut points above still apply if the read comes out the same length.
+**Licence:** ElevenLabs's free plan doesn't include a commercial licence. The client has accepted the free-plan read for this Reel (9 Dec 2026), so it posts as is. If that changes, upgrade the account (Starter or above) and regenerate the same prompt with the same voice: about 160 characters, and the cut points above still apply if the read comes out the same length.

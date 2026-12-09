@@ -2,64 +2,73 @@
 
 Captions for every feed post, in posting order. Each one is in a box so line breaks copy straight into Instagram.
 
-**House rules for every post**
-- The first line is the hook: Instagram shows roughly the first 125 characters before “more”.
+**Caption rules** (from the repo’s `CLAUDE.md`, client feedback Nov 2026)
+- **Never repeat the creative.** A caption must not repeat the on-screen text, the slide copy or the voiceover. It earns its place with a tip, a how-to or a detail the post leaves out, or by pulling people through (a hook, a tease, “sound on” when there’s a voiceover).
+- **Open with the hook,** in the first line, before “…more”. **Close on a call to action or a tag/comment prompt.**
+- **Keep the campaign line out of the body.** The series lives in `#ChipsAdventPot`.
+
+**House rules**
 - **Call to action:** “Create a Pot, link in bio.” Christmas Day has none.
-- **Hashtags:** `#ChipsAdventPot` on every post, plus two or three topical ones. Put them at the end of the caption, not in a comment.
-- **Copy rules:** a capital P in Pot every time; no penguin puns; never “Chip in, chill out”.
-- **Alt text:** add it under *Advanced settings › Accessibility* (suggested text below each caption).
-- **Launch day:** post Bonus 1, then Bonus 2, then Door 01, so the first row of the calendar lands in the right order. Then post the launch Story with a link sticker to Door 01.
+- **Hashtags:** `#ChipsAdventPot` plus two or three topical ones, at the end of the caption.
+- **Copy:** a capital P in Pot every time; no penguin puns; never “Chip in, chill out”.
+- **Alt text:** add it under *Advanced settings › Accessibility*.
+- **AI label:** switch on Instagram’s AI label on any Reel with photorealistic AI footage (Bonus 1, Doors 01 and 05 as built).
+- **Launch day:** post Bonus 1, then Bonus 2, then Door 01, then the launch Story with a link sticker to Door 01.
+
+The captions for the Reels that are already built (Bonus 1 and Door 05) are copied word for word from their video folders, which are the source of truth: `../../Videos/2026-12-advent-…/CAPTION.md`.
 
 ---
 
 ## Launch day
 
 ### Bonus 1 · The class chat · Reel
+*Source: `Videos/2026-12-advent-bonus-1-class-chat/CAPTION.md`*
 
 ```text
-Every class chat has a moment of silence. It’s usually this one. 🎄
+Every class chat has a moment of silence. It's usually this one. 🦗
 
-“Quick q: who’s collecting for the teacher gift?” …and suddenly 31 parents are very busy wrapping presents.
+How to skip it this year:
+1. Start a Pot for your teacher's end-of-term gift
+2. Drop the link or the QR code in the class chat
+3. Parents add what they like and write their message on the card, from their own phone
 
-This year, drop one Pot link in the chat instead. Everyone chips in, everyone signs the card, and nobody shares their bank details somewhere between the nativity and the Christmas fair.
+Most schools break up on Fri 18 Dec, so start this week and everyone has time to chip in.
 
-Send this to your class rep before term ends. 🔔
-Create a Pot, link in bio.
+Send this to your class rep 👇 or tag the parent who always ends up doing it.
 
-#ChipsAdventPot #TeacherGifts #ClassGift #ChristmasGifts
+#ChipsAdventPot #TeacherGift #ClassRep
 ```
-*Alt text:* A phone shows a class group chat. Someone asks who’s collecting for the teacher gift, nobody replies, then a Collection Pot link appears and everyone joins in. Chip the penguin cheers next to a teacher Pot on a phone.
+*Alt text:* A gold advent door opens onto a kitchen table. Hands in knitted sleeves type into a class group chat on a phone, asking who’s collecting for the teacher gift. Nobody replies; then a Collection Pot link is sent. Chip the penguin waves next to a teacher Pot on a phone.
 
 ### Bonus 2 · “I don’t need anything” · Carousel
 
 ```text
-“I don’t need anything” is not a gift list, Aunt Su. 🎁
+Aunt Su says she’s fine for presents this year. We don’t believe her either. 🎁
 
-For the coffee snob, the homebody and the one who really, truly means it: swipe for Christmas gift ideas that will actually land under the tree.
+Three people on everyone’s list this Christmas, and what to actually get them. Swipe 👉
 
-Still stuck? Put it in a Pot. Everyone chips in, and they swap it for gift cards at 60+ big-name retailers. Their pick. Everyone’s credit.
+For the one who truly means it, here’s the family version: start a Pot, share the link in the family group chat, and everyone adds what they like plus a message. Send it as an e-gift on Christmas morning.
 
-Save this for the next “oh, don’t get me anything”.
-Create a Pot, link in bio.
+Who’s the hardest person to buy for in your family? Tag them 👇 Create a Pot, link in bio.
 
-#ChipsAdventPot #ChristmasGiftIdeas #GiftGuide #GroupGift
+#ChipsAdventPot #ChristmasGiftIdeas #GiftGuide #FamilyGift
 ```
 *Alt text:* A Christmas gift guide carousel in black, white and gold. Ideas for a coffee snob, a homebody and someone who says they don’t need anything, ending with Chip the penguin holding a gift.
 
 ### Door 01 · December has entered the chat · Reel
 
 ```text
-Door 01 is open. December has officially entered the chat. ✨
+Sound on 🔊 The first door’s open, and Chip got there first.
 
-Welcome to Chip’s Advent Pot: a new door every other day till New Year, each one hiding a December headache, sorted. Class chats, office whip-rounds, the last post, the great leftovers debate. All of it.
+Twelve more to come, one every other morning at 7:30, right up to New Year’s Eve: the class-gift chat, the office whip-round, the card nobody can read, and what to do when the last post has gone.
 
 Yes, we know what the date is. Fashionably late, like Dave from Sales’ tenner.
 
-Follow along so you don’t miss a door. 🔔
+Turn on post notifications so you don’t miss a door 🔔
 
 #ChipsAdventPot #AdventCalendar #Christmas
 ```
-*Alt text:* A gold Pot-shaped advent door marked 01 swings open under fairy lights to reveal Chip the penguin in a Santa hat, raising a mug of hot chocolate.
+*Alt text:* A gold advent door marked 01 swings open under fairy lights. Hands in knitted sleeves hold a hot chocolate at a snowy window. Chip the penguin, in a Santa hat, pops up in the open door and waves, then the camera pulls back to a calendar of 13 gold doors.
 
 ---
 
@@ -68,74 +77,74 @@ Follow along so you don’t miss a door. 🔔
 ### Door 02 · Do NOT swipe · Carousel · Wed 9 Dec (Thu 10 if launch is Wed 9)
 
 ```text
-Do NOT swipe. (We know you will.) 🎄
+The staffroom has enough mugs. 🎄 (We’ve counted.)
 
-End-of-term teacher gifts, class-rep edition: 30 kids, 30 separate gifts, and a staffroom full of mugs and candles. Or one class Pot, a message from every family, and Miss Patel picks her own treat for the holidays.
+Class rep this year? Three things that make the teacher gift easy:
+• Check the school’s gift policy first. Some cap what staff can accept.
+• Set the Pot to close a couple of days before the last day of term.
+• Drop the link, or the QR code, in the class chat.
 
-Term ends sooner than you think, so send this to your class rep today.
-Create a Pot, link in bio.
+Send this to your class rep 👇 Create a Pot, link in bio.
 
-Tip: some schools cap staff gift values, so it’s worth a quick check before you set a target.
-
-#ChipsAdventPot #TeacherGifts #EndOfTerm #ClassGift
+#ChipsAdventPot #TeacherGifts #EndOfTerm #ClassRep
 ```
 *Alt text:* An advent door marked 02 with the words “Do NOT swipe.” Inside, Chip the penguin holds up a hand. Following slides compare 30 separate teacher gifts with one class Pot.
 
 ### Door 03 · Who’s got the office envelope? · Carousel · Fri 11 Dec
 
 ```text
-The envelope went round 40 people. It came back with £3.47. ✉️
+Who kept your office running this year? 🎁
 
-Every office has one: the brown envelope that tours three floors, collects a lot of “I’ve got no cash on me”, six “I’ll pay you Friday”s and an IOU from Dave from Sales.
+The receptionist who signs for every parcel. The cleaner who’s in before everyone else. The office manager who somehow found more chairs for the Christmas do. This is their week.
 
-This Christmas, thank the person who kept the place running with one team Pot instead. One link (or a QR code on the kitchen fridge), everyone chips in online and adds a message, and they pick their own thank-you.
+Start one team Pot, post the link in the team channel, and set it to close before the office shuts for Christmas. Anyone who’d rather not chip in can still sign the card.
 
-Tag the person who always ends up holding the envelope.
-Create a Pot, link in bio.
+Tag the person your team should be thanking 👇 Create a Pot, link in bio.
 
-#ChipsAdventPot #OfficeGifts #ChristmasAtWork #GroupGift
+#ChipsAdventPot #OfficeGifts #ChristmasAtWork #SayThanks
 ```
 *Alt text:* An advent door marked 03 asks “Who’s got the office envelope?” Inside, Chip the penguin sits at a desk buried in paperwork. A receipt shows an office whip-round that raised £3.47, with 37 people still to chase. Chip ends relaxed with his feet up.
 
 ### Door 04 · “It was 30% off” · Static · Sun 13 Dec
 
 ```text
-“It was 30% off” isn’t a gift strategy, mate. 🎁
+Be honest: what’s the worst “it was on offer” present you’ve ever unwrapped? 👇
 
-They pick the gift. You all get the credit.
+We’ll start. A 3-for-2 candle set in a scent called “Festive Forest”.
 
-Go on, then: what’s the worst “it was on offer” present you’ve ever unwrapped? Drop it below 👇
+When the whole family or team chips in, they pick the gift and you all get the credit. Create a Pot, link in bio.
 
 #ChipsAdventPot #ChristmasGifts #GroupGift
 ```
 *Alt text:* An open advent door marked 04 with Chip the penguin shrugging inside. The text reads: “It was 30% off” isn’t a gift strategy, mate.
 
 ### Door 05 · Out of office, not out of the loop · Reel · Tue 15 Dec
+*Source: `Videos/2026-12-advent-door-05-reel/CAPTION.md`*
 
 ```text
-Out of office doesn’t mean out of the loop. ❄️
+Signed by everyone. Even Dave. Eventually. 🔊
 
-Half the team’s working from home, one’s on the last train out, and someone’s already on their parents’ sofa. The team Christmas card still gets signed by everyone. Even Dave. Eventually.
+Collecting for a team gift when half of you are already off for Christmas? Share one Pot link in the team chat: people chip in from wherever they are and add their message to the group card as they go.
 
-No limit on who can chip in, or where from. No gift budget this year? A Pot works as a free group e-card too.
+No gift budget this year? A Pot works as a free group e-card on its own.
 
-Create a Pot, link in bio.
+Who's always last to sign the card in your team? Tag them 👇 Create a Pot, link in bio.
 
 #ChipsAdventPot #ChristmasCard #OfficeGifts #HybridWork
 ```
-*Alt text:* Hands on a laptop by a snowy window, on a phone on a train and around a mug at a kitchen table each send a small gold Pot into one glowing Pot. Chip the penguin shares a Pot on his phone.
+*Alt text:* Three people's hands, on a sofa with a mug of tea, on a train at dusk and at a desk by a snowy window, each tap Add to this Pot on their phone. A small gold Pot rises from each phone into one big Pot until it's full. Then Chip the penguin, in a Santa hat, shares a Pot on his phone.
 
 ### Door 06 · What did Dave from Sales write? · Carousel · Thu 17 Dec
 
 ```text
-Is that “Merry Xmas” or “Mary’s ex”? We’ll never know. ✍️
+This year’s team card: 30 messages, zero guesswork. ✍️
 
-The shop-bought card, signed in a rush by 30 people in a space the size of a mince pie, is one Christmas tradition we’re happy to retire.
+How to get one everyone actually signs:
+• Share the link in the team chat a week before the last day, not on the morning.
+• Ask everyone to add a photo from the year, not just their name.
+• Want a keepsake too? Order it as a printed card once everyone’s in.
 
-A Pot keeps every message neat: proper photos, GIFs, styled notes, and an AI writing tool for anyone lost for words. Want it on paper too? Turn it into a printed card.
-
-Every name. Every message. One Pot they’ll keep.
-Create a Pot, link in bio.
+Who has the most unreadable handwriting in your office? Tag them 👇 Create a Pot, link in bio.
 
 #ChipsAdventPot #ChristmasCard #GroupCard #TeamCard
 ```
@@ -144,11 +153,14 @@ Create a Pot, link in bio.
 ### Door 07 · Peak December panic · Reel · Sat 19 Dec
 
 ```text
-Fairy lights: tangled. Food shop: not done. Sellotape: gone. 🎄
+Sound on 🔊 Last Saturday before Christmas. You know the drill.
 
-It’s the last Saturday before Christmas and something has to give. Good news: the group gift only takes a few clicks. Set up a Pot, share the link, and get back to untangling those lights.
+If the group gift is still on your list, here’s the quick version:
+1. Create a Pot and add a photo.
+2. Share the link, or the QR code, with everyone chipping in.
+3. On the day, send it as an e-gift with all the messages.
 
-Create a Pot, link in bio.
+Then back to the shops. Create a Pot, link in bio.
 
 #ChipsAdventPot #ChristmasPrep #LastMinuteGifts #GroupGift
 ```
@@ -159,15 +171,9 @@ Create a Pot, link in bio.
 ```text
 Shortest day of the year. Longest list of people who owe you a tenner. 📺
 
-Here’s the real Christmas schedule (spoiler: it’s mostly sofa):
-Christmas Eve: the film you’ve seen 14 times.
-Christmas Day: nap (unofficial).
-Boxing Day: leftovers sandwich, round one.
-The 27th: rounds two to six.
-The 28th: chasing Dave for a tenner.
+Already bought the joint present for Grandma? Start a Pot, share it in the family chat, and everyone chips in their share and adds a message for her. Cash it out to your account, free. Nobody has to ask twice.
 
-Next time, use a Pot and skip the 28th entirely.
-Create a Pot, link in bio.
+What’s on your real Christmas schedule? Tell us below 👇 Create a Pot, link in bio.
 
 #ChipsAdventPot #ChristmasSchedule #Leftovers #Christmas
 ```
@@ -178,7 +184,10 @@ Create a Pot, link in bio.
 ```text
 Two days to go. Who ended up in charge of the gift? 👀
 
-The last posting dates are up and the post office queue is out the door. Good thing a Pot doesn’t need a stamp. It’s a card and gift in one, from everyone: no stamps, no queues, no posting dates.
+If it’s you, here’s the plan:
+• Tonight: create a Pot and share the link in the family chat.
+• Christmas Eve: everyone chips in and writes their message.
+• Christmas morning: send it as an e-gift. They can swap it for gift cards at 60+ big-name retailers.
 
 Create a Pot, link in bio.
 
@@ -189,11 +198,11 @@ Create a Pot, link in bio.
 ### Door 10 · Merry Christmas · Static · Fri 25 Dec
 
 ```text
-Merry Christmas from Chip and the whole crew. 🎄✨
+May your roast be crispy, your Wi-Fi behave, and nobody argue over the washing-up. 🎄✨
 
-May your roast be crispy, your Wi-Fi behave, and nobody argue over the washing-up.
+Thank you for opening the doors with us this month. However you’re spending today, we hope it’s with your people.
 
-Thank you for opening the doors with us. See you on the 27th for Door 11.
+See you on the 27th for Door 11.
 
 #ChipsAdventPot #MerryChristmas
 ```
@@ -202,14 +211,16 @@ Thank you for opening the doors with us. See you on the 27th for Door 11.
 ### Door 11 · Engaged over Christmas? · Carousel · Sun 27 Dec
 
 ```text
-Engaged over Christmas? Congratulations, you two! 💍✨
+Just engaged? Start the wedding planning with the fun bit. 💍✨
 
-Now for the fun bit of wedding planning: daydreaming about the honeymoon. Amalfi sunsets, Kyoto at night, or a lazy beach week where the hardest decision is which cocktail to order.
+Three tips for a honeymoon Wishlist your guests will love:
+• Mix big and small: the flights next to a £20 beach cocktail, so everyone can find something.
+• Pick an icon for each item so the list is easy to scan.
+• Put the link on your wedding website and invitations.
 
-Make it your registry with a Honeymoon Pot. Add a Wishlist (the sunset dinner, the boat trip, the spa day) and guests chip in towards the moments you’ll remember. You can still spend it however you like.
+You can still spend the Pot however you like.
 
-Save this for when you start your wedding list, and tag your other half.
-Create a Pot, link in bio.
+Share this with your partner and start dreaming 👇 Create a Pot, link in bio.
 
 #ChipsAdventPot #JustEngaged #HoneymoonFund #WeddingRegistry
 ```
@@ -218,13 +229,11 @@ Create a Pot, link in bio.
 ### Door 12 · Twixmas: open the Pot · Reel · Tue 29 Dec
 
 ```text
-What day is it? Doesn’t matter. Read your Pot. 🛋️
+Sound on 🔊 What day is it? Doesn’t matter. 🛋️
 
-Twixmas is for slow mornings, the last of the chocolates and reading every message in your Pot. Twice.
+Got a Pot this Christmas? Make a cuppa, open it properly, and screenshot your favourite message for the January blues. Then take your time choosing where to spend it.
 
-Then swap it for gift cards from 60+ big-name retailers, just in time for the sales.
-
-Got a Pot this Christmas? Tag the people who made it happen. 💛
+Tag the people who sent yours 💛
 
 #ChipsAdventPot #Twixmas #TreatYourself
 ```
@@ -233,12 +242,11 @@ Got a Pot this Christmas? Tag the people who made it happen. 💛
 ### Door 13 · Last door of the year · Static · Thu 31 Dec
 
 ```text
-Last door of the year. 🥂
+Thirteen doors, one very long December. Thank you for opening every one with us. 🥂
 
-Cheers to bigger milestones, better group chats, and showing up for your people in 2027. Thank you for opening all 13 doors with us.
+Cheers to bigger milestones, better group chats, and showing up for your people in 2027.
 
-First Pot of 2027? January birthdays, we see you.
-Create a Pot, link in bio.
+First Pot of the new year? January birthdays, we see you. Create a Pot, link in bio.
 
 #ChipsAdventPot #HappyNewYear #NYE
 ```

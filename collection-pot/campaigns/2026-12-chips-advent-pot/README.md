@@ -2,7 +2,7 @@
 
 **Client:** Collection Pot · **Channel:** Instagram feed and Stories · **Run:** Thu 3 Dec to Thu 31 Dec 2026
 **Status:** concept, content calendar and look approved by the client. Look: **Black + White tiles, Gold doors**. All statics, carousels, Reel covers and the launch Story are produced: see [`production/`](production/).
-**Still to do:** the five Reels (video) and the Stories calendar. Captions are in [`captions.md`](captions.md).
+**Reels:** Bonus 1, Door 01 and Door 05 are built (in [`../../Videos/`](../../Videos/)); Doors 07 and 12 are still to do. **Still to do:** those two Reels and the Stories calendar. Final captions are in [`captions.md`](captions.md).
 
 > **Behind every door: one December headache, sorted.**
 
@@ -144,6 +144,8 @@ The run follows the brand promise:
 
 ## 6. Post briefs
 
+The caption hooks below are from the original briefs. The final captions, rewritten under the caption rules, are in [`captions.md`](captions.md).
+
 ### Bonus 1 · Launch day (Tue 8 or Wed 9 Dec) · The class chat
 
 **Format:** Reel · **Cover:** Black · open · **Chip:** 102 → 106 · **For:** Parents and class reps
@@ -161,6 +163,8 @@ Ask who’s collecting for the teacher gift, and watch the class chat go silent.
 **Pot feature:** One link or QR code, no bank details · **Call to action:** Send this to your class rep
 
 **Production notes:** Goes first because most schools break up on Fri 18 Dec and class reps need time to collect. Visual: a phone-screen animation of a made-up chat, “Year 4 Parents”, with initials for avatars (no faces). The typing bubbles appear and vanish, “Seen by 31”, silence; then a Pot link drops in and the replies flood in. Ends on Chip with the teacher Pot on his phone. Caption hook: “Every class chat has a moment of silence. It’s usually this one.” Story poll: “Class rep this year? Yes / Thankfully not”.
+
+**Built:** [`Videos/2026-12-advent-bonus-1-class-chat/`](../../Videos/2026-12-advent-bonus-1-class-chat/): script, storyboard and the final film in `export/`.
 
 ### Bonus 2 · Launch day (Tue 8 or Wed 9 Dec) · “I don’t need anything”
 
@@ -212,6 +216,8 @@ The first door opens on Chip, hot chocolate raised, and shows what the series is
 **Pot feature:** The series itself · **Call to action:** Follow so you don’t miss a door
 
 **Production notes:** The Reel cover is the closed door. In the first second, under the fairy lights, the door swings open as Pot-shaped snow falls; Chip (smiling, Santa hat) cuts on the beat to Chip raising his hot chocolate. Pull back to the full calendar: 13 doors, 01 open. Warm, lightly jazzy audio. Motion stays calm and intentional, per the brand’s motion rules.
+
+**Built:** [`Videos/2026-12-advent-door-01-reel/`](../../Videos/2026-12-advent-door-01-reel/): script, storyboard and the final film in `export/`.
 
 ### Door 02 · Wed 9 Dec · Teacher gifts: “Do NOT swipe.”
 
@@ -279,6 +285,8 @@ Half the team is working from home, one’s on a train, one’s already at their
 **Pot feature:** No limit on contributors · **Caption hook:** “Signed by everyone. Even Dave. Eventually.”
 
 **Production notes:** Three hands-only scenes, with no faces (stock, filmed or AI, and never Chip in the AI footage): a laptop by a snowy window, a phone against a train window at dusk, hands round a cuppa. Each taps a phone and a small Pot icon floats into one glowing Pot. Ends on Chip sharing a Pot, added in the edit. Caption adds: no gift budget? A Pot works as a free group e-card too.
+
+**Built:** [`Videos/2026-12-advent-door-05-reel/`](../../Videos/2026-12-advent-door-05-reel/): script, storyboard and the final film in `export/`.
 
 ### Door 06 · Thu 17 Dec · What did Dave from Sales write?
 
@@ -469,6 +477,7 @@ The receipt (Door 03) and the scrawled card (Door 06) are drawn in brand style, 
 | What | Where |
 |---|---|
 | **Captions** for every post, with hashtags and alt text | [`captions.md`](captions.md) |
+| **Built Reels** (script, storyboard, final MP4, caption) | [`Bonus 1`](../../Videos/2026-12-advent-bonus-1-class-chat/) · [`Door 01`](../../Videos/2026-12-advent-door-01-reel/) · [`Door 05`](../../Videos/2026-12-advent-door-05-reel/), each with its film in `export/` |
 | **Ready-to-post files** (carousels, statics, Reel covers, launch Story) | `production/`, with `production/_contact-sheet.png` for a quick look |
 | Approved visuals: grid, close-ups, build-up | `visuals/` |
 | Final tile references (1080×1440; W3 Story 1080×1920) | `visuals/tiles/`: `<door>_cover_…` is the grid tile, `<door>_inside-open_…` the opened door for Reels and carousels |
@@ -487,6 +496,7 @@ The receipt (Door 03) and the scrawled card (Door 06) are drawn in brand style, 
 
 **To confirm:**
 - [ ] Launch day: Tue 8 or Wed 9 Dec. (If Wed 9, Door 02 moves to Thu 10.) The grid only completes as five full rows with all 15 feed posts.
+- [ ] Door 01’s voiceover was made on ElevenLabs’ free plan, which has no commercial licence. Regenerate it on a paid plan before posting (see `../../Videos/2026-12-advent-door-01-reel/project/assets/audio/vo/VO.md`). The client has OK’d the free-plan voiceover on Door 05.
 - [ ] Royal Mail’s 2026 last posting dates (Door 09).
 - [ ] “Dave from Sales” as the running character.
 - [ ] Footage route for Reels 05, 07 and 12: filmed, stock or AI.
@@ -494,10 +504,11 @@ The receipt (Door 03) and the scrawled card (Door 06) are drawn in brand style, 
 
 **Done:**
 - [x] Production of every carousel (6), static (4), Reel cover (5) and the launch Story: `production/`.
-- [x] Captions, hashtags and alt text for every post: `captions.md`.
+- [x] Captions, hashtags and alt text for every post: `captions.md`, following the caption rules (never repeat the creative; hook first; campaign line only as a hashtag).
+- [x] Reels built: Bonus 1, Door 01 and Door 05, in `../../Videos/`.
 
 **Next:**
-1. The five Reels (video): Bonus 1, Doors 01, 05, 07 and 12, each opening with the door sting.
+1. Reels for Doors 07 and 12, built the same way as the other three (the door sting, then the film).
 2. Stories calendar.
 3. Optional: a real photo to swap in for the illustrated Door 06 scrawled card.
 4. Update the client deck and the Canva PowerPoint to the approved look.

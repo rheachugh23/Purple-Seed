@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-GB" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>December has entered the chat · Chip's Advent Pot · Door 01</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      :root {
+        --cp-gold: #f9b910;
+        --cp-black: #2f2f32;
+        --cp-white: #fffcf8;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--cp-black);
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+      }
+      #cam {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        overflow: hidden;
+      }
+      #plate {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+  <body>
+    <!--
+      Final cut v1 (with VO). Paint order: plate (z 1) < line over the plate (z 5) < door sting and calendar (z 10).
+      Higgsfield plate 1 is a <video> with plate time = film time - 0.3 s: it shows through the opening door from 0.3 s and
+      fills the frame from 1.2 to 5.18 s. The picture follows the VO and the music's beats (95.8 bpm; with the music
+      starting 0.5 s into its file, beats land at 0.805, 5.175, 5.805, 7.055, 7.675, 8.305 and the final chord at 9.555).
+      Pacing (Dec 2026 feedback): one thing moves at a time, and each beat lands, then holds.
+    -->
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="10"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="cam">
+        <video id="plate" class="clip" src="assets/plates/plate-1-window.mp4" muted playsinline data-start="0.3" data-duration="4.88" data-media-start="0" data-track-index="1"></video>
+      </div>
+      <div id="s2" data-composition-id="s2" data-composition-src="compositions/s2-line.html" data-start="1.2" data-duration="3.98" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 5"></div>
+      <div id="s1" data-composition-id="s1" data-composition-src="compositions/s1-door.html" data-start="0" data-duration="1.2" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10"></div>
+      <div id="s3" data-composition-id="s3" data-composition-src="compositions/s3-calendar.html" data-start="5.18" data-duration="4.82" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10"></div>
+      <!-- Sound. Music: ElevenLabs Music on Higgsfield, from 0.5 s into the file so its final chord lands at 9.555 s;
+           ducked to 0.28 under the voice, back up for the final chord. VO: ElevenLabs "Lynarya", one take cut into three
+           lines (assets/audio/vo/VO.md). SFX: the series sting (creak + chime, as Bonus 1), then one effect per move. -->
+      <audio id="music" class="clip" src="assets/audio/music-bed.mp3" data-start="0" data-duration="10" data-media-start="0.5" data-volume="1" data-fade-in="0.08" data-fade-out="0.35" data-track-index="10" data-timeline-role="music" data-automation="{&quot;version&quot;:1,&quot;lanes&quot;:[{&quot;target&quot;:&quot;volume&quot;,&quot;points&quot;:[{&quot;t&quot;:0,&quot;v&quot;:0.28},{&quot;t&quot;:8.8,&quot;v&quot;:0.28},{&quot;t&quot;:9.3,&quot;v&quot;:0.85},{&quot;t&quot;:10,&quot;v&quot;:0.85}]}]}"></audio>
+      <hf-audio-group id="voiceover"></hf-audio-group>
+      <audio id="vo-01" class="clip" src="assets/audio/vo/vo-01.wav" data-start="0.05" data-duration="1.15" data-volume="1" data-track-index="11" data-audio-group="voiceover"></audio>
+      <audio id="vo-02" class="clip" src="assets/audio/vo/vo-02.wav" data-start="1.35" data-duration="5.77" data-volume="1" data-track-index="11" data-audio-group="voiceover"></audio>
+      <audio id="vo-03" class="clip" src="assets/audio/vo/vo-03.wav" data-start="7.15" data-duration="2.04" data-volume="1" data-track-index="11" data-audio-group="voiceover"></audio>
+      <audio id="sfx-creak" class="clip" src="assets/sfx/es-door-creak.mp3" data-start="0.3" data-duration="1.2" data-volume="0.55" data-track-index="12"></audio>
+      <audio id="sfx-chime" class="clip" src="assets/sfx/chime.mp3" data-start="0.3" data-duration="2" data-volume="0.3" data-fade-out="0.4" data-track-index="13"></audio>
+      <audio id="sfx-push" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="0.85" data-duration="0.575" data-volume="0.35" data-track-index="14"></audio>
+      <audio id="sfx-sparkle" class="clip" src="assets/sfx/sparkle.mp3" data-start="5.9" data-duration="1.8" data-volume="0.25" data-fade-out="0.4" data-track-index="12"></audio>
+      <audio id="sfx-pull" class="clip" src="assets/sfx/whoosh-reverse.mp3" data-start="7.04" data-duration="0.6" data-volume="0.3" data-track-index="13"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "title": "December has entered the chat · Collection Pot · storyboard v1",
+  "subtitle": "Chip's Advent Pot · Door 01 · 9:16 · 10 s · no VO · frame 3 is a sketch of Higgsfield plate 1; the brand frames are final",
+  "accent": "#F9B910",
+  "ink": "#2F2F32",
+  "background": "#FBFAF6",
+  "columns": 6,
+  "width": 2400,
+  "frames": [
+    { "image": "stills/frame-00-at-0.15s.png", "time": "0:00.0", "speaker": "TEXT", "cue": "December has entered the chat (door sting, from the Reel cover)" },
+    { "image": "stills/frame-01-at-0.75s.png", "time": "0:00.3", "speaker": "TEXT", "cue": "The Gold door swings open on the snowy window; then we push through" },
+    { "image": "stills/frame-02-at-2.6s.png", "time": "0:01.2", "speaker": "TEXT", "cue": "December has officially entered the chat." },
+    { "image": "stills/frame-03-at-5.6s.png", "time": "0:04.4", "speaker": "TEXT", "cue": "Cut to the open door; Chip pops up and waves with a wink" },
+    { "image": "stills/frame-04-at-6.95s.png", "time": "0:06.6", "speaker": "TEXT", "cue": "Pull back: Door 01 joins the calendar of 13" },
+    { "image": "stills/frame-05-at-9.2s.png", "time": "0:07.25", "speaker": "TEXT", "cue": "A new door every other day till New Year. Then the logo" }
+  ]
+}

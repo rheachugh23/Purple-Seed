@@ -2,7 +2,7 @@
 
 **Client:** Collection Pot · **Channel:** Instagram feed and Stories · **Run:** Thu 3 Dec to Thu 31 Dec 2026
 **Status:** concept, content calendar and look approved by the client. Look: **Black + White tiles, Gold doors**. All statics, carousels, Reel covers and the launch Story are produced: see [`production/`](production/).
-**Reels:** Bonus 1, Doors 01, 05 and 07 are built (in [`../../Videos/`](../../Videos/)); Door 12 is still to do. **Still to do:** that Reel and the Stories calendar. Final captions are in [`captions.md`](captions.md).
+**Reels:** Bonus 1, Doors 01, 05 and 07 are built (in [`../../Videos/`](../../Videos/)); Door 12 has script and storyboard v1 for review ([`Door 12`](../../Videos/2026-12-advent-door-12-reel/)). **Still to do:** that Reel and the Stories calendar. Final captions are in [`captions.md`](captions.md).
 
 > **Behind every door: one December headache, sorted.**
 

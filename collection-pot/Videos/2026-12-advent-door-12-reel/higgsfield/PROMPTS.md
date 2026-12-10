@@ -39,10 +39,12 @@ ElevenLabs, the same voice as Doors 01, 05 and 07 ("Lynarya", `v7uYkDmNwcM5BMLxm
 - **Chip:** official 3D render 96, "Blanket burrito" (`brand/mascot-3d/renders/`), as on the approved Door 12 inside tile, with no hat.
 - **Logo:** `brand/logos/collection-pot-logo-linear-black.svg` (end card).
 - **The Pot shape** (door, window, lights, snow): `potYellow.svg`, recoloured or as an outline, never redrawn.
-- **The phone screens:** the real app screenshots embedded in the website's `Marketing Website/mobile app/both phones.svg`, as Door 07, with Door 07's made-up Pot on top (`../tools/app-screen.html`). The receiver's spend button and the gift-card screen are stand-ins until the client sends a screen recording of a received Pot.
+- **The phone screens:** the real app screenshots embedded in the website's `Marketing Website/mobile app/both phones.svg`, as Door 07, with Door 07's made-up Pot on top (`../tools/app-screen.html`; the message wall from the screen fix v2 is `../tools/app-screen-wall.html`). The receiver's spend button and the gift-card screen are stand-ins until the client sends a screen recording of a received Pot.
 - **Sound effects:** the series sting sounds (door creak, bell shimmer, whoosh) from Bonus 1, Doors 01, 05 and 07, plus a mug and blanket Foley, scroll swishes, a tap, a page slide and a sparkle.
 
 ## Generation log
 | File | Model | Settings | Job | Credits | Used? |
 |---|---|---|---|---|---|
-| | | | | | |
+| `plate-1-take-a.mp4` | Cinema Studio Video 3.0 (`cinematic_studio_3_0`) | 9:16 · 1080p · 8 s (193 frames at 24 fps) | `4e0780f0-92a5-4f91-b2aa-14f27ec0a4bd` (10 Dec 2026) | not logged (generated outside this log) | Yes: the whole film's live action. Copied here on 10 Dec 2026 for the screen fix |
+
+`comp/`: the screen fix v2 (10 Dec 2026, no credits): `screen-wall-plate-1.mp4` is the message wall rendered on the plate's clock (`../tools/app-screen-wall.html`), `plate-1-quads.json` the phone screen tracked on every plate frame (`phone_screen_comp.py --track --seed 600,1150 --probe-time 1.0`).

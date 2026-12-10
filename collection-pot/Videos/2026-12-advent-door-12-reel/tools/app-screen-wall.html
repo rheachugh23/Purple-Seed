@@ -1,0 +1,147 @@
+<!doctype html>
+<!--
+  Door 12's phone screen, v2 (the fix): the message wall of "Mum and Dad's Christmas Pot." as the receiver sees it.
+  Replaces v1's wall (tools/app-screen.html), whose photos were drawn placeholders ("PHOTO · BISCUIT IN HIS JUMPER").
+
+  What is real and what is made up:
+  Header      REAL. The app's header (back button, "Pot 1946478"), sliced unchanged from the Pot page screenshot in the
+              website's phone graphic (project/assets/screen/app-pot-page-from-site.png). Status bar as in v1.
+  Wall        The real message wall's layout, read from the demo Pots (brand/references/demo-pots/*/mobile.png and
+              website/.../DemoPots/pot wall - birthday.jpg): the Pot's title in Faro over its description in a cream
+              card, then white message cards with the grey "•••" button top left, the message, and the name in Inter
+              SemiBold. The messages use fonts the real wall offers (Inter, Atma, Charm, EB Garamond, Fuzzy Bubbles;
+              Latin subsets from Google Fonts, OFL, in project/assets/fonts/wall/).
+  Photos      Stills from the campaign's own Higgsfield plates (no faces): the near-empty fridge (Door 07, plate 2),
+              the snowy window (Door 01) and the tangled fairy lights (Door 07, plate 1). In project/assets/screen/wall/.
+  Messages    Made up, from the family in Door 07 (Sam set the Pot up).
+
+  Clock: film seconds (the plate's frame n is film time n/24 + 0.125). The scroll follows the thumbs in the plate:
+    2.08-2.25  swipe 1, the content follows the thumb up, then coasts (momentum) until the next touch
+    2.67-2.875 swipe 2, the same                 3.58-3.75  the flick: dragged down, then thrown back to the top
+    5.06-5.33  the back button pressed           plate frames 125-131: My Pots pushes in from the left (the cut's own)
+  ?t=<seconds>&h=<css height> renders one moment; window.setT(t) is used by the renderer.
+-->
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<style>
+  @font-face { font-family: "Faro Display Lucky"; src: url("../project/assets/fonts/Faro-DisplayLucky.otf") format("opentype"); }
+  @font-face { font-family: "Inter"; src: url("../project/assets/fonts/Inter-VariableFont_opszwght.ttf") format("truetype"); font-weight: 100 900; }
+  @font-face { font-family: "Atma"; font-weight: 500; src: url("../project/assets/fonts/wall/atma-500.woff2") format("woff2"); }
+  @font-face { font-family: "Charm"; src: url("../project/assets/fonts/wall/charm-400.woff2") format("woff2"); }
+  @font-face { font-family: "EB Garamond"; src: url("../project/assets/fonts/wall/ebgaramond-400.woff2") format("woff2"); }
+  @font-face { font-family: "Fuzzy Bubbles"; src: url("../project/assets/fonts/wall/fuzzybubbles-400.woff2") format("woff2"); }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 404px; overflow: hidden; background: #fffbf8; }
+  body { position: relative; font-family: "Inter", "Noto Color Emoji", sans-serif; color: #2f2f32; }
+  .sl { position: absolute; left: 0; width: 404px; background-repeat: no-repeat; background-size: 404px auto;
+    background-image: url("../project/assets/screen/app-pot-page-from-site.png"); }
+  #pot { position: absolute; left: 0; top: 0; width: 404px; overflow: hidden; background: #f7f3ef; }
+  #head { position: absolute; left: 0; top: 0; width: 404px; height: 150px; z-index: 3; background: #fffbf8; overflow: hidden;
+    box-shadow: 0 1px 0 rgba(10, 10, 10, .06); }
+  #press { position: absolute; left: 0; top: 0; width: 52px; height: 52px; border-radius: 50%; background: #000; opacity: 0; }
+  #status { position: absolute; left: 30px; top: 16px; z-index: 9; font-weight: 600; font-size: 15px; letter-spacing: -0.01em; color: #000; }
+  #bat { position: absolute; right: 26px; top: 18px; z-index: 9; width: 25px; height: 12px; border: 1.5px solid #000; border-radius: 3.5px; }
+  #bat::after { content: ""; position: absolute; left: 1.5px; top: 1.5px; width: 15px; height: 6px; background: #000; border-radius: 1.5px; }
+  #scroll { position: absolute; left: 0; top: 150px; width: 404px; padding: 14px 14px 40px; z-index: 1; }
+  /* the Pot's title card */
+  #intro { background: #fffaf3; border-radius: 16px; padding: 22px 20px 22px; margin-bottom: 14px; box-shadow: 0 2px 10px rgba(10, 10, 10, .06); }
+  #intro h1 { font-family: "Faro Display Lucky", sans-serif; font-weight: normal; font-size: 37px; line-height: 39px; letter-spacing: -0.01em; color: #2a2a2e; }
+  #intro p { margin-top: 14px; font-size: 16px; line-height: 23px; color: #2f2f32; }
+  /* message cards */
+  .card { position: relative; background: #fff; border-radius: 16px; box-shadow: 0 2px 10px rgba(10, 10, 10, .08); padding: 54px 20px 20px; margin-bottom: 14px; }
+  .card .dots { position: absolute; left: 14px; top: 14px; width: 30px; height: 30px; border-radius: 50%; background: #f0f0f0; }
+  .card .dots::after { content: "\2022\2022\2022"; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    font-size: 9px; letter-spacing: 1px; color: #777; }
+  .card .pic { display: block; width: 100%; height: 180px; object-fit: cover; border-radius: 10px; margin-bottom: 14px; }
+  .card p { font-size: 18px; line-height: 26px; color: #2f2f32; }
+  .card p.atma { font-family: "Atma", "Noto Color Emoji", sans-serif; font-weight: 500; font-size: 19px; line-height: 27px; }
+  .card p.charm { font-family: "Charm", "Noto Color Emoji", serif; font-size: 23px; line-height: 31px; }
+  .card p.gara { font-family: "EB Garamond", "Noto Color Emoji", serif; font-size: 21px; line-height: 28px; }
+  .card p.fuzzy { font-family: "Fuzzy Bubbles", "Noto Color Emoji", sans-serif; font-size: 18px; line-height: 27px; }
+  .card .who { margin-top: 14px; font-size: 15px; font-weight: 600; color: #2f2f32; }
+</style>
+</head>
+<body>
+  <div id="pot">
+    <div id="scroll">
+      <div id="intro">
+        <h1>Mum and Dad’s Christmas Pot.</h1>
+        <p>They said “nothing this year”. We all know that means a really nice weekend away.</p>
+      </div>
+      <div class="card"><div class="dots"></div><p>Happy Christmas, Mum and Dad! You said “nothing this year”. We didn’t listen.&nbsp;🎄</p><div class="who">Sam</div></div>
+      <div class="card"><div class="dots"></div><img class="pic" src="../project/assets/screen/wall/fridge-card.jpg" alt=""><p class="fuzzy">Thanks for the roast. Sorry about the fridge. 🥶</p><div class="who">Josh</div></div>
+      <div class="card"><div class="dots"></div><p class="gara">Book the weekend away. You’ve earned it after hosting us all. 💛</p><div class="who">Aunt Su</div></div>
+      <div class="card"><div class="dots"></div><img class="pic" src="../project/assets/screen/wall/window-card.jpg" alt=""><p class="atma">Snowed in up here. Wish we were round yours. ❄️</p><div class="who">Ellie</div></div>
+      <div class="card"><div class="dots"></div><p class="charm">Love you both. Now go and treat yourselves. x</p><div class="who">Nana</div></div>
+      <div class="card"><div class="dots"></div><img class="pic" src="../project/assets/screen/wall/lights-card.jpg" alt=""><p>I’ll untangle the lights next year. Promise. ✨</p><div class="who">Dan</div></div>
+      <div class="card"><div class="dots"></div><p>Merry Christmas! Spend it on something you’d never buy for yourselves. 🎁</p><div class="who">Uncle Rob</div></div>
+    </div>
+    <div id="head"><div class="sl" id="head-sl"></div><div id="press"></div></div>
+  </div>
+  <div id="status">16:12</div><div id="bat"></div>
+  <script>
+    const q = new URLSearchParams(location.search);
+    const H = parseFloat(q.get("h") || "957"), TOP = 30;
+    document.documentElement.style.height = document.body.style.height = H + "px";
+    document.getElementById("pot").style.height = H + "px";
+    const headSl = document.getElementById("head-sl");
+    headSl.style.top = TOP + "px"; headSl.style.height = "120px"; headSl.style.backgroundPosition = "0 0";
+    const BACK = (q.get("back") || "14,86").split(",").map(Number);   // the back button's top-left in the header
+    const press = document.getElementById("press");
+    press.style.left = BACK[0] + "px"; press.style.top = BACK[1] + "px";
+    const scroll = document.getElementById("scroll"), pot = document.getElementById("pot");
+    const MAX = scroll.offsetHeight - (H - 150);                       // how far the wall can scroll
+    const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+    // the thumb's height on the screen (css px, from the plate), film seconds -> y; linear between samples
+    const lerpPath = (pts, t) => {
+      if (t <= pts[0][0]) return pts[0][1];
+      for (let i = 1; i < pts.length; i++) if (t <= pts[i][0]) {
+        const [t0, y0] = pts[i - 1], [t1, y1] = pts[i];
+        const u = (t - t0) / (t1 - t0), s = u * u * (3 - 2 * u);          // smooth between samples
+        return y0 + (y1 - y0) * (0.5 * u + 0.5 * s);
+      }
+      return pts[pts.length - 1][1];
+    };
+    const SW1 = [[2.08, 690], [2.125, 660], [2.167, 624], [2.208, 571], [2.25, 511]];
+    const SW2 = [[2.67, 697], [2.75, 602], [2.792, 542], [2.833, 498], [2.875, 473]];
+    const FL = [[3.58, 504], [3.625, 548], [3.667, 594], [3.708, 631], [3.75, 669]];
+    const TAU = 0.3;                                                    // momentum decay (s)
+    const coast = (v0, dt) => v0 * TAU * (1 - Math.exp(-dt / TAU));
+    function scrollAt(t) {
+      let y = 0;
+      // swipe 1: drag, then coast until swipe 2 touches down
+      const d1 = SW1[0][1] - SW1[SW1.length - 1][1], v1 = (571 - 511) / 0.042 * 0.9;
+      if (t > 2.08) y = SW1[0][1] - lerpPath(SW1, t);
+      if (t > 2.25) y = d1 + coast(v1, Math.min(t, 2.67) - 2.25);
+      // swipe 2
+      const y2 = d1 + coast(v1, 2.67 - 2.25);
+      const d2 = SW2[0][1] - SW2[SW2.length - 1][1], v2 = (498 - 473) / 0.042 * 0.95;
+      if (t > 2.67) y = y2 + (SW2[0][1] - lerpPath(SW2, t));
+      if (t > 2.875) y = y2 + d2 + coast(v2, t - 2.875);
+      // the flick: dragged down with the thumb, then thrown back to the top, landing at 0 by 4.55
+      const y3 = y2 + d2 + coast(v2, 3.58 - 2.875);
+      if (t > 3.58) y = y3 - (lerpPath(FL, t) - FL[0][1]);
+      if (t > 3.75) {
+        const yl = y3 - (FL[FL.length - 1][1] - FL[0][1]), T = 0.8, k = 0.28;
+        const u = clamp(t - 3.75, 0, T);
+        y = yl * (1 - (1 - Math.exp(-u / k)) / (1 - Math.exp(-T / k)));
+      }
+      return clamp(y, 0, MAX);
+    }
+    // My Pots pushes the wall out to the right: the wall's left edge (css px) on plate frames 125-131, measured on
+    // the cut (which plays the plate about 7% fast). Plate frame n renders at t = n/24 + 0.125.
+    const PUSH = { 125: 28, 126: 170, 127: 271, 128: 338, 129: 377, 130: 396, 131: 404 };
+    window.MAX = MAX;
+    window.scrollAt = scrollAt;
+    window.setT = function (t) {
+      scroll.style.transform = `translateY(${(-scrollAt(t)).toFixed(2)}px)`;
+      press.style.opacity = (0.1 * clamp((t - 5.06) / 0.04) * (1 - clamp((t - 5.3) / 0.06))).toFixed(3);
+      const pj = Math.round((t - 0.125) * 24);
+      const x = pj >= 131 ? 404 : (PUSH[pj] || 0);
+      pot.style.transform = `translateX(${x}px)`;
+    };
+    window.setT(parseFloat(q.get("t") || "0"));
+  </script>
+</body>
+</html>

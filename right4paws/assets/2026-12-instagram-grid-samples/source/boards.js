@@ -9,16 +9,16 @@ const PILLARS = {
   pet: { name: 'Pets with type', short: 'Type', note: 'Pastel studio portrait under a caps headline: one solid line, one outline.' },
 };
 
-function profile(img, posts, tileFn) {
+function profile(img, posts, tileFn, opts = {}) {
   const W = 1080, gap = 3, tw = Math.floor((W - 2 * gap) / 3), th = Math.round(tw * 4 / 3);
   const rows = Math.ceil(posts.length / 3);
   const head = 800, H = head + rows * th + (rows - 1) * gap;
   const reelMark = `<svg width="44" height="44" viewBox="0 0 24 24" aria-hidden="true" style="position: absolute; top: 14px; right: 14px"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#FFFFFF" stroke-width="2"></rect><path d="M10 8.5 L15.5 12 L10 15.5 Z" fill="#FFFFFF"></path></svg>`;
   const tiles = posts.map((p) => `<div style="position: relative; width: ${tw}px; height: ${th}px; overflow: hidden; background: ${p.bg}">${tileFn(p, tw, th)}${p.pillar === 'reel' ? reelMark : ''}</div>`).join('');
-  const hl = [
+  const hl = (opts.highlights || [
     ['icPaws', 'Founder diaries', C.pink], ['icTested', 'Ask the founder', C.yellow], ['icDog', '#R4PFam', C.blue],
     ['icProtect', 'Myth vs fact', C.green], ['icBowl', 'The range', C.purple],
-  ].map(([k, t, ring]) => `<div style="display: flex; flex-direction: column; align-items: center; gap: 14px; width: 170px"><div style="width: 150px; height: 150px; border-radius: 50%; border: 6px solid ${ring}; padding: 8px; box-sizing: border-box"><img src="${img(k)}" alt="" style="display: block; width: 100%; height: 100%"></div><div style="font-family: ${F.body}; font-weight: 500; font-size: 26px; color: ${C.ink}; white-space: nowrap">${t}</div></div>`).join('');
+  ]).map(([k, t, ring]) => `<div style="display: flex; flex-direction: column; align-items: center; gap: 14px; width: 170px"><div style="width: 150px; height: 150px; border-radius: 50%; border: 6px solid ${ring}; padding: 8px; box-sizing: border-box"><img src="${img(k)}" alt="" style="display: block; width: 100%; height: 100%"></div><div style="font-family: ${F.body}; font-weight: 500; font-size: 26px; color: ${C.ink}; white-space: nowrap">${t}</div></div>`).join('');
   const html = `<div style="width: ${W}px; height: ${H}px; background: #FFFFFF; font-family: ${F.body}; color: ${C.ink}">
   <div style="height: ${head}px; box-sizing: border-box; padding: 48px 48px 0; display: flex; flex-direction: column; gap: 34px">
     <div style="font-family: ${F.body}; font-weight: 700; font-size: 44px; line-height: 1">right4paws</div>
@@ -35,7 +35,7 @@ function profile(img, posts, tileFn) {
       <button type="button" style="flex: 1; border: 0; background: ${C.red}; color: #FFFFFF; border-radius: 18px; font-family: ${F.body}; font-weight: 600; font-size: 30px; text-align: center; padding: 20px 0">Follow</button>
       <button type="button" style="flex: 1; border: 0; background: #EFEFEF; color: ${C.ink}; border-radius: 18px; font-family: ${F.body}; font-weight: 600; font-size: 30px; text-align: center; padding: 20px 0">Shop the range</button>
     </div>
-    <div style="display: flex; justify-content: space-between">${hl}</div>
+    <div style="display: flex; justify-content: ${opts.highlights ? 'flex-start; gap: 40px' : 'space-between'}">${hl}</div>
     <div style="display: flex; margin: auto -48px 0; border-top: 1px solid #DBDBDB">
       <div style="flex: 1; text-align: center; font-weight: 600; font-size: 28px; padding: 22px 0; border-top: 3px solid ${C.ink}; margin-top: -2px">Posts</div>
       <div style="flex: 1; text-align: center; font-size: 28px; padding: 22px 0; color: #8E8E8E">Reels</div>

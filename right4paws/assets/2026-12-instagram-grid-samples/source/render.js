@@ -1,20 +1,30 @@
 // Builds local HTML for every post and board, then screenshots them to ../export.
-// Run from anywhere: node right4paws/assets/2026-12-instagram-grid-samples/source/render.js [P01 P02 ...]
+// Run from anywhere:
+//   node right4paws/assets/2026-12-instagram-grid-samples/source/render.js [P01 P02 ... | boards]
+//   node right4paws/assets/2026-12-instagram-grid-samples/source/render.js clean [C01 C02 ... | boards]
+// v1 "Pastel studio, cherry pop" writes to html/ and ../export; v2 "Clean studio" to html/v2-clean and ../export/v2-clean.
 const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
-const { FONT_LINK, IMAGES, make } = require('./posts');
 const boards = require('./boards');
 
+const args = process.argv.slice(2);
+const clean = args[0] === 'clean';
+const only = clean ? args.slice(1) : args;
+const set = clean ? require('./posts-clean') : require('./posts');
+const { FONT_LINK, IMAGES, make } = set;
+
 const SRC = __dirname;
-const HTML = path.join(SRC, 'html');
-const OUT = path.join(SRC, '..', 'export');
+const sub = clean ? 'v2-clean' : '';
+const HTML = path.join(SRC, 'html', sub);
+const OUT = path.join(SRC, '..', 'export', sub);
+const up = clean ? '../../' : '../'; // from the html folder back to source/
 fs.mkdirSync(HTML, { recursive: true });
 fs.mkdirSync(OUT, { recursive: true });
 
 const img = (k) => {
   if (!IMAGES[k]) throw new Error('unknown image ' + k);
-  return '../' + IMAGES[k];
+  return up + IMAGES[k];
 };
 const page = (title, w, inner) => `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>${title}</title>
@@ -23,7 +33,6 @@ const page = (title, w, inner) => `<!doctype html>
 <style>body{margin:0}</style></head><body>${inner}</body></html>`;
 
 const posts = make(img);
-const only = process.argv.slice(2);
 const jobs = [];
 for (const p of posts) {
   if (only.length && !only.includes(p.id)) continue;
@@ -31,13 +40,13 @@ for (const p of posts) {
   jobs.push({ file: `${p.id}.html`, w: p.w, h: p.h, out: `r4p-ig_${p.id.toLowerCase()}-${p.slug}_${p.w}x${p.h}.png`, scale: 1 });
 }
 // boards use the exported post PNGs as grid tiles
-const tile = (p) => `../../export/r4p-ig_${p.id.toLowerCase()}-${p.slug}_${p.w}x${p.h}.png`;
+const tile = (p) => `${up}../export/${sub ? sub + '/' : ''}r4p-ig_${p.id.toLowerCase()}-${p.slug}_${p.w}x${p.h}.png`;
 const tileImg = (p, w, h) => `<img src="${tile(p)}" alt="${p.title}" style="display: block; width: ${w}px; height: ${h}px; object-fit: cover; object-position: center">`;
 if (!only.length || only.includes('boards')) {
-  const g = boards.profile(img, posts, tileImg);
+  const g = boards.profile(img, posts, tileImg, clean ? { highlights: set.HIGHLIGHTS } : {});
   fs.writeFileSync(path.join(HTML, 'grid.html'), page('Right4Paws profile grid', g.w, g.html));
   jobs.push({ file: 'grid.html', w: g.w, h: g.h, out: `r4p-ig_grid-profile-view_${g.w}x${g.h}.png`, scale: 2 });
-  const s = boards.style(img, posts);
+  const s = clean ? set.style(img, posts) : boards.style(img, posts);
   fs.writeFileSync(path.join(HTML, 'style.html'), page('Right4Paws grid aesthetic', s.w, s.html));
   jobs.push({ file: 'style.html', w: s.w, h: s.h, out: `r4p-ig_grid-aesthetic-style-tile_${s.w}x${s.h}.png`, scale: 1 });
 }

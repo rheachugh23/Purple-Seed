@@ -1,0 +1,130 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      font-family: "Inter", sans-serif;
+    }
+    #cd-bg {
+      position: absolute;
+      inset: 0;
+      width: 1920px;
+      height: 1080px;
+      object-fit: cover;
+    }
+    #cd-vig {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 60% 62% at 50% 50%, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.35) 60%, rgba(0, 0, 0, 0.82) 100%);
+    }
+    /* Gold film leader, centred */
+    #cd-leader {
+      position: absolute;
+      left: 960px;
+      top: 540px;
+      width: 0;
+      height: 0;
+    }
+    #cd-sweep {
+      position: absolute;
+      left: -270px;
+      top: -270px;
+      width: 540px;
+      height: 540px;
+      border-radius: 50%;
+      background: conic-gradient(
+        from 0deg,
+        rgba(245, 193, 66, 0) 0deg,
+        rgba(245, 193, 66, 0.06) 200deg,
+        rgba(245, 193, 66, 0.2) 330deg,
+        rgba(255, 224, 122, 0.42) 359deg,
+        rgba(245, 193, 66, 0) 360deg
+      );
+    }
+    #cd-rings {
+      position: absolute;
+      left: -340px;
+      top: -340px;
+      width: 680px;
+      height: 680px;
+      overflow: visible;
+    }
+    .cd-num {
+      position: absolute;
+      left: -400px;
+      top: -200px;
+      width: 800px;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 300px;
+      line-height: 1;
+      letter-spacing: -0.03em;
+      font-variant-numeric: tabular-nums;
+    }
+    .cd-num span {
+      display: inline-block;
+      background: linear-gradient(180deg, #ffe07a 0%, #f5c142 55%, #d8951a 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .cd-num {
+      filter: drop-shadow(0 0 30px rgba(245, 193, 66, 0.35));
+    }
+  </style>
+  <div id="root" data-composition-id="countdown" data-width="1920" data-height="1080">
+    <img id="cd-bg" class="clip" src="../assets/stills/countdown-bg.png" alt="" data-start="0" data-duration="2.44" />
+    <div id="cd-vig" class="clip" data-start="0" data-duration="2.44"></div>
+    <div id="cd-leader" class="clip" data-start="0" data-duration="2.44">
+      <div id="cd-sweep"></div>
+      <svg id="cd-rings" viewBox="-340 -340 680 680" xmlns="http://www.w3.org/2000/svg">
+        <g fill="none" stroke="#f5c142">
+          <circle id="cd-r1" r="310" stroke-width="4" />
+          <circle id="cd-r2" r="270" stroke-width="2" stroke-opacity="0.7" />
+          <line id="cd-h" x1="-330" y1="0" x2="330" y2="0" stroke-width="2" stroke-opacity="0.55" />
+          <line id="cd-v" x1="0" y1="-330" x2="0" y2="330" stroke-width="2" stroke-opacity="0.55" />
+        </g>
+      </svg>
+      <div id="cd-10" class="cd-num"><span>10</span></div>
+      <div id="cd-9" class="cd-num"><span>9</span></div>
+      <div id="cd-8" class="cd-num"><span>8</span></div>
+    </div>
+  </div>
+  <script>
+    // Local 0 = film 25.32. Numerals land on the VO: "10" 25.52, "9" 26.24, "8" 26.96. Zoom-through into the whip at 27.76.
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#cd-bg", { opacity: 0, scale: 1.04 }, { opacity: 1, scale: 1.04, duration: 0.16, ease: "power1.out" }, 0);
+    tl.fromTo("#cd-vig", { opacity: 0 }, { opacity: 1, duration: 0.16, ease: "power1.out" }, 0);
+
+    // Ring draws on
+    const C1 = 2 * Math.PI * 310;
+    const C2 = 2 * Math.PI * 270;
+    tl.fromTo("#cd-r1", { strokeDasharray: C1, strokeDashoffset: C1 }, { strokeDashoffset: 0, duration: 0.25, ease: "power2.out" }, 0.02);
+    tl.fromTo("#cd-r2", { strokeDasharray: C2, strokeDashoffset: -C2 }, { strokeDashoffset: 0, duration: 0.25, ease: "power2.out" }, 0.04);
+    tl.fromTo(["#cd-h", "#cd-v"], { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "none" }, 0.12);
+
+    // Leader sweep: one turn per number
+    tl.fromTo("#cd-sweep", { rotation: 0, opacity: 0 }, { rotation: 1080, opacity: 1, duration: 2.16, ease: "none" }, 0.18);
+
+    // Numerals: punch in, hard swap
+    const num = (sel, at, until) => {
+      tl.fromTo(sel, { opacity: 0, scale: 1.25, filter: "blur(10px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.16, ease: "power3.out" }, at);
+      if (until !== null) tl.set(sel, { opacity: 0 }, until);
+    };
+    num("#cd-10", 0.18, 0.9);
+    num("#cd-9", 0.9, 1.62);
+    num("#cd-8", 1.62, null);
+
+    // Zoom-through into the whip
+    tl.to("#cd-leader", { scale: 4, opacity: 0, duration: 0.38, ease: "power3.in" }, 2.06);
+    tl.to("#cd-bg", { scale: 1.2, duration: 0.38, ease: "power3.in" }, 2.06);
+
+    window.__timelines["countdown"] = tl;
+  </script>
+</template>

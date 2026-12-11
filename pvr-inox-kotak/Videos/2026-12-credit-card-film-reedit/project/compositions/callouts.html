@@ -1,0 +1,125 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    /* Everything sits inside the glowing card outline of the first cut (x 536-1384, y 286-796) */
+    .co-wrap {
+      position: absolute;
+      inset: 0;
+    }
+    .co {
+      position: absolute;
+      left: 580px;
+      top: 330px;
+      width: 760px;
+      height: 422px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      font-family: "Inter", sans-serif;
+    }
+    .kick {
+      font-weight: 700;
+      font-size: 34px;
+      letter-spacing: 0.22em;
+      color: #f5c142;
+      margin-bottom: 14px;
+      text-shadow: 0 0 18px rgba(245, 193, 66, 0.35);
+    }
+    .hero {
+      font-weight: 900;
+      font-size: 128px;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      text-shadow: 0 0 28px rgba(255, 226, 160, 0.35);
+      white-space: nowrap;
+    }
+    .hero .w {
+      display: inline-block;
+    }
+    .gold {
+      color: #f5c142;
+    }
+    .green {
+      color: #43d36b;
+    }
+    #co-bill .kick {
+      font-size: 30px;
+      letter-spacing: 0.14em;
+      white-space: nowrap;
+    }
+    #co-bill .hero {
+      font-size: 150px;
+      font-variant-numeric: tabular-nums;
+    }
+  </style>
+  <div id="root" data-composition-id="callouts" data-width="1920" data-height="1080">
+    <div id="co-hey" class="co-wrap clip" data-start="1.0" data-duration="0.8">
+      <div class="co">
+      <div class="hero"><span class="w">HEY,</span> <span class="w gold">YOU!</span></div></div>
+    </div>
+    <div id="co-recliner" class="co-wrap clip" data-start="1.8" data-duration="1.96">
+      <div class="co">
+      <div class="kick">YES, YOU ON THE</div>
+      <div class="hero"><span class="w">RECLINER</span></div></div>
+    </div>
+    <div id="co-seat" class="co-wrap clip" data-start="3.8" data-duration="1.56">
+      <div class="co">
+      <div class="kick">YOU ON</div>
+      <div class="hero"><span class="w">SEAT</span> <span class="w gold">15</span></div></div>
+    </div>
+    <div id="co-shirt" class="co-wrap clip" data-start="5.4" data-duration="1.56">
+      <div class="co">
+      <div class="kick">AND YOU IN THE</div>
+      <div class="hero" style="font-size: 112px"><span class="w green">GREEN</span> <span class="w">SHIRT</span></div></div>
+    </div>
+    <div id="co-bill" class="co-wrap clip" data-start="7.0" data-duration="2.2">
+      <div class="co">
+      <div class="kick">CALCULATING THAT SNACK BILL?</div>
+      <div class="hero"><span id="co-bill-num" class="w">₹0</span></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Each callout lands on its VO word: blur in fast, hold dead still, blur out just before the next.
+    const inn = (sel, at, stagger = 0.07) =>
+      tl.fromTo(sel, { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power4.out", stagger }, at);
+    const out = (sel, at) =>
+      tl.to(sel, { opacity: 0, filter: "blur(8px)", duration: 0.14, ease: "power2.in" }, at);
+
+    // "Hey, you!" (VO 1.04) as the flash clears
+    inn("#co-hey .w", 1.04, 0.1);
+    out("#co-hey .hero", 1.62);
+    // "Yes, you on the recliner" (1.84 / 2.96)
+    inn("#co-recliner .kick", 1.84);
+    inn("#co-recliner .w", 2.94);
+    out("#co-recliner > *", 3.6);
+    // "you on seat 15" (3.84 / 4.32 / 4.64)
+    inn("#co-seat .kick", 3.84);
+    inn("#co-seat .w", 4.3, 0.32);
+    out("#co-seat > *", 5.2);
+    // "and you in the green shirt" (5.44 / 6.08 / 6.40)
+    inn("#co-shirt .kick", 5.44);
+    inn("#co-shirt .w", 6.06, 0.32);
+    out("#co-shirt > *", 6.8);
+    // "already calculating that snack bill?" (7.04 ...) : the bill runs up like a calculator until the cut
+    inn("#co-bill .kick", 7.04);
+    inn("#co-bill .w", 7.1);
+    const num = document.getElementById("co-bill-num");
+    const bill = { v: 0 };
+    const fmt = (v) => "₹" + Math.round(v).toLocaleString("en-IN");
+    tl.fromTo(
+      bill,
+      { v: 0 },
+      { v: 1480, duration: 1.9, ease: "steps(8)", onUpdate: () => { num.textContent = fmt(bill.v); } },
+      7.15,
+    );
+    window.__timelines["callouts"] = tl;
+  </script>
+</template>

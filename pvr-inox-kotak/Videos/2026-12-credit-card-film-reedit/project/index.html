@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>PVR INOX Kotak Credit Card · re-edit v1</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      :root {
+        --gold-hi: #ffe07a;
+        --gold: #f5c142;
+        --gold-lo: #d8951a;
+        --ink: #ffffff;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #000;
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        font-family: "Inter", sans-serif;
+      }
+      #cam {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        overflow: hidden;
+      }
+      #cam video {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1920px;
+        height: 1080px;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+  <body>
+    <!--
+      PVR INOX Kotak Credit Card film, re-edit of the 11.12.2026 first cut (34.16 s, 25 fps).
+      Picture: the first cut's own shots, upscaled 2x and re-timed (assets/footage, cut by ../tools/cut_footage.sh):
+        a-intro   S 0.00-9.20  1x      glowing card outline; the callouts sit inside it
+        b-reveal  S 9.20-12.80 1x      cloche reveal; the music drops at 10.80 as the card appears
+        c-food    S 12.80-24.60 1.5x   card > popcorn > samosa > nachos > cola, each landing on a beat
+        d-return  S 24.60-25.80 1x     back to the card, cloche lifts away
+        e-hold    S 25.80-27.68 0.55x  clean card hero under "unlimited free movie tickets"
+        countdown (graphic)            film-leader 10-9-8 on the VO, zooms through into the first cut's whip
+        f-tail    S 27.76-end  1x      whip, auditorium + confetti, fly-through, the first cut's end card (untouched)
+      Sound: the first cut's VO, separated from its old bed (assets/audio/vo.wav); a new ElevenLabs score arranged to
+      the cut (assets/audio/music.wav, see ../audio/MUSIC.md); effects on their on-screen causes (assets/sfx).
+    -->
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="34.16"
+      data-fps="25"
+      data-width="1920"
+      data-height="1080"
+    >
+      <div id="cam">
+        <video id="v-intro" class="clip" src="assets/footage/a-intro.mp4" muted playsinline data-start="0" data-duration="9.2" data-track-index="0"></video>
+        <video id="v-reveal" class="clip" src="assets/footage/b-reveal.mp4" muted playsinline data-start="9.2" data-duration="3.6" data-track-index="0"></video>
+        <video id="v-food" class="clip" src="assets/footage/c-food.mp4" muted playsinline data-start="12.8" data-duration="7.88" data-track-index="0"></video>
+        <video id="v-return" class="clip" src="assets/footage/d-return.mp4" muted playsinline data-start="20.68" data-duration="1.2" data-track-index="0"></video>
+        <video id="v-hold" class="clip" src="assets/footage/e-hold.mp4" muted playsinline data-start="21.88" data-duration="3.44" data-track-index="0"></video>
+        <video id="v-tail" class="clip" src="assets/footage/f-tail.mp4" muted playsinline data-start="27.76" data-duration="6.4" data-track-index="0"></video>
+      </div>
+
+      <div id="callouts" data-composition-id="callouts" data-composition-src="compositions/callouts.html" data-start="0" data-duration="9.2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 5"></div>
+      <div id="offers" data-composition-id="offers" data-composition-src="compositions/offers.html" data-start="11.2" data-duration="14.12" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 5"></div>
+      <div id="countdown" data-composition-id="countdown" data-composition-src="compositions/countdown.html" data-start="25.32" data-duration="2.44" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 6"></div>
+
+      <!-- Voice: the first cut's VO, as recorded, with its old music removed -->
+      <audio id="vo" class="clip" src="assets/audio/vo.wav" data-start="0" data-duration="34.16" data-volume="1.1" data-track-index="10"
+        data-fx-chain="{&quot;version&quot;:1,&quot;nodes&quot;:[{&quot;type&quot;:&quot;highpass&quot;,&quot;id&quot;:&quot;vo-hp&quot;,&quot;label&quot;:&quot;Remove rumble&quot;,&quot;params&quot;:{&quot;frequency&quot;:80}}]}"></audio>
+      <!-- Music: tense build, stop on "Stop calculating!", drop on the reveal, breakdown under 10-9-8, burst on the auditorium -->
+      <audio id="music" class="clip" src="assets/audio/music.wav" data-start="0" data-duration="34.16" data-volume="1.1" data-track-index="11"></audio>
+
+      <!-- Effects: each one on its cause. Levels set so the VO stays 5-9 LU above everything under it (the effect files are -6 to -17 LUFS raw) -->
+      <audio id="sfx-burst" class="clip" src="assets/sfx/light-burst.wav" data-start="0.45" data-duration="2" data-volume="0.55" data-track-index="12"></audio>
+      <audio id="sfx-calc" class="clip" src="assets/sfx/calculator.wav" data-start="7.2" data-duration="1.96" data-volume="0.935" data-fade-out="0.15" data-track-index="12"></audio>
+      <audio id="sfx-cloche" class="clip" src="assets/sfx/cloche-lift.wav" data-start="9.85" data-duration="1.6" data-volume="0.22" data-track-index="12"></audio>
+      <audio id="sfx-sweep-1" class="clip" src="assets/sfx/gold-sweep.wav" data-start="13.08" data-duration="1.36" data-volume="0.209" data-track-index="12"></audio>
+      <audio id="sfx-popcorn" class="clip" src="assets/sfx/popcorn.wav" data-start="13.8" data-duration="1.2" data-volume="0.462" data-track-index="13"></audio>
+      <audio id="sfx-sweep-2" class="clip" src="assets/sfx/gold-sweep-up.wav" data-start="14.74" data-duration="1.05" data-volume="0.242" data-track-index="12"></audio>
+      <audio id="sfx-sweep-3" class="clip" src="assets/sfx/gold-sweep-down.wav" data-start="16.54" data-duration="1.4" data-volume="0.198" data-track-index="12"></audio>
+      <audio id="sfx-sweep-4" class="clip" src="assets/sfx/gold-sweep.wav" data-start="18.14" data-duration="0.8" data-volume="0.209" data-fade-out="0.12" data-track-index="12"></audio>
+      <audio id="sfx-ice" class="clip" src="assets/sfx/ice-fizz.wav" data-start="18.95" data-duration="2" data-volume="0.297" data-track-index="13"></audio>
+      <audio id="sfx-sweep-5" class="clip" src="assets/sfx/gold-sweep-up.wav" data-start="19.96" data-duration="1.05" data-volume="0.242" data-track-index="12"></audio>
+      <audio id="sfx-cloche-away" class="clip" src="assets/sfx/whoosh-up.wav" data-start="20.75" data-duration="1.2" data-volume="0.33" data-track-index="14"></audio>
+      <audio id="sfx-projector" class="clip" src="assets/sfx/projector.wav" data-start="25.32" data-duration="2.3" data-volume="0.396" data-fade-in="0.08" data-fade-out="0.35" data-track-index="12"></audio>
+      <audio id="sfx-riser" class="clip" src="assets/sfx/riser.wav" data-start="26.86" data-duration="0.95" data-volume="0.33" data-fade-out="0.05" data-track-index="13"></audio>
+      <audio id="sfx-confetti" class="clip" src="assets/sfx/confetti.wav" data-start="27.45" data-duration="1.6" data-volume="0.176" data-fade-out="0.4" data-track-index="14"></audio>
+      <audio id="sfx-flythrough" class="clip" src="assets/sfx/whoosh-through.wav" data-start="30.22" data-duration="1" data-volume="0.22" data-track-index="12"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

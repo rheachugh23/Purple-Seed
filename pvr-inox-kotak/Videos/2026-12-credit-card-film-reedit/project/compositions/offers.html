@@ -1,0 +1,131 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      font-family: "Inter", sans-serif;
+    }
+    /* Low dark band so the supers read over bright food; it never reaches the hero object in the centre */
+    #of-scrim {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 360px;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.45) 45%, rgba(0, 0, 0, 0) 100%);
+    }
+    .of-wrap {
+      position: absolute;
+      inset: 0;
+    }
+    /* Two-line lockup, bottom centre, clear of the card (its bottom edge is y 825) and inside graphics-safe (y 1026) */
+    .of {
+      position: absolute;
+      left: 160px;
+      right: 160px;
+      bottom: 70px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .l1 {
+      font-weight: 900;
+      font-size: 76px;
+      line-height: 1;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.55));
+    }
+    .l1 .w {
+      display: inline-block;
+      margin: 0 0.12em;
+      background: linear-gradient(180deg, #ffe07a 0%, #f5c142 55%, #d8951a 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .l1 .ast {
+      font-size: 0.5em;
+      vertical-align: 0.8em;
+      margin-left: 0.04em;
+    }
+    .l2 {
+      margin-top: 16px;
+      font-weight: 700;
+      font-size: 40px;
+      line-height: 1.1;
+      letter-spacing: 0.01em;
+      color: #fff;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.7);
+      white-space: nowrap;
+    }
+  </style>
+  <div id="root" data-composition-id="offers" data-width="1920" data-height="1080">
+    <div id="of-scrim" class="clip" data-start="0" data-duration="14.12"></div>
+
+    <!-- "Save a flat 20% on food and beverages" -->
+    <div id="of-fnb" class="of-wrap clip" data-start="0.5" data-duration="5.9">
+      <div class="of">
+        <div class="l1"><span class="w">FLAT</span><span class="w">20% OFF<span class="ast">*</span></span></div>
+        <div class="l2">on food &amp; beverages</div>
+      </div>
+    </div>
+
+    <!-- "Buy One Get One free on LUX and Insignia tickets" -->
+    <div id="of-bogo" class="of-wrap clip" data-start="7.6" data-duration="3.4">
+      <div class="of">
+        <div class="l1"><span class="w">BUY 1</span><span class="w">GET 1<span class="ast">*</span></span></div>
+        <div class="l2">on LUX &amp; Insignia tickets</div>
+      </div>
+    </div>
+
+    <!-- "unlimited free movie tickets all year long" -->
+    <div id="of-free" class="of-wrap clip" data-start="11.1" data-duration="3.02">
+      <div class="of">
+        <div class="l1"><span class="w">UNLIMITED</span><span class="w">FREE</span><span class="w">MOVIE</span><span class="w">TICKETS<span class="ast">*</span></span></div>
+        <div class="l2">all year long</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Local time = film time - 11.2. Every word lands on the VO word that says it, one thing at a time.
+    const tl = gsap.timeline({ paused: true });
+    const word = (sel, at) =>
+      tl.fromTo(
+        sel,
+        { opacity: 0, y: 26, filter: "blur(8px)" },
+        { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power3.out" },
+        at,
+      );
+    const line2 = (sel, at) =>
+      tl.fromTo(sel, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out" }, at);
+    const out = (sel, at) => tl.to(sel, { opacity: 0, y: -10, duration: 0.18, ease: "power2.in" }, at);
+
+    tl.fromTo("#of-scrim", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power1.out" }, 0.4);
+
+    // FLAT (11.84) · 20% OFF* (12.16) · on food & beverages (13.12) · out 17.45
+    word("#of-fnb .w:nth-child(1)", 0.64);
+    word("#of-fnb .w:nth-child(2)", 0.96);
+    line2("#of-fnb .l2", 1.92);
+    out("#of-fnb .of", 6.22);
+
+    // BUY 1 (18.96) · GET 1* (19.52) · on LUX & Insignia tickets (20.40) · out 22.05
+    word("#of-bogo .w:nth-child(1)", 7.76);
+    word("#of-bogo .w:nth-child(2)", 8.32);
+    line2("#of-bogo .l2", 9.2);
+    out("#of-bogo .of", 10.82);
+
+    // UNLIMITED (22.48) · FREE (23.28) · MOVIE (23.52) · TICKETS* (23.84) · all year long (24.32) · out 25.25
+    word("#of-free .w:nth-child(1)", 11.28);
+    word("#of-free .w:nth-child(2)", 12.08);
+    word("#of-free .w:nth-child(3)", 12.32);
+    word("#of-free .w:nth-child(4)", 12.64);
+    line2("#of-free .l2", 13.12);
+    out("#of-free .of", 13.86);
+
+    tl.to("#of-scrim", { opacity: 0, duration: 0.2, ease: "power1.in" }, 13.9);
+    window.__timelines["offers"] = tl;
+  </script>
+</template>

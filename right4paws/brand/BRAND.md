@@ -57,9 +57,14 @@ Tertiary colours are tints of the secondaries. **On a secondary background, text
 
 The fonts are embedded in the PDF as subsets only, so they can't be reused. **Get the licensed font files from the client** and swap them in for the stand-ins. The book's signature headline device is **a solid line paired with an outline line** ("Who **we are**", "Brand **book**").
 
+The section openers (Typography, Graphics, Photography, Iconography, Colour Palette, Thank you) set display words in **Sofia Pro Black**, sentence case, Cherry Red on the pastel backdrops, playing with the pet in the frame. Their moves, worth reusing on social:
+- **Sparks:** small dash-and-dot marks in the secondary purple (white on blue or purple) where the pet's nose or ear meets a letter.
+- **Tilt or arc:** the word leans up towards the pet's gaze (Photography) or curves around the subject (Colour Palette).
+- **Toe for an o:** one toe shape in Cherry Red replaces an "o" (Iconography). This is the one place a toe is red and inside type; everywhere else toes stay white at 50%.
+
 ## Graphics
 
-- **Toe pattern** (`graphics/toes/`): each toe of the paw mnemonic is a separate shape (four toes and the pad, cut from the micro logo, never redrawn). Scale them, combine them and crop them off the edges to break up plain backgrounds. **Always white at 50% opacity**, never under text, always complementary.
+- **Toe pattern** (`graphics/toes/`): each toe of the paw mnemonic is a separate shape (four toes and the pad, cut from the micro logo, never redrawn). `toe-*_red.png` are the same shapes recoloured Cherry Red, only for the toe-for-an-o headline move. Scale them, combine them and crop them off the edges to break up plain backgrounds. **Always white at 50% opacity**, never under text, always complementary.
 - **Icons** (`icons/`): white glyphs in Cherry Red circles (or toe-shaped blobs). Reverse the colours when contrast needs it. Ten are cut from the book: bowl, DNA, tested 100, care, wellbeing, dog, paws, scale, quality, protection.
 
 ## Photography (`photos/` holds the book's images)

@@ -1,12 +1,13 @@
 // Writes the Design canvas files (project/canvas.json + one .dc.html per artboard)
 // from the same post definitions the PNG exports use. Images point at the canvas's
-// uploaded blobs (canvas-blobs.json). Two pages: v1 "Pastel studio, cherry pop" (P01-P12)
-// and v2 "Clean studio" (C01-C12), laid out the same way.
+// uploaded blobs (canvas-blobs.json). Three pages, laid out the same way: v1 "Pastel studio,
+// cherry pop" (P01-P12), v2 "Clean studio" (C01-C12) and v3 "Studio type" (T01-T12).
 // node build-canvas.js <outRoot>   -> <outRoot>/project/...
 const fs = require('fs');
 const path = require('path');
 const { FONT_LINK, make } = require('./posts');
 const clean = require('./posts-clean');
+const typeSet = require('./posts-type');
 const boards = require('./boards');
 const { blobs } = require('./canvas-blobs.json');
 
@@ -19,7 +20,7 @@ const img = (k) => {
   if (!blobs[k]) throw new Error('no blob for ' + k);
   return blobs[k];
 };
-const dc = (title, w, h, inner) => `<!doctype html>
+const dc = (title, w, h, inner, fontLink = FONT_LINK) => `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -29,7 +30,7 @@ const dc = (title, w, h, inner) => `<!doctype html>
 <body>
 <x-dc>
 <helmet>
-<link rel="stylesheet" href="${FONT_LINK.replace(/&/g, '&amp;')}">
+<link rel="stylesheet" href="${fontLink.replace(/&/g, '&amp;')}">
 <style>
 body{margin:0}
 </style>
@@ -60,10 +61,10 @@ const tile = (p, w, h) => {
 
 const boardsOut = {}, order = [], notes = {};
 // one page: profile grid + style tile on the left, the posts in grid order on the right
-function buildPage({ page, prefix, posts, grid, style, styleTitle, sticky }) {
-  for (const p of posts) write(`${p.id}.dc.html`, dc(`${p.id} ${p.title}`, p.w, p.h, p.html));
-  write(`${prefix}Main.dc.html`, dc('Profile grid view', grid.w, grid.h, grid.html));
-  write(`${prefix}Style.dc.html`, dc('Grid aesthetic style tile', style.w, style.h, style.html));
+function buildPage({ page, prefix, posts, grid, style, styleTitle, sticky, fontLink }) {
+  for (const p of posts) write(`${p.id}.dc.html`, dc(`${p.id} ${p.title}`, p.w, p.h, p.html, fontLink));
+  write(`${prefix}Main.dc.html`, dc('Profile grid view', grid.w, grid.h, grid.html, fontLink));
+  write(`${prefix}Style.dc.html`, dc('Grid aesthetic style tile', style.w, style.h, style.html, fontLink));
   boardsOut[`${prefix}Main.dc.html`] = { x: 0, y: 0, w: grid.w, h: grid.h, title: 'Profile grid view (3:4 crop)', page };
   boardsOut[`${prefix}Style.dc.html`] = { x: grid.w + 80, y: 0, w: style.w, h: style.h, title: styleTitle, page };
   const px = grid.w + 80 + style.w + 200;
@@ -99,12 +100,21 @@ buildPage({
   sticky: 'Samples for review. Degular is stood in by Figtree and Sofia Pro by Outfit (Google fonts). The founder Reel plates (C02, C07, C12) and the community photos (C04, C08) are AI stand-ins with hands only, no faces; swap in real footage and real #R4PFam photos. Series names, episode numbers and pet names now live in the captions (see the README). Poodle, Bernese and pack photos come from the brand book.',
 });
 
+// v3
+const v3 = typeSet.make(img);
+buildPage({
+  page: 'v3', prefix: 'Type', posts: v3, fontLink: typeSet.FONT_LINK,
+  grid: boards.profile(img, v3, tile, { highlights: typeSet.HIGHLIGHTS }), style: typeSet.style(img, v3),
+  styleTitle: 'Grid aesthetic: studio type',
+  sticky: 'Samples for review. Sofia Pro is stood in by Outfit and Degular by Figtree (Google fonts); with the licensed Sofia Pro the outline words can be plain stroked text. The founder Reel plates (T02, T07, T12) and the community photos (T04, T08) are AI stand-ins with hands only, no faces; swap in real footage and real #R4PFam photos. Series names, episode numbers and pet names live in the captions (see the README). Poodle, Bernese and pack photos come from the brand book.',
+});
+
 const index = {
   v: 3,
   createdOnFiles: { v: 1, at: new Date().toISOString().replace(/\.\d+Z$/, 'Z') },
   title: 'Right4Paws Instagram grid',
-  launch: { view: 'canvas', page: 'v2' },
-  pages: [{ id: 'v1', name: 'v1 Pastel studio, cherry pop' }, { id: 'v2', name: 'v2 Clean studio' }],
+  launch: { view: 'canvas', page: 'v3' },
+  pages: [{ id: 'v1', name: 'v1 Pastel studio, cherry pop' }, { id: 'v2', name: 'v2 Clean studio' }, { id: 'v3', name: 'v3 Studio type' }],
   boards: boardsOut,
   order,
   notes,

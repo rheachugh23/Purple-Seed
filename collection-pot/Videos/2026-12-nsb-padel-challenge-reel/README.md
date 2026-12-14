@@ -6,17 +6,20 @@
 | **Source** | `source-pot-page.md` (the Pot page's title and description, verbatim): https://app.collectionpot.com/pot/3587314 |
 | **Event** | 8:30pm Thu 17 Dec → 8:30am Fri 18 Dec 2026, Padel Power, Northampton. 18 Year 13 students, 14 charities, part of NSB Charity Week. |
 | **Channel** | Instagram Reel, ideally a Collab post with the team's or the school's account. Post by Wed 16 Dec. |
-| **Format** | 1080×1920, 30 fps, about 20 s, music and SFX, no VO |
-| **Territory** | To pick: A is 5. Cultural moments, B is 4. Post brown envelope era, C is 2. Gifting is better when done together |
-| **Status** | Step 1: three storylines (`STORYLINES.md`), waiting for a pick |
+| **Format** | 1080×1920, 30 fps, about 29 s, VO, music and SFX |
+| **Territory** | 5. Cultural moments (the padel boom) |
+| **Campaign line** | They play all night. You chip in. |
+| **Status** | Step 1: script v1 (`SCRIPT.md`, storyline A, "Then straight to school"), waiting for the go |
 
 ## Files
 - `source-pot-page.md`: the brief, from the Pot page, plus the facts the film may use
-- `STORYLINES.md`: the mood card and the three storylines, each as a draft four-column script
+- `STORYLINES.md`: the mood card and the three storylines, each as a draft four-column script (A was picked)
+- `SCRIPT.md`: script v1, with the event's title card and the voiceover
 
 ## Open questions
 - Can the team send real clips (rackets, feet, the court, no faces) by Tue 15 Dec? If not, Higgsfield makes generic plates.
-- May we name the school (NSB) and the venue (Padel Power) on screen? Does Collection Pot want a "proud sponsor" credit?
+- The school's name is on screen (the event's title card). The venue is left for the caption. Does Collection Pot want a "proud sponsor" credit?
+- The VO on the ElevenLabs free plan isn't licensed for commercial posting: the client OK'd it for the advent Doors, and needs to OK it again here (or use a paid plan).
 - Is the court indoors? The dawn shot depends on it.
 - The live total and any target: the page loads them in the app, so they weren't read.
 

@@ -1,6 +1,6 @@
 # Storylines: NSB Year 13 overnight Padel Challenge (hype Reel)
 
-**Status:** three options, waiting for a pick (14 Dec 2026). A is recommended.
+**Status:** A ("Then straight to school") was picked on 14 Dec 2026, with the event's name on its own beat and a voiceover added. Its script is `SCRIPT.md`. B and C are kept here in case we switch.
 
 **Deadline:** play starts Thu 17 Dec at 8:30pm, so the Reel should post by Wed 16 Dec. To make that, the script needs a go on Mon 14, the storyboard on Tue 15, and the plates and build happen on Wed 16.
 

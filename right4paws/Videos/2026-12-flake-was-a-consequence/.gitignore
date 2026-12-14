@@ -5,3 +5,4 @@ work-*/
 *.tmp
 *.tmp.mp4
 .*.hf-transaction-*/
+__pycache__/

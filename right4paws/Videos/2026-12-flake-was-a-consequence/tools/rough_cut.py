@@ -41,7 +41,7 @@ SHOTS = [
     (286, 'M'),                                 # So, when we then went back to the stage...
     (317, 'Brand frame|the real flakes in their bowl'),  # and that is how we actually came up with the flakes.
     (328, 'C'),                                 # This story is actually quite unique...
-    (346, 'End card|More time for love. + logo'),  # during our mission to deliver the goodness of raw.
+    (346, 'End card|Raw made right. + logo'),  # during our mission to deliver the goodness of raw.
 ]
 
 def film_of_src(t):

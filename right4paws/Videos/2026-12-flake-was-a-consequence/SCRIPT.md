@@ -3,7 +3,7 @@
 **Status:** v2, 14 Dec 2026, waiting for the go and a decision on length.
 **Why v2:** v1 (62 s) sounded unnatural and incomplete (feedback, 14 Dec 2026). To fit a minute it spliced inside sentences ("We could make this into a regularised shape" was stitched from three places), dropped his connecting lines ("But the problem was", "So that got us thinking", "when we took customer feedback", "This story is quite unique"), ended a line on a rising comma ("irregular sized flakes,"), and cut every pause to 0.13 s. v2 keeps his sentences whole, cuts only between sentences, and shortens only pauses over 0.55 s (to 0.4 s).
 **Territory:** founder's story, the science of MFCD (product origin). Right4Paws has no territories on file yet.
-**Campaign line:** **More Time For Love** · *Keeping them younger for longer* on the end card. The logo carries the tagline **Raw Made Right**, which answers his last words, "the goodness of raw".
+**End line:** **Raw made right.**, the logo's own tagline, answers his last words, "the goodness of raw". (The campaign line, *More Time For Love*, is about longevity and doesn't fit a story about how the food is made; feedback, 14 Dec 2026.)
 **Format:** Instagram Reel, 1080×1920, 30 fps. Dhanu's sync sound is the voice (no recorded VO), with burned-in subtitles, a soft music bed and a few SFX.
 **Length:** the whole story, told naturally, runs **108 s**: 323 of his 355 words, with four cuts, all between sentences. See "Length" below for the two-part series that keeps each Reel under a minute.
 **Framings** (one locked-off camera, each crop framed on his head):
@@ -39,7 +39,7 @@
 | 85.5–94.9s | **M** | "So, when we then went back to the stage, and we actually made it in such a way that we could make this into a kind of regularised shape and form," | |
 | 94.9–98.0s | **Brand frame** on a Blue `#90D7EC` field, one big white toe (50%) cropping in, logo top-right. The headline lands, then the real flakes in their red bowl (the brand's photo) come down on "the flakes". | "and that is how we actually came up with the flakes." | **Made with the science of MFCD.** |
 | 98.0–104.1s | **C** | "This story is actually quite unique, because it came out of the challenges that we had to face," | |
-| 104.1–108.4s | **End card** on a Pink `#F8B7C9` field, white toes (50%) cropping in from the corners. The line lands in Cherry Red, then the full logo with its tagline top-right on "raw", then the handle. | "during our mission to deliver the goodness of raw." | **More time for love.** · logo (*Raw Made Right*) · @right4pawsofficial |
+| 104.1–108.4s | **End card** on a Pink `#F8B7C9` field, white toes (50%) cropping in from the corners. The line lands in Cherry Red on his word "raw", then the full logo top-right in its clear space, then the handle. | "during our mission to deliver the goodness of raw." | **Raw made right.** · logo · @right4pawsofficial |
 
 **What's cut** (four cuts, each between sentences):
 - "Even this was good for us at that stage, right?" It says "we were very happy" again.

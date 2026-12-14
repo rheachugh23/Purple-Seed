@@ -24,7 +24,7 @@
 
 ## Have (from the brand book and right4paws.com)
 
-The logo vectors, colours, type rules, toe pattern, the real flakes in their red bowl (website photo; cut out in the Zeus reel project), the campaign line (**More Time For Love**), the MFCD copy ("Made with the science of MFCD.") and the handle (@right4pawsofficial). See `../../brand/BRAND.md`.
+The logo vectors, colours, type rules, toe pattern, the real flakes in their red bowl (website photo; cut out in the Zeus reel project), the logo tagline (**Raw Made Right**, the end line here), the MFCD copy ("Made with the science of MFCD.") and the handle (@right4pawsofficial). See `../../brand/BRAND.md`.
 
 ## Needed before the storyboard
 

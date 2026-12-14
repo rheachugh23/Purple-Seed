@@ -1,0 +1,44 @@
+<template id="diet-template">
+  <style>
+    @font-face { font-family: "Degular Display"; src: url("assets/fonts/DegularDisplay-Bold.otf") format("opentype"); font-weight: 700; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-SemiBold.otf") format("opentype"); font-weight: 600; }
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    /* A yellow flood rises over the walk, then his line, the bowl and the pack land in that order. */
+    #bg { position: absolute; inset: 0; background: #FFCD67; }
+    .toe { position: absolute; opacity: 0; }
+    #toe-a-wrap { position: absolute; left: -250px; top: 1180px; width: 560px; transform: rotate(-28deg); }
+    #toe-b-wrap { position: absolute; left: 760px; top: 1350px; width: 600px; transform: rotate(22deg); }
+    .toe { position: relative; width: 100%; }
+    #logo { position: absolute; left: 648px; top: 318px; width: 240px; opacity: 0; }
+    #hl { position: absolute; left: 120px; top: 548px; width: 840px; font-family: "Degular Display", sans-serif; font-weight: 700; font-size: 100px; line-height: .95; color: #CF1E29; }
+    #hl span { display: inline-block; opacity: 0; }
+    #pack { position: absolute; left: 384px; top: 711px; width: 647px; height: 647px; opacity: 0; }
+    #bowl { position: absolute; left: 116px; top: 866px; width: 440px; height: 440px; border-radius: 50%; box-shadow: 0 22px 40px rgba(122,62,0,.28); opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="diet" data-width="1080" data-height="1920">
+    <div id="bg"></div>
+    <div id="toe-a-wrap" data-layout-allow-overflow><img id="toe-a" class="toe" src="assets/brand/toe-1.svg" alt=""></div>
+    <div id="toe-b-wrap" data-layout-allow-overflow><img id="toe-b" class="toe" src="assets/brand/toe-3.svg" alt=""></div>
+    <img id="logo" src="assets/brand/r4p-logo-full-red.svg" alt="Right4Paws, Raw Made Right">
+    <div id="hl"><span id="hl-1">And, of course,</span><br><span id="hl-2">a great diet,</span></div>
+    <img id="pack" src="assets/brand/pack-ultimate-diet-toy-small-adult.png" alt="Ultimate Diet, Toy and Small Adult pack">
+    <img id="bowl" src="assets/brand/food-bowl-cutout.png" alt="Right4Paws food in a red bowl, from the brand's photo">
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // Host starts at 51.70 s. His words: "and," 51.77, "of course," 52.01, "a great diet" 52.49-52.95.
+      tl.fromTo("#bg", { yPercent: 100 }, { yPercent: 0, duration: 0.34, ease: "power2.inOut" }, 0);
+      tl.fromTo(".toe", { opacity: 0 }, { opacity: 0.5, duration: 0.3, ease: "power1.out" }, 0.22);
+      tl.fromTo("#logo", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power1.out" }, 0.26);
+      tl.fromTo("#hl-1", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power2.out" }, 0.24);
+      tl.fromTo("#hl-2", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power2.out" }, 0.78);
+      // The bowl comes down onto the yellow from above the camera: it shrinks to size and touches at 1.25 s (52.95, set-down sound).
+      tl.fromTo("#bowl", { opacity: 0, scale: 1.35 }, { opacity: 1, scale: 1, duration: 0.32, ease: "power3.in" }, 0.93);
+      // Then the pack slides in from the right and settles upright.
+      tl.fromTo("#pack", { opacity: 0, x: 520, rotation: 8 }, { opacity: 1, x: 0, rotation: 0, duration: 0.6, ease: "expo.out" }, 1.42);
+      window.__timelines["diet"] = tl;
+    })();
+  </script>
+</template>

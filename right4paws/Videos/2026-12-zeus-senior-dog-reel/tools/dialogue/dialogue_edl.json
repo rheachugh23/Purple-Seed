@@ -1,0 +1,123 @@
+[
+ {
+  "id": "S1",
+  "clip": "0356",
+  "speech_in": 2.26,
+  "speech_out": 4.245,
+  "src_in": 2.16,
+  "src_out": 4.405,
+  "film_in": 0.0,
+  "film_out": 2.245,
+  "words": "Just like me, he's getting his greys."
+ },
+ {
+  "id": "S2",
+  "clip": "0354",
+  "speech_in": 6.705,
+  "speech_out": 8.085,
+  "src_in": 6.605,
+  "src_out": 8.245,
+  "film_in": 2.545,
+  "film_out": 4.185,
+  "words": "This guy is ten years old,"
+ },
+ {
+  "id": "S3",
+  "clip": "0354",
+  "speech_in": 9.135,
+  "speech_out": 14.35,
+  "src_in": 9.035,
+  "src_out": 14.51,
+  "film_in": 4.385,
+  "film_out": 9.86,
+  "words": "and even with ten years, he has his daily routine of play."
+ },
+ {
+  "id": "S4",
+  "clip": "0354",
+  "speech_in": 15.035,
+  "speech_out": 19.16,
+  "src_in": 14.935,
+  "src_out": 19.16,
+  "film_in": 10.21,
+  "film_out": 14.435,
+  "words": "He smells around the garden, which is actually very good for dogs, because it"
+ },
+ {
+  "id": "S5",
+  "clip": "0354",
+  "speech_in": 19.38,
+  "speech_out": 26.005,
+  "src_in": 19.38,
+  "src_out": 26.165,
+  "film_in": 14.435,
+  "film_out": 21.22,
+  "words": "brings out some of the innate characteristics of smelling, sniffing, running around free."
+ },
+ {
+  "id": "S6",
+  "clip": "0354",
+  "speech_in": 27.5,
+  "speech_out": 31.08,
+  "src_in": 27.4,
+  "src_out": 31.24,
+  "film_in": 21.62,
+  "film_out": 25.46,
+  "words": "He goes for his walks, and he has a great diet."
+ },
+ {
+  "id": "S7",
+  "clip": "0354",
+  "speech_in": 40.99,
+  "speech_out": 46.945,
+  "src_in": 40.89,
+  "src_out": 47.105,
+  "film_in": 25.91,
+  "film_out": 32.125,
+  "words": "But very often, even in a breed like the Dachshund, it's not so common that we get dogs that are ten years and above."
+ },
+ {
+  "id": "S8",
+  "clip": "0354",
+  "speech_in": 47.805,
+  "speech_out": 59.14,
+  "src_in": 47.705,
+  "src_out": 59.3,
+  "film_in": 32.475,
+  "film_out": 44.07,
+  "words": "But if you have a ten-year-old dog, don't just put him in the corner. Keep his lifestyle a little reduced than what he was perhaps earlier, or if he's walking for 40 minutes earlier, do for 20 minutes now."
+ },
+ {
+  "id": "S9",
+  "clip": "0354",
+  "speech_in": 59.635,
+  "speech_out": 59.89,
+  "src_in": 59.535,
+  "src_out": 59.89,
+  "film_in": 44.42,
+  "film_out": 44.775,
+  "words": "But"
+ },
+ {
+  "id": "S10",
+  "clip": "0354",
+  "speech_in": 60.865,
+  "speech_out": 61.68,
+  "src_in": 60.865,
+  "src_out": 61.84,
+  "film_in": 44.815,
+  "film_out": 45.79,
+  "words": "keep his senses"
+ },
+ {
+  "id": "S11",
+  "clip": "0354",
+  "speech_in": 63.915,
+  "speech_out": 78.82,
+  "src_in": 63.815,
+  "src_out": 78.98,
+  "film_in": 45.97,
+  "film_out": 61.135,
+  "words": "engaged, give him his playtime, and give him his exercise, and, of course, a great diet, because the idea is that we can keep him younger for longer, so they can have a lot more time for our love."
+ }
+]

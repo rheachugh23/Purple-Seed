@@ -1,0 +1,37 @@
+<template id="namecard-template">
+  <style>
+    @font-face { font-family: "Degular Display"; src: url("assets/fonts/DegularDisplay-Bold.otf") format("opentype"); font-weight: 700; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Medium.otf") format("opentype"); font-weight: 500; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-SemiBold.otf") format("opentype"); font-weight: 600; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Bold.otf") format("opentype"); font-weight: 700; }
+    #root { position: absolute; inset: 0; }
+    /* Beside Dhanu's face, on the window grille, clear of Zeus. */
+    #nc { position: absolute; left: 452px; top: 318px; width: 436px; padding: 26px 30px 28px; background: #FFFFFF; border-radius: 30px; opacity: 0; }
+    #nc-name { font-family: "Degular Display", sans-serif; font-weight: 700; font-size: 104px; line-height: .86; color: #CF1E29; }
+    #nc-role, #nc-cred { font-family: "Sofia Pro", sans-serif; font-weight: 600; font-size: 30px; line-height: 1.2; color: #CF1E29; margin-top: 14px; white-space: nowrap; }
+    #nc-cred { font-weight: 500; margin-top: 6px; }
+    #nc-paw { position: absolute; right: 26px; top: 26px; width: 54px; }
+  </style>
+  <div id="root" data-composition-id="namecard" data-width="1080" data-height="1920">
+    <div id="nc">
+      <img id="nc-paw" src="assets/brand/r4p-logo-micro-paw-red.svg" alt="Right4Paws paw">
+      <div id="nc-name" data-var-text="name">Dhanu</div>
+      <div id="nc-role" data-var-text="role">Co-founder, Right4Paws</div>
+      <div id="nc-cred" data-var-text="credential">Dog breeder for 30 years</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // The card slides in from the right edge, then its lines blur in one after another; it holds across the jump cut.
+      tl.fromTo("#nc", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.6, ease: "expo.out" }, 0.1);
+      tl.fromTo("#nc-name", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, 0.25);
+      tl.fromTo("#nc-paw", { opacity: 0, rotation: -25 }, { opacity: 1, rotation: 0, duration: 0.5, ease: "expo.out" }, 0.32);
+      tl.fromTo("#nc-role", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, 0.4);
+      tl.fromTo("#nc-cred", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, 0.48);
+      tl.to("#nc", { opacity: 0, x: 30, duration: 0.28, ease: "power2.in" }, 3.5);
+      window.__timelines["namecard"] = tl;
+    })();
+  </script>
+</template>

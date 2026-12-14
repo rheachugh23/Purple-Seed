@@ -20,11 +20,13 @@
 | `project/` | The HyperFrames project (after the storyboard go) |
 | `export/` | Final renders |
 
+## Have (from the brand book and right4paws.com)
+
+The logo vectors, colours, type rules, toe pattern, the current *Ultimate Diet – Toy & Small* packshot, the real food in a bowl, the campaign line (**More Time For Love**) and the handle (@right4pawsofficial). See `../../brand/BRAND.md`.
+
 ## Still needed from Right4Paws before the storyboard
 
-- Logo files (SVG or large PNG), brand colours and fonts, or the brand guidelines.
-- A packshot of the product to show with "a great diet". Which product? (e.g. a senior or small-breed formula)
-- Dhanu's name as it should appear on screen, and his title.
-- A campaign line or tagline if there is one (the end card proposes "Ten years young.").
-- Instagram handle or URL for the end card, if wanted.
-- Real photos or clips of the food in a bowl, if any (these would replace the Higgsfield plate).
+- **Font files:** Venice Blvd, Sofia Pro and Degular (OTF/TTF). The PDF only embeds subsets, which aren't licensed for reuse.
+- **Hi-res product photos:** the food in a bowl, and the Toy & Small pack. The website copies are 1200 px, and the bowl is ~380 px.
+- **Confirm the lower-third subline:** "Dog breeder for 30 years" (from the About page).
+- Real photos or clips of the food being served, if any.

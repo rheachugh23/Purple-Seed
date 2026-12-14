@@ -2,9 +2,9 @@
 
 **Brand:** Right4Paws (premium dog nutrition)
 **Channel:** Instagram Reels, 1080×1920, 30 fps
-**Length:** as short as possible without losing the story. Script v2 runs ~64 s (~51 s with the optional trims). v1 at 26 s lost the essence.
+**Length:** 64.7 s. As short as possible without losing the story (v1 at 26 s lost the essence); the optional trims in `SCRIPT.md` would take it to ~51 s.
 **Story:** Dhanu, co-founder, on caring for Zeus, a ten-year-old Dachshund.
-**Status:** script v2 approved (14 Dec 2026). Storyboard v1 posed and sent, waiting for the go (step 2 of 3). Nothing generated on Higgsfield yet.
+**Status:** delivered for review, 14 Dec 2026: `export/2026-12-zeus-senior-dog-reel_1080x1920.mp4`. Script v2 and storyboard v1 approved the same day. Higgsfield: one plate (52 credits) and the music bed (9.6 credits). Review notes: `project/REVIEW.md`.
 
 ## Files
 
@@ -15,10 +15,11 @@
 | `transcript/` | Word- and segment-level timings (JSON) for the build |
 | `STORYLINES.md` | The story Dhanu tells, round-1 feedback, and the v2 approach |
 | `SCRIPT.md` | Script v2 in the four-column format, with the cut list |
-| `higgsfield/PROMPTS.md` | The one planned plate, its quote and the generation log |
-| `footage/` | The five source clips (git-ignored; fetch them again from Drive) |
+| `higgsfield/PROMPTS.md` | The plate and the music bed: prompts, quotes and the generation log |
+| `tools/` | `shots.py` (shot list; cuts the footage proxies), `captions.py` (subtitle groups), `dialogue/` (Dhanu's audio cut list and rebuild) |
+| `footage/` | The five source clips (git-ignored; fetch them again from Drive). The project's per-shot proxies in `project/assets/footage/` are git-ignored too: rebuild them with `python3 tools/shots.py cut` |
 | `project/` | The HyperFrames project. `STORYBOARD.md` and `boards/storyboard-onepager.png` are the storyboard |
-| `export/` | Final renders |
+| `export/` | Final render |
 
 ## Have (from the brand book and right4paws.com)
 

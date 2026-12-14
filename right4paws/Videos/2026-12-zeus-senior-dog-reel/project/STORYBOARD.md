@@ -8,6 +8,8 @@ audience: Indian dog parents on Instagram, especially of senior and small breeds
 
 # Storyboard v1: "His greys" (Right4Paws)
 
+**Approved 14 Dec 2026 and built.** The film follows these frames; times moved by up to 0.4 s at the build (word-timed cut), and frame 8 is now the generated plate. The built timeline is `index.html`; the review is `REVIEW.md`.
+
 Poses SCRIPT.md v2 frame by frame, in the real fonts (Degular Display headlines, Sofia Pro subtitles and sublines), colours and brand files. Footage frames are stills of the real clips at the planned moments; frame 8 is a flat sketch of Higgsfield plate 1. One-pager: `boards/storyboard-onepager.png`.
 
 **Subtitles:** Dhanu's words in white Sofia Pro Bold on Cherry Red, 3–5 words at a time. They sit in one band over his shirt (y 690–880), which stays clear of his face and of Zeus on every sync shot. On the three close-ups (frames 1, 2, 18) they drop to the low band (y 1052–1240) so they never cover Zeus's eyes. Each frame shows one posed group; the build times every group from the word timings.

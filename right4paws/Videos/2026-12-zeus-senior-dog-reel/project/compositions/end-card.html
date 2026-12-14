@@ -1,30 +1,36 @@
 <template id="endcard-template">
   <style>
     @font-face { font-family: "Degular Display"; src: url("assets/fonts/DegularDisplay-Bold.otf") format("opentype"); font-weight: 700; }
-    @font-face { font-family: "Degular Display"; src: url("assets/fonts/DegularDisplay-Semibold.otf") format("opentype"); font-weight: 600; }
-    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Medium.otf") format("opentype"); font-weight: 500; }
     @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-SemiBold.otf") format("opentype"); font-weight: 600; }
-    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Bold.otf") format("opentype"); font-weight: 700; }
-    #root { position: absolute; inset: 0; overflow: hidden; background: #F8B7C9; }
-    .toe { position: absolute; opacity: .5; }
-    #toe-a { left: -230px; top: -120px; width: 560px; transform: rotate(32deg); }
-    #toe-b { left: 700px; top: 1300px; width: 620px; transform: rotate(-24deg); }
-    #logo { position: absolute; left: 628px; top: 318px; width: 260px; }
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #bg { position: absolute; inset: 0; background: #F8B7C9; }
+    #toe-a-wrap { position: absolute; left: -230px; top: -120px; width: 560px; transform: rotate(32deg); }
+    #toe-b-wrap { position: absolute; left: 700px; top: 1300px; width: 620px; transform: rotate(-24deg); }
+    .toe { position: relative; width: 100%; opacity: 0; }
+    #logo { position: absolute; left: 628px; top: 318px; width: 260px; opacity: 0; }
     #hl { position: absolute; left: 120px; top: 760px; width: 800px; font-family: "Degular Display", sans-serif; font-weight: 700; font-size: 168px; line-height: .9; color: #CF1E29; }
-    #handle { position: absolute; left: 124px; top: 1120px; font-family: "Sofia Pro", sans-serif; font-weight: 600; font-size: 42px; color: #CF1E29; }
+    #hl span { display: inline-block; opacity: 0; }
+    #handle { position: absolute; left: 124px; top: 1120px; font-family: "Sofia Pro", sans-serif; font-weight: 600; font-size: 42px; color: #CF1E29; opacity: 0; }
   </style>
   <div id="root" data-composition-id="endcard" data-width="1080" data-height="1920">
-    <img id="toe-a" class="toe" data-layout-allow-overflow src="assets/brand/toe-2.svg" alt="">
-    <img id="toe-b" class="toe" data-layout-allow-overflow src="assets/brand/toe-4.svg" alt="">
+    <div id="bg"></div>
+    <div id="toe-a-wrap" data-layout-allow-overflow><img class="toe" src="assets/brand/toe-2.svg" alt=""></div>
+    <div id="toe-b-wrap" data-layout-allow-overflow><img class="toe" src="assets/brand/toe-4.svg" alt=""></div>
     <img id="logo" src="assets/brand/r4p-logo-full-red.svg" alt="Right4Paws, Raw Made Right">
-    <div id="hl">More time<br>for love.</div>
-    <div id="handle">@right4pawsofficial</div>
+    <div id="hl" data-var-text="line"><span>More</span> <span>time</span><br><span>for</span> <span>love.</span></div>
+    <div id="handle" data-var-text="handle">@right4pawsofficial</div>
   </div>
   <script>
     (function () {
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      // Storyboard pose only: the line lands first, then the logo, then the handle.
+      // Host starts at 61.70 s, right after "more time for our love." A pink flood rises over Zeus,
+      // then the line word by word, then the logo, then the handle. Holds still to the end.
+      tl.fromTo("#bg", { yPercent: 100 }, { yPercent: 0, duration: 0.36, ease: "power2.inOut" }, 0);
+      tl.fromTo(".toe", { opacity: 0 }, { opacity: 0.5, duration: 0.35, ease: "power1.out" }, 0.25);
+      tl.fromTo("#hl span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power2.out", stagger: 0.1 }, 0.32);
+      tl.fromTo("#logo", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out" }, 0.7);
+      tl.fromTo("#handle", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power1.out" }, 0.95);
       window.__timelines["endcard"] = tl;
     })();
   </script>

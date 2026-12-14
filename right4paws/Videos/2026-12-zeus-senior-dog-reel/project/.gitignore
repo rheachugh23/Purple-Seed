@@ -3,3 +3,4 @@ renders/
 node_modules/
 # Snapshot stills and contact sheets: regenerate with `snapshot --at …` (37 MB of PNGs)
 boards/stills/
+render.log

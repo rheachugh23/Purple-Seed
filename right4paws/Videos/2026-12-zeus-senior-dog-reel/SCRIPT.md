@@ -1,6 +1,6 @@
 # Script: "His greys" (v2, the full story)
 
-**Status:** v2 approved, 14 Dec 2026. Storyboard v1 is in `project/STORYBOARD.md` (one-pager: `project/boards/storyboard-onepager.png`). Six shot picks changed while posing; see "Changes at the storyboard" below.
+**Status:** v2 approved, 14 Dec 2026. Storyboard v1 approved the same day (`project/STORYBOARD.md`, one-pager `project/boards/storyboard-onepager.png`). Built and rendered 14 Dec 2026: `export/2026-12-zeus-senior-dog-reel_1080x1920.mp4`, 64.7 s. Six shot picks changed while posing and the times moved a little at the build; see "Changes at the storyboard" and "Final cut" below.
 **Why v2:** v1 (26 s) lost the essence. It cut Dhanu's whole first half (Zeus's own routine at ten, why sniffing matters, and how rare ten-plus is), which is the proof behind his advice. v2 keeps every point he makes and drops only filler.
 **Territory:** senior-dog care, as founder's advice. Right4Paws has no territories on file yet.
 **Campaign line:** **More Time For Love** · *Keeping them younger for longer* (right4paws.com hero). Dhanu closes the talk on almost these exact words, so his last line hands over to the brand's line on the end card. The logo carries the tagline **Raw Made Right**.
@@ -62,7 +62,8 @@
 - **Subtitles:** white Sofia Pro Bold on Cherry Red, 3–5 words at a time. They run in one band over Dhanu's shirt, clear of his face and of Zeus on every sync shot, and drop low on the three close-ups so they never cover Zeus's eyes. On the 51.7 s brand frame his line is the headline.
 
 **What's left out of the talk, and why:**
-- "And" before "even with ten years"; a repeated "it" ("because it… it brings out"); "or" before "if he's walking"; "keep him nice" (an "um" and a 2 s pause sat next to it). These are filler and false starts; each splice is hidden under b-roll.
+- A repeated "it" ("because it… it brings out"), an "um", and "keep him nice" with the 2 s pause beside it. These are filler and false starts; each splice is hidden under b-roll.
+- **Kept at the build:** "and" before "even with ten years" and "or" before "if he's walking". Both run straight into the next word, so cutting them left a clipped syllable.
 - "…because even at ten years, which for a small breed should be, like, easy to achieve." It's a half-sentence that doesn't land. The next line ("not so common… ten years and above") makes the same point cleanly.
 - "working for 40 minutes" → **walking**. Both transcription models hear "working"; confirmed as walking, 14 Dec 2026. Subtitles must read "walking".
 
@@ -72,20 +73,18 @@
 - *Pauses:* tighten Dhanu's natural pauses under the cutaways. This saves ~2–3 s.
 - With all three, it runs ~51 s.
 
-**Cut list** (source in/out in seconds, measured on the audio; refine at the build):
+**Final cut** (the build, 14 Dec 2026). Dhanu's sync sound is cut word by word from the audio: each segment starts 0.1 s before its first word and ends 0.16 s after its last, room tone from the same verandah fills every gap, and the 0356 close-up is matched to the 0354 level. Re-transcribed after the cut: every word present, no "um", one "it". The cut list is `tools/dialogue/dialogue_edl.json` (rebuild with `tools/dialogue/build.sh`); the picture's shot list, with source times and crops, is `tools/shots.py`.
 
-| Row | Clip | In–out |
-|---|---|---|
-| 0.0 | `0356` | 2.21–3.08 |
-| 1.1 | `0356` | 2.94–4.34 |
-| 2.8 | `0354` | 6.66–8.24 |
-| 4.6 | `0354` | 9.25–14.44 |
-| 10.0 | `0354` | 14.99–19.16 + 19.31–26.07 |
-| 21.2 | `0354` | 27.05–31.54 |
-| 26.0 | `0354` | 40.95–47.04 |
-| 32.3 | `0354` | 47.76–51.70 |
-| 36.5 | `0354` | 51.71–55.53 |
-| 40.6 | `0354` | 55.60–59.24 |
-| 44.5 | `0354` | 59.59–59.90 + 60.70–61.84 + 63.87–64.74 |
-| 47.1 | `0354` | 64.98–71.60 |
-| 54.4 | `0354` | 71.65–78.86 |
+| Seg | Clip | Source in–out (s) | Film in–out (s) | Words |
+|---|---|---|---|---|
+| S1 | `0356` | 2.16–4.41 | 0.00–2.25 | Just like me, he's getting his greys. |
+| S2 | `0354` | 6.61–8.24 | 2.54–4.18 | This guy is ten years old, |
+| S3 | `0354` | 9.04–14.51 | 4.38–9.86 | and even with ten years, he has his daily routine of play. |
+| S4 | `0354` | 14.94–19.16 | 10.21–14.44 | He smells around the garden, which is actually very good for dogs, because it |
+| S5 | `0354` | 19.38–26.16 | 14.44–21.22 | brings out some of the innate characteristics of smelling, sniffing, running around free. |
+| S6 | `0354` | 27.40–31.24 | 21.62–25.46 | He goes for his walks, and he has a great diet. |
+| S7 | `0354` | 40.89–47.10 | 25.91–32.12 | But very often, even in a breed like the Dachshund, it's not so common that we get dogs that are ten years and above. |
+| S8 | `0354` | 47.70–59.30 | 32.48–44.07 | But if you have a ten-year-old dog, don't just put him in the corner. Keep his lifestyle a little reduced than what he was perhaps earlier, or if he's walking for 40 minutes earlier, do for 20 minutes now. |
+| S9 | `0354` | 59.53–59.89 | 44.42–44.77 | But |
+| S10 | `0354` | 60.87–61.84 | 44.81–45.79 | keep his senses |
+| S11 | `0354` | 63.81–78.98 | 45.97–61.13 | engaged, give him his playtime, and give him his exercise, and, of course, a great diet, because the idea is that we can keep him younger for longer, so they can have a lot more time for our love. |

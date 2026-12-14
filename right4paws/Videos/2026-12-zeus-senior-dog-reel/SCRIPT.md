@@ -73,7 +73,7 @@
 - *Pauses:* tighten Dhanu's natural pauses under the cutaways. This saves ~2–3 s.
 - With all three, it runs ~51 s.
 
-**Final cut** (the build, 14 Dec 2026). Dhanu's sync sound is cut word by word from the audio: each segment starts 0.1 s before its first word and ends 0.16 s after its last, room tone from the same verandah fills every gap, and the 0356 close-up is matched to the 0354 level. Re-transcribed after the cut: every word present, no "um", one "it". The cut list is `tools/dialogue/dialogue_edl.json` (rebuild with `tools/dialogue/build.sh`); the picture's shot list, with source times and crops, is `tools/shots.py`.
+**Final cut** (the build, 14 Dec 2026). Dhanu's sync sound is cut word by word from the audio: each segment starts 0.1 s before its first word and ends 0.16 s after its last, room tone from the same verandah fills every gap, and the 0356 close-up is matched to the 0354 level. Re-transcribed after the cut: every word present, no "um", one "it". **De-noised** (feedback, 14 Dec 2026: background disturbance): a 90 Hz high-pass for rumble, then RNNoise (ffmpeg `arnndn`, model `tools/dialogue/models/sh.rnnn`) for the hiss, rustle, birds and distant voices, with a 1.5 dB lift at 4.5 kHz to keep his consonants crisp. Between words the noise drops ~19 dB (−29 → −48 dB); the speech bands change by under 0.5 dB, and a local speech-recognition pass reads exactly the same words as before. The cut list is `tools/dialogue/dialogue_edl.json` (rebuild with `tools/dialogue/build.sh`); the picture's shot list, with source times and crops, is `tools/shots.py`.
 
 | Seg | Clip | Source in–out (s) | Film in–out (s) | Words |
 |---|---|---|---|---|

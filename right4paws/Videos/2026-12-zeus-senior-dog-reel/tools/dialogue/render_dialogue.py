@@ -1,7 +1,7 @@
-import numpy as np, soundfile as sf, json
+import numpy as np, soundfile as sf, json, sys
 import os
 HERE = os.path.dirname(os.path.abspath(__file__))
-W = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'build-audio')  # git-ignored work folder
+W = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, '..', '..', 'build-audio')  # git-ignored work folder (a_*.wav in, dialogue_raw.wav out)
 E = json.load(open(os.path.join(HERE, 'dialogue_edl.json')))  # the committed cut list
 SR = 48000
 src = {c: sf.read(f'{W}/a_{c}.wav', dtype='float32')[0] for c in ('0354', '0356')}

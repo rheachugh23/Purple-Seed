@@ -1,7 +1,7 @@
 """Shot list for the Zeus reel, and the proxy cutter.
 
 Each shot is cut from the 10-bit HEVC camera files in ../footage/ (git-ignored,
-Drive IDs in ../source-brief.md) to an 8-bit H.264 1080x1920 30 fps proxy in
+Drive IDs in ../source-brief.md) to an 8-bit H.264 1080x1920 60 fps proxy (60 so the sped-up cuts, which resample time, stay smooth) in
 ../project/assets/footage/ (git-ignored). Crops are taken from the 1728x3072
 source, so punch-ins keep full resolution.
 
@@ -14,6 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 FOOT = os.path.join(HERE, '..', 'footage')
 OUT = os.path.join(HERE, '..', 'project', 'assets', 'footage')
 HANDLE = 0.2
+FPS = 60
 SRC_W, SRC_H = 1728, 3072
 
 # id, film_in, film_out, clip, media_in, crop (x, y, w, h in source px) or None, note
@@ -50,10 +51,10 @@ def cut(shot):
     if crop:
         x, y, w, h = crop
         vf.append(f'crop={w}:{h}:{x}:{y}')
-    vf += ['scale=1080:1920:flags=lanczos', 'fps=30', 'format=yuv420p']
+    vf += ['scale=1080:1920:flags=lanczos', f'fps={FPS}', 'format=yuv420p']
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{mi - pre:.3f}',
                     '-i', os.path.join(FOOT, f'dji_{clip}.mp4'), '-t', f'{dur:.3f}',
-                    '-vf', ','.join(vf), '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-g', '30', '-keyint_min', '30',
+                    '-vf', ','.join(vf), '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-g', str(FPS), '-keyint_min', str(FPS),
                     '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709',
                     '-movflags', '+faststart', '-an', dst], check=True)
     return dst

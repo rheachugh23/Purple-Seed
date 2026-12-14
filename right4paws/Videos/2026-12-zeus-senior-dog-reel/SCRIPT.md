@@ -1,6 +1,6 @@
 # Script: "His greys" (v2, the full story)
 
-**Status:** v2 approved, 14 Dec 2026. Storyboard v1 approved the same day (`project/STORYBOARD.md`, one-pager `project/boards/storyboard-onepager.png`). Built and rendered 14 Dec 2026: `export/2026-12-zeus-senior-dog-reel_1080x1920.mp4`, 64.7 s. Six shot picks changed while posing and the times moved a little at the build; see "Changes at the storyboard" and "Final cut" below.
+**Status:** v2 approved, 14 Dec 2026. Storyboard v1 approved the same day (`project/STORYBOARD.md`, one-pager `project/boards/storyboard-onepager.png`). Built and rendered 14 Dec 2026 (64.7 s at normal speed). **Final:** the 1.1× cut, 58.8 s (`export/2026-12-zeus-senior-dog-reel_1080x1920_1.1x.mp4`), chosen after build 2. Six shot picks changed while posing and the times moved a little at the build; see "Changes at the storyboard" and "Final cut" below.
 **Why v2:** v1 (26 s) lost the essence. It cut Dhanu's whole first half (Zeus's own routine at ten, why sniffing matters, and how rare ten-plus is), which is the proof behind his advice. v2 keeps every point he makes and drops only filler.
 **Territory:** senior-dog care, as founder's advice. Right4Paws has no territories on file yet.
 **Campaign line:** **More Time For Love** · *Keeping them younger for longer* (right4paws.com hero). Dhanu closes the talk on almost these exact words, so his last line hands over to the brand's line on the end card. The logo carries the tagline **Raw Made Right**.

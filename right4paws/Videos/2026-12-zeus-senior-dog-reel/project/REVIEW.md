@@ -24,7 +24,7 @@
 
 - **How:** the film was rendered at 60 fps and retimed to 30 fps, taking the nearest frame. No blended frames, and no new repeats: the single repeats at 23.9–25.7 s (the 24 fps AI plate) and at 54.2 s are in the normal-speed file too.
 - **The voice** is stretched with ffmpeg `atempo` and the music and effects with Rubber Band, each back at its original level (`tools/speed_audio.py`). The pitch doesn't change. Rubber Band on the voice was dropped: it lost 1.3–2.9 dB and smeared syllables a little.
-- **Recommendation: 1.1×.** It reads as brisk but natural, and his clarity is unchanged. At 1.2× he's at the quick end of natural speech, the recognition slips triple, and the diet frame gets 2.1 s.
+- **Recommendation: 1.1×. Chosen, 14 Dec 2026: it's the final file.** It reads as brisk but natural, and his clarity is unchanged. At 1.2× he's at the quick end of natural speech, the recognition slips triple, and the diet frame gets 2.1 s.
 - **Not checked:** nobody has listened. Judge the pace by ear.
 
 ## Creative calls
@@ -51,7 +51,7 @@
 - **Mix:** simulated offline with `sim_mix.py`.
   - Whole film −15.9 LUFS, sample peak −1.9 dBFS.
   - The voice sits 11.1–17.0 dB above the music in every segment.
-- **Rendered file:** `export/2026-12-zeus-senior-dog-reel_1080x1920.mp4`.
+- **Rendered file:** `export/2026-12-zeus-senior-dog-reel_1080x1920.mp4` (build 1; replaced by the 1.1× final).
   - 1080×1920, 30 fps, 64.7 s, H.264 high, about 9.5 Mbps (77 MB), AAC 48 kHz stereo.
   - −16.0 LUFS, LRA 2.6, sample peak −2.1 dBFS.
   - Dhanu's voice sits 9.6–16.6 dB above the music and effects in every segment (render projected onto the voice stem). The end card sits at about −25 dB, with the music resolving.

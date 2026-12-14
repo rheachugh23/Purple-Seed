@@ -35,10 +35,6 @@
   tbody tr:last-child td:first-child { border-bottom-left-radius: 2.5mm; } tbody tr:last-child td:last-child { border-bottom-right-radius: 2.5mm; }
   td.t { white-space: nowrap; font-weight: 600; width: 22mm; }
   td.s { width: 98mm; } td.vo { width: 70mm; font-style: italic; } td.ost { font-weight: 600; }
-  .tag { display: inline-block; font-size: 7pt; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; padding: .4mm 1.6mm; border-radius: 1.2mm; margin-right: 1mm; vertical-align: .2mm; }
-  .tag.reuse { background: #EFEBE3; color: var(--black); }
-  .tag.ai { background: var(--black); color: var(--white); }
-  .tag.gfx { background: var(--gold); color: var(--black); }
   .bubble { display: inline-block; background: #E9E9EB; color: #000; border-radius: 3mm; padding: .3mm 2mm; margin: .6mm .6mm 0 0; font-weight: 500; }
   .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 9mm; margin-top: 8mm; position: relative; z-index: 2; }
   ul { list-style: none; } ul li { position: relative; padding-left: 4.5mm; margin-bottom: 1.8mm; }
@@ -86,13 +82,13 @@
   <table>
     <thead><tr><th>Timing</th><th>What happens on the screen</th><th>VO</th><th>On screen text</th></tr></thead>
     <tbody>
-      <tr><td class="t">0.0–2.5s</td><td class="s"><span class="tag reuse">Reused shot</span>The court at night. At turf level, a racket swings through.</td><td class="vo">This Thursday, 18 NSB students play padel all night.</td><td class="ost">18 players. 12 hours. One Pot.</td></tr>
-      <tr><td class="t">2.5–6.5s</td><td class="s"><span class="tag gfx">Graphic</span>Title card on Wedding White, divided by Gold and Black Pot shapes. "Proud partners of" lands, then the event's name.</td><td class="vo">And we're proud partners of NSB Year 13's 12-hour overnight Padel Challenge.</td><td class="ost">Proud partners of<br>NSB Year 13's 12 Hour overnight Padel Challenge</td></tr>
-      <tr><td class="t">6.5–10.0s</td><td class="s"><span class="tag ai">New AI shot</span>Courtside, two hands hold a phone showing the team's real Pot. The thumb pastes the Pot's link into a family group chat and taps send. The message lands.</td><td class="vo">They're collecting for 14 charities, with one Pot and one link.</td><td class="ost">One Pot. One link.</td></tr>
+      <tr><td class="t">0.0–2.5s</td><td class="s">The court at night. At turf level, a racket swings through.</td><td class="vo">This Thursday, 18 NSB students play padel all night.</td><td class="ost">18 players. 12 hours. One Pot.</td></tr>
+      <tr><td class="t">2.5–6.5s</td><td class="s">Title card on Wedding White, divided by Gold and Black Pot shapes. "Proud partners of" lands, then the event's name.</td><td class="vo">And we're proud partners of NSB Year 13's 12-hour overnight Padel Challenge.</td><td class="ost">Proud partners of<br>NSB Year 13's 12 Hour overnight Padel Challenge</td></tr>
+      <tr><td class="t">6.5–10.0s</td><td class="s">Courtside, two hands hold a phone showing the team's real Pot. The thumb pastes the Pot's link into a family group chat and taps send. The message lands.</td><td class="vo">They're collecting for 14 charities, with one Pot and one link.</td><td class="ost">One Pot. One link.</td></tr>
       <tr><td class="t">10.0–13.0s</td><td class="s">Same shot. Short replies land on the phone, one at a time.</td><td class="vo">Family and friends can chip in any time, with a tap.</td><td class="ost">On the phone:<br><span class="bubble">Chipped in 💛</span><span class="bubble">In.</span><span class="bubble">Done ✅</span></td></tr>
-      <tr><td class="t">13.0–15.5s</td><td class="s"><span class="tag reuse">Reused shot</span>The serve. Under a White clock shape, the racket meets the ball.</td><td class="vo">3am. Still playing.</td><td class="ost">3:00am<br>Still playing.</td></tr>
-      <tr><td class="t">15.5–18.5s</td><td class="s"><span class="tag gfx">Graphic</span>Wedding White, divided by a Gold Pot shape. The line lands and holds, echoing the opening line.</td><td class="vo">Eighteen players. Fourteen charities. One group gift.</td><td class="ost">18 players. 14 charities. One group gift.</td></tr>
-      <tr><td class="t">18.5–22.5s</td><td class="s"><span class="tag gfx">Graphic</span>End card: the line, then Chip with his megaphone (official render), then the logo and the button.</td><td class="vo">Group gifting? That's kind of our thing. Create a Pot, link in bio.</td><td class="ost">Group gifting is kind of our thing.<br>Collection Pot logo<br>Button: CREATE A POT</td></tr>
+      <tr><td class="t">13.0–15.5s</td><td class="s">The serve. Under a White clock shape, the racket meets the ball.</td><td class="vo">3am. Still playing.</td><td class="ost">3:00am<br>Still playing.</td></tr>
+      <tr><td class="t">15.5–18.5s</td><td class="s">Wedding White, divided by a Gold Pot shape. The line lands and holds, echoing the opening line.</td><td class="vo">Eighteen players. Fourteen charities. One group gift.</td><td class="ost">18 players. 14 charities. One group gift.</td></tr>
+      <tr><td class="t">18.5–22.5s</td><td class="s">End card: the line, then Chip with his megaphone (official render), then the logo and the button.</td><td class="vo">Group gifting? That's kind of our thing. Create a Pot, link in bio.</td><td class="ost">Group gifting is kind of our thing.<br>Collection Pot logo<br>Button: CREATE A POT</td></tr>
     </tbody>
   </table>
   <div class="foot">Prepared by Purple Seed for Collection Pot · Page 2 of 3</div>
@@ -109,7 +105,7 @@
     <div>
       <h2>How it's made</h2>
       <ul>
-        <li>Two shots are reused from the earlier padel cut (the court at night and the serve). One new AI-generated shot shows hands, a phone and the court only.</li>
+        <li>The live-action shots are AI-generated, and show hands, a phone and the court only.</li>
         <li>The phone screens are built from real Collection Pot app screens, never AI. Messages are in iMessage blue and grey, and the phone is held in both hands with the keyboard up.</li>
         <li>No faces and no names: the players are school students aged 17 to 18.</li>
         <li>Chip (an official 3D render), the logo and the Pot shape are used exactly as supplied. Headlines are Faro Display Lucky.</li>

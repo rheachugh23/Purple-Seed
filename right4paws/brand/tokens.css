@@ -1,0 +1,47 @@
+/* Right4Paws design tokens. Source: Brand Guidelines 2024 (pp.9, 21-23, 27-31, 35, 42).
+   Usage: <link rel="stylesheet" href="../../brand/tokens.css">
+
+   Fonts: the brand fonts (Venice Blvd, Degular, Neusa Next Std) are commercial and not in the repo yet.
+   Until the client sends licensed files, the stacks fall back to Fredoka (headings) and DM Sans (text),
+   both on Google Fonts, as used in the 2027 strategy deck:
+   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400..700&family=DM+Sans:wght@400..700&display=swap" rel="stylesheet"> */
+
+:root {
+  /* Primary */
+  --r4p-red: #CF1E29;      /* Cherry Red, Pantone 186 C */
+  --r4p-white: #FFFFFF;    /* Snow White */
+  --r4p-black: #000000;    /* logo use only */
+
+  /* Secondary pastels: text colour and backgrounds for brand comms (names are ours) */
+  --r4p-pink: #F8B7C9;
+  --r4p-yellow: #FFCD67;
+  --r4p-blue: #90D7EC;
+  --r4p-purple: #7670B3;
+  --r4p-green: #AFD46C;
+
+  /* Pack colours: packs only */
+  --r4p-pack-ultimate-diet: #EE3942;
+  --r4p-pack-energy-plus: #84589B;
+  --r4p-pack-nutri-mix: #F37021;
+  --r4p-pack-unnamed-pink: #C8689E;
+
+  /* Toe pattern: white at 50% opacity, always */
+  --r4p-pattern: rgba(255, 255, 255, 0.5);
+
+  /* Working colours from the 2027 strategy deck (not in the book) */
+  --r4p-ink: #2B2224;      /* headings and strong text on light backgrounds */
+  --r4p-body: #55484B;     /* body text */
+  --r4p-paper: #FFF9F6;    /* warm off-white page */
+  --r4p-blush: #FCE6EC;    /* light pink card */
+
+  /* Type */
+  --r4p-font-headline: "Venice Blvd", "Fredoka", Verdana, sans-serif;  /* Regular headlines, SemiBold subheads */
+  --r4p-font-social: "Degular", "Fredoka", Verdana, sans-serif;        /* social only, headlines and subheads, never body */
+  --r4p-font-body: "DM Sans", Arial, sans-serif;                        /* body: the book names no body font for comms */
+  --r4p-font-pack: "Neusa Next Std", Arial, sans-serif;                 /* packs only */
+}
+
+.r4p-headline { font-family: var(--r4p-font-headline); font-weight: 400; color: var(--r4p-red); }
+.r4p-subhead  { font-family: var(--r4p-font-headline); font-weight: 600; }
+.r4p-social   { font-family: var(--r4p-font-social); font-weight: 600; }
+.r4p-body     { font-family: var(--r4p-font-body); font-weight: 400; line-height: 1.4; color: var(--r4p-body); }

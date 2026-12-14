@@ -1,0 +1,81 @@
+{
+  "v": 5,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-12-10T14:47:23Z"
+  },
+  "lists": "css",
+  "format": {
+    "v": 1,
+    "shared": [
+      "project/deck.css"
+    ]
+  },
+  "title": "Right4Paws social strategy 2027",
+  "cover": "cover",
+  "order": [
+    "cover",
+    "numbers",
+    "worked",
+    "learned",
+    "gap",
+    "rules",
+    "craft",
+    "lineup",
+    "frts",
+    "frts-eps",
+    "stories",
+    "wfd",
+    "wikn",
+    "rbt",
+    "customers",
+    "product",
+    "week",
+    "calendar",
+    "trends",
+    "reach",
+    "measure",
+    "production",
+    "later",
+    "asks",
+    "next",
+    "thanks"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Where the account stands: five months in numbers, and why it hasn’t moved",
+      "start": "cover"
+    },
+    "s2": {
+      "description": "Our approach, six rules for every reel, and the 2027 line-up",
+      "start": "rules"
+    },
+    "s3": {
+      "description": "The four series, one by one",
+      "start": "frts"
+    },
+    "s4": {
+      "description": "Always-on content: customer posts and a home for the product",
+      "start": "customers"
+    },
+    "s5": {
+      "description": "Making it work: rhythm, moments and trends, reach, measurement and production",
+      "start": "week"
+    },
+    "s6": {
+      "description": "What we try next, what we need, and next steps",
+      "start": "later"
+    }
+  },
+  "faces": {
+    "fredoka": {
+      "family": "Fredoka",
+      "href": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400..700&display=swap"
+    },
+    "dm-sans": {
+      "family": "DM Sans",
+      "href": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..700&display=swap"
+    }
+  },
+  "designSystems": []
+}

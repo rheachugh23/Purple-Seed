@@ -9,12 +9,13 @@
 | **Format** | 1080×1920, 30 fps, 33.0 s, VO, music and SFX |
 | **Territory** | 5. Cultural moments (the padel boom) |
 | **Campaign line** | They play all night. You chip in. |
-| **Status** | **Final cut v1 turned down by the client (14 Dec 2026):** "Our messaging focus is to promote collection pot as a group gifting platform. This doesn't fit. This is more akin to gofundme style content." Three new storylines, padel as the backdrop and group gifting as the story, are in `STORYLINES-v2.md`, waiting for a pick. Cut v1 (`export/`) is kept for the record. Spent on v1: 290.36 Higgsfield credits and 1,106 ElevenLabs credits. |
+| **Status** | **Final cut v1 turned down by the client (14 Dec 2026):** "Our messaging focus is to promote collection pot as a group gifting platform. This doesn't fit. This is more akin to gofundme style content." Three new storylines followed (`STORYLINES-v2.md`). Rhea then set the direction: show Collection Pot as proud partners and how the tournament uses it, in the gifting-together territory. That script is `SCRIPT-partners.md` (v1, waiting for the go). Cut v1 (`export/`) is kept for the record. Spent on v1: 290.36 Higgsfield credits and 1,106 ElevenLabs credits. |
 
 ## Files
 - `source-pot-page.md`: the brief, from the Pot page, plus the facts the film may use
 - `STORYLINES.md`: the mood card and the three storylines, each as a draft four-column script (A was picked)
 - `STORYLINES-v2.md`: three group-gifting storylines with padel as the backdrop, written after the client turned down cut v1
+- `SCRIPT-partners.md`: the proud partners cut, "Everyone's in" (territory 2)
 - `SCRIPT.md`: script v2, as built (v1 was approved; the changes are listed under the table)
 - `CAPTION.md`: the caption, alt text, cover and posting notes
 - `higgsfield/`: the five plate takes and the music take, with `PROMPTS.md` (the prompts as sent, quotes and the generation log)

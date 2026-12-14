@@ -1,0 +1,31 @@
+<template id="walks-template">
+  <style>
+    @font-face { font-family: "Degular Display"; src: url("assets/fonts/DegularDisplay-Bold.otf") format("opentype"); font-weight: 700; }
+    @font-face { font-family: "Degular Display"; src: url("assets/fonts/DegularDisplay-Semibold.otf") format("opentype"); font-weight: 600; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Medium.otf") format("opentype"); font-weight: 500; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-SemiBold.otf") format("opentype"); font-weight: 600; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Bold.otf") format("opentype"); font-weight: 700; }
+    #root { position: absolute; inset: 0; }
+    #wk { position: absolute; left: 488px; top: 318px; width: 400px; padding: 26px 30px 24px; background: #FFFFFF; border-radius: 30px; }
+    #wk-label { font-family: "Sofia Pro", sans-serif; font-weight: 700; font-size: 28px; letter-spacing: .14em; color: #CF1E29; }
+    #wk-old { position: relative; display: inline-block; font-family: "Degular Display", sans-serif; font-weight: 700; font-size: 112px; line-height: 1; color: rgba(207,30,41,.38); margin-top: 8px; }
+    #wk-old::after { content: ""; position: absolute; left: -6px; right: -6px; top: 52%; height: 9px; border-radius: 5px; background: #CF1E29; transform: rotate(-12deg); }
+    #wk-old small, #wk-new small { font-size: .38em; font-weight: 600; margin-left: 10px; }
+    #wk-new { font-family: "Degular Display", sans-serif; font-weight: 700; font-size: 196px; line-height: .88; color: #CF1E29; }
+  </style>
+  <div id="root" data-composition-id="walks" data-width="1080" data-height="1920">
+    <div id="wk">
+      <div id="wk-label">WALKS</div>
+      <div id="wk-old">40<small>min</small></div>
+      <div id="wk-new">20<small>min</small></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // Storyboard pose only: posed after the count: 40 is struck through, 20 holds. At the build the 40 ticks down to 20 on '20 minutes'.
+      window.__timelines["walks"] = tl;
+    })();
+  </script>
+</template>

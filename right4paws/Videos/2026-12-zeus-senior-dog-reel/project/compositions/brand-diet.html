@@ -1,0 +1,33 @@
+<template id="diet-template">
+  <style>
+    @font-face { font-family: "Degular Display"; src: url("assets/fonts/DegularDisplay-Bold.otf") format("opentype"); font-weight: 700; }
+    @font-face { font-family: "Degular Display"; src: url("assets/fonts/DegularDisplay-Semibold.otf") format("opentype"); font-weight: 600; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Medium.otf") format("opentype"); font-weight: 500; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-SemiBold.otf") format("opentype"); font-weight: 600; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Bold.otf") format("opentype"); font-weight: 700; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #FFCD67; }
+    .toe { position: absolute; opacity: .5; }
+    #toe-a { left: -250px; top: 1180px; width: 560px; transform: rotate(-28deg); }
+    #toe-b { left: 760px; top: 1350px; width: 600px; transform: rotate(22deg); }
+    #logo { position: absolute; left: 648px; top: 318px; width: 240px; }
+    #hl { position: absolute; left: 120px; top: 548px; width: 840px; font-family: "Degular Display", sans-serif; font-weight: 700; font-size: 100px; line-height: .95; color: #CF1E29; }
+    #pack { position: absolute; left: 384px; top: 711px; width: 647px; height: 647px; }
+    #bowl { position: absolute; left: 116px; top: 866px; width: 440px; height: 440px; border-radius: 50%; box-shadow: 0 22px 40px rgba(122,62,0,.28); }
+  </style>
+  <div id="root" data-composition-id="diet" data-width="1080" data-height="1920">
+    <img id="toe-a" class="toe" data-layout-allow-overflow src="assets/brand/toe-1.svg" alt="">
+    <img id="toe-b" class="toe" data-layout-allow-overflow src="assets/brand/toe-3.svg" alt="">
+    <img id="logo" src="assets/brand/r4p-logo-full-red.svg" alt="Right4Paws, Raw Made Right">
+    <div id="hl">And, of course,<br>a great diet,</div>
+    <img id="pack" src="assets/brand/pack-ultimate-diet-toy-small-adult.png" alt="Ultimate Diet, Toy and Small Adult pack">
+    <img id="bowl" src="assets/brand/food-bowl-cutout.png" alt="Right4Paws food in a red bowl, from the brand's photo">
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // Storyboard pose only: his line is the headline here (it stands in for the subtitle). At the build the bowl lands, then the pack slides in.
+      window.__timelines["diet"] = tl;
+    })();
+  </script>
+</template>

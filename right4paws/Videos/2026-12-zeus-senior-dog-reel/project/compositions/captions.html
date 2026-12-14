@@ -1,0 +1,42 @@
+<template id="captions-template">
+  <style>
+    @font-face { font-family: "Degular Display"; src: url("assets/fonts/DegularDisplay-Bold.otf") format("opentype"); font-weight: 700; }
+    @font-face { font-family: "Degular Display"; src: url("assets/fonts/DegularDisplay-Semibold.otf") format("opentype"); font-weight: 600; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Medium.otf") format("opentype"); font-weight: 500; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-SemiBold.otf") format("opentype"); font-weight: 600; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Bold.otf") format("opentype"); font-weight: 700; }
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    /* One band for the whole film: over Dhanu's shirt, clear of his face and of Zeus (checked on every sync shot). */
+    .cap { position: absolute; left: 140px; top: 690px; width: 800px; height: 190px; display: flex; align-items: center; justify-content: center; text-align: center; }
+    .cap.low { top: 1052px; }
+    .cap span { font-family: "Sofia Pro", sans-serif; font-weight: 700; font-size: 58px; line-height: 1.32; color: #FFFFFF;
+      background: #CF1E29; padding: 2px 22px 6px; border-radius: 14px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div id="cap-01" class="clip cap low" data-start="0.0" data-duration="1.1" data-track-index="0"><span>Just like me,</span></div>
+    <div id="cap-02" class="clip cap low" data-start="1.1" data-duration="1.7" data-track-index="0"><span>he's getting his greys.</span></div>
+    <div id="cap-03" class="clip cap" data-start="2.8" data-duration="1.8" data-track-index="0"><span>ten years old.</span></div>
+    <div id="cap-04" class="clip cap" data-start="4.6" data-duration="5.4" data-track-index="0"><span>his daily routine of play.</span></div>
+    <div id="cap-05" class="clip cap" data-start="10.0" data-duration="4.2" data-track-index="0"><span>around the garden,</span></div>
+    <div id="cap-06" class="clip cap" data-start="14.2" data-duration="7.0" data-track-index="0"><span>running around free.</span></div>
+    <div id="cap-07" class="clip cap" data-start="21.2" data-duration="2.4" data-track-index="0"><span>He goes for his walks,</span></div>
+    <div id="cap-08" class="clip cap" data-start="23.6" data-duration="2.4" data-track-index="0"><span>and he has a great diet.</span></div>
+    <div id="cap-09" class="clip cap" data-start="26.0" data-duration="6.3" data-track-index="0"><span>ten years and above.</span></div>
+    <div id="cap-10" class="clip cap" data-start="32.3" data-duration="4.2" data-track-index="0"><span>in the corner.</span></div>
+    <div id="cap-11" class="clip cap" data-start="36.5" data-duration="4.1" data-track-index="0"><span>a little reduced</span></div>
+    <div id="cap-12" class="clip cap" data-start="40.6" data-duration="3.9" data-track-index="0"><span>do for 20 minutes now.</span></div>
+    <div id="cap-13" class="clip cap" data-start="44.5" data-duration="2.6" data-track-index="0"><span>keep his senses engaged,</span></div>
+    <div id="cap-14" class="clip cap" data-start="47.1" data-duration="1.6" data-track-index="0"><span>give him his playtime,</span></div>
+    <div id="cap-15" class="clip cap" data-start="48.7" data-duration="3.0" data-track-index="0"><span>and give him his exercise,</span></div>
+    <div id="cap-16" class="clip cap" data-start="54.4" data-duration="4.7" data-track-index="0"><span>younger for longer,</span></div>
+    <div id="cap-17" class="clip cap low" data-start="59.1" data-duration="2.8" data-track-index="0"><span>more time for our love.</span></div>
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // Storyboard pose only: one posed group per row; at the build, 3-5 word groups from transcript/dji_0354.words.json
+      window.__timelines["captions"] = tl;
+    })();
+  </script>
+</template>

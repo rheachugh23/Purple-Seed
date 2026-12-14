@@ -1,0 +1,31 @@
+<template id="endcard-template">
+  <style>
+    @font-face { font-family: "Degular Display"; src: url("assets/fonts/DegularDisplay-Bold.otf") format("opentype"); font-weight: 700; }
+    @font-face { font-family: "Degular Display"; src: url("assets/fonts/DegularDisplay-Semibold.otf") format("opentype"); font-weight: 600; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Medium.otf") format("opentype"); font-weight: 500; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-SemiBold.otf") format("opentype"); font-weight: 600; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Bold.otf") format("opentype"); font-weight: 700; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #F8B7C9; }
+    .toe { position: absolute; opacity: .5; }
+    #toe-a { left: -230px; top: -120px; width: 560px; transform: rotate(32deg); }
+    #toe-b { left: 700px; top: 1300px; width: 620px; transform: rotate(-24deg); }
+    #logo { position: absolute; left: 628px; top: 318px; width: 260px; }
+    #hl { position: absolute; left: 120px; top: 760px; width: 800px; font-family: "Degular Display", sans-serif; font-weight: 700; font-size: 168px; line-height: .9; color: #CF1E29; }
+    #handle { position: absolute; left: 124px; top: 1120px; font-family: "Sofia Pro", sans-serif; font-weight: 600; font-size: 42px; color: #CF1E29; }
+  </style>
+  <div id="root" data-composition-id="endcard" data-width="1080" data-height="1920">
+    <img id="toe-a" class="toe" data-layout-allow-overflow src="assets/brand/toe-2.svg" alt="">
+    <img id="toe-b" class="toe" data-layout-allow-overflow src="assets/brand/toe-4.svg" alt="">
+    <img id="logo" src="assets/brand/r4p-logo-full-red.svg" alt="Right4Paws, Raw Made Right">
+    <div id="hl">More time<br>for love.</div>
+    <div id="handle">@right4pawsofficial</div>
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // Storyboard pose only: the line lands first, then the logo, then the handle.
+      window.__timelines["endcard"] = tl;
+    })();
+  </script>
+</template>

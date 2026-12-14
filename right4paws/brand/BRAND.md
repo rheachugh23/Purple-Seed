@@ -79,7 +79,8 @@ Page numbers below are the PDF's.
 - **Family partner:** **Sofia Pro**. The book's own body copy is set in it.
 - **Secondary:** **Degular**, "to be used only for social media communications". It "should always be used as a headline or a subheading, never as body copy" (p.31).
 - **Pack font:** Neusa Next Std (packs only).
-- **Font files: not supplied.** The fonts are only embedded as subsets in the PDF, which isn't a licence to use them. Ask for the OTF/TTF files.
+- **Font files (14 Dec 2026):** the client supplied **Degular** (Degular and Degular Display, all weights) and **Sofia Pro** (all weights). They are in `fonts/`, which is git-ignored because this repo is public.
+- **Venice Blvd: not available.** Right4Paws doesn't have the files. It's a commercial font by Hoodzpah, sold at hoodzpahdesign.com and included with Adobe Fonts; there is no free source. Until it's licensed, social work uses **Degular Display** for headlines and names (allowed for social media by p.31) and **Sofia Pro** for subtitles, sublines and body.
 
 ## Graphics: the toe pattern (pp.39–42)
 
@@ -118,14 +119,14 @@ A film may use only these brand elements.
 | `logos/r4p-logo-micro-paw-white.svg` | Micro logo / paw, white | same paths | |
 | `logos/r4p-logomark-paw-red-official.png` | Paw, red, 2669×2732 | right4paws.com | Official raster; cross-checks the vector |
 | `references/website/pack-ultimate-diet-toy-small-adult.png` | **Packshot:** Ultimate Diet, Toy & Small Adult (new pack), transparent background | right4paws.com | 1200 px canvas, pack is 714×1039 px. Fine at ~half the frame height; ask for a hi-res original |
-| `references/website/food-in-red-bowl-topdown-infographic.jpg` | The real food, top-down in a red bowl, inside an infographic | right4paws.com | Bowl is ~380 px across. Crop the bowl only; low-res, ask for the original photo |
+| `references/website/food-in-red-bowl-topdown-infographic.jpg` | The real food, top-down in a red bowl, inside an infographic | right4paws.com | The rim is ~470 px across. Crop the bowl only (cut out as `food-bowl-cutout.png` in the Zeus reel project). The client has no hi-res original |
 | `references/website/food-vs-kibble-infographic.jpg` | Real food next to kibble | right4paws.com | Reference for what the food looks like |
 | `references/website/pack-range-group.jpg` | The new pack range, grouped | right4paws.com | Reference |
 | `references/website/ad-all-new-packs.jpg` | "All that you loved. Now, all new." ad | right4paws.com | Reference for the current look |
 
 **Missing:**
-- font files (Venice Blvd, Sofia Pro, Degular);
-- hi-res product photography (food in a bowl; the Toy & Small pack);
+- Venice Blvd (commercial; the client doesn't have it);
+- hi-res product photography (food in a bowl; the Toy & Small pack). The client has none, so we use the website images;
 - the special (red-tab) logo as a file (in the book its tagline is live text, so it isn't extracted here).
 
 **Social:** Instagram **@right4pawsofficial** · YouTube and Facebook "Right4pawsofficial" · www.right4paws.com

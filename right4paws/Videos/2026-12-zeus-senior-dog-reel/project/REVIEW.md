@@ -1,6 +1,31 @@
-# Review: "His greys" (Right4Paws), build 1
+# Review: "His greys" (Right4Paws), build 2
 
 64.7 s, 1080×1920, 30 fps. Script v2 and storyboard v1, approved 14 Dec 2026.
+
+## Build 2: feedback of 14 Dec 2026
+
+**"I can hear background disturbance in the audio. Clean it without losing clarity."**
+- Dhanu's voice now runs through a 90 Hz high-pass (rumble) and RNNoise (hiss, rustle, birds, distant voices), with a 1.5 dB lift at 4.5 kHz so his consonants stay crisp. All of it runs locally (`tools/dialogue/build.sh`).
+- The noise between his words drops by ~19 dB (−29 → −48 dB). The speech bands move by under 0.5 dB.
+- A speech-recognition pass hears exactly the same words before and after the clean-up.
+- The voice still sits 9.5–16.3 dB above the music in every segment.
+
+**"Try 1.1× or 1.2× without it feeling rushed."** Every version keeps every story beat.
+
+| | 1.0× | 1.1× | 1.2× |
+|---|---|---|---|
+| Length | 64.7 s | 58.8 s | 53.9 s |
+| Dhanu's pace | 157 wpm | 173 wpm | 189 wpm |
+| Speech-recognition slips, voice alone | 2 | 2 | 6 |
+| Lip sync (median drift) | — | 0 ms | 0 ms |
+| Loudness, true peak | −16.1 LUFS, −2.3 dBTP | −16.1 LUFS, −1.8 dBTP | −16.1 LUFS, −1.8 dBTP |
+| Diet frame / end card on screen | 2.5 s / 3.0 s | 2.3 s / 2.7 s | 2.1 s / 2.5 s |
+| Shortest subtitle | 0.66 s | 0.60 s | 0.55 s |
+
+- **How:** the film was rendered at 60 fps and retimed to 30 fps, taking the nearest frame. No blended frames, and no new repeats: the single repeats at 23.9–25.7 s (the 24 fps AI plate) and at 54.2 s are in the normal-speed file too.
+- **The voice** is stretched with ffmpeg `atempo` and the music and effects with Rubber Band, each back at its original level (`tools/speed_audio.py`). The pitch doesn't change. Rubber Band on the voice was dropped: it lost 1.3–2.9 dB and smeared syllables a little.
+- **Recommendation: 1.1×.** It reads as brisk but natural, and his clarity is unchanged. At 1.2× he's at the quick end of natural speech, the recognition slips triple, and the diet frame gets 2.1 s.
+- **Not checked:** nobody has listened. Judge the pace by ear.
 
 ## Creative calls
 
@@ -17,7 +42,7 @@
 - **One AI plate:** a hand sets the red bowl on the bench. Its set-down is timed to land on "great diet".
 - **The music** is a soft acoustic bed, about 11–17 dB under his voice, that comes up for the end card.
 
-## Measured
+## Measured (build 1, normal speed)
 
 - **`check --safe-zone reels`:** 0 errors. Two warnings:
   - `timeline_track_too_dense` on `captions.html`: 37 groups in one captions host, kept on purpose so Studio shows one captions track.

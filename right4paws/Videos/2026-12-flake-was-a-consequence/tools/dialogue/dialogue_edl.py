@@ -1,11 +1,11 @@
-# Dialogue cut for "The flake was a consequence" (v2: whole sentences).
+# Dialogue cut for "The flake was a consequence" (v3: whole sentences, as a two-part series).
 # Each kept piece is a run of whole sentences, as word indices from transcript/dji_0297.words.json. Its in and out
 # points are snapped to the speech onset and offset on 5 ms levels of the raw camera track. Inside a piece, only a
 # pause longer than MAXP is shortened, to KEEP; shorter pauses are his own rhythm and stay.
 # v1 spliced mid-sentence and squeezed every pause to 0.13 s; it sounded unnatural and lost connecting lines.
-# Writes dialogue_edl.json (the committed cut list) and prints the running time.
-# usage: python3 -I tools/dialogue/dialogue_edl.py   (needs build-audio/raw.wav; see build.sh)
-import json, os, numpy as np, soundfile as sf
+# Writes dialogue_edl_part<N>.json (the committed cut list for that part) and prints the running time.
+# usage: python3 -I tools/dialogue/dialogue_edl.py <part 1|2>   (needs build-audio/raw.wav; see build.sh)
+import json, os, sys, numpy as np, soundfile as sf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, '..', '..')
@@ -42,8 +42,11 @@ def speech_out(j):  # where word j's sound ends: the start of the first pause af
     runs = quiet_runs(W[j]['start'] + 0.10, hi, 0.08)
     return (runs[0][0], True) if runs else (valley(max(W[j]['start'] + 0.1, hi - 0.16), hi), False)
 
-# (first word, last word, gap after) -- every piece the film keeps, in order. Cuts fall only between sentences.
-PIECES = [
+# (first word, last word, gap after) -- every piece each part keeps, in order. Cuts fall only between sentences.
+# The talk runs 108 s told whole, so it is a two-part series, split at the title line: Part 1 ends on it as a
+# cliffhanger, and Part 2 opens on it as a recap.
+PARTS = {
+  1: [  # "Why MFCD" -- from the first idea to the first, irregular flakes
     # So, when Sameer and I started, we wanted to deliver the goodness of raw with the convenience of dry extruded food.
     # But the problem was: raw food, even if it is made scientifically, is very difficult to store, to transport, and
     # to handle. So, we developed MFCD. Now, in our beta versions, we actually put the product in and it came out as
@@ -55,13 +58,20 @@ PIECES = [
     #   cut: "we actually put all of these products." (a false start; he restarts with "We had")
     # We had, I think, close to about three hundred kilos, five hundred kilos to start with, to experiment. And what
     # went in, even after 36 hours, would come out pretty much exactly how it went in. Absolutely no drying at all.
-    # Absolutely no dehydration that could really be shelf-stable. So that got us thinking. So we went back, and every
-    # step of our process was redesigned. We even had to intervene during the drying process itself. And then, as a
-    # consequence, we got irregular sized flakes, irregular shaped. But the first year, we actually went to the market
-    # with irregular shapes. But then when we took customer feedback, the customers always felt that the product was
-    # not sophisticated or advanced enough for them to believe that you can't come up with a shape. So we went back to
-    # drawing board.
-    (93, 232, 'stop'),
+    (93, 133, 'stop'),
+    #   cut: "Absolutely no dehydration that could really be shelf-stable." (says "no drying at all" again; keeps
+    #   Part 1 under a minute)
+    # So that got us thinking. So we went back, and every step of our process was redesigned. We even had to intervene
+    # during the drying process itself. And then, as a consequence, we got irregular sized flakes, irregular shaped.
+    (142, 180, 'end'),
+  ],
+  2: [  # "The flake" -- from irregular flakes to the shape customers trusted
+    # (recap, from the end of Part 1) As a consequence, we got irregular sized flakes, irregular shaped.
+    (171, 180, 'stop'),
+    # But the first year, we actually went to the market with irregular shapes. But then when we took customer
+    # feedback, the customers always felt that the product was not sophisticated or advanced enough for them to believe
+    # that you can't come up with a shape. So we went back to drawing board.
+    (181, 232, 'stop'),
     #   cut: "And then we made some interventions again. And then we actually did the MFCD itself." (filler; the next
     #   sentence says what they did)
     # We broke down that process further, by which we were able to, at a particular time, cut the meat, because cutting
@@ -70,10 +80,13 @@ PIECES = [
     # regularised shape and form, and that is how we actually came up with the flakes. This story is actually quite
     # unique, because it came out of the challenges that we had to face, during our mission to deliver the goodness of raw.
     (248, 354, 'end'),
-]
+  ],
+}
 # in-points set by hand from the 10 ms levels, where the automatic one clips a word
 IN_AT = {}
 
+PART = int(sys.argv[1]) if len(sys.argv) > 1 else 1
+PIECES = PARTS[PART]
 out, t = [], 0.0
 for n, (i, j, gap) in enumerate(PIECES):
     si, hard_in = (IN_AT[i], False) if i in IN_AT else speech_in(i); so_, hard_out = speech_out(j)
@@ -94,6 +107,6 @@ for n, (i, j, gap) in enumerate(PIECES):
 
 for s in out:
     print(f"{s['id']:>5} src {s['src_in']:7.2f}-{s['src_out']:7.2f}  film {s['film_in']:6.2f}-{s['film_out']:6.2f}  {s['words'][:70]}")
-json.dump(out, open(os.path.join(HERE, 'dialogue_edl.json'), 'w'), indent=1)
+json.dump(out, open(os.path.join(HERE, f'dialogue_edl_part{PART}.json'), 'w'), indent=1)
 kept = sum(len(W[i:j + 1]) for i, j, _ in PIECES)
-print(f'speech ends at film {out[-1]["film_out"]:.2f} s; {kept} of {len(W)} words kept; room floor {FLOOR:.1f} dB')
+print(f'part {PART}: speech ends at film {out[-1]["film_out"]:.2f} s; {kept} of {len(W)} words kept; room floor {FLOOR:.1f} dB')

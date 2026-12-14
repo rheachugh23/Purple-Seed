@@ -1,10 +1,12 @@
-# Cuts Dhanu's cleaned camera track by dialogue_edl.json into one dialogue file, with room tone under every gap.
-# usage: python3 -I tools/dialogue/render_dialogue.py <work dir>   (reads <work>/a.wav, writes <work>/dialogue_raw.wav)
+# Cuts Dhanu's cleaned camera track by one part's cut list into one dialogue file, with room tone under every gap.
+# usage: python3 -I tools/dialogue/render_dialogue.py <work dir> <tail s> <part>
+#   (reads <work>/a.wav and dialogue_edl_part<part>.json, writes <work>/dialogue_raw.wav)
 import numpy as np, soundfile as sf, json, sys, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 W = sys.argv[1]
-E = json.load(open(os.path.join(HERE, 'dialogue_edl.json')))
+PART = sys.argv[3] if len(sys.argv) > 3 else '1'
+E = json.load(open(os.path.join(HERE, f'dialogue_edl_part{PART}.json')))
 src, SR = sf.read(f'{W}/a.wav', dtype='float32')
 TAIL = float(sys.argv[2]) if len(sys.argv) > 2 else 3.0   # room tone / silence after the last word
 def seg(a, b): return src[int(round(a * SR)):int(round(b * SR))].copy()

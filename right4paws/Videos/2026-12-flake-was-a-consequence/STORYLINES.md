@@ -1,5 +1,9 @@
 # Storylines
 
+## Decision: a two-part series (14 Dec 2026)
+
+The whole story runs 108 s told naturally, so it's two Reels, each under a minute, split at the title line. **Part 1, "Why MFCD"** (56.5 s) runs from the first idea to "…as a consequence, we got irregular-sized flakes" and ends on a card for Part 2. **Part 2, "The flake"** (54.2 s) opens on that same line and runs to the end. Part 1 also drops "Absolutely no dehydration that could really be shelf-stable" (it restates "no drying at all"). See `SCRIPT.md`.
+
 ## Feedback on v1 (14 Dec 2026)
 
 > "I'm finding the script a bit unnatural and incomplete."

@@ -9,6 +9,7 @@ For any brand video (AI clips + brand graphic frames: brief → brand study → 
 Premium dog nutrition. Read `right4paws/brand/BRAND.md` before making anything (still a stub until the client's brand files arrive). Videos live in `right4paws/Videos/<YYYY-MM-slug>/`, laid out like Collection Pot's. The Collection Pot rules below (no faces, Chip, the Pot shape) don't apply here: Right4Paws reels feature the founders on camera.
 - Real dogs in client footage are never AI-generated or AI-extended. Higgsfield makes only objects and places around them, and never Right4Paws packs or product.
 - Source footage is large: keep it in the video's git-ignored `footage/` folder, and log Drive IDs in `source-brief.md`.
+- **Story before running time** (feedback, Dec 2026): when cutting a founder's talk, keep every point of their story, the proof as well as the advice (e.g. the dog's own routine before the tips). Cut filler, false starts and pauses, not content. "As short as possible" never means dropping a story beat; offer optional trims separately.
 
 ## Collection Pot
 

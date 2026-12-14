@@ -1,35 +1,70 @@
-# Script: "His greys"
+# Script: "His greys" (v2, the full story)
 
-**Status:** draft, 14 Dec 2026. Waiting for the go before the storyboard.
+**Status:** v2 draft, 14 Dec 2026. Waiting for the go before the storyboard.
+**Why v2:** v1 (26 s) lost the essence. It cut Dhanu's whole first half (Zeus's own routine at ten, why sniffing matters, and how rare ten-plus is), which is the proof behind his advice. v2 keeps every point he makes and drops only filler.
 **Territory:** senior-dog care, as founder's advice. Right4Paws has no territories on file yet.
 **Campaign line:** none supplied yet. The end card proposes **Ten years young.** Replace it if Right4Paws has a line.
-**Format:** Instagram Reel, 1080×1920, 30 fps, **26 s**. Dhanu's own sync sound is the voice (no recorded VO), with burned-in subtitles, a soft music bed and two SFX.
+**Format:** Instagram Reel, 1080×1920, 30 fps, **~64 s**. Dhanu's own sync sound is the voice (no recorded VO), with burned-in subtitles, a soft music bed and two SFX.
+
+**The story in three parts:**
+1. **Zeus at ten** (0–32 s): he's ten and still has his routine (play, sniffing, walks, a great diet), and that's rare for a Dachshund.
+2. **Your dog at ten** (32–54 s): don't sideline him; scale his life down, don't stop it. Senses, play, exercise, a great diet.
+3. **Why** (54–62 s): younger for longer, so there's more time for love.
 
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
-| 0.0–0.8s | Cold open on `dji_0356` @13.3 s: Dhanu's grey beard and yellow polo, with Zeus held in front of him. Dhanu's mouth is out of frame, so the line plays over it. This frame is the thumbnail. | Dhanu: "Just like me," | |
-| 0.8–2.2s | Cut to `dji_0356` @3.0 s: tight on Zeus's grey muzzle under Dhanu's hand; Zeus's eyes close. | "he's getting his greys." | |
-| 2.2–4.0s | `dji_0354` @6.6 s: wide on the verandah. Dhanu strokes Zeus, who lies on the green bench. | "This guy is ten years old." | **Zeus** · *Dachshund* |
-| 4.0–7.8s | `dji_0354` @48.1 s, in sync, with one punch-in on the cut. | "If you have a ten-year-old dog, don't just put him in the corner." | Lower third: **Dhanu** · *Co-founder, Right4Paws* |
-| 7.8–11.7s | `dji_0348` @12.5 s: leash walk on the dirt path past the kennels; Zeus trots towards camera. | "If he's walking for 40 minutes earlier, do for 20 minutes now." | **40 min → 20 min** (the 40 counts down to 20 on "20 minutes") |
-| 11.7–13.8s | `dji_0342` @0.0 s, punched in: Zeus nose-down in the grass, sniffing. | "Keep his senses engaged," | |
-| 13.8–15.6s | `dji_0343` @4.6 s: Zeus runs across the lawn into Dhanu's hands. | "give him his playtime" | |
-| 15.6–18.0s | **[Higgsfield 1]** A hand sets a steel bowl of kibble on a mint-green bench in soft daylight. Then the Right4Paws pack slides in beside it (packshot from the brand's files). | "and, of course, a great diet." | |
-| 18.0–20.9s | `dji_0354` @73.2 s, in sync: Dhanu lifts Zeus's chin and looks at him. | "We can keep him younger for longer," | |
-| 20.9–23.6s | `dji_0356` @6.3 s: close-up, Dhanu's hand resting on Zeus's head; Zeus's eyes close. | "so they can have a lot more time for our love." | |
-| 23.6–26.0s | End card: brand colour field. The line lands first, then the Right4Paws logo. | | **Ten years young.** · Right4Paws logo |
+| 0.0–1.1s | Cold open on `0356` @13.3 s: Dhanu's grey beard and yellow polo, Zeus held in front of him (mouth out of frame). This is the thumbnail. | Dhanu: "Just like me," | |
+| 1.1–2.8s | Cut to `0356` @3.0 s: tight on Zeus's grey muzzle under Dhanu's hand. | "he's getting his greys." | |
+| 2.8–4.6s | `0354` @6.6 s, sync: wide on the verandah, Dhanu stroking Zeus on the green bench. | "This guy is ten years old." | Lower third: **Dhanu** · *Co-founder, Right4Paws* |
+| 4.6–10.0s | Sync for "Even with ten years," then cut to `0342` @2.5 s: Zeus runs across the lawn. | "Even with ten years, he has his daily routine of play." | **Zeus** · *Dachshund* (tagged as he runs) |
+| 10.0–14.2s | `0342` @0 s, punched in: Zeus nose-down in the grass, sniffing. Then `0348` @0 s: nose-down along the shaded path. | "He smells around the garden, which is actually very good for dogs, because it" | |
+| 14.2–21.2s | `0354` @19.3 s, sync: Dhanu explains. On "running around free", cut to `0343` @3 s: Zeus runs flat-out across the lawn. | "brings out some of the innate characteristics of smelling, sniffing, running around free." | |
+| 21.2–23.6s | `0348` @9 s: wide leash walk on the dirt path past the kennels, with hills behind. | "He goes for his walks," | |
+| 23.6–26.0s | **[Higgsfield 1]** A hand sets a steel bowl of kibble on the mint-green bench. | "and he has a great diet." | |
+| 26.0–32.3s | `0354` @40.9 s, sync. | "But very often, even in a breed like the Dachshund, it's not so common that we get dogs that are ten years and above." | |
+| 32.3–36.5s | `0354` @47.8 s, sync, punch-in on the cut: the turn to the viewer. | "But if you have a ten-year-old dog, don't just put him in the corner." | |
+| 36.5–40.6s | `0354` @51.7 s, sync, back out to the wide. | "Keep his lifestyle a little reduced than what he was perhaps earlier." | |
+| 40.6–44.5s | `0348` @12.5 s: Zeus trots towards camera on the leash. | "If he's walking for 40 minutes earlier, do for 20 minutes now." | **40 min → 20 min** (the 40 counts down to 20 on "20 minutes") |
+| 44.5–47.1s | `0348` @16.5 s: Zeus right up at the lens, nose working. | "But keep his senses engaged," | |
+| 47.1–48.7s | `0343` @6.5 s: Dhanu kneels on the lawn and plays with Zeus's face. | "give him his playtime," | |
+| 48.7–51.7s | `0348` @22 s: Zeus and the handler walking the path, wide. | "and give him his exercise," | |
+| 51.7–54.4s | **[Higgsfield 1]** The bowl on the bench; the Right4Paws pack slides in beside it (packshot from the brand's files). | "and, of course, a great diet," | |
+| 54.4–59.1s | `0354` @71.6 s, sync: Dhanu lifts Zeus's chin and looks at him. | "because the idea is that we can keep him younger for longer," | |
+| 59.1–61.9s | `0356` @6.3 s: close-up, Dhanu's hand on Zeus's head; Zeus's eyes close. | "so they can have a lot more time for our love." | |
+| 61.9–64.5s | End card: brand colour field. The line lands first, then the Right4Paws logo. | | **Ten years young.** · Right4Paws logo |
 
-**Subtitles:** Dhanu's words run as burned-in subtitles throughout, 2–4 words at a time, in the brand font, low-centre inside the Reels safe zone. Reels autoplay muted, so the film must work without sound. The "On screen text" column holds only the graphics, which add what he doesn't say (Zeus's name and breed, who Dhanu is, the 40 → 20 visual).
+**Subtitles:** Dhanu's words run as burned-in subtitles throughout, 2–4 words at a time, in the brand font, low-centre inside the Reels safe zone. Reels autoplay muted. The "On screen text" column holds only the graphics, which add what he doesn't say: who he is, Zeus's name and breed, and the 40 → 20 visual.
 
-**Sound:** Dhanu's sync sound from `dji_0354` and `dji_0356`, lightly de-noised, with the ambience kept low so the outdoor cuts don't jump. A soft, warm acoustic bed (guitar or piano, ~90 BPM) is ducked under his voice and rises on the end card. Two SFX: a light tick as 40 counts to 20, and a kibble rattle as the bowl lands.
+**Sound:** Dhanu's sync sound from `0354` and `0356`, lightly de-noised, with the ambience kept low so the outdoor cuts don't jump. A soft, warm acoustic bed (guitar or piano, ~90 BPM) is ducked under his voice and rises on the end card. Two SFX: a light tick as 40 counts to 20, and a kibble rattle as the bowl lands.
 
 **Higgsfield plates (1):**
-1. *Bowl set down* (row 8), ~2.4 s used from a 5 s take. A hand sets a stainless-steel bowl of kibble on a mint-green bench, matching the verandah in `dji_0354`. Locked-off camera, no dog, no face, no text or packaging, with calm space above for the packshot. Everything else is real footage. Zeus is never AI-generated, because he's the real dog the story is about.
+1. *Bowl on the bench* (rows 23.6 s and 51.7 s), one 5–6 s take used twice. The first use is the hand setting the bowl down (Zeus's diet); the second is the bowl at rest as the real pack slides in (the advice, and the brand moment). Locked-off camera, no dog, no face, no text or packaging. Everything else is real footage, and Zeus is never AI-generated.
 
-**Copy changes from the raw talk** (meaning kept, every word his):
+**What's left out of the talk, and why:**
+- "And" before "even with ten years"; a repeated "it" ("because it… it brings out"); "or" before "if he's walking"; "keep him nice" (an "um" and a 2 s pause sat next to it). These are filler and false starts; each splice is hidden under b-roll.
+- "…because even at ten years, which for a small breed should be, like, easy to achieve." It's a half-sentence that doesn't land. The next line ("not so common… ten years and above") makes the same point cleanly.
 - "working for 40 minutes" → **walking**. Both transcription models hear "working"; the context says walking. Please confirm.
-- Dropped "But" before "if you have a ten-year-old dog".
-- Removed the "um" and the 2 s pause between "keep his senses" and "engaged" (the cut is hidden under b-roll).
-- Cut "and give him his exercise" (the 40 → 20 walk line already covers exercise), so the line reads "give him his playtime and, of course, a great diet".
-- Cut "because the idea is that", and tightened the pause before "younger".
-- Left out his routine section (play, sniffing, walks, diet, 9–39 s) and the "not common for Dachshunds" point. The b-roll shows the routine while he gives the advice, which saves about 30 s.
+
+**Optional trims, if it needs to be shorter** (each keeps every story point):
+- *Sniffing:* keep "He smells around the garden, which is actually very good for dogs," and cut "because it brings out some of the innate characteristics of smelling, sniffing, running around free." This saves ~6.5 s but loses *why* sniffing matters.
+- *Reduce:* drop "Keep his lifestyle a little reduced than what he was perhaps earlier." The 40 → 20 line shows it. This saves ~4 s.
+- *Pauses:* tighten Dhanu's natural pauses under the cutaways. This saves ~2–3 s.
+- With all three, it runs ~51 s.
+
+**Cut list** (source in/out in seconds, measured on the audio; refine at the build):
+
+| Row | Clip | In–out |
+|---|---|---|
+| 0.0 | `0356` | 2.21–3.08 |
+| 1.1 | `0356` | 2.94–4.34 |
+| 2.8 | `0354` | 6.66–8.24 |
+| 4.6 | `0354` | 9.25–14.44 |
+| 10.0 | `0354` | 14.99–19.16 + 19.31–26.07 |
+| 21.2 | `0354` | 27.05–31.54 |
+| 26.0 | `0354` | 40.95–47.04 |
+| 32.3 | `0354` | 47.76–51.70 |
+| 36.5 | `0354` | 51.71–55.53 |
+| 40.6 | `0354` | 55.60–59.24 |
+| 44.5 | `0354` | 59.59–59.90 + 60.70–61.84 + 63.87–64.74 |
+| 47.1 | `0354` | 64.98–71.60 |
+| 54.4 | `0354` | 71.65–78.86 |

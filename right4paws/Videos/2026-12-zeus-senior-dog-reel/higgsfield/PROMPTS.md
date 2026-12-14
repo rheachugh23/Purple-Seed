@@ -6,7 +6,7 @@ Nothing has been generated yet. The plate is quoted at the storyboard stage and 
 
 | # | Plate | Serves | Take | Status |
 |---|---|---|---|---|
-| 1 | Bowl set down on the mint-green bench | SCRIPT row 15.6–18.0 s ("and, of course, a great diet") | 5 s, ~2.4 s used | planned |
+| 1 | Bowl set down on the mint-green bench | SCRIPT v2 rows 23.6 s ("and he has a great diet": the set-down) and 51.7 s ("and, of course, a great diet": the bowl at rest + packshot) | 5–6 s, ~5 s used | planned |
 
 ### Plate 1: draft prompt
 

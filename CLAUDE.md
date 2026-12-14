@@ -4,6 +4,12 @@ Video and marketing work for brands. Each brand has its own workspace folder (e.
 
 For any brand video (AI clips + brand graphic frames: brief → brand study → 4-column script → one-page storyboard image → Higgsfield plates → HyperFrames film), use the `brand-reel` skill in `.claude/skills/brand-reel/`. The brand-specific rules below sit on top of it.
 
+## Right4Paws
+
+Premium dog nutrition. Read `right4paws/brand/BRAND.md` before making anything (still a stub until the client's brand files arrive). Videos live in `right4paws/Videos/<YYYY-MM-slug>/`, laid out like Collection Pot's. The Collection Pot rules below (no faces, Chip, the Pot shape) don't apply here: Right4Paws reels feature the founders on camera.
+- Real dogs in client footage are never AI-generated or AI-extended. Higgsfield makes only objects and places around them, and never Right4Paws packs or product.
+- Source footage is large: keep it in the video's git-ignored `footage/` folder, and log Drive IDs in `source-brief.md`.
+
 ## Collection Pot
 
 Read `collection-pot/brand/BRAND.md` before making anything. Videos live in `collection-pot/Videos/<YYYY-MM-slug>/`, one folder per video (see `collection-pot/Videos/README.md`).

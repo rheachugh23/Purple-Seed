@@ -1,7 +1,9 @@
-# Word-level dialogue cut for "The flake was a consequence".
-# Each kept piece is a range of word indices from transcript/dji_0297.words.json. Its in and out points are snapped to
-# the speech onset and offset on 5 ms levels of the raw camera track, and any pause inside a piece longer than
-# MAXP is shortened to KEEP. Writes dialogue_edl.json (the committed cut list) and prints the running time.
+# Dialogue cut for "The flake was a consequence" (v2: whole sentences).
+# Each kept piece is a run of whole sentences, as word indices from transcript/dji_0297.words.json. Its in and out
+# points are snapped to the speech onset and offset on 5 ms levels of the raw camera track. Inside a piece, only a
+# pause longer than MAXP is shortened, to KEEP; shorter pauses are his own rhythm and stay.
+# v1 spliced mid-sentence and squeezed every pause to 0.13 s; it sounded unnatural and lost connecting lines.
+# Writes dialogue_edl.json (the committed cut list) and prints the running time.
 # usage: python3 -I tools/dialogue/dialogue_edl.py   (needs build-audio/raw.wav; see build.sh)
 import json, os, numpy as np, soundfile as sf
 
@@ -15,8 +17,8 @@ FLOOR = np.percentile(R, 8)   # the room's level between words
 THR = FLOOR + 10              # speech is anything 10 dB over the room
 
 PRE, POST = 0.05, 0.12        # padding into the room tone at a hard in / out
-MAXP, KEEP = 0.26, 0.13       # between two kept words, a pause over 0.26 s shrinks to 0.14 s
-GAP = {'tight': 0.06, 'comma': 0.16, 'stop': 0.24, 'end': 0.0}  # silence after a piece, by how it ends
+MAXP, KEEP = 0.55, 0.40       # between two kept words, only a pause over 0.55 s shrinks, to 0.40 s
+GAP = {'comma': 0.30, 'stop': 0.40, 'end': 0.0}  # silence after a piece, by how it ends
 
 def fr(t): return int(round(t * 200))
 def quiet_runs(a, b, min_len):  # [(start, end)] of runs below THR in [a, b], at least min_len long
@@ -40,31 +42,37 @@ def speech_out(j):  # where word j's sound ends: the start of the first pause af
     runs = quiet_runs(W[j]['start'] + 0.10, hi, 0.08)
     return (runs[0][0], True) if runs else (valley(max(W[j]['start'] + 0.1, hi - 0.16), hi), False)
 
-# (first word, last word, gap after) -- every piece the film keeps, in order
+# (first word, last word, gap after) -- every piece the film keeps, in order. Cuts fall only between sentences.
 PIECES = [
-    (0, 20, 'stop'),    # So, when Sameer and I started, we wanted to deliver the goodness of raw with the convenience of dry extruded food.
-    (25, 26, 'tight'),  # Raw food,
-    (33, 42, 'stop'),   # is very difficult to store, to transport, and to handle.
-    (43, 46, 'stop'),   # So, we developed MFCD.
-    (47, 51, 'tight'),  # Now, in our beta versions,
-    (59, 70, 'stop'),   # it came out as dry powder form. And we were very happy.
-    (81, 85, 'comma'),  # So when we turned industrial,
-    (115, 118, 'comma'),# even after 36 hours,
-    (129, 133, 'stop'), # absolutely no drying at all.
-    (159, 168, 'stop'), # We even had to intervene during the drying process itself.
-    (171, 178, 'stop'), # As a consequence, we got irregular sized flakes.
-    (182, 193, 'stop'), # The first year, we actually went to the market with irregular shapes.
-    (201, 213, 'stop'), # The customers always felt that the product was not sophisticated or advanced enough.
-    (226, 232, 'stop'), # So we went back to drawing board.
-    (248, 266, 'tight'),# We broke down that process further by which we were able to, at a particular time, cut the meat,
-    (277, 285, 'stop'), # because it's very fibrous, it doesn't really cut clean.
-    (305, 310, 'tight'),# We could make this into a
-    (313, 314, 'tight'),# regularised shape,
-    (317, 327, 'stop'), # and that is how we actually came up with the flakes.
-    (335, 354, 'end'),  # It came out of the challenges that we had to face, during our mission to deliver the goodness of raw.
+    # So, when Sameer and I started, we wanted to deliver the goodness of raw with the convenience of dry extruded food.
+    # But the problem was: raw food, even if it is made scientifically, is very difficult to store, to transport, and
+    # to handle. So, we developed MFCD. Now, in our beta versions, we actually put the product in and it came out as
+    # dry powder form. And we were very happy.
+    (0, 70, 'stop'),
+    #   cut: "Even this was good for us at that stage, right?" (says "we were very happy" again)
+    # So when we turned industrial,
+    (81, 85, 'comma'),
+    #   cut: "we actually put all of these products." (a false start; he restarts with "We had")
+    # We had, I think, close to about three hundred kilos, five hundred kilos to start with, to experiment. And what
+    # went in, even after 36 hours, would come out pretty much exactly how it went in. Absolutely no drying at all.
+    # Absolutely no dehydration that could really be shelf-stable. So that got us thinking. So we went back, and every
+    # step of our process was redesigned. We even had to intervene during the drying process itself. And then, as a
+    # consequence, we got irregular sized flakes, irregular shaped. But the first year, we actually went to the market
+    # with irregular shapes. But then when we took customer feedback, the customers always felt that the product was
+    # not sophisticated or advanced enough for them to believe that you can't come up with a shape. So we went back to
+    # drawing board.
+    (93, 232, 'stop'),
+    #   cut: "And then we made some interventions again. And then we actually did the MFCD itself." (filler; the next
+    #   sentence says what they did)
+    # We broke down that process further, by which we were able to, at a particular time, cut the meat, because cutting
+    # meat is damn difficult. The dried meat, especially, because it's very fibrous, it doesn't really cut clean. So,
+    # when we then went back to the stage, and we actually made it in such a way that we could make this into a kind of
+    # regularised shape and form, and that is how we actually came up with the flakes. This story is actually quite
+    # unique, because it came out of the challenges that we had to face, during our mission to deliver the goodness of raw.
+    (248, 354, 'end'),
 ]
 # in-points set by hand from the 10 ms levels, where the automatic one clips a word
-IN_AT = {305: 109.88}   # "we" sits at 109.92-109.98, before Parakeet's timestamp
+IN_AT = {}
 
 out, t = [], 0.0
 for n, (i, j, gap) in enumerate(PIECES):

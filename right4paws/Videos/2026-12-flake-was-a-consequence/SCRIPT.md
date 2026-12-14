@@ -1,36 +1,51 @@
-# Script: "The flake was a consequence" (v1)
+# Script: "The flake was a consequence" (v2)
 
-**Status:** v1, 14 Dec 2026, waiting for the go.
+**Status:** v2, 14 Dec 2026, waiting for the go and a decision on length.
+**Why v2:** v1 (62 s) sounded unnatural and incomplete (feedback, 14 Dec 2026). To fit a minute it spliced inside sentences ("We could make this into a regularised shape" was stitched from three places), dropped his connecting lines ("But the problem was", "So that got us thinking", "when we took customer feedback", "This story is quite unique"), ended a line on a rising comma ("irregular sized flakes,"), and cut every pause to 0.13 s. v2 keeps his sentences whole, cuts only between sentences, and shortens only pauses over 0.55 s (to 0.4 s).
 **Territory:** founder's story, the science of MFCD (product origin). Right4Paws has no territories on file yet.
-**Campaign line:** **More Time For Love** · *Keeping them younger for longer* closes the film on the end card. The logo carries the tagline **Raw Made Right**, which answers his last words, "the goodness of raw".
-**Format:** Instagram Reel, 1080×1920, 30 fps. **62.0 s** at natural speed, **59.6 s delivered at 1.04×**. The film is mastered at 60 fps so the retime stays clean. Dhanu's sync sound is the voice (no recorded VO), with burned-in subtitles, a soft music bed and a few SFX.
-**Framings** (one locked-off camera; see `source-brief.md`):
+**Campaign line:** **More Time For Love** · *Keeping them younger for longer* on the end card. The logo carries the tagline **Raw Made Right**, which answers his last words, "the goodness of raw".
+**Format:** Instagram Reel, 1080×1920, 30 fps. Dhanu's sync sound is the voice (no recorded VO), with burned-in subtitles, a soft music bed and a few SFX.
+**Length:** the whole story, told naturally, runs **108 s**: 323 of his 355 words, with four cuts, all between sentences. See "Length" below for the two-part series that keeps each Reel under a minute.
+**Framings** (one locked-off camera, each crop framed on his head):
 - **W:** the wide two-shot as filmed.
 - **M:** medium on Dhanu, ~2× crop.
 - **C:** close on Dhanu, ~2.7× crop.
 
 **The story in three parts:**
-1. **The goal and the problem** (0–17 s): raw's goodness with dry convenience; raw is hard to keep, so MFCD; the beta gives a dry powder.
-2. **The failure and the consequence** (17–39 s): at industrial scale nothing dries; they intervene mid-drying; irregular flakes; customers want more.
-3. **The fix and the flake** (39–62 s): back to the drawing board; cut the meat at the right moment; a regular shape, the flakes; why it matters.
+1. **The goal and the problem** (0–24 s): raw's goodness with dry convenience; raw is hard to keep, so MFCD; the beta gives a dry powder, and they're happy.
+2. **The failure and the consequence** (24–60 s): at industrial scale nothing dries; they redesign every step and intervene mid-drying; the consequence is irregular flakes.
+3. **The fix and the flake** (60–108 s): customers want a proper shape; back to the drawing board; cut the meat at the right moment; a regular shape, the flakes; a story born of challenges.
 
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
-| 0.0–5.4s | **M**: Dhanu at the marble table, mid-gesture (the Reel cover). The title lands top-centre (0–2.6 s), then gives way to the name card (2.8–5.4 s). | Dhanu: "So, when Sameer and I started, we wanted to deliver the goodness of raw with the convenience of dry extruded food." | **The flake was a consequence.** → **Dhanu** · *Co-founder, Right4Paws* |
-| 5.4–10.6s | **[Higgsfield 1]** A hand lifts the lid of a frosted chest freezer packed with plain, unlabelled frozen tubs. Cold mist rolls over the rim. | "Raw food is very difficult to store, to transport, and to handle." | |
-| 10.6–12.4s | **C**: Dhanu names it. A card slides in beside him. | "So, we developed MFCD." | **MFCD** · *Multi Factor Controlled Dehydration* |
-| 12.4–17.1s | **M**, then **C** on "And we were very happy." | "Now, in our beta versions, it came out as dry powder form. And we were very happy." | |
-| 17.1–25.3s | **[Higgsfield 2]** An industrial food-drying room: tall stainless-steel drying cabinets in a row, slow push in. At ~6 s a gloved hand swings one cabinet door open; warm air shimmers out. The trays are edge-on, so nothing on them shows. | "So when we turned industrial, even after 36 hours, absolutely no drying at all. We even had to intervene" | **36 hrs** (counts up from 0 on "36 hours") |
-| 25.3–27.4s | **C**: Dhanu. | "during the drying process itself." | |
-| 27.4–31.1s | **M**: the title beat, then **C** on "irregular-sized flakes". | "As a consequence, we got irregular-sized flakes." | |
-| 31.1–34.6s | **W**: the two-shot. The interviewer listens. | "The first year, we actually went to the market with irregular shapes." | |
-| 34.6–39.3s | **C**. | "The customers always felt that the product was not sophisticated or advanced enough." | |
-| 39.3–42.7s | **[Higgsfield 3]** Top-down on a wooden desk: a hand sketches clean, rounded outlines in pencil on grid paper, next to a crumpled sheet. | "So we went back to drawing board. We broke down that process further," | |
-| 42.7–48.6s | **M**: Dhanu's hands mime the cut. A thin bar fills across the frame, labelled MFCD; on "at a particular time" it stops and a cut mark drops in, then it runs on. | "by which we were able to, at a particular time, cut the meat, because it's very fibrous, it doesn't really cut clean." | **MFCD** (bar) · **cut** (marker) |
-| 48.6–52.0s | **C**, then **M** on "regularised shape". | "We could make this into a regularised shape," | |
-| 52.0–55.0s | **Brand frame** on a Blue `#90D7EC` field, one big white toe (50%) cropping in, logo top-right. The headline lands, then the real flakes in their red bowl (the brand's photo) come down on "the flakes". | "and that is how we actually came up with the flakes." | **Made with the science of MFCD.** |
-| 55.0–58.1s | **M**. | "It came out of the challenges that we had to face," | |
-| 58.1–62.0s | **End card** on a Pink `#F8B7C9` field, white toes (50%) cropping in from the corners. The line lands in Cherry Red, then the full logo with its tagline top-right on "raw", then the handle. | "during our mission to deliver the goodness of raw." | **More time for love.** · logo (*Raw Made Right*) · @right4pawsofficial |
+| 0.0–5.5s | **M**: Dhanu at the marble table (the Reel cover). The title lands top-centre (0–2.6 s), then gives way to the name card. | Dhanu: "So, when Sameer and I started, we wanted to deliver the goodness of raw with the convenience of dry extruded food." | **The flake was a consequence.** → **Dhanu** · *Co-founder, Right4Paws* |
+| 5.5–10.0s | **C** | "But the problem was: raw food, even if it is made scientifically," | |
+| 10.0–15.1s | **[Higgsfield 1]** A hand lifts the lid of a frosted chest freezer packed with plain, unlabelled frozen tubs. Cold mist rolls over the rim. | "is very difficult to store, to transport, and to handle." | |
+| 15.1–16.9s | **C**: a card slides in beside him. | "So, we developed MFCD." | **MFCD** · *Multi Factor Controlled Dehydration* |
+| 16.9–22.2s | **M** | "Now, in our beta versions, we actually put the product in, and it came out as dry powder form." | |
+| 22.2–24.3s | **C** | "And we were very happy." | |
+| 24.3–30.8s | **[Higgsfield 2]** An industrial food-drying room: tall stainless-steel drying cabinets in a row, slow push in. The trays are edge-on, so nothing on them shows. | "So when we turned industrial, we had, I think, close to about 300 kilos, 500 kilos to start with, to experiment." | |
+| 30.8–35.5s | **M** | "And what went in, even after 36 hours, would come out pretty much exactly how it went in." | **36 hrs** (counts up from 0 on "36 hours") |
+| 35.5–37.3s | **C** | "Absolutely no drying at all." | |
+| 37.3–43.4s | **W**: the two-shot. | "Absolutely no dehydration that could really be shelf-stable." | |
+| 43.4–49.1s | **C** | "So that got us thinking. So we went back, and every step of our process was redesigned." | |
+| 49.1–53.8s | **[Higgsfield 2]**, later in the same take: a gloved hand swings one cabinet door open mid-cycle; warm air shimmers out. | "We even had to intervene during the drying process itself." | |
+| 53.8–60.0s | **M**: the title beat. | "And then, as a consequence, we got irregular-sized flakes, irregular shaped." | |
+| 60.0–63.8s | **W** | "But the first year, we actually went to the market with irregular shapes." | |
+| 63.8–72.9s | **C** | "But then when we took customer feedback, the customers always felt that the product was not sophisticated or advanced enough for them to believe that you can't come up with a shape." | |
+| 72.9–76.6s | **[Higgsfield 3]** Top-down on a wooden desk: a hand sketches clean, rounded outlines in pencil on grid paper, next to a crumpled sheet. | "So we went back to drawing board. We broke down that process further," | |
+| 76.6–81.7s | **M**: a thin bar fills across the frame, labelled MFCD; on "at a particular time" it stops and a cut mark drops in, then it runs on. | "by which we were able to, at a particular time, cut the meat, because cutting meat is damn difficult." | **MFCD** (bar) · **cut** (marker) |
+| 81.7–85.5s | **C** | "The dried meat, especially, because it's very fibrous, it doesn't really cut clean." | |
+| 85.5–94.9s | **M** | "So, when we then went back to the stage, and we actually made it in such a way that we could make this into a kind of regularised shape and form," | |
+| 94.9–98.0s | **Brand frame** on a Blue `#90D7EC` field, one big white toe (50%) cropping in, logo top-right. The headline lands, then the real flakes in their red bowl (the brand's photo) come down on "the flakes". | "and that is how we actually came up with the flakes." | **Made with the science of MFCD.** |
+| 98.0–104.1s | **C** | "This story is actually quite unique, because it came out of the challenges that we had to face," | |
+| 104.1–108.4s | **End card** on a Pink `#F8B7C9` field, white toes (50%) cropping in from the corners. The line lands in Cherry Red, then the full logo with its tagline top-right on "raw", then the handle. | "during our mission to deliver the goodness of raw." | **More time for love.** · logo (*Raw Made Right*) · @right4pawsofficial |
+
+**What's cut** (four cuts, each between sentences):
+- "Even this was good for us at that stage, right?" It says "we were very happy" again.
+- "we actually put all of these products." A false start: he restarts with "We had…".
+- "And then we made some interventions again. And then we actually did the MFCD itself." Filler: the next sentence says what they did.
+- The longest pauses: 14 of them were over 0.55 s, and each is now 0.4 s (6.2 s saved). The longest was 1.8 s. Every other pause is his own.
 
 **Brand layer** (from `../../brand/BRAND.md`):
 - **Type:** Degular Display for the title, name card, cards and headlines; Sofia Pro for subtitles and sublines. Venice Blvd isn't licensed to us.
@@ -39,57 +54,49 @@
 - **Product:** the flakes appear once, from the brand's own photo, in their bowl. They're never called or shown as kibble, and "dry extruded food" is only ever his word, never a picture.
 - **Copy:** "Made with the science of MFCD." is verbatim from right4paws.com. "Multi Factor Controlled Dehydration" is the brand's own name for MFCD.
 
-**Subtitles:** Dhanu's words as burned-in subtitles throughout, 3–5 words at a time: white Sofia Pro Bold on Cherry Red, low-centre over the marble table and inside the Reels safe zone (Reels autoplay muted). Spelling: Sameer, MFCD, irregular-sized, regularised, drawing board. The "On screen text" column holds only the graphics.
+**Subtitles:** his words as he says them, 3–5 words at a time: white Sofia Pro Bold on Cherry Red, low-centre over the marble table, inside the Reels safe zone. Spelling: Sameer, MFCD, irregular-sized, regularised, drawing board.
 
-**Picture cuts:** the dialogue is cut word by word, so his picture jumps at every splice. Sentence-level splices switch framing (W, M, C) or cut to a plate. The three small pause cuts left inside a shot (at 30.6, 35.4 and 49.2 s) get a 3-frame dissolve (a morph cut), so they don't pop. Each crop is framed on his head, which drifts a little as the gimbal settles (`tools/track_dhanu.py`).
+**Picture cuts:** framing changes at sentence starts. Where a long pause is shortened inside a shot, a 3-frame dissolve (a morph cut) hides the jump.
 
-**Sound:** Dhanu's sync sound, de-noised as on the Zeus reel (90 Hz high-pass, RNNoise, a light presence lift; `tools/dialogue/build.sh`), with room tone from the same room under every gap. A soft, curious bed (felt piano and light plucks, ~95 BPM) is ducked under his voice and resolves on the logo. SFX: a soft freezer-lid creak and cold hiss on plate 1, a cabinet-door latch on plate 2, a pencil scratch on plate 3, light ticks on the 36-hour count, and a soft set-down as the bowl lands (never a kibble rattle).
+**Sound:** Dhanu's sync sound, de-noised as on the Zeus reel (`tools/dialogue/build.sh`), with room tone from the same room under every gap. A soft, curious bed (felt piano and light plucks, ~95 BPM), ducked under his voice, resolves on the logo. SFX:
+- a freezer-lid creak and a cold hiss on plate 1;
+- a cabinet-door latch on plate 2;
+- a pencil scratch on plate 3;
+- light ticks on the 36-hour count;
+- a soft set-down as the bowl lands (never a kibble rattle).
 
 **Higgsfield plates (3).** No product, no packs, no dogs, no faces, no text. Prompts and quotes come with the storyboard.
-1. *Frosted freezer* (row 5.4 s): ~5 s used. The problem with raw.
-2. *Industrial drying room* (row 17.1 s): one 8 s take, used whole. The push-in carries "turned industrial… 36 hours"; the door opening carries "intervene". The trays are shown edge-on, so no food is visible.
-3. *Drawing board* (row 39.3 s): ~3.5 s used.
+1. *Frosted freezer* (row 10.0 s): ~5 s used.
+2. *Industrial drying room* (rows 24.3 s and 49.1 s): one take, ~11 s used across two rows: the push-in, then the door opening.
+3. *Drawing board* (row 72.9 s): ~3.7 s used.
 
-## Getting under a minute
+## Length
 
-The cut above keeps every story beat. At natural speed it's 62.0 s. Ways to land under 60 s:
-- **1.04× (recommended), 59.6 s:** no words lost, and the speed-up isn't noticeable.
-- **1.1×, 56.4 s:** what the Zeus reel used. He's a quick talker, though: the cut already runs ~185 words a minute, and 1.1× takes it past 200. Judge it by ear.
-- **Trim, at natural speed:** drop "And we were very happy" (−1.3 s; but without it, the dry powder could read as a failure) and the three "So"/"Now" openers (about −1 s): ~59.7 s.
+The story, told naturally, is 108 s. Three ways to go:
 
-**Lines that were cut and can come back** (each is a detail inside a beat the film keeps):
-- "…even if it is made scientifically…": +1.9 s
-- "We had, I think, close to about 300 kilos, 500 kilos to start with": +3.5 s
-- "…what went in… would come out pretty much exactly how it went in": +3.0 s
-- "So we went back, and every step of our process was redesigned": +2.6 s
-- "…because cutting meat is damn difficult": +1.6 s
-- "This story is actually quite unique, because…" (before the last line): +2.5 s
+**A. A two-part series, each under a minute (recommended).** The story breaks at its own title line, which makes a cliffhanger. Nothing is cut beyond the list above, and the plates are the same three.
+- **Part 1, "Why MFCD" (~56 s):** 0.0–60.0 s, from "So, when Sameer and I started…" to "…as a consequence, we got irregular-sized flakes, irregular shaped." It ends on a card: *Part 2: how the flake got its shape*. With that card it's 62 s. To get under 60 s, either drop "Absolutely no dehydration that could really be shelf-stable." (−6 s; it restates "no drying at all") or run it at 1.05×.
+- **Part 2, "The flake" (~55 s):** the title over the consequence line again (6.2 s, as the "previously"), then 60.0–108.4 s, from "But the first year…" to the end card.
 
-**To confirm by ear:** "irregular **sized** flakes" (both models hear "side") and "back to **drawing** board".
+**B. One Reel, the whole story, 108 s.** Reels run up to 3 minutes. At 1.1× it's 99 s.
 
-**The cut list** (`tools/dialogue/dialogue_edl.json`, made by `tools/dialogue/dialogue_edl.py`; source and film times in seconds at natural speed). Read back by both speech models after the cut: every kept word is present, nothing clipped.
+**C. One Reel, tighter, ~93 s.** It drops four whole sentences, each of which restates or details a point the film keeps:
+- "Absolutely no dehydration that could really be shelf-stable." (−6 s)
+- "We had, I think, close to about 300 kilos, 500 kilos to start with, to experiment." (−4.5 s)
+- "The dried meat, especially, because it's very fibrous, it doesn't really cut clean." (−3.8 s)
+- "So that got us thinking." (−1.2 s)
+
+At 1.1× it's ~84 s.
+
+A single Reel of one minute would mean cutting story beats or splicing inside sentences again, which is what made v1 unnatural.
+
+**To confirm by ear:** "irregular **sized** flakes" (both speech models hear "side").
+
+**The cut list:** `tools/dialogue/dialogue_edl.json`, made by `tools/dialogue/dialogue_edl.py`; source and film times in seconds. Read back by Whisper after the cut: every kept word present, nothing clipped.
 
 | # | Source in–out | Film in–out | Words |
 |---|---|---|---|
-| 1 | 0.25–5.66 | 0.00–5.41 | So, when Sameer and I started, we wanted to deliver the goodness of raw with the convenience of dry extruded food. |
-| 2 | 7.77–8.56 | 5.65–6.45 | Raw food, |
-| 3 | 10.77–15.70 | 6.50–10.59 | is very difficult to store, to transport, and to handle. |
-| 4 | 16.89–18.43 | 10.83–12.37 | So, we developed MFCD. |
-| 5 | 18.73–20.23 | 12.61–14.11 | Now, in our beta versions, |
-| 6 | 22.30–25.33 | 14.17–17.01 | it came out as dry powder form. And we were very happy. |
-| 7 | 29.62–31.89 | 17.25–19.52 | So when we turned industrial, |
-| 8 | 40.85–42.20 | 19.68–21.04 | even after 36 hours, |
-| 9 | 44.42–46.11 | 21.20–22.89 | absolutely no drying at all. |
-| 10 | 60.34–65.27 | 23.12–27.29 | We even had to intervene during the drying process itself. |
-| 11 | 66.82–71.20 | 27.52–31.02 | As a consequence, we got irregular-sized flakes. |
-| 12 | 73.22–76.42 | 31.25–34.45 | The first year, we actually went to the market with irregular shapes. |
-| 13 | 78.23–83.00 | 34.70–39.16 | The customers always felt that the product was not sophisticated or advanced enough. |
-| 14 | 85.81–87.22 | 39.40–40.80 | So we went back to drawing board. |
-| 15 | 94.85–100.15 | 41.05–45.97 | We broke down that process further, by which we were able to, at a particular time, cut the meat, |
-| 16 | 102.94–105.39 | 46.02–48.48 | because it's very fibrous, it doesn't really cut clean. |
-| 17 | 109.88–111.95 | 48.72–50.52 | We could make this into a |
-| 18 | 112.78–114.14 | 50.58–51.93 | regularised shape, |
-| 19 | 115.27–118.29 | 51.99–54.84 | and that is how we actually came up with the flakes. |
-| 20 | 121.05–127.23 | 55.09–60.73 | It came out of the challenges that we had to face, during our mission to deliver the goodness of raw. |
-
-Pauses inside a line over 0.26 s are cut to 0.13 s; the JSON lists every sub-piece.
+| 1 | 0.25–25.33 | 0.00–23.47 | So, when Sameer and I started… And we were very happy. |
+| 2 | 29.62–31.89 | 23.87–26.14 | So when we turned industrial, |
+| 3 | 35.08–87.22 | 26.45–74.39 | We had, I think, close to about 300 kilos… So we went back to drawing board. |
+| 4 | 94.85–127.23 | 74.79–106.80 | We broke down that process further… the goodness of raw. |

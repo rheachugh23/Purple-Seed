@@ -1,5 +1,12 @@
 # Storylines
 
+## Feedback on v1 (14 Dec 2026)
+
+> "I'm finding the script a bit unnatural and incomplete."
+
+v1 (62 s) reached a minute by splicing inside sentences, dropping his connecting lines and squeezing every pause. **v2 keeps his sentences whole** and cuts only between them: four cuts, 323 of 355 words, 108 s. Told naturally, the story doesn't fit one minute, so v2 offers a two-part series (each under a minute) or one longer Reel; see `SCRIPT.md` → Length. The v1 notes below are kept for the record.
+
+
 ## The story Dhanu tells
 
 It's one 129 s answer, and it's a story with a turn. Every beat below stays in the film.
@@ -14,7 +21,7 @@ It's one 129 s answer, and it's a story with a turn. Every beat below stays in t
 8. **The fix:** back to the drawing board. They broke MFCD down further so the meat could be cut at a particular moment, because dried meat is fibrous and won't cut clean.
 9. **The flake:** a regular shape, and that's how the flakes came about. It came out of the challenges of delivering the goodness of raw.
 
-## How it gets to a minute
+## v1: how it got to a minute (superseded)
 
 The talk runs 129 s. The cut keeps 185 of his 355 words and runs **60.7 s of speech**. What comes out:
 
@@ -33,7 +40,7 @@ The talk runs 129 s. The cut keeps 185 of his 355 words and runs **60.7 s of spe
   - "a kind of", "and form", "So that got us thinking", "But the problem was".
 - **Pauses:** every pause between his words over 0.26 s is cut to 0.13 s. The longest pause in the talk was 1.8 s.
 
-## A. "The flake was a consequence": the talk in order, ~62 s (recommended)
+## A. "The flake was a consequence": the talk in order (v1 ran ~62 s; v2 runs 108 s)
 
 - **Device:** the title is the hook. "The flake was a consequence." opens over Dhanu, and the film pays it off twice: at "as a consequence, we got irregular-sized flakes", and when the real flakes land in their bowl.
 - **Form:** Dhanu's sync talk carries it. The cut alternates three framings of the one locked-off shot (wide two-shot, medium, close), so every jump in his words reads as a camera change. Three Higgsfield plates show what he describes and the camera never saw: the frozen raw food that's hard to store, the industrial drying room, and the drawing board. The flakes are only shown from the brand's own photo, in their bowl.

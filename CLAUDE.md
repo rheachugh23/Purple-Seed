@@ -14,6 +14,7 @@ Premium dog nutrition. Read `right4paws/brand/BRAND.md` (digest of `R4P_Brand_Bo
 - Real dogs in client footage are never AI-generated or AI-extended. Higgsfield makes only objects and places around them, and never Right4Paws packs or product.
 - Source footage is large: keep it in the video's git-ignored `footage/` folder, and log Drive IDs in `source-brief.md`.
 - **Story before running time** (feedback, Dec 2026): when cutting a founder's talk, keep every point of their story, the proof as well as the advice (e.g. the dog's own routine before the tips). Cut filler, false starts and pauses, not content. "As short as possible" never means dropping a story beat; offer optional trims separately.
+- **Cut between sentences, not inside them** (feedback, Dec 2026, flake reel: v1 felt "unnatural and incomplete"). Keep the founder's sentences whole, including the connecting lines ("But the problem was…", "So that got us thinking", "when we took customer feedback"); drop only a whole sentence that restates one before it, or a clear false start. Never stitch a sentence from several places, never end a line on a rising comma, and keep their rhythm: shorten only long pauses (over ~0.5 s, to ~0.4 s). When the whole story won't fit the asked length, say so and offer a two-part series or a longer cut, rather than splicing words.
 
 ## Collection Pot
 

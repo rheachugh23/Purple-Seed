@@ -1,6 +1,6 @@
 # Script v4 · NSB Padel Challenge · "Everyone's in" (proud partners cut)
 
-**Status:** v4, draft (14 Dec 2026), waiting for the go. v2–v4 follow Rhea's notes (listed under the table). It replaces the fundraising cut the client turned down (see `README.md`).
+**Status:** v4, approved by Rhea on 14 Dec 2026 and sent to the client for a check as `Proud-partners-Reel_script-v4.pdf` (built from `tools/pdf/script-partners.html`). v2–v4 follow Rhea's notes (listed under the table). It replaces the fundraising cut the client turned down (see `README.md`).
 
 **Brief from Rhea (14 Dec):**
 - Bring out that Collection Pot is a proud partner of NSB's padel tournament.

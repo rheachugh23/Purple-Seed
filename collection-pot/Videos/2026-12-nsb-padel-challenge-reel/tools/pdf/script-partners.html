@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Proud partners Reel · Script v4 · Collection Pot</title>
+<style>
+  @font-face { font-family: "Faro Display Lucky"; src: url("../../project/assets/fonts/Faro-DisplayLucky.otf") format("opentype"); }
+  @font-face { font-family: "Inter"; src: url("../../project/assets/fonts/Inter-VariableFont_opszwght.ttf") format("truetype"); font-weight: 100 900; }
+  @page { size: A4 landscape; margin: 0; }
+  :root { --gold: #F9B910; --black: #2F2F32; --white: #FFFCF8; --line: #E6E1D8; --muted: #6B6A6E; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: var(--white); color: var(--black); font-family: "Inter", "Noto Color Emoji", sans-serif; font-size: 9.6pt; line-height: 1.42; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { position: relative; width: 297mm; height: 210mm; padding: 13mm 15mm 12mm; overflow: hidden; page-break-after: always; }
+  .page:last-child { page-break-after: auto; }
+  .pot { position: absolute; }
+  .top { display: flex; justify-content: space-between; align-items: center; position: relative; z-index: 2; }
+  .top img { height: 7mm; }
+  .top .meta { font-size: 8.5pt; color: var(--muted); letter-spacing: .02em; }
+  h1 { font-family: "Faro Display Lucky", sans-serif; font-weight: 400; font-size: 32pt; line-height: 1.02; letter-spacing: -0.01em; }
+  h2 { font-family: "Faro Display Lucky", sans-serif; font-weight: 400; font-size: 15pt; line-height: 1.1; margin-bottom: 2.5mm; }
+  .sf { font-family: "Faro Display Lucky", sans-serif; text-transform: uppercase; letter-spacing: .03em; font-size: 10.5pt; margin-bottom: 2mm; }
+  .hero { position: relative; z-index: 2; margin-top: 15mm; width: 160mm; }
+  .grid { position: relative; z-index: 2; display: grid; grid-template-columns: repeat(2, 78mm); gap: 4mm 6mm; margin-top: 9mm; }
+  .cell { background: #fff; border: 0.3mm solid var(--line); border-radius: 3mm; padding: 3.5mm 4.5mm; }
+  .cell .k { font-size: 7.5pt; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-bottom: 1mm; }
+  .cell .v { font-size: 10pt; }
+  .cell .v.big { font-family: "Faro Display Lucky", sans-serif; font-size: 13pt; line-height: 1.15; }
+  .idea { position: relative; z-index: 2; width: 150mm; margin-top: 8mm; font-size: 10.2pt; }
+  .idea p + p { margin-top: 2mm; }
+  table { width: 100%; border-collapse: separate; border-spacing: 0; margin-top: 5mm; position: relative; z-index: 2; }
+  thead th { background: var(--black); color: var(--white); text-align: left; font-weight: 600; font-size: 8.5pt; letter-spacing: .03em; padding: 2.6mm 3.2mm; }
+  thead th:first-child { border-top-left-radius: 2.5mm; } thead th:last-child { border-top-right-radius: 2.5mm; }
+  tbody td { vertical-align: top; padding: 2.7mm 3.2mm; border-bottom: 0.3mm solid var(--line); background: #fff; font-size: 9pt; line-height: 1.38; }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr:last-child td:first-child { border-bottom-left-radius: 2.5mm; } tbody tr:last-child td:last-child { border-bottom-right-radius: 2.5mm; }
+  td.t { white-space: nowrap; font-weight: 600; width: 22mm; }
+  td.s { width: 98mm; } td.vo { width: 70mm; font-style: italic; } td.ost { font-weight: 600; }
+  .tag { display: inline-block; font-size: 7pt; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; padding: .4mm 1.6mm; border-radius: 1.2mm; margin-right: 1mm; vertical-align: .2mm; }
+  .tag.reuse { background: #EFEBE3; color: var(--black); }
+  .tag.ai { background: var(--black); color: var(--white); }
+  .tag.gfx { background: var(--gold); color: var(--black); }
+  .bubble { display: inline-block; background: #E9E9EB; color: #000; border-radius: 3mm; padding: .3mm 2mm; margin: .6mm .6mm 0 0; font-weight: 500; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 9mm; margin-top: 8mm; position: relative; z-index: 2; }
+  ul { list-style: none; } ul li { position: relative; padding-left: 4.5mm; margin-bottom: 1.8mm; }
+  ul li::before { content: ""; position: absolute; left: 0; top: 1.9mm; width: 1.8mm; height: 1.8mm; border-radius: 50%; background: var(--gold); }
+  ol { list-style: none; counter-reset: n; } ol li { counter-increment: n; position: relative; padding-left: 8mm; margin-bottom: 2.6mm; }
+  ol li::before { content: counter(n); position: absolute; left: 0; top: -.3mm; width: 5.4mm; height: 5.4mm; border-radius: 50%; background: var(--black); color: var(--white); font-size: 8pt; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+  .ask { background: #fff; border: 0.3mm solid var(--line); border-radius: 3mm; padding: 5mm 5.5mm 3mm; }
+  .foot { position: absolute; left: 15mm; bottom: 8mm; font-size: 7.5pt; color: var(--muted); z-index: 2; }
+</style>
+</head>
+<body>
+
+<!-- Page 1: the idea -->
+<section class="page">
+  <!-- Pot crops: the Pot path from brand/references/website/site-assets/Marketing Website/Icons/potYellow.svg, unchanged -->
+  <svg class="pot" viewBox="0 0 50 52" style="width:150mm; right:-42mm; top:48mm; transform: rotate(-8deg)"><path fill="#F9B910" d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z"/></svg>
+  <svg class="pot" viewBox="0 0 50 52" style="width:150mm; right:-56mm; top:66mm; transform: rotate(-8deg)"><path fill="#2F2F32" d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z"/></svg>
+  <div class="top">
+    <img src="../../project/assets/logo/collection-pot-logo-linear-black.svg" alt="Collection Pot">
+    <div class="meta">Script for approval · v4 · 14 Dec 2026</div>
+  </div>
+  <div class="hero">
+    <p class="sf">NSB Year 13's 12 Hour overnight Padel Challenge</p>
+    <h1>Proud partners Reel:<br>"Everyone's in"</h1>
+  </div>
+  <div class="grid">
+    <div class="cell"><div class="k">Territory</div><div class="v big">Gifting is better when done together</div></div>
+    <div class="cell"><div class="k">Closing line</div><div class="v big">Group gifting is kind of our thing.</div></div>
+    <div class="cell"><div class="k">Format</div><div class="v">Instagram Reel · 9:16 · about 22.5 seconds<br>Voiceover, music and sound effects</div></div>
+    <div class="cell"><div class="k">Call to action</div><div class="v">Create a Pot · link in bio (to Collection Pot)</div></div>
+  </div>
+  <div class="idea">
+    <p>The film opens on the challenge and announces Collection Pot as proud partners. It then shows how the team is using Collection Pot: one Pot and one link, shared with family and friends, who chip in any time with a tap.</p>
+    <p>It sums the night up as one group gift from everyone, and closes on what Collection Pot is for: group gifting. Giving to the team's Pot lives in the caption and a Story, so the film's call to action stays on Collection Pot.</p>
+  </div>
+  <div class="foot">Prepared by Purple Seed for Collection Pot · Page 1 of 3</div>
+</section>
+
+<!-- Page 2: the script -->
+<section class="page">
+  <div class="top">
+    <img src="../../project/assets/logo/collection-pot-logo-linear-black.svg" alt="Collection Pot">
+    <div class="meta">Proud partners Reel · Script v4</div>
+  </div>
+  <table>
+    <thead><tr><th>Timing</th><th>What happens on the screen</th><th>VO</th><th>On screen text</th></tr></thead>
+    <tbody>
+      <tr><td class="t">0.0–2.5s</td><td class="s"><span class="tag reuse">Reused shot</span>The court at night. At turf level, a racket swings through.</td><td class="vo">This Thursday, 18 NSB students play padel all night.</td><td class="ost">18 players. 12 hours. One Pot.</td></tr>
+      <tr><td class="t">2.5–6.5s</td><td class="s"><span class="tag gfx">Graphic</span>Title card on Wedding White, divided by Gold and Black Pot shapes. "Proud partners of" lands, then the event's name.</td><td class="vo">And we're proud partners of NSB Year 13's 12-hour overnight Padel Challenge.</td><td class="ost">Proud partners of<br>NSB Year 13's 12 Hour overnight Padel Challenge</td></tr>
+      <tr><td class="t">6.5–10.0s</td><td class="s"><span class="tag ai">New AI shot</span>Courtside, two hands hold a phone showing the team's real Pot. The thumb pastes the Pot's link into a family group chat and taps send. The message lands.</td><td class="vo">They're collecting for 14 charities, with one Pot and one link.</td><td class="ost">One Pot. One link.</td></tr>
+      <tr><td class="t">10.0–13.0s</td><td class="s">Same shot. Short replies land on the phone, one at a time.</td><td class="vo">Family and friends can chip in any time, with a tap.</td><td class="ost">On the phone:<br><span class="bubble">Chipped in 💛</span><span class="bubble">In.</span><span class="bubble">Done ✅</span></td></tr>
+      <tr><td class="t">13.0–15.5s</td><td class="s"><span class="tag reuse">Reused shot</span>The serve. Under a White clock shape, the racket meets the ball.</td><td class="vo">3am. Still playing.</td><td class="ost">3:00am<br>Still playing.</td></tr>
+      <tr><td class="t">15.5–18.5s</td><td class="s"><span class="tag gfx">Graphic</span>Wedding White, divided by a Gold Pot shape. The line lands and holds, echoing the opening line.</td><td class="vo">Eighteen players. Fourteen charities. One group gift.</td><td class="ost">18 players. 14 charities. One group gift.</td></tr>
+      <tr><td class="t">18.5–22.5s</td><td class="s"><span class="tag gfx">Graphic</span>End card: the line, then Chip with his megaphone (official render), then the logo and the button.</td><td class="vo">Group gifting? That's kind of our thing. Create a Pot, link in bio.</td><td class="ost">Group gifting is kind of our thing.<br>Collection Pot logo<br>Button: CREATE A POT</td></tr>
+    </tbody>
+  </table>
+  <div class="foot">Prepared by Purple Seed for Collection Pot · Page 2 of 3</div>
+</section>
+
+<!-- Page 3: how it's made, posting, what we need -->
+<section class="page">
+  <svg class="pot" viewBox="0 0 50 52" style="width:150mm; right:-40mm; bottom:-92mm; transform: rotate(10deg)"><path fill="#F9B910" d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z"/></svg>
+  <div class="top">
+    <img src="../../project/assets/logo/collection-pot-logo-linear-black.svg" alt="Collection Pot">
+    <div class="meta">Proud partners Reel · Script v4</div>
+  </div>
+  <div class="cols">
+    <div>
+      <h2>How it's made</h2>
+      <ul>
+        <li>Two shots are reused from the earlier padel cut (the court at night and the serve). One new AI-generated shot shows hands, a phone and the court only.</li>
+        <li>The phone screens are built from real Collection Pot app screens, never AI. Messages are in iMessage blue and grey, and the phone is held in both hands with the keyboard up.</li>
+        <li>No faces and no names: the players are school students aged 17 to 18.</li>
+        <li>Chip (an official 3D render), the logo and the Pot shape are used exactly as supplied. Headlines are Faro Display Lucky.</li>
+        <li>Sound: a warm, proud voiceover in the brand's VO voice, a beat with padel sounds, and small effects (the racket hit, the send, the replies).</li>
+        <li>Instagram's AI label is switched on when posting.</li>
+      </ul>
+      <h2 style="margin-top:6mm">Posting</h2>
+      <ul>
+        <li>An Instagram Collab with the team's or the school's account.</li>
+        <li>The film's call to action is "Create a Pot", and the bio link goes to Collection Pot.</li>
+        <li>The link to the team's Pot goes in the caption and in a Story link sticker. The 14 charities are named in the caption.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="ask">
+        <h2>What we need from you</h2>
+        <ol>
+          <li>Your OK on this script, or your changes.</li>
+          <li>A screenshot of the team's live Pot (cover photo and title), shared with the team's OK. It goes on the phone in the film.</li>
+          <li>The team's or the school's Instagram handle, for the Collab.</li>
+          <li>Confirmation that the school and the team are happy to be named in the film and the caption.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  <div class="foot">Prepared by Purple Seed for Collection Pot · Page 3 of 3</div>
+</section>
+
+</body>
+</html>

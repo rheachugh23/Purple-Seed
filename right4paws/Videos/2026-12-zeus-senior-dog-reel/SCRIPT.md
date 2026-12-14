@@ -43,7 +43,7 @@
 **What's left out of the talk, and why:**
 - "And" before "even with ten years"; a repeated "it" ("because it… it brings out"); "or" before "if he's walking"; "keep him nice" (an "um" and a 2 s pause sat next to it). These are filler and false starts; each splice is hidden under b-roll.
 - "…because even at ten years, which for a small breed should be, like, easy to achieve." It's a half-sentence that doesn't land. The next line ("not so common… ten years and above") makes the same point cleanly.
-- "working for 40 minutes" → **walking**. Both transcription models hear "working"; the context says walking. Please confirm.
+- "working for 40 minutes" → **walking**. Both transcription models hear "working"; confirmed as walking, 14 Dec 2026. Subtitles must read "walking".
 
 **Optional trims, if it needs to be shorter** (each keeps every story point):
 - *Sniffing:* keep "He smells around the garden, which is actually very good for dogs," and cut "because it brings out some of the innate characteristics of smelling, sniffing, running around free." This saves ~6.5 s but loses *why* sniffing matters.

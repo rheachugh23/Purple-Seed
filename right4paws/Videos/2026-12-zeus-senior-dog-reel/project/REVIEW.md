@@ -26,7 +26,12 @@
 - **Mix:** simulated offline with `sim_mix.py`.
   - Whole film −15.9 LUFS, sample peak −1.9 dBFS.
   - The voice sits 11.1–17.0 dB above the music in every segment.
-- **Rendered file:** see the delivery note.
+- **Rendered file:** `export/2026-12-zeus-senior-dog-reel_1080x1920.mp4`.
+  - 1080×1920, 30 fps, 64.7 s, H.264 high, about 9.5 Mbps (77 MB), AAC 48 kHz stereo.
+  - −16.0 LUFS, LRA 2.6, sample peak −2.1 dBFS.
+  - Dhanu's voice sits 9.6–16.6 dB above the music and effects in every segment (render projected onto the voice stem). The end card sits at about −25 dB, with the music resolving.
+  - Frames from every act checked in the file itself.
+  - The ~30 Mbps render master (228 MB) is kept locally, not in git (over GitHub's limit).
 - **Not checked:** the sound was measured, not heard. Nobody has listened to the music bed, the splices or the effects.
 
 ## Notes, ranked

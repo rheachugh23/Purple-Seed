@@ -19,7 +19,7 @@
 | `tools/` | `shots.py` (shot list; cuts the footage proxies), `captions.py` (subtitle groups), `dialogue/` (Dhanu's audio cut list and rebuild) |
 | `footage/` | The five source clips (git-ignored; fetch them again from Drive). The project's per-shot proxies in `project/assets/footage/` are git-ignored too: rebuild them with `python3 tools/shots.py cut` |
 | `project/` | The HyperFrames project. `STORYBOARD.md` and `boards/storyboard-onepager.png` are the storyboard |
-| `export/` | Final render |
+| `export/` | The delivery file, `2026-12-zeus-senior-dog-reel_1080x1920.mp4` (H.264, ~9.5 Mbps, 77 MB). The 228 MB render master is git-ignored |
 
 ## Have (from the brand book and right4paws.com)
 

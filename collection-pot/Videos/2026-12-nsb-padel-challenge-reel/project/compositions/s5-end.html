@@ -1,0 +1,45 @@
+<template id="s5-template">
+  <style>
+    @font-face { font-family: "Faro Display Lucky"; src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype"); }
+    @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-VariableFont_opszwght.ttf") format("truetype"); font-weight: 100 900; }
+    .h { position: absolute; font-family: "Faro Display Lucky", sans-serif; font-weight: 400; line-height: 1; letter-spacing: -0.01em; margin: 0; }
+    .sf { position: absolute; font-family: "Faro Display Lucky", sans-serif; font-weight: 400; line-height: 1; letter-spacing: 0.02em; text-transform: uppercase; margin: 0; }
+    .on-plate { color: #FFFCF8; text-shadow: 0 4px 28px rgba(0, 0, 0, .45); }
+    .ink { color: #2F2F32; }
+    .crop { position: absolute; overflow: visible; }
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #s5-line, #s5-chip, #s5-logo, #s5-btn { opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="s5" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div style="position:absolute; inset:0; background:#2F2F32"></div>
+    <div class="crop" id="s5-gold" data-layout-allow-overflow style="left:-610px; top:-922px; width:2300px; height:2392px"><svg viewBox="0 0 50 52" width="2300" height="2392" style="transform: rotate(0deg); transform-origin: 50% 100%"><path d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z" fill="#F9B910"/></svg></div>
+    <div class="crop" id="s5-white" data-layout-allow-overflow style="left:-610px; top:-992px; width:2300px; height:2392px"><svg viewBox="0 0 50 52" width="2300" height="2392" style="transform: rotate(0deg); transform-origin: 50% 100%"><path d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z" fill="#FFFCF8"/></svg></div>
+    <div id="s5-facts">
+      <h2 class="h ink" id="s5-f1" style="left:110px; top:330px; font-size:120px" data-var-text="fact1">12 hours.</h2>
+      <h2 class="h ink" id="s5-f2" style="left:110px; top:460px; font-size:120px" data-var-text="fact2">18 players.</h2>
+      <h2 class="h ink" id="s5-f3" style="left:110px; top:590px; font-size:120px" data-var-text="fact3">14 charities.</h2>
+    </div>
+    <h2 class="h ink" id="s5-line" style="left:110px; top:330px; width:880px; font-size:92px" data-var-text="campaignLine">They play all night.<br>You chip in.</h2>
+    <img id="s5-chip" src="assets/chip/124-megaphone-trim.png" alt="Chip with his megaphone (official render 124)" style="position:absolute; left:290px; top:640px; width:520px">
+    <img id="s5-logo" src="assets/logo/collection-pot-logo-linear-black.svg" alt="Collection Pot" style="position:absolute; left:230px; top:360px; width:620px">
+    <div id="s5-btn" style="position:absolute; left:340px; top:470px; width:400px; height:84px; border-radius:42px; background:#2F2F32; color:#FFFCF8;
+      display:flex; align-items:center; justify-content:center; font-family:'Inter', sans-serif; font-weight:600; font-size:34px; letter-spacing:0.025em; text-transform:uppercase" data-var-text="button">Link in bio</div>
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // film = local + 21.0. The facts build on their words; the line replaces them; then Chip; then the logo and button.
+      tl.fromTo("#s5-f1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 0.15);
+      tl.fromTo("#s5-f2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 1.05);
+      tl.fromTo("#s5-f3", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 1.95);
+      tl.to("#s5-facts", { opacity: 0, duration: 0.2 }, 2.95);
+      tl.fromTo("#s5-line", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 3.05);
+      tl.fromTo("#s5-chip", { opacity: 0, scale: 0.85, transformOrigin: "50% 100%" }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)" }, 3.8);
+      tl.to("#s5-line", { opacity: 0, duration: 0.2 }, 5.4);
+      tl.fromTo("#s5-logo", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 5.55);
+      tl.fromTo("#s5-btn", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 5.95);
+      window.__timelines["s5"] = tl;
+    })();
+  </script>
+</template>

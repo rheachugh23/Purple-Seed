@@ -1,6 +1,6 @@
 # Script v1 · NSB Year 13 overnight Padel Challenge · "Then straight to school"
 
-**Status:** v1, waiting for the go (14 Dec 2026). Built on storyline A, picked on 14 Dec, with two changes asked for: the event's name gets its own beat, and there's a voiceover.
+**Status:** v1, approved on 14 Dec 2026. Built on storyline A, picked on 14 Dec, with two changes asked for: the event's name gets its own beat, and there's a voiceover.
 **Territory:** 5. Cultural moments. Padel is everywhere right now, and these 18 are playing it all night, then going straight to school.
 **Campaign line:** *They play all night. You chip in.* It's on screen and in the VO at the end card; the caption can carry it as a hashtag.
 **Event name:** *NSB Year 13's 12 Hour overnight Padel Challenge*, the title of the team's Pot, used as they write it.

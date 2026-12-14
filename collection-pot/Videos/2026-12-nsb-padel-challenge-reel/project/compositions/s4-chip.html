@@ -1,0 +1,30 @@
+<template id="s4-template">
+  <style>
+    @font-face { font-family: "Faro Display Lucky"; src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype"); }
+    @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-VariableFont_opszwght.ttf") format("truetype"); font-weight: 100 900; }
+    .h { position: absolute; font-family: "Faro Display Lucky", sans-serif; font-weight: 400; line-height: 1; letter-spacing: -0.01em; margin: 0; }
+    .sf { position: absolute; font-family: "Faro Display Lucky", sans-serif; font-weight: 400; line-height: 1; letter-spacing: 0.02em; text-transform: uppercase; margin: 0; }
+    .on-plate { color: #FFFCF8; text-shadow: 0 4px 28px rgba(0, 0, 0, .45); }
+    .ink { color: #2F2F32; }
+    .crop { position: absolute; overflow: visible; }
+    #root { position: absolute; inset: 0; overflow: hidden; }
+
+  </style>
+  <div id="root" data-composition-id="s4" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div style="position:absolute; inset:0; background:#FFFCF8"></div>
+    <div class="crop" id="s4-gold" data-layout-allow-overflow style="left:-660px; top:1400px; width:2400px; height:2496px"><svg viewBox="0 0 50 52" width="2400" height="2496" style="transform: rotate(10deg); transform-origin: 50% 0%"><path d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z" fill="#F9B910"/></svg></div>
+    <h2 class="h ink" id="s4-time" style="left:0; width:1080px; text-align:center; top:395px; font-size:190px" data-var-text="time">4:00am</h2>
+    <h2 class="h ink" id="s4-line" style="left:0; width:1080px; text-align:center; top:640px; font-size:84px" data-var-text="joke">Chip's in bed.<br>They're not.</h2>
+    <img id="s4-chip" src="assets/chip/95-napping-trim.png" alt="Chip asleep on his pillow (official render 95)" style="position:absolute; left:200px; top:880px; width:680px">
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // film = local + 13.5. Hard cut to White: the time sits where the clock was; Chip pops up, then the line.
+      tl.fromTo("#s4-chip", { opacity: 0, scale: 0.9, transformOrigin: "50% 100%" }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.6)" }, 0.1);
+      tl.fromTo("#s4-line", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 0.6);
+      window.__timelines["s4"] = tl;
+    })();
+  </script>
+</template>

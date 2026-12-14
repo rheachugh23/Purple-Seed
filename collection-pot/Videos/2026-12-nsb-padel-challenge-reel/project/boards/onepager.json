@@ -1,0 +1,22 @@
+{
+  "title": "Then straight to school · Collection Pot · storyboard v1",
+  "subtitle": "NSB Year 13's 12 Hour overnight Padel Challenge · 9:16 · 29 s · VO · frames 1, 2, 4, 5, 7 and 8 show Higgsfield plate sketches; brand frames are final",
+  "accent": "#F9B910",
+  "ink": "#2F2F32",
+  "background": "#FBFAF6",
+  "columns": 6,
+  "width": 2400,
+  "frames": [
+    { "image": "stills/frame-00-at-1.5s.png", "time": "0:00", "speaker": "VO", "cue": "Everyone's playing padel right now." },
+    { "image": "stills/frame-01-at-4.5s.png", "time": "0:02.5", "speaker": "VO", "cue": "But these 18? They're playing all night." },
+    { "image": "stills/frame-02-at-7.5s.png", "time": "0:05.5", "speaker": "VO", "cue": "This is NSB Year 13's 12-hour overnight Padel Challenge." },
+    { "image": "stills/frame-03-at-10.5s.png", "time": "0:09", "speaker": "VO", "cue": "Thursday, 8:30pm. First serve." },
+    { "image": "stills/frame-04-at-12.5s.png", "time": "0:11.5", "speaker": "VO", "cue": "1am. Still going." },
+    { "image": "stills/frame-05-at-15s.png", "time": "0:13.5", "speaker": "VO", "cue": "4am. Chip's in bed… They're not." },
+    { "image": "stills/frame-06-at-17s.png", "time": "0:16", "speaker": "VO", "cue": "7am. Still serving." },
+    { "image": "stills/frame-07-at-20s.png", "time": "0:18", "speaker": "VO", "cue": "8:30. Racket down… straight to school." },
+    { "image": "stills/frame-08-at-23.5s.png", "time": "0:21", "speaker": "VO", "cue": "12 hours. 18 players. 14 charities." },
+    { "image": "stills/frame-09-at-26s.png", "time": "0:24", "speaker": "VO", "cue": "They play all night. You chip in." },
+    { "image": "stills/frame-10-at-28s.png", "time": "0:26.5", "speaker": "VO", "cue": "Any amount helps. Link in bio." }
+  ]
+}

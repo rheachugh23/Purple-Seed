@@ -1,0 +1,45 @@
+<template id="s3-template">
+  <style>
+    @font-face { font-family: "Faro Display Lucky"; src: url("assets/fonts/Faro-DisplayLucky.otf") format("opentype"); }
+    @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-VariableFont_opszwght.ttf") format("truetype"); font-weight: 100 900; }
+    .h { position: absolute; font-family: "Faro Display Lucky", sans-serif; font-weight: 400; line-height: 1; letter-spacing: -0.01em; margin: 0; }
+    .sf { position: absolute; font-family: "Faro Display Lucky", sans-serif; font-weight: 400; line-height: 1; letter-spacing: 0.02em; text-transform: uppercase; margin: 0; }
+    .on-plate { color: #FFFCF8; text-shadow: 0 4px 28px rgba(0, 0, 0, .45); }
+    .ink { color: #2F2F32; }
+    .crop { position: absolute; overflow: visible; }
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .clk { left:0; width:1080px; text-align:center; }
+    .clk-big { top:395px; font-size:190px; }
+    .clk-sf { top:318px; font-size:52px; }
+    #s3-t2, #s3-t3, #s3-t4, #s3-sf4, #s3-line { opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="s3" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="crop" id="s3-crop" data-layout-allow-overflow style="left:-410px; top:-1256px; width:1900px; height:1976px"><svg viewBox="0 0 50 52" width="1900" height="1976" style="transform: rotate(0deg); transform-origin: 50% 100%"><path d="M33.4026 0H15.7481C12.1464 0 11.7026 1.20578 10.7315 3.11657C10.2363 4.24328 1.35433 21.4404 0.550385 23.114C0.0230001 24.0958 -0.0155893 25.2093 0.00370528 26.3031C0.331713 43.5925 12.4423 52 24.5593 52H24.5914C36.7084 52 48.8254 43.5925 49.147 26.3031C49.1663 25.2093 49.1277 24.0892 48.6003 23.114C47.7964 21.4339 38.9209 4.23669 38.4192 3.11657C37.4416 1.19919 36.9978 0 33.4026 0Z" fill="#FFFCF8"/></svg></div>
+    <p class="sf ink clk clk-sf" id="s3-sf1" data-var-text="day1">Thu 17 Dec</p>
+    <h2 class="h ink clk clk-big" id="s3-t1" data-var-text="time1">8:30pm</h2>
+    <h2 class="h ink clk clk-big" id="s3-t2" data-var-text="time2">1:00am</h2>
+    <h2 class="h ink clk clk-big" id="s3-t3" data-var-text="time3">7:00am</h2>
+    <p class="sf ink clk clk-sf" id="s3-sf4" data-var-text="day2">Fri</p>
+    <h2 class="h ink clk clk-big" id="s3-t4" data-var-text="time4">8:30am</h2>
+    <h2 class="h on-plate" id="s3-line" style="left:110px; top:800px; width:860px; font-size:104px" data-var-text="punchline">Then straight<br>to school.</h2>
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // film = local + 9.0. The crop drops in on the first serve and stays; only the clock changes.
+      // 9.0 8:30pm (plate 2) · 11.5 1:00am (plate 3) · 13.5-16.0 under the Chip frame · 16.0 7:00am (plate 4) · 18.0 Fri 8:30am (plate 5)
+      tl.fromTo("#s3-crop", { y: -760 }, { y: 0, duration: 0.45, ease: "power3.out" }, 0.0);
+      tl.fromTo(["#s3-sf1", "#s3-t1"], { opacity: 0 }, { opacity: 1, duration: 0.2 }, 0.35);
+      tl.set(["#s3-sf1", "#s3-t1"], { opacity: 0 }, 2.5);
+      tl.set("#s3-t2", { opacity: 1 }, 2.5);
+      tl.set("#s3-t2", { opacity: 0 }, 4.5);
+      tl.set("#s3-t3", { opacity: 1 }, 7.0);
+      tl.set("#s3-t3", { opacity: 0 }, 9.0);
+      tl.set(["#s3-sf4", "#s3-t4"], { opacity: 1 }, 9.0);
+      // cause, then effect: the racket lands (18.0), then the line (18.7)
+      tl.fromTo("#s3-line", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 9.7);
+      window.__timelines["s3"] = tl;
+    })();
+  </script>
+</template>

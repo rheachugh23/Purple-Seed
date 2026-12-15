@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en-GB" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>The flake was a consequence · Part 1 · Right4Paws</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; }
+      /* Storyboard: each shot is posed as a still of the footage at its key moment, already in its crop
+         (../../tools/stills.py). At the build these become <video> clips cut from footage/. */
+      .shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="57.175" data-width="1080" data-height="1920">
+      <!-- Footage (track 0). Framings and source times: ../../tools/shots.py and SCRIPT.md. -->
+      <img id="shot-01" class="clip shot" src="assets/stills/s01.jpg" alt="T: Dhanu at the marble table, clean wall top-left" data-start="0" data-duration="5.53" data-track-index="0" />
+      <img id="shot-02" class="clip shot" src="assets/stills/s02.jpg" alt="C: close on Dhanu" data-start="5.53" data-duration="4.435" data-track-index="0" />
+      <img id="shot-04" class="clip shot" src="assets/stills/s04.jpg" alt="C: close on Dhanu" data-start="15.1" data-duration="1.84" data-track-index="0" />
+      <img id="shot-05" class="clip shot" src="assets/stills/s05.jpg" alt="M: medium on Dhanu" data-start="16.94" data-duration="5.27" data-track-index="0" />
+      <img id="shot-06" class="clip shot" src="assets/stills/s06.jpg" alt="C: close on Dhanu" data-start="22.21" data-duration="2.11" data-track-index="0" />
+      <img id="shot-08" class="clip shot" src="assets/stills/s08.jpg" alt="T: Dhanu, clean wall top-left for the count" data-start="30.835" data-duration="4.64" data-track-index="0" />
+      <img id="shot-09" class="clip shot" src="assets/stills/s09.jpg" alt="C: close on Dhanu" data-start="35.475" data-duration="2.1" data-track-index="0" />
+      <img id="shot-10" class="clip shot" src="assets/stills/s10.jpg" alt="W: the two-shot as filmed" data-start="37.575" data-duration="5.495" data-track-index="0" />
+      <img id="shot-12" class="clip shot" src="assets/stills/s12.jpg" alt="T: Dhanu, clean wall top-left for the title" data-start="47.82" data-duration="6.355" data-track-index="0" />
+
+      <!-- Full-frame scenes (track 1): the Higgsfield plate sketches and the end card. -->
+      <div id="sc-plate1" data-composition-id="plate1" data-composition-src="compositions/plate1-sketch.html" data-start="9.965" data-duration="5.135" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 5"></div>
+      <div id="sc-plate2" data-composition-id="plate2" data-composition-src="compositions/plate2-sketch.html" data-start="24.32" data-duration="6.515" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 5"></div>
+      <div id="sc-plate2door" data-composition-id="plate2door" data-composition-src="compositions/plate2-door-sketch.html" data-start="43.07" data-duration="4.75" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 5"></div>
+      <div id="sc-end" data-composition-id="endcard" data-composition-src="compositions/end-card.html" data-start="54.175" data-duration="3.0" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 5"
+        data-variable-values='{"line":"Part 2: how the flake got its shape.","field":"#FFCD67","size":"124px","lineAt":0.32}'></div>
+
+      <!-- Overlays on the footage (track 2). -->
+      <div id="sc-title" data-composition-id="title" data-composition-src="compositions/title.html" data-start="0" data-duration="2.7" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 20" data-variable-values='{"pill":"Part 1"}'></div>
+      <div id="sc-name" data-composition-id="namecard" data-composition-src="compositions/name-card.html" data-start="2.8" data-duration="2.73" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 20"></div>
+      <div id="sc-mfcd" data-composition-id="mfcd" data-composition-src="compositions/mfcd-card.html" data-start="15.1" data-duration="2.6" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 20"></div>
+      <div id="sc-count" data-composition-id="count" data-composition-src="compositions/count-36.html" data-start="30.835" data-duration="4.64" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 20"></div>
+      <div id="sc-title-back" data-composition-id="title" data-composition-src="compositions/title.html" data-start="48.6" data-duration="5.575" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 20" data-variable-values='{"pill":""}'></div>
+
+      <!-- Dhanu's words as subtitles (one host for every group). -->
+      <div id="sc-captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="54.175" data-track-index="3" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index: 30"></div>
+
+      <!-- Sound: Dhanu's own sync sound, cut between sentences and levelled to -16 LUFS (SCRIPT.md, cut list). -->
+      <audio id="dialogue" class="clip" src="assets/audio/dialogue.wav" data-start="0" data-duration="56.88" data-volume="1" data-track-index="10"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

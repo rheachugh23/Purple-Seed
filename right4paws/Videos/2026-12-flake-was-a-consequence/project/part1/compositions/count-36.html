@@ -1,0 +1,27 @@
+<template id="count-template">
+  <style>
+    @font-face { font-family: "Degular Display"; src: url("assets/fonts/DegularDisplay-Bold.otf") format("opentype"); font-weight: 700; }
+    #root { position: absolute; inset: 0; }
+    /* T framing, top-left, where the title sat. The number counts up from 0 on "36 hours" and locks. */
+    #card { position: absolute; left: 120px; top: 300px; padding: 18px 34px 26px; background: #FFFFFF; border-radius: 30px; opacity: 0; display: flex; align-items: baseline; gap: 14px; }
+    #num { font-family: "Degular Display", sans-serif; font-weight: 700; font-size: 200px; line-height: .9; color: #CF1E29; font-variant-numeric: tabular-nums; }
+    #unit { font-family: "Degular Display", sans-serif; font-weight: 700; font-size: 88px; line-height: 1; color: #CF1E29; }
+  </style>
+  <div id="root" data-composition-id="count" data-width="1080" data-height="1920">
+    <div id="card">
+      <div id="num">36</div>
+      <div id="unit">hrs</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // Host starts on "And what went in"; "36 hours" is at about +1.4 s. The card lands and the count runs 0 -> 36 in 0.6 s (light ticks at the build).
+      const n = { v: 0 };
+      tl.fromTo("#card", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.45, ease: "expo.out" }, 1.1);
+      tl.fromTo(n, { v: 0 }, { v: 36, duration: 0.6, ease: "power2.out", onUpdate: () => { document.querySelector("#num").textContent = Math.round(n.v); } }, 1.1);
+      window.__timelines["count"] = tl;
+    })();
+  </script>
+</template>

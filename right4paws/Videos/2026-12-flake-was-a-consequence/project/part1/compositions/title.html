@@ -1,0 +1,30 @@
+<template id="title-template">
+  <style>
+    @font-face { font-family: "Degular Display"; src: url("assets/fonts/DegularDisplay-Bold.otf") format("opentype"); font-weight: 700; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Bold.otf") format("opentype"); font-weight: 700; }
+    #root { position: absolute; inset: 0; }
+    /* Top-left of the T framing: clean wall and the top of the cabinet, clear of Dhanu's face (from y 580, x 640). */
+    #card { position: absolute; left: 120px; top: 300px; padding: 24px 30px 30px; background: #FFFFFF; border-radius: 30px; opacity: 0; }
+    #pill { display: inline-block; font-family: "Sofia Pro", sans-serif; font-weight: 700; font-size: 30px; line-height: 1; color: #FFFFFF;
+      background: #CF1E29; border-radius: 999px; padding: 9px 20px 11px; margin-bottom: 16px; }
+    #pill:empty { display: none; }
+    #hl { font-family: "Degular Display", sans-serif; font-weight: 700; font-size: 92px; line-height: .9; color: #CF1E29; white-space: nowrap; }
+  </style>
+  <div id="root" data-composition-id="title" data-width="1080" data-height="1920"
+    data-composition-variables='[{"id":"pill","type":"string","label":"Part pill (empty for none)","default":"Part 1"}]'>
+    <div id="card">
+      <div id="pill" data-var-text="pill">Part 1</div>
+      <div id="hl">The flake was<br>a consequence.</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // The card slides in from the left, then the line blurs in. Storyboard pose: held from 0.6 s.
+      tl.fromTo("#card", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.5, ease: "expo.out" }, 0.05);
+      tl.fromTo("#hl", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "power2.out" }, 0.18);
+      window.__timelines["title"] = tl;
+    })();
+  </script>
+</template>

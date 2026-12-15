@@ -1,0 +1,95 @@
+{
+  "accent": "#CF1E29",
+  "ink": "#2B2B2B",
+  "background": "#FFF7F9",
+  "columns": 5,
+  "width": 2400,
+  "title": "The flake was a consequence · Part 1 · Right4Paws · storyboard v1",
+  "subtitle": "Part 1 “Why MFCD” · Instagram Reel 9:16 · 57.2 s · Dhanu's own voice with subtitles · frames 4, 8 and 12 are Higgsfield plate sketches; footage stills, brand frames and type are final",
+  "frames": [
+    {
+      "image": "stills/frame-00-at-1.2s.png",
+      "time": "0:00.0",
+      "speaker": "DHANU",
+      "cue": "So, when Sameer and I started, we wanted to deliver the goodness of raw"
+    },
+    {
+      "image": "stills/frame-01-at-3.6s.png",
+      "time": "0:02.8",
+      "speaker": "DHANU",
+      "cue": "with the convenience of dry extruded food."
+    },
+    {
+      "image": "stills/frame-02-at-7.5s.png",
+      "time": "0:05.5",
+      "speaker": "DHANU",
+      "cue": "But the problem was: raw food, even if it is made scientifically,"
+    },
+    {
+      "image": "stills/frame-03-at-12.5s.png",
+      "time": "0:10.0",
+      "speaker": "DHANU",
+      "cue": "is very difficult to store, to transport, and to handle."
+    },
+    {
+      "image": "stills/frame-04-at-16.2s.png",
+      "time": "0:15.1",
+      "speaker": "DHANU",
+      "cue": "So, we developed MFCD."
+    },
+    {
+      "image": "stills/frame-05-at-19.5s.png",
+      "time": "0:16.9",
+      "speaker": "DHANU",
+      "cue": "Now, in our beta versions, we actually put the product in, and it came out as dry powder form."
+    },
+    {
+      "image": "stills/frame-06-at-23.2s.png",
+      "time": "0:22.2",
+      "speaker": "DHANU",
+      "cue": "And we were very happy."
+    },
+    {
+      "image": "stills/frame-07-at-27.5s.png",
+      "time": "0:24.3",
+      "speaker": "DHANU",
+      "cue": "So when we turned industrial, we had, I think, close to about 300 kilos, 500 kilos to start with, to experiment."
+    },
+    {
+      "image": "stills/frame-08-at-33.5s.png",
+      "time": "0:30.8",
+      "speaker": "DHANU",
+      "cue": "And what went in, even after 36 hours, would come out pretty much exactly how it went in."
+    },
+    {
+      "image": "stills/frame-09-at-36.6s.png",
+      "time": "0:35.5",
+      "speaker": "DHANU",
+      "cue": "Absolutely no drying at all."
+    },
+    {
+      "image": "stills/frame-10-at-40.3s.png",
+      "time": "0:37.6",
+      "speaker": "DHANU",
+      "cue": "So that got us thinking. So we went back, and every step of our process was redesigned."
+    },
+    {
+      "image": "stills/frame-11-at-45.5s.png",
+      "time": "0:43.1",
+      "speaker": "DHANU",
+      "cue": "We even had to intervene during the drying process itself."
+    },
+    {
+      "image": "stills/frame-12-at-50s.png",
+      "time": "0:47.8",
+      "speaker": "DHANU",
+      "cue": "And then, as a consequence, we got irregular-sized flakes, irregular shaped."
+    },
+    {
+      "image": "stills/frame-13-at-56.4s.png",
+      "time": "0:54.2",
+      "speaker": "TEXT",
+      "cue": "Part 2: how the flake got its shape."
+    }
+  ]
+}

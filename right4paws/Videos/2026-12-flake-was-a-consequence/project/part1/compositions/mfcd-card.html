@@ -1,0 +1,27 @@
+<template id="mfcd-template">
+  <style>
+    @font-face { font-family: "Degular Display"; src: url("assets/fonts/DegularDisplay-Bold.otf") format("opentype"); font-weight: 700; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-SemiBold.otf") format("opentype"); font-weight: 600; }
+    #root { position: absolute; inset: 0; }
+    /* Close-up: on the clean wall left of his head (his hair starts at x ~380). */
+    #card { position: absolute; left: 120px; top: 330px; width: 226px; padding: 22px 20px 24px; background: #CF1E29; border-radius: 26px; opacity: 0; }
+    #word { font-family: "Degular Display", sans-serif; font-weight: 700; font-size: 82px; line-height: .86; color: #FFFFFF; }
+    #full { font-family: "Sofia Pro", sans-serif; font-weight: 600; font-size: 28px; line-height: 1.18; color: #FFFFFF; margin-top: 14px; }
+  </style>
+  <div id="root" data-composition-id="mfcd" data-width="1080" data-height="1920">
+    <div id="card">
+      <div id="word">MFCD</div>
+      <div id="full">Multi Factor<br>Controlled<br>Dehydration</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // Lands on "MFCD" (host starts on "So, we developed"); the full name follows.
+      tl.fromTo("#card", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.45, ease: "expo.out" }, 0.55);
+      tl.fromTo("#full", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, 0.8);
+      window.__timelines["mfcd"] = tl;
+    })();
+  </script>
+</template>

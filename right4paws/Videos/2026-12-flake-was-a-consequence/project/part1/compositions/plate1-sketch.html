@@ -1,0 +1,47 @@
+<template id="plate1-template">
+  <style>
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-SemiBold.otf") format("opentype"); font-weight: 600; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #DDE5EA; }
+    #root svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #tag { position: absolute; left: 60px; top: 150px; width: 960px; text-align: center; font-family: "Sofia Pro", sans-serif; font-weight: 600; font-size: 30px; line-height: 1.3;
+      color: #FFFFFF; background: #2B2B2B; border-radius: 18px; padding: 14px 24px 16px; }
+  </style>
+  <div id="root" data-composition-id="plate1" data-width="1080" data-height="1920">
+    <!-- SKETCH of Higgsfield plate 1, in flat colours. The generated plate replaces it after the storyboard go. -->
+    <svg viewBox="0 0 1080 1920">
+      <!-- a cool storeroom wall and floor -->
+      <rect x="0" y="0" width="1080" height="1920" fill="#DDE5EA" />
+      <rect x="0" y="1560" width="1080" height="360" fill="#C3CDD3" />
+      <!-- the open lid, swung up behind the freezer -->
+      <path d="M150 520 L930 520 L900 860 L180 860 Z" fill="#F4F7F8" stroke="#B7C3CA" stroke-width="6" />
+      <rect x="230" y="580" width="620" height="210" rx="18" fill="#E7EEF1" />
+      <!-- the freezer body, seen from slightly above -->
+      <path d="M110 860 L970 860 L1010 1600 L70 1600 Z" fill="#F7F9FA" stroke="#B7C3CA" stroke-width="6" />
+      <!-- the open well, packed with plain frozen tubs -->
+      <path d="M170 900 L910 900 L930 1200 L150 1200 Z" fill="#AFC4CF" />
+      <g fill="#EEF3F5" stroke="#C9D6DC" stroke-width="4">
+        <rect x="190" y="930" width="150" height="110" rx="14" /><rect x="360" y="930" width="150" height="110" rx="14" />
+        <rect x="530" y="930" width="150" height="110" rx="14" /><rect x="700" y="930" width="150" height="110" rx="14" />
+        <rect x="180" y="1060" width="160" height="120" rx="14" /><rect x="360" y="1060" width="160" height="120" rx="14" />
+        <rect x="540" y="1060" width="160" height="120" rx="14" /><rect x="720" y="1060" width="160" height="120" rx="14" />
+      </g>
+      <!-- frost on the rim, and cold mist rolling over it -->
+      <g fill="#FFFFFF" opacity=".75">
+        <ellipse cx="300" cy="900" rx="210" ry="46" /><ellipse cx="620" cy="880" rx="260" ry="58" /><ellipse cx="860" cy="910" rx="160" ry="40" />
+        <ellipse cx="460" cy="820" rx="200" ry="44" opacity=".6" /><ellipse cx="760" cy="800" rx="170" ry="38" opacity=".5" />
+      </g>
+      <!-- a hand on the lid's front edge, lifting it -->
+      <path d="M1120 610 C1040 640 980 690 930 740" stroke="#8E5F43" stroke-width="110" stroke-linecap="round" fill="none" />
+      <rect x="860" y="700" width="110" height="80" rx="34" fill="#8E5F43" />
+    </svg>
+    <div id="tag">SKETCH · Higgsfield plate 1 · a hand lifts the lid of a frosted chest freezer of plain, unlabelled tubs · cold mist</div>
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // Storyboard pose only. At the build this scene becomes the generated plate (a <video> clip).
+      window.__timelines["plate1"] = tl;
+    })();
+  </script>
+</template>

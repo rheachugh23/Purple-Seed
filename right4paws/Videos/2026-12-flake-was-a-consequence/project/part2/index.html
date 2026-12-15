@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-GB" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>The flake was a consequence · Part 2 · Right4Paws</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; }
+      /* Storyboard: each shot is posed as a still of the footage at its key moment, already in its crop
+         (../../tools/stills.py). At the build these become <video> clips cut from footage/. */
+      .shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="54.725" data-width="1080" data-height="1920">
+      <!-- Footage (track 0). Framings and source times: ../../tools/shots.py and SCRIPT.md. -->
+      <img id="shot-01" class="clip shot" src="assets/stills/s01.jpg" alt="T: Dhanu at the marble table, clean wall top-left" data-start="0" data-duration="5.525" data-track-index="0" />
+      <img id="shot-02" class="clip shot" src="assets/stills/s02.jpg" alt="W: the two-shot as filmed" data-start="5.525" data-duration="3.68" data-track-index="0" />
+      <img id="shot-03" class="clip shot" src="assets/stills/s03.jpg" alt="M: medium on Dhanu" data-start="9.205" data-duration="3.31" data-track-index="0" />
+      <img id="shot-04" class="clip shot" src="assets/stills/s04.jpg" alt="C: close on Dhanu" data-start="12.515" data-duration="5.76" data-track-index="0" />
+      <img id="shot-06" class="clip shot" src="assets/stills/s06.jpg" alt="T: Dhanu, clean wall top-left for the MFCD bar" data-start="22.245" data-duration="4.84" data-track-index="0" />
+      <img id="shot-07" class="clip shot" src="assets/stills/s07.jpg" alt="C: close on Dhanu" data-start="27.085" data-duration="3.79" data-track-index="0" />
+      <img id="shot-08" class="clip shot" src="assets/stills/s08.jpg" alt="M: medium on Dhanu" data-start="30.875" data-duration="4.0" data-track-index="0" />
+      <img id="shot-09" class="clip shot" src="assets/stills/s09.jpg" alt="C: close on Dhanu" data-start="34.875" data-duration="5.44" data-track-index="0" />
+      <img id="shot-11" class="clip shot" src="assets/stills/s11.jpg" alt="M: medium on Dhanu" data-start="43.435" data-duration="6.05" data-track-index="0" />
+
+      <!-- Full-frame scenes (track 1): the Higgsfield plate sketch, the brand frame and the end card. -->
+      <div id="sc-plate3" data-composition-id="plate3" data-composition-src="compositions/plate3-sketch.html" data-start="18.275" data-duration="3.97" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 5"></div>
+      <div id="sc-flake" data-composition-id="flake" data-composition-src="compositions/brand-flake.html" data-start="40.315" data-duration="3.12" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 5"></div>
+      <div id="sc-end" data-composition-id="endcard" data-composition-src="compositions/end-card.html" data-start="49.485" data-duration="5.24" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 5"
+        data-variable-values='{"line":"Raw made right.","field":"#F8B7C9","size":"168px","lineAt":2.52}'></div>
+
+      <!-- Overlays on the footage (track 2). -->
+      <div id="sc-title" data-composition-id="title" data-composition-src="compositions/title.html" data-start="0" data-duration="2.7" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 20" data-variable-values='{"pill":"Part 2"}'></div>
+      <div id="sc-name" data-composition-id="namecard" data-composition-src="compositions/name-card.html" data-start="2.8" data-duration="2.725" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 20"></div>
+      <div id="sc-mfcdbar" data-composition-id="mfcdbar" data-composition-src="compositions/mfcd-bar.html" data-start="22.245" data-duration="4.84" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 20"></div>
+
+      <!-- Dhanu's words as subtitles (one host for every group). -->
+      <div id="sc-captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="52.3" data-track-index="3" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index: 30"></div>
+
+      <!-- Sound: Dhanu's own sync sound, cut between sentences and levelled to -16 LUFS (SCRIPT.md, cut list). -->
+      <audio id="dialogue" class="clip" src="assets/audio/dialogue.wav" data-start="0" data-duration="54.725" data-volume="1" data-track-index="10"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

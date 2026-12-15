@@ -1,0 +1,47 @@
+<template id="plate2-template">
+  <style>
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-SemiBold.otf") format("opentype"); font-weight: 600; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #E9ECEE; }
+    #root svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #tag { position: absolute; left: 60px; top: 150px; width: 960px; text-align: center; font-family: "Sofia Pro", sans-serif; font-weight: 600; font-size: 30px; line-height: 1.3;
+      color: #FFFFFF; background: #2B2B2B; border-radius: 18px; padding: 14px 24px 16px; }
+  </style>
+  <div id="root" data-composition-id="plate2" data-width="1080" data-height="1920">
+    <!-- SKETCH of Higgsfield plate 2 (its first half: the push-in), in flat colours. -->
+    <svg viewBox="0 0 1080 1920">
+      <!-- clean white walls, a pale epoxy floor, ceiling light strips, one-point perspective down the room -->
+      <rect x="0" y="0" width="1080" height="1920" fill="#E9ECEE" />
+      <path d="M0 1260 L1080 1260 L1080 1920 L0 1920 Z" fill="#D5DBDF" />
+      <path d="M0 1920 L470 1260 M1080 1920 L610 1260" stroke="#C3CAD0" stroke-width="6" />
+      <g fill="#FFFFFF"><rect x="420" y="320" width="240" height="22" rx="11" /><rect x="380" y="200" width="320" height="26" rx="13" opacity=".8" /></g>
+      <!-- the row of stainless drying cabinets down the left side, getting smaller towards the far wall -->
+      <g stroke="#8E989F" stroke-width="5">
+        <path d="M0 360 L250 560 L250 1440 L0 1700 Z" fill="#C9D0D5" />
+        <path d="M250 560 L380 660 L380 1340 L250 1440 Z" fill="#BCC4CA" />
+        <path d="M380 660 L450 715 L450 1290 L380 1340 Z" fill="#B3BCC2" />
+      </g>
+      <!-- and down the right side -->
+      <g stroke="#8E989F" stroke-width="5">
+        <path d="M1080 360 L830 560 L830 1440 L1080 1700 Z" fill="#C9D0D5" />
+        <path d="M830 560 L700 660 L700 1340 L830 1440 Z" fill="#BCC4CA" />
+        <path d="M700 660 L630 715 L630 1290 L700 1340 Z" fill="#B3BCC2" />
+      </g>
+      <!-- door handles and the edge-on trays seen through the vents (nothing on them shows) -->
+      <g stroke="#6F7980" stroke-width="10" stroke-linecap="round"><path d="M200 900 V1100" /><path d="M880 900 V1100" /></g>
+      <g stroke="#A6AFB5" stroke-width="4"><path d="M30 700 L220 760 M30 820 L220 870 M30 940 L220 980" /><path d="M1050 700 L860 760 M1050 820 L860 870 M1050 940 L860 980" /></g>
+      <!-- the far wall -->
+      <rect x="450" y="715" width="180" height="575" fill="#DDE2E5" />
+      <!-- push-in arrow -->
+      <path d="M540 1080 L540 960 M500 1000 L540 960 L580 1000" stroke="#CF1E29" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".8" />
+    </svg>
+    <div id="tag">SKETCH · Higgsfield plate 2 · an industrial drying room: stainless drying cabinets in a row · slow push in</div>
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // Storyboard pose only. At the build this scene becomes the generated plate (a <video> clip).
+      window.__timelines["plate2"] = tl;
+    })();
+  </script>
+</template>

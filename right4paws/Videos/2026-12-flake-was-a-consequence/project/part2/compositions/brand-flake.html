@@ -1,0 +1,37 @@
+<template id="flake-template">
+  <style>
+    @font-face { font-family: "Degular Display"; src: url("assets/fonts/DegularDisplay-Bold.otf") format("opentype"); font-weight: 700; }
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    /* A Blue flood rises over Dhanu; the logo sits top-right in its clear space, the headline lands under it, then the real flakes in their red bowl
+       (the brand's own photo, cut out) come down on "the flakes". Subtitles keep their band below the bowl. */
+    #bg { position: absolute; inset: 0; background: #90D7EC; }
+    #toe-a-wrap { position: absolute; left: -260px; top: -150px; width: 560px; transform: rotate(30deg); }
+    #toe-b-wrap { position: absolute; left: 720px; top: 1320px; width: 600px; transform: rotate(-26deg); }
+    .toe { position: relative; width: 100%; opacity: 0; }
+    #logo { position: absolute; left: 628px; top: 318px; width: 260px; opacity: 0; }
+    #hl { position: absolute; left: 120px; top: 568px; width: 768px; font-family: "Degular Display", sans-serif; font-weight: 700; font-size: 88px; line-height: .92; color: #CF1E29; opacity: 0; }
+    #bowl { position: absolute; left: 385px; top: 742px; width: 310px; height: 310px; border-radius: 50%; box-shadow: 0 22px 40px rgba(20,70,90,.28); opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="flake" data-width="1080" data-height="1920">
+    <div id="bg"></div>
+    <div id="toe-a-wrap" data-layout-allow-overflow><img class="toe" src="assets/brand/toe-1.svg" alt=""></div>
+    <div id="toe-b-wrap" data-layout-allow-overflow><img class="toe" src="assets/brand/toe-3.svg" alt=""></div>
+    <img id="logo" src="assets/brand/r4p-logo-full-red.svg" alt="Right4Paws, Raw Made Right">
+    <div id="hl">Made with the<br>science of MFCD.</div>
+    <img id="bowl" src="assets/brand/food-bowl-cutout.png" alt="Right4Paws flakes in a red bowl, from the brand's photo">
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // Host starts on "and that is how we actually came up with the flakes." ("the flakes" at about +2.3 s).
+      tl.fromTo("#bg", { yPercent: 100 }, { yPercent: 0, duration: 0.34, ease: "power2.inOut" }, 0);
+      tl.fromTo(".toe", { opacity: 0 }, { opacity: 0.5, duration: 0.3, ease: "power1.out" }, 0.22);
+      tl.fromTo("#logo", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power1.out" }, 0.26);
+      tl.fromTo("#hl", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, 0.4);
+      // The bowl comes down onto the blue from above the camera: it shrinks to size and touches (soft set-down sound).
+      tl.fromTo("#bowl", { opacity: 0, scale: 1.35 }, { opacity: 1, scale: 1, duration: 0.32, ease: "power3.in" }, 2.2);
+      window.__timelines["flake"] = tl;
+    })();
+  </script>
+</template>

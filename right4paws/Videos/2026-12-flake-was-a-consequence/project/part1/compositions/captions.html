@@ -1,0 +1,34 @@
+<template id="captions-template">
+  <style>
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Bold.otf") format("opentype"); font-weight: 700; }
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    /* One band for the whole film, at the bottom of the safe zone: over the table on medium shots, over his shirt
+       on close-ups and T framings, always below his beard. */
+    .cap { position: absolute; left: 140px; top: 1052px; width: 800px; height: 188px; display: flex; align-items: center; justify-content: center; text-align: center; }
+    .cap span { font-family: "Sofia Pro", sans-serif; font-weight: 700; font-size: 58px; line-height: 1.32; color: #FFFFFF;
+      background: #CF1E29; padding: 2px 22px 6px; border-radius: 14px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div id="cap-01" class="clip cap" data-start="0" data-duration="2.8" data-track-index="0"><span>when Sameer and I started,</span></div>
+    <div id="cap-02" class="clip cap" data-start="2.8" data-duration="2.73" data-track-index="0"><span>convenience of dry extruded food.</span></div>
+    <div id="cap-03" class="clip cap" data-start="5.53" data-duration="4.435" data-track-index="0"><span>the problem was: raw food,</span></div>
+    <div id="cap-04" class="clip cap" data-start="9.965" data-duration="5.135" data-track-index="0"><span>to store, to transport,</span></div>
+    <div id="cap-05" class="clip cap" data-start="15.1" data-duration="1.84" data-track-index="0"><span>So, we developed MFCD.</span></div>
+    <div id="cap-06" class="clip cap" data-start="16.94" data-duration="5.27" data-track-index="0"><span>put the product in</span></div>
+    <div id="cap-07" class="clip cap" data-start="22.21" data-duration="2.11" data-track-index="0"><span>And we were very happy.</span></div>
+    <div id="cap-08" class="clip cap" data-start="24.32" data-duration="6.515" data-track-index="0"><span>close to about 300 kilos,</span></div>
+    <div id="cap-09" class="clip cap" data-start="30.835" data-duration="4.64" data-track-index="0"><span>would come out pretty much</span></div>
+    <div id="cap-10" class="clip cap" data-start="35.475" data-duration="2.1" data-track-index="0"><span>Absolutely no drying at all.</span></div>
+    <div id="cap-11" class="clip cap" data-start="37.575" data-duration="5.495" data-track-index="0"><span>every step of our process</span></div>
+    <div id="cap-12" class="clip cap" data-start="43.07" data-duration="4.75" data-track-index="0"><span>We even had to intervene</span></div>
+    <div id="cap-13" class="clip cap" data-start="47.82" data-duration="6.355" data-track-index="0"><span>as a consequence, we got</span></div>
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // Storyboard pose only: one posed group per frame. At the build, 3-5 word groups timed from the word timings.
+      window.__timelines["captions"] = tl;
+    })();
+  </script>
+</template>

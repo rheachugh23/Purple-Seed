@@ -424,7 +424,7 @@ The finale: Chip at midnight. As a Reel, the grid opens door by door as a recap 
 
 ## 7. Stories
 
-**From Thu 17 Dec, every day has a Story set: see [`stories.md`](stories.md)** (plan v1, waiting for the go). It covers door days and the days between, with a territory, frames and stickers for each, plus highlights, production and open questions.
+**From Thu 17 Dec, every day has a Story set: see [`stories.md`](stories.md)** (plan v2, statics and carousels only, waiting for the go). It covers door days and the days between, with a territory, frames and stickers for each, plus highlights, production and open questions.
 
 Planned before that:
 

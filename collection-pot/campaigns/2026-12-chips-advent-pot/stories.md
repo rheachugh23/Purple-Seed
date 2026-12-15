@@ -1,11 +1,12 @@
 # Chip’s Advent Pot · Instagram Stories, Thu 17 to Thu 31 Dec 2026
 
-**Status:** plan v1 (15 Dec 2026), for the go. Nothing designed yet. After the go, the storyboard (every frame mocked up on one page), then the final files.
+**Status:** plan v2 (15 Dec 2026): statics and carousels only. For the go. Nothing designed yet. After the go, the storyboard (every frame mocked up on one page), then the final files.
 
 Stories run **every day**, not only on door days, so the profile ring stays lit between doors:
 
 - **Door days** (17, 19, 21, 23, 25, 27, 29, 31 Dec): the door is shared to Stories at 7:30 with the feed post, then one interactive sticker, then a link sticker later in the day. They keep what was already planned in the README: the Door 09 poll and the Door 11 honeymoon question.
 - **Between the doors** (18, 20, 22, 24, 26, 28, 30 Dec): a short set of 3 to 6 frames, each day in a different communication territory, ending on a **countdown sticker to the next door**, so people can set a reminder.
+- **Statics and carousels only** (agreed 15 Dec): every frame is a still image, and each day’s frames run as a carousel people tap through. No video and no animation. Static and carousel doors are shared to Stories as they are. The Reel doors (07 and 12) get a still frame of their opened-door tile with a link sticker to the Reel.
 
 **Rules for every frame** (on top of the campaign rules in `README.md` §8 and the repo’s `CLAUDE.md`):
 - 1080×1920. Keep words and Chip between about 250 px from the top and 1650 px, and leave a clear space for the sticker, which is added in Instagram.
@@ -23,7 +24,7 @@ Stories run **every day**, not only on door days, so the profile ring stays lit 
 |---|---|---|---|---|
 | Thu 17 | 7:30 · 18:30 | **Door 06:** what did Dave write? A quiz on his card | 2 · Together | Quiz, link |
 | Fri 18 | 12:30 | **Last day before the break:** is there still an envelope going round? | 4 · Post-envelope | Poll, link, countdown |
-| Sat 19 | 7:30 · 16:00 | **Door 07:** the last Saturday panic meter | 1 · Organiser | Slider, link |
+| Sat 19 | 7:30 · 16:00 | **Door 07:** the last Saturday panic meter | 1 · Organiser | Link to the Reel, slider, link |
 | Sun 20 | 12:30 | **Opening weekend:** the desert one or the superhero one? | 5 · Culture | Poll, link, countdown |
 | Mon 21 | 7:30 · 18:30 | **Door 08:** “This or that”, Christmas edition | 1 · Organiser | 3 polls, link |
 | Tue 22 | 12:30 | **Secret Santa, the aftermath:** rate the haul | 3 · Poor gifts | 3 sliders, link, countdown |
@@ -33,7 +34,7 @@ Stories run **every day**, not only on door days, so the profile ring stays lit 
 | Sat 26 | 11:00 | **Boxing Day:** the returns queue, or how to spend your Pot | 3 → 2 | Poll, question |
 | Sun 27 | 7:30 · 11:00 | **Door 11:** dream honeymoon? | 2 · Together | Poll, link |
 | Mon 28 | 18:00 | **Bank holiday games night:** faithful or traitor? | 5 · Culture | Poll, link, countdown |
-| Tue 29 | 7:30 · 15:00 | **Door 12:** the Twixmas check-in, and the message that got you | 2 · Together | Slider, Add Yours |
+| Tue 29 | 7:30 · 15:00 | **Door 12:** the Twixmas check-in, and the message that got you | 2 · Together | Link to the Reel, slider, Add Yours |
 | Wed 30 | 12:30 | **Leaving it in 2026:** the envelope, the excuses, the unreadable card | 4 · Post-envelope | 3 polls, link, countdown |
 | Thu 31 | 7:30 · 18:00 | **Door 13:** the finished grid, your favourite door, the countdown to 2027 | 2 · Together | Mention, poll, countdown |
 
@@ -41,7 +42,7 @@ Territories: 1 Awkwardness of a gift organiser · 2 Gifting is better when done 
 
 ## Day by day
 
-Timing is the posting slot and the frame number. Each image frame shows for 5 s; a shared Reel plays in full. The VO column is empty: these Stories are silent, except the shared Reels, which keep their own sound.
+Timing is the posting slot and the frame number. Every frame is a still image and shows for 5 s. The VO column is empty: the Stories have no voice-over.
 
 ### Thu 17 Dec · Door 06 · What did Dave from Sales write?
 **Territory 2: Gifting is better when done together** · Chip 141 (reading a card)
@@ -68,7 +69,7 @@ Timing is the posting slot and the frame number. Each image frame shows for 5 s;
 
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
-| 7:30 · F1 | The Door 07 Reel shared to Stories, playing with its sound | (the Reel’s own VO) | Sound on 🔊 |
+| 7:30 · F1 | Black, Door 07’s opened-door tile (the still from the Reel), link sticker to the Reel | | Door 07 is open. · New Reel, sound on. · WATCH DOOR 07 |
 | 7:30 · F2 | White, an emoji slider (😱) in the middle | | Last Saturday before Christmas. · Slider: Panic level? |
 | 16:00 · F3 | White, Chip making a Pot on his phone, link sticker | | Group gift still on the list? · Start a Pot, drop the link in the chat, and get a heads-up every time someone chips in. · CREATE A POT |
 
@@ -130,7 +131,7 @@ Type only, no product photos. Mugs and candles are left out on purpose: the camp
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
 | 7:30 · F1 | The Door 10 static shared to Stories | | Door 10 is open. |
-| 7:30 · F2 | A 6 s animation: White, pale Pot-shaped snow drifting down (the only thing that moves), Chip by his tree | | Crackers pulled. Paper everywhere. Have a lovely one. |
+| 7:30 · F2 | White, still Pot-shaped snow across the top, Chip by his tree | | Crackers pulled. Paper everywhere. Have a lovely one. |
 | 17:00 · F3 | White, an emoji slider (🥔) | | Honest answer: · Slider: How full are you? |
 
 ### Sat 26 Dec · Boxing Day
@@ -170,7 +171,7 @@ F2 to F4 are saved to a new **Got a Pot?** highlight. F4 needs the client’s re
 
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
-| 7:30 · F1 | The Door 12 Reel shared to Stories, playing with its sound | (the Reel’s own VO) | Sound on 🔊 |
+| 7:30 · F1 | White, Door 12’s opened-door tile (the still from the Reel), link sticker to the Reel | | Door 12 is open. · New Reel, sound on. · WATCH DOOR 12 |
 | 7:30 · F2 | White, an emoji slider (👖) | | Twixmas check-in. · Slider: Days since you last wore real trousers? |
 | 15:00 · F3 | White, Chip reading a card, an Add Yours sticker | | The message that got you. · Add Yours: Share the line that made you well up 💛 (cover the names) |
 
@@ -193,7 +194,7 @@ Reshare a few of the replies the next day, text only and with permission.
 
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
-| 7:30 · F1 | The Door 13 post shared to Stories (static or Reel recap, whichever runs) | | Door 13 is open. |
+| 7:30 · F1 | The Door 13 static shared to Stories. If Door 13 runs as the Reel recap instead, a still of its opened-door tile with a link sticker, as for Doors 07 and 12 | | Door 13 is open. |
 | 7:30 · F2 | Black, a screenshot of the finished profile grid (five full rows), a mention sticker for the account, which opens the profile | | 13 doors. One finished calendar. · Tap to see the whole grid. |
 | 7:30 · F3 | White, a four-option poll | | Poll: Your favourite door? The envelope (03) / Dave’s card (06) / Peak panic (07) / Twixmas (12) |
 | 18:00 · F4 | White, Chip with champagne and confetti, a countdown sticker to midnight | | Thanks for coming back every other day. · Countdown: 2027 |
@@ -201,19 +202,18 @@ Reshare a few of the replies the next day, text only and with permission.
 ## Highlights
 
 - **Advent:** every door frame (F1 on door days), from the launch Story to Door 13. Keep it near the front of the profile until mid-January.
-- **Got a Pot?** (new): Boxing Day’s how-to (F2 to F4) and the Door 12 Reel. This one is for receivers and stays useful after the campaign.
+- **Got a Pot?** (new): Boxing Day’s how-to (F2 to F4) and the Door 12 frame. This one is for receivers and stays useful after the campaign.
 - One highlight cover each, in the campaign look: the Gold Pot door on White for Advent, an open door on White for Got a Pot?
 
 ## Production
 
-- **Native, no design needed (9 frames):** the shared posts and the Door 06 quiz results.
-- **Designed (50 frames)** from five templates, built in `source/posts.html` alongside the launch Story and rendered to `production/stories/`, named `<date>_<slug>_f<n>_1080x1920.png`:
+- **Native, no design needed (7 frames):** the shared static and carousel doors (06, 08, 09, 10, 11, 13) and the Door 06 quiz results.
+- **Designed (52 frames, all still PNGs)** from four templates, built in `source/posts.html` alongside the launch Story and rendered to `production/stories/`, named `<date>_<slug>_f<n>_1080x1920.png`:
   1. Question frame: Faro headline on White or Black, room for the sticker
   2. Chip and link frame: headline, one line, Chip on White, room for the link sticker
-  3. Countdown frame: the next door’s tile with “opens tomorrow”
+  3. Door tile frame: the next door’s tile with “opens tomorrow” and a countdown, or a Reel door’s opened tile with “is open” and a link
   4. App frame (Boxing Day): the real app screen on a phone, with a Gold tap ring
-  5. Christmas animation (Door 10, 6 s): HyperFrames, snow only
-- **No Higgsfield credits.** Everything is type, tiles, Chip renders and real app screens.
+- **No Higgsfield credits and no video work.** Everything is type, tiles, Chip renders and real app screens.
 - **Stickers are added in the Instagram app.** Polls, quizzes, sliders, questions, countdowns and Add Yours are added when posting, so someone needs to post those days live, including Christmas Day and New Year’s Eve. Meta Business Suite can schedule plain frames and may not take interactive stickers; check before relying on it.
 - **Link stickers:** use tracked links so Stories show up in the numbers, e.g. `?utm_source=instagram&utm_medium=story&utm_campaign=chips-advent-pot&utm_content=dec17`.
 

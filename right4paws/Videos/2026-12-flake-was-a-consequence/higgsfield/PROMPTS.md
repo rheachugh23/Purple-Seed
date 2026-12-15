@@ -1,6 +1,6 @@
 # Higgsfield plates
 
-Quoted with storyboard v1 (15 Dec 2026). **Nothing is generated before the go on the storyboard.** After the go, all three plates go in one `generate_video_batch`, one take each, then the music bed.
+Quoted with storyboard v1 and generated after the go (15 Dec 2026), one take each. 308.6 credits in all (balance 2,177.07 → 1,868.47). Plate 3 was refused inside the batch ("out of credits", though the balance covered it; nothing was charged and no job was made) and went through when sent again on its own.
 
 Three plates serve both parts. No product, no packs, no dogs, no faces and no text: the brand layer (HyperFrames) adds all of that. Hands are gloved in the facility plates, which keeps them from reading as anyone in particular; the drawing-board hand has warm brown skin to sit with Dhanu (on Zeus, an ungloved hand came out lighter-skinned than him).
 
@@ -61,4 +61,13 @@ One track serves the whole series, so both parts sound like one story:
 
 | File | Model | Settings | Credits | Used |
 |---|---|---|---|---|
-| *(nothing generated yet)* | | | | |
+| `project/part1/assets/plates/plate-1.mp4` (job b0ee2490-b15e-47a7-8d85-d88878689283) | Cinema Studio Video 3.0 | 9:16, 1080p, 6 s, drama, no audio, count 1 | 78 | Yes, 0.6–5.7 s (Part 1, 9.97–15.06). The gloved hand comes in at 1.4 s and the lid is up by 3.0 s; mist rolls over the tubs to the end. Plain closed tubs, no food, no face. **Flaw:** the inside of the lid carries an unreadable appliance sticker, in view for about 0.7 s (2.5–3.2 s) as it rises, half in the mist (see REVIEW.md). |
+| `project/part1/assets/plates/plate-2.mp4` (job a9349056-6323-4d4c-9ab3-80815f3f6419) | Cinema Studio Video 3.0 | 9:16, 1080p, 12 s, drama, no audio, count 1 | 156 | Yes, twice: 0–6.48 s, the push along the cabinets (Part 1, 24.32–30.80), and 7.36–12.04 s, the door (Part 1, 43.03–47.71). The cabinets are on the left wall, not the right. The hand takes the handle at 8.3 s; at 10.2–11.0 s the door swings open with a quick camera swing (the prompt asked for a still camera), then the shot holds on the open cabinet's empty racks. Small controller displays on the cabinets carry unreadable marks. No food, no face. |
+| `project/part2/assets/plates/plate-3.mp4` (job a45207f6-8351-4fc9-a560-d937de38e7c2) | Cinema Studio Video 3.0 | 9:16, 1080p, 5 s, drama, no audio, count 1 | 65 | Yes, 0.5–4.47 s (Part 2, 18.28–22.25). The hand pencils a row of rounded squares on grid paper; crumpled sheet and sharpener top-left. The hand is lighter than the prompt's "warm brown". No text. |
+| `project/part<N>/assets/audio/music-bed.mp3` (job 2a6ef858-4ffe-4d5a-8e51-c89e159c729c) | ElevenLabs Music v2.5 | 66 s, count 1 | 9.6 | Yes, both parts (offsets below) |
+
+### The music bed as delivered
+
+Measured, not heard: −17.8 LUFS, LRA 3.3, 95 BPM (`hyperframes beats`). It didn't follow the prompt's ending: there's no held chord at 54 s and no resolution at 62 s. It plays steady two-bar phrases (an accent every ~5 s, the strongest at 49.3 s), lands its final chord at **55.6 s**, and decays to silence by 63 s. So:
+- **Part 2** starts the track at 3.2 s, so the final chord lands on the logo (film 52.4 s), and the film ends in its decay.
+- **Part 1** starts the track at film 5.49 s (the first cut), so its end card (track 48.7–51.7 s) gets the 49.3 s accent as the logo lands, and the film ends mid-phrase, fading out, before the final chord: it stays open for Part 2.

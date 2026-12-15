@@ -3,7 +3,7 @@
 Transcribed locally (`tools/transcribe.py`): NeMo Parakeet TDT 0.6B v2 for word timings and Whisper large-v3-turbo as a text cross-check, both run through sherpa-onnx. Word-level timings are in `transcript/dji_0297.words.json`, chunks with both models' text in `transcript/dji_0297.segments.json`. Times are seconds into `dji_0297.mp4`. The two models agree on every line except where noted.
 
 **To confirm by ear:**
-- **70.3 s:** both models hear "irregular **side** flakes"; he almost certainly says **sized**.
+- **70.3 s:** both models hear "irregular **side** flakes"; he says **sized** (confirmed by the client, 15 Dec 2026).
 - **86.7 s:** both models hear "back to **drawing** board" in the full talk. Cut out of context, they hear "drying board". The subtitle will read "drawing board" unless you hear otherwise.
 - **127.0 s:** Whisper hears "the goodness of **raw**", Parakeet "of all". It's **raw**: the line repeats his opening words.
 - He says "Sameer"; the models spell it "Samir".

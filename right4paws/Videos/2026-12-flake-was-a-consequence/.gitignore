@@ -6,3 +6,4 @@ work-*/
 *.tmp.mp4
 .*.hf-transaction-*/
 __pycache__/
+higgsfield/downloads/

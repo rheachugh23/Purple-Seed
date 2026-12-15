@@ -16,6 +16,7 @@ SRC = os.path.join(ROOT, 'footage', 'dji_0297.mp4')
 # top-left (inside the Reels safe zone) for the title, the name card, the 36-hour count and the MFCD bar.
 FRAMING = {'C': (640, 1138, 0.55, 480), 'M': (880, 1564, 0.55, 545), 'T': (880, 1564, 0.70, 757)}
 END_HOLD = {1: 3.3, 2: 2.5}                   # each part runs on this long after its last word
+SNAP = 0.15                                   # see Cut.__init__
 
 # (first word of the sentence, or a word inside it, where the shot starts; framing or card label). END_CARD starts a
 # card just after the last word.
@@ -65,7 +66,10 @@ class Cut:
             if wi == END_CARD: starts.append(round(E[-1]['film_out'] + 0.3, 3)); continue
             t = self.film_of_src(W[wi]['start'])
             piece_ins = [s['film_in'] for s in E if s['film_in'] <= t + 0.25]
-            starts.append(round(max(t - 0.12, piece_ins[-1] if piece_ins else 0.0), 3) if t > 0.2 else 0.0)
+            st = round(max(t - 0.12, piece_ins[-1] if piece_ins else 0.0), 3) if t > 0.2 else 0.0
+            # a shot change within SNAP of a jump in the cut moves onto the jump, so the jump hides in the cut
+            near = [s['film_in'] for s in E if abs(s['film_in'] - st) <= SNAP and s['film_in'] <= t]
+            starts.append(round(min(near, key=lambda x: abs(x - st)), 3) if near else st)
         self.spans = [(a, b, k) for (a, (_, k)), b in zip(zip(starts, self.shots), starts[1:] + [self.end])]
         self._crops = {}
 

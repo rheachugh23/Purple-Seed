@@ -87,7 +87,7 @@ From irregular flakes to the shape customers trusted: they sell irregular shapes
 2. *Industrial drying room* (Part 1, 24.3 s and 43.1 s): ~11 s used across two rows, the push-in and then the door opening.
 3. *Drawing board* (Part 2, 18.3 s): ~4 s used.
 
-**Still to confirm by ear:** "irregular **sized** flakes" (both speech models hear "side").
+**Confirmed by the client (15 Dec 2026):** "irregular **sized** flakes" (both speech models hear "side").
 
 ## The cut lists
 

@@ -26,6 +26,7 @@
 | `tools/shots.py` | The shot list and framings of both parts, shared by the rough cut, the stills and the picture track |
 | `tools/picture.py` | Each part's footage, cut to its dialogue in the shot framings, as one video (`project/part<N>/assets/footage/picture.mp4`, git-ignored; `python3 -I tools/picture.py <part>`) |
 | `tools/captions.py` | Each part's subtitle groups, timed from the word timings through the cut (`python3 -I tools/captions.py <part>`) |
+| `CAPTIONS.md` | The Instagram captions for both Reels |
 | `project/REVIEW.md` | The build review of both parts: creative calls, measurements, notes ranked, the weakest shot |
 | `export/` | The two Reels: `2026-12-flake-was-a-consequence_part1_1080x1920.mp4` (57.2 s), `…_part2_1080x1920.mp4` (54.7 s) |
 | `higgsfield/PROMPTS.md` | The three plates and the music bed: prompts, quotes and the generation log. The plates live in `project/part<N>/assets/plates/`, the bed in each part's `assets/audio/` (with `CREDITS.md`; the Epidemic Sound effects are git-ignored) |

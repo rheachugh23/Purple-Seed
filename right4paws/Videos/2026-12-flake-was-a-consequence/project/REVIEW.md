@@ -1,6 +1,6 @@
 # Review: "The flake was a consequence" (Right4Paws), build 2 of Part 1
 
-A two-part Reel series, 1080×1920, 30 fps. Script v3 and storyboard v1, approved 15 Dec 2026. The client is giving feedback one video at a time: build 2 is Part 1's; Part 2 is still build 1.
+A two-part Reel series, 1080×1920, 30 fps. Script v3 and storyboard v1, approved 15 Dec 2026. The client gave feedback one video at a time: Part 1 is build 2; Part 2 is build 1, approved with no notes (15 Dec 2026).
 
 ## Build 2 of Part 1: feedback of 15 Dec 2026
 

@@ -1,10 +1,10 @@
 # Instagram captions: "The flake was a consequence"
 
-v2, 15 Dec 2026: short, as asked ("too long, people don't have patience to read unless it adds more value"). Each is a hook that pulls people into the Reel, one line that sends them on, and three tags. Nothing from the film is repeated: no title, no end card, no line of Dhanu's.
+**Final, 15 Dec 2026.** Part 1's hook was picked by the client from three options ("This is how MFCD started."); Part 2's was approved with no notes. v2 made them short, as asked ("too long, people don't have patience to read unless it adds more value"). Each is a hook that pulls people into the Reel, one line that sends them on, and three tags. Nothing from the film is repeated: no title, no end card, no line of Dhanu's.
 
 ## Part 1 "Why MFCD"
 
-> If raw is so good for dogs, why don't more of them eat it? 🔊
+> This is how MFCD started. 🔊
 >
 > Part 2 drops next. Follow so you don't miss it.
 >

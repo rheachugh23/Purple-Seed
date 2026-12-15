@@ -1,6 +1,14 @@
-# Review: "The flake was a consequence" (Right4Paws), build 1
+# Review: "The flake was a consequence" (Right4Paws), build 2 of Part 1
 
-A two-part Reel series, 1080×1920, 30 fps. Script v3 and storyboard v1, approved 15 Dec 2026.
+A two-part Reel series, 1080×1920, 30 fps. Script v3 and storyboard v1, approved 15 Dec 2026. The client is giving feedback one video at a time: build 2 is Part 1's; Part 2 is still build 1.
+
+## Build 2 of Part 1: feedback of 15 Dec 2026
+
+- **"The first higgs clip, of the smoke coming out of the boxes, feels very unnatural."** The freezer plate is out. "…is very difficult to store, to transport, and to handle" (10.0–15.1 s) is on Dhanu, in the medium framing, between the two close-ups. Its two effects (the freezer seal, the cold air) went with it.
+- **"The higgs clip on 'when we went industrial' can be shorter, and we can switch back to Dhanu faster."** The drying-room push now runs 2.1 s, on "So when we turned industrial," only (24.32–26.45 s, was 6.5 s). The cut back to him lands on the join before "We had, I think…", so that join is hidden too.
+- **"The 3rd higgs clip shows the opening of the storage, but it's empty, so it doesn't make sense."** The door shot is out, with its latch sound. The fix can't be a cabinet with food in it, because AI may never show the food. "We even had to intervene" is on a close-up of Dhanu (43.0–45.5 s). On "during the drying process itself" it cuts to the T framing that carries on into the title's return. That cut also hides the join at 45.49 s, where he leans to one side.
+- **The rule for later videos** is in the repo's `CLAUDE.md`: plates must look real and make sense with the line; no plate that needs food inside it; no AI smoke, mist or steam; about 2 s per plate, then back to the founder.
+- **Unchanged:** the length (57.2 s), every word, the subtitles, the cards, the music. The mix measures the same: −16.7 LUFS, sample peak −1.4 dBFS (simulated).
 
 | | Part 1 "Why MFCD" | Part 2 "The flake" |
 |---|---|---|
@@ -22,11 +30,7 @@ A two-part Reel series, 1080×1920, 30 fps. Script v3 and storyboard v1, approve
   - Part 1 ends on Yellow: the Part 2 line, then the logo, then the handle.
   - Part 2's flakes appear once, from the brand's own photo in the red bowl, on a Blue frame under "Made with the science of MFCD.". The bowl lands with a set-down sound.
   - Part 2 ends on Pink: "Raw made right." on his last word, "raw", then the logo, then the handle.
-- **Three Higgsfield plates:**
-  - the freezer (Part 1, "difficult to store, to transport…");
-  - the drying room, one take for two shots: the push on "when we turned industrial" and the door on "we had to intervene";
-  - the drawing board (Part 2, "back to drawing board").
-  None shows food, packs, dogs, faces or text.
+- **Two Higgsfield plates** (build 2): the drying-room push (Part 1, "So when we turned industrial", 2.1 s) and the drawing board (Part 2, "back to drawing board"). Neither shows food, packs, dogs, faces or text.
 - **One music bed** is shared across the series. It sits about 14 dB under his voice and comes up for each end card. Part 1 leaves on an accent mid-phrase; Part 2 lands on the bed's final chord as the logo arrives.
 
 ## Measured
@@ -39,7 +43,7 @@ A two-part Reel series, 1080×1920, 30 fps. Script v3 and storyboard v1, approve
 - **Mix** (simulated offline with `sim_mix.py`):
   - Part 1: −16.7 LUFS, sample peak −1.4 dBFS. Part 2: −16.4 LUFS, sample peak −1.5 dBFS.
   - The music bed sits at −26.9 / −27.7 LUFS. Dhanu's voice sits a median 14 dB above it, never less than 7 dB.
-  - The effects each peak one frame after their picture: the freezer lid, the mist, the MFCD card, the 36 count locking, the cabinet latch (Part 1); the pencil, the cut mark on the MFCD bar, the bowl landing (Part 2).
+  - The effects each peak one frame after their picture: the MFCD card and the 36 count locking (Part 1); the pencil, the cut mark on the MFCD bar, the bowl landing (Part 2).
 - **Rendered files** (`../export/`), each checked with ffprobe, an EBU R128 pass and frames decoded from every act:
   - Part 1: 1080×1920, 30 fps, 57.2 s, H.264 High, about 12.1 Mbps (84 MB), AAC 48 kHz stereo. −16.7 LUFS, LRA 3.1, true peak −1.6 dBTP.
   - Part 2: 1080×1920, 30 fps, 54.7 s, H.264 High, about 11.6 Mbps (77 MB), AAC 48 kHz stereo. −16.4 LUFS, LRA 2.3, true peak −1.6 dBTP.
@@ -48,18 +52,18 @@ A two-part Reel series, 1080×1920, 30 fps. Script v3 and storyboard v1, approve
 ## Notes, ranked
 
 - **P2 · Part 2, 49.5–52.0 s · end card:** the Pink field holds only his subtitles for 2.5 s before "Raw made right." lands on "raw". To tighten it, the card can flood in about 1.5 s later, keeping him on screen for "during our mission to deliver".
-- **P2 · Part 1, 45.9–46.7 s · plate 2, the door:** the camera swings with the door as it opens, although the prompt asked for a locked camera. It reads as following the door, then settles on the empty racks.
-- **P2 · Part 1, 11.9–12.6 s · plate 1:** a small, unreadable sticker on the inside of the freezer lid shows through the mist.
 - **P2 · Part 2, 18.3–22.2 s · plate 3:** the hand drawing is lighter than Dhanu's. Nothing in the film says it's his, but some viewers will read it that way.
 - **P2 · Part 2, end card:** "Raw made right." appears twice, as the line and in the logo's own tagline. That's usual when a tagline closes an ad; the paw logo alone would avoid it.
-- **P2 · both parts · the wide shot:** the person opposite Dhanu is seen from behind, in partial profile (Part 1 37.6–43.1 s, Part 2 5.5–9.2 s), as in the approved storyboard.
+- **P2 · both parts · the wide shot:** the person opposite Dhanu is seen from behind, in partial profile (Part 1 37.6–43.0 s, Part 2 5.5–9.2 s), as in the approved storyboard.
 
-## Weakest shot
+## Weakest stretch
 
-Plate 2's door (Part 1, 43.0–47.7 s), on "We even had to intervene during the drying process itself". The fast camera swing and the empty racks are the one moment that can read as AI. Two fixes:
+Part 1, 26.4–54.2 s: with two plates out, it's 28 s of Dhanu at the table, relieved only by the 36-hour count and the title's return. The cuts between framings keep it moving, but it's the most likely place for viewers to scroll on. Two fixes:
 
-- **Free:** end the plate at 45.8 s, as the hand takes the handle, and cut back to Dhanu (T framing) for "during the drying process itself". The door then never opens on screen.
-- **78 credits:** regenerate a 6 s take with the camera locked and the door opening slowly.
+- **Free:** one more brand graphic on the footage, on "every step of our process was redesigned" (39.4–41.9 s), in the style of the MFCD card.
+- **About 65 credits:** a new plate that makes sense without food, e.g. a gloved hand turning a plain steel dial on a drying cabinet for "We even had to intervene". It would be one 5 s take (13 credits a second, as for the plates so far), with about 2 s used. It would be quoted exactly before anything is generated.
+
+(Build 1's weakest shot, the door, is gone in build 2.)
 
 ## For the client
 

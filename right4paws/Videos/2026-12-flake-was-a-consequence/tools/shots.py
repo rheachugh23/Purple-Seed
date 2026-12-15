@@ -25,16 +25,18 @@ SHOTS = {
   1: [
     (0, 'T'),                                   # So, when Sameer and I started... (title, then name card)
     (21, 'C'),                                  # But the problem was: raw food,
-    (33, 'Higgsfield 1|frosted freezer'),       # is very difficult to store, to transport, and to handle.
+    (33, 'M'),                                  # is very difficult to store, to transport, and to handle. (build 2: was plate 1)
     (43, 'C'),                                  # So, we developed MFCD.
     (47, 'M'),                                  # Now, in our beta versions...
     (66, 'C'),                                  # And we were very happy.
-    (81, 'Higgsfield 2|industrial drying room'), # So when we turned industrial, we had... five hundred kilos... to experiment.
+    (81, 'Higgsfield 2|industrial drying room'), # So when we turned industrial,
+    (93, 'C'),                                  # we had, I think... 300 kilos, 500 kilos to start with, to experiment. (build 2)
     (111, 'T'),                                 # And what went in, even after 36 hours... (36 hrs count)
     (129, 'C'),                                 # Absolutely no drying at all.
     (142, 'W'),                                 # So that got us thinking. So we went back...
-    (159, 'Higgsfield 2|cabinet door opens'),   # We even had to intervene during the drying process itself.
-    (169, 'T'),                                 # And then, as a consequence, we got irregular sized flakes... (title returns)
+    (159, 'C'),                                 # We even had to intervene (build 2: was the door)
+    (164, 'T'),                                 # during the drying process itself. And then, as a consequence, we got irregular
+                                                #   sized flakes... (title returns). Cut on the join at "during": he leans across it.
     (END_CARD, 'End card|Part 2: how the flake got its shape'),
   ],
   2: [

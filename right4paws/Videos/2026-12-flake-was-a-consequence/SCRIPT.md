@@ -20,16 +20,17 @@ From the first idea to the first, irregular flakes: raw's goodness with dry conv
 |---|---|---|---|
 | 0.0–5.5s | **T**: Dhanu at the marble table (the Reel cover). The title lands top-left with a small "Part 1" pill above it (0–2.7 s), then gives way to the name card. | Dhanu: "So, when Sameer and I started, we wanted to deliver the goodness of raw with the convenience of dry extruded food." | **The flake was a consequence.** · *Part 1* → **Dhanu** · *Co-founder, Right4Paws* |
 | 5.5–10.0s | **C** | "But the problem was: raw food, even if it is made scientifically," | |
-| 10.0–15.1s | **[Higgsfield 1]** A hand lifts the lid of a frosted chest freezer packed with plain, unlabelled frozen tubs. Cold mist rolls over the rim. | "is very difficult to store, to transport, and to handle." | |
+| 10.0–15.1s | **M** (build 2; the freezer plate came out, feedback 15 Dec 2026) | "is very difficult to store, to transport, and to handle." | |
 | 15.1–16.9s | **C**: a card slides in beside him. | "So, we developed MFCD." | **MFCD** · *Multi Factor Controlled Dehydration* |
 | 16.9–22.2s | **M** | "Now, in our beta versions, we actually put the product in, and it came out as dry powder form." | |
 | 22.2–24.3s | **C** | "And we were very happy." | |
-| 24.3–30.8s | **[Higgsfield 2]** An industrial food-drying room: tall stainless-steel drying cabinets in a row, slow push in. The trays are edge-on, so nothing on them shows. | "So when we turned industrial, we had, I think, close to about 300 kilos, 500 kilos to start with, to experiment." | |
+| 24.3–26.4s | **[Higgsfield 2]** An industrial food-drying room: tall stainless-steel drying cabinets in a row, slow push in. Build 2: 2.1 s, then straight back to Dhanu. | "So when we turned industrial," | |
+| 26.4–30.8s | **C** | "we had, I think, close to about 300 kilos, 500 kilos to start with, to experiment." | |
 | 30.8–35.5s | **T** | "And what went in, even after 36 hours, would come out pretty much exactly how it went in." | **36 hrs** (counts up from 0 on "36 hours") |
 | 35.5–37.6s | **C** | "Absolutely no drying at all." | |
 | 37.6–43.1s | **W**: the two-shot. | "So that got us thinking. So we went back, and every step of our process was redesigned." | |
-| 43.1–47.8s | **[Higgsfield 2]**, later in the same take: a gloved hand swings one cabinet door open mid-cycle; warm air shimmers out. | "We even had to intervene during the drying process itself." | |
-| 47.8–54.2s | **T**: the title beat. As he says "as a consequence", the title comes back, top-left. | "And then, as a consequence, we got irregular-sized flakes, irregular shaped." | **The flake was a consequence.** |
+| 43.0–45.5s | **C** (build 2; the door shot came out: the cabinet opened onto empty racks) | "We even had to intervene" | |
+| 45.5–54.2s | **T**: the title beat. As he says "as a consequence", the title comes back, top-left. | "during the drying process itself. And then, as a consequence, we got irregular-sized flakes, irregular shaped." | **The flake was a consequence.** |
 | 54.2–57.2s | **End card** on a Yellow `#FFCD67` field, white toes (50%) cropping in from the corners. The line lands in Cherry Red, then the full logo top-right in its clear space, then the handle. The music hangs on an open chord. | | **Part 2: how the flake got its shape.** · logo · @right4pawsofficial |
 
 **Cut from Part 1** (each a whole sentence or a false start):
@@ -82,7 +83,7 @@ From irregular flakes to the shape customers trusted: they sell irregular shapes
 - a pencil scratch on plate 3 (Part 2);
 - a soft set-down as the bowl lands (Part 2; never a kibble rattle).
 
-**Higgsfield plates (3, shared across the series).** No product, no packs, no dogs, no faces, no text. Prompts and quotes: `higgsfield/PROMPTS.md`.
+**Higgsfield plates (build 2: two in the series; Part 1 keeps only the drying-room push, Part 2 the drawing board).** No product, no packs, no dogs, no faces, no text. Prompts and quotes: `higgsfield/PROMPTS.md`.
 1. *Frosted freezer* (Part 1, 10.0 s): ~5 s used.
 2. *Industrial drying room* (Part 1, 24.3 s and 43.1 s): ~11 s used across two rows, the push-in and then the door opening.
 3. *Drawing board* (Part 2, 18.3 s): ~4 s used.

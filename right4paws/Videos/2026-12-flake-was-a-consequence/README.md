@@ -4,7 +4,7 @@
 **Channel:** Instagram Reels, 1080×1920, 30 fps, at his natural speed
 **Length:** two Reels, each under a minute: Part 1 "Why MFCD" 57.2 s, Part 2 "The flake" 54.7 s (decision, 14 Dec 2026). The whole story, cut only between sentences, runs 108 s; the brief asked for "within 1 minute", and v1 squeezed it into 62 s but felt unnatural and incomplete.
 **Story:** Dhanu, co-founder, on how MFCD came about and how the flake came out of the problems they hit along the way.
-**Status:** build 1 delivered, 15 Dec 2026: both parts rendered (`export/`), reviewed in `project/REVIEW.md`. Storyboard v1 approved 15 Dec 2026 ("Go ahead with 1080p"); the three Higgsfield plates and the music bed cost 308.6 credits. Script v3 (the two-part series) was approved the same day; v1 (62 s) was turned down as unnatural and incomplete, and v2 was the whole story in one 108 s film.
+**Status:** Part 1 build 2 delivered, 15 Dec 2026, after the client's notes on it: the freezer plate and the door shot came out, and the drying-room plate is down to 2.1 s. Part 2 is build 1, waiting for its notes. Both are in `export/` and reviewed in `project/REVIEW.md`. Storyboard v1 approved 15 Dec 2026 ("Go ahead with 1080p"); the three Higgsfield plates and the music bed cost 308.6 credits. Script v3 (the two-part series) was approved the same day; v1 (62 s) was turned down as unnatural and incomplete, and v2 was the whole story in one 108 s film.
 
 ## Files
 

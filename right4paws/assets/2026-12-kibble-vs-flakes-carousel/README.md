@@ -31,24 +31,14 @@ Headlines are in Degular Display, body and sublines in Sofia Pro (see `../../bra
 
 ```text
 India's talking about warning labels on packaged food. Your dog can't read labels. Lucky they've got you 🐾
-
-Thinking of switching? Here's how:
-• Feed only Right4Paws, and pause treats and toppers for now.
-• Build up slowly: ¼ of their daily portion on days 1–2, ½ on days 3–5, ¾ on days 6–8, and the full portion from day 9.
-• Not sure what a full portion is? A 6 kg dog needs just 130 g a day.
-
-Serve it dry, soaked soft or mashed, however your dog likes it best.
-
-Start with our Taster Pack. Link in bio.
-Got a question about your dog's food? Ask us in the comments 👇
-
-#RawMadeRight #DogNutrition #PetParentsOfIndia #DogsOfBangalore #DogsOfChennai
+Try our Taster Pack, link in bio. Got a question about your dog's food? Ask us below 👇
+#RawMadeRight #DogNutrition #DogsOfBangalore
 ```
 
-- The first line (what shows before "…more") carries the warning-labels news, which the slides leave out.
-- The body adds what the slides don't: how to switch (the brand's transition guide), how much to feed, and how to serve it. It doesn't repeat the slides.
-- "Raw made right" is a hashtag, not repeated in the body. The city tags reach the Bangalore and Chennai audience.
-- If the cover dog has a name, line 2 can introduce them ("Meet [name]…").
+- Short, per the Right4Paws caption rule in `CLAUDE.md`: a hook line, one line that sends people on, and three hashtags.
+- The hook (what shows before "…more") carries the warning-labels news, which the slides leave out. Nothing repeats the slides.
+- "Raw made right" is a hashtag, not repeated in the body.
+- The longer version with the switching tips (feed only Right4Paws, build from ¼ to the full portion by day 9, 130 g a day for a 6 kg dog) was dropped for length. It could become its own post.
 
 ## Where each claim comes from
 

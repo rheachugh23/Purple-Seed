@@ -6,6 +6,7 @@ For any brand video (AI clips + brand graphic frames: brief → brand study → 
 
 ## Right4Paws
 
+Read `right4paws/brand/BRAND.md` before making anything. Assets live in `right4paws/assets/<YYYY-MM-slug>/` (see `right4paws/README.md`). The Instagram look is set out in `right4paws/assets/2026-12-instagram-grid-samples/README.md`.
 Premium dog nutrition. Read `right4paws/brand/BRAND.md` (digest of `R4P_Brand_Book.pdf` and right4paws.com) before making anything. Videos live in `right4paws/Videos/<YYYY-MM-slug>/`, laid out like Collection Pot's. The Collection Pot rules below (no faces, Chip, the Pot shape) don't apply here: Right4Paws reels feature the founders on camera.
 - **Never call or show their food as kibble.** It is gently dehydrated raw food (MFCD), and the brand positions against kibble. The food is only ever shown in a bowl (brand book p.45), from the brand's own photos, never AI-made.
 - **Use the current packs from right4paws.com.** The brand book's red-box packs are the old 2024 design.

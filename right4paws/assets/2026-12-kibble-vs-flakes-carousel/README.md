@@ -1,6 +1,6 @@
 # Kibble vs our flakes: Instagram carousel, December 2026
 
-**Status:** copy v3, waiting for a go. Design comes next.
+**Status:** copy v3 approved (15 Dec 2026). Design v1, waiting for a go.
 **Channel:** Instagram feed carousel, 5 slides at 1080×1350 (4:5).
 **Job:** educational. How kibble and Right4Paws flakes are made, what that means for the dog, then a CTA.
 **End line:** "Raw made right." This post is about the food and how it's made, so it doesn't close on "More time for love."
@@ -62,8 +62,28 @@ All product claims are the brand's own, on right4paws.com, read 15 Dec 2026.
 3. **Taster Pack price** (₹159). Left off the slide so the post doesn't date. It can go in the caption if they want it.
 4. **"Smaller poops."** It's playful for a premium brand. If they'd rather not, use "Less in the bowl. Less to pick up."
 
-## Visual notes for the design step (not final)
-- One pastel per slide, Cherry Red headlines, white toes at 50%, logo top-right in its clear space.
-- Slide 1 is type-led: a big headline and little else, so it stops the scroll.
-- Kibble appears only on slide 2, cut from the brand's comparison photo. Our food appears only in a bowl, from the brand's own photo (slides 3–5). Nothing AI-made.
-- Slide 5 needs a current Taster Pack packshot from right4paws.com.
+## Design v1 (15 Dec 2026)
+
+Exports in `export/`: `kibble-vs-flakes-carousel_1080x1350_01.png` to `_05.png`, plus `kibble-vs-flakes-carousel_contact-sheet.png` for review.
+
+| # | Field | Picture |
+|---|---|---|
+| 1 | Cherry Red, white headline, the question in Pink, white logo | Type only, so it stops the scroll |
+| 2 | Blue | Kibble, cut from the brand's comparison photo |
+| 3 | Yellow | The flakes in their red bowl (brand photo, the cutout from the reels) |
+| 4 | Pink | Type only, "25–30% less food" picked out in a white highlight |
+| 5 | Green | The current Taster Pack (Adult, All Breeds) from right4paws.com |
+
+- **Type:** Degular Display Bold headlines; Sofia Pro for lines (Regular), the swipe pills and button (SemiBold) and the MFCD tag (Medium).
+- **Brand:** one pastel per slide; Cherry Red text, and the full logo top-right at 200 px wide (red on pastels, as on the reels' end cards; white on red). Two single toes, white at 50%, crop in from the corners on each slide.
+- **The swipe pill** is the same white pill, bottom-right, on slides 1–4.
+- **The food sits in the same spot on slides 2 and 3** (kibble, then our bowl), so swiping between them reads as a side-by-side.
+- **Margins:** 88 px at the sides, so the 3:4 profile-grid crop (about 34 px off each side) never touches the text.
+- **Images:** the kibble is upscaled 2× (Lanczos) from the 280 px pile in the website photo. It holds up at 416 px, but a hi-res kibble shot would be sharper. Nothing is AI-made.
+
+### Rebuild
+```bash
+cd right4paws/assets/2026-12-kibble-vs-flakes-carousel/source
+NODE_PATH=$(npm root -g) node render.js
+```
+`source/assets/fonts/` is git-ignored (licensed fonts, public repo). Before rendering, copy `DegularDisplay-Bold.otf` and Sofia Pro Regular, Medium, Semi Bold and Bold from `../../brand/fonts/`, named as in `source/index.html`. The render stops if a font fails to load.

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Right4Paws: Kibble vs our flakes carousel</title>
+<style>
+  /* Licensed fonts: assets/fonts/ is git-ignored (the repo is public). Copy them from ../../../brand/fonts/. */
+  @font-face { font-family: "Degular Display"; src: url("assets/fonts/DegularDisplay-Bold.otf") format("opentype"); font-weight: 700; }
+  @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Regular.otf") format("opentype"); font-weight: 400; }
+  @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Medium.otf") format("opentype"); font-weight: 500; }
+  @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-SemiBold.otf") format("opentype"); font-weight: 600; }
+  @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Bold.otf") format("opentype"); font-weight: 700; }
+
+  :root {
+    --red: #CF1E29; --white: #FFFFFF;
+    --pink: #F8B7C9; --yellow: #FFCD67; --blue: #90D7EC; --green: #AFD46C;
+    --m: 88px;            /* side margin; the 3:4 profile-grid crop trims ~34px a side */
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #333; display: flex; flex-direction: column; gap: 40px; padding: 40px; align-items: center; }
+
+  .slide { position: relative; width: 1080px; height: 1350px; overflow: hidden; color: var(--red); flex: none; }
+  .field-red { background: var(--red); color: var(--white); }
+  .field-blue { background: var(--blue); }
+  .field-yellow { background: var(--yellow); }
+  .field-pink { background: var(--pink); }
+  .field-green { background: var(--green); }
+
+  /* Toe pattern: single toes of the paw, white at 50%, cropping in from the edges (brand book pp.39–42). */
+  .toe { position: absolute; opacity: .5; pointer-events: none; }
+
+  /* Full logo top-right, well outside its clear space (cap height of the R). */
+  .logo { position: absolute; top: 64px; right: 64px; width: 200px; }
+
+  /* Text stacks in one column, so lines can never collide. */
+  .col { position: absolute; left: var(--m); top: 250px; width: 904px; display: flex; flex-direction: column; align-items: flex-start; }
+  .hl { font-family: "Degular Display", sans-serif; font-weight: 700; line-height: .94; letter-spacing: -.5px; font-size: 112px; }
+  .line { font-family: "Sofia Pro", sans-serif; font-weight: 400; font-size: 46px; line-height: 1.24; margin-top: 44px; }
+  .line b { font-weight: 700; }
+
+  /* Swipe cue: the same white pill, bottom-right, on slides 1–4. */
+  .cue { position: absolute; right: 64px; bottom: 72px; background: var(--white); color: var(--red);
+         font-family: "Sofia Pro", sans-serif; font-weight: 600; font-size: 38px; line-height: 1;
+         padding: 26px 36px 24px; border-radius: 999px; display: flex; gap: 16px; align-items: center; }
+  .cue svg { width: 34px; height: 34px; flex: none; }
+
+  /* The food sits in the same spot on slides 2 and 3, so the swipe reads as a side-by-side.
+     Shown whole, clear of the swipe pill. */
+  .food { position: absolute; right: 88px; top: 744px; width: 416px; }
+
+  /* 1 · Hook */
+  #s1 .col { top: 320px; }
+  #s1 .hl { font-size: 132px; }
+  #s1 .hl .q { color: var(--pink); display: block; margin-top: 44px; }
+
+  /* 2 · Kibble */
+  #s2 .hl, #s3 .hl { font-size: 106px; }
+  #s2 .line, #s3 .line { font-size: 44px; }
+  #s2 .line { width: 820px; margin-top: 36px; }
+
+  /* 3 · Our flakes */
+  #s3 .hl { width: 800px; }
+  #s3 .line { margin-top: 32px; }
+  #s3 .tag { margin-top: 28px; font-family: "Sofia Pro", sans-serif; font-weight: 500; font-size: 30px;
+             line-height: 1; padding: 16px 24px 13px; border: 2.5px solid var(--red); border-radius: 999px; }
+  #s3 .tag b { font-weight: 700; }
+
+  /* 4 · Payoff: type-led */
+  #s4 .col { top: 320px; }
+  #s4 .hl { font-size: 140px; }
+  #s4 .line { font-size: 62px; line-height: 1.32; margin-top: 72px; width: 904px; }
+  #s4 .stat { font-weight: 700; background: var(--white); padding: 4px 16px 0; border-radius: 14px; white-space: nowrap; }
+
+  /* 5 · CTA */
+  #s5 .hl { font-size: 100px; width: 880px; }
+  #s5 .btn { margin-top: 56px; background: var(--red); color: var(--white); font-family: "Sofia Pro", sans-serif; font-weight: 600; font-size: 42px; line-height: 1;
+             padding: 30px 42px 27px; border-radius: 999px; }
+  #s5 .bio { margin-top: 22px; margin-left: 6px; font-family: "Sofia Pro", sans-serif; font-weight: 600; font-size: 38px; line-height: 1; }
+  #s5 .pack { position: absolute; right: 40px; top: 640px; width: 450px; transform: rotate(6deg); filter: drop-shadow(0 24px 30px rgba(60,70,0,.25)); }
+  #s5 .end { position: absolute; left: var(--m); bottom: 140px; font-family: "Degular Display", sans-serif; font-weight: 700; font-size: 80px; line-height: 1; }
+  #s5 .handle { position: absolute; left: calc(var(--m) + 4px); bottom: 84px; font-family: "Sofia Pro", sans-serif; font-weight: 600; font-size: 34px; line-height: 1; }
+</style>
+</head>
+<body>
+
+<!-- Arrow used in the swipe cue -->
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h16M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<!-- 1 · Hook: type-led on Cherry Red, white logo, pink question -->
+<section class="slide field-red" id="s1">
+  <img class="toe" src="assets/brand/toe-2.svg" style="width:500px; left:-270px; top:-300px; transform:rotate(28deg)" alt="">
+  <img class="toe" src="assets/brand/toe-4.svg" style="width:600px; right:-260px; bottom:-300px; transform:rotate(-22deg)" alt="">
+  <img class="logo" src="assets/brand/r4p-logo-full-white.svg" alt="Right4Paws, Raw Made Right">
+  <div class="col"><h1 class="hl">You’re quitting ultra-processed food. <span class="q">But what about your dog?</span></h1></div>
+  <div class="cue">Swipe before their next meal <svg><use href="#arrow"/></svg></div>
+</section>
+
+<!-- 2 · Kibble: Blue field, the kibble from the brand's comparison photo -->
+<section class="slide field-blue" id="s2">
+  <img class="toe" src="assets/brand/toe-1.svg" style="width:560px; right:-250px; top:-250px; transform:rotate(-30deg)" alt="">
+  <img class="toe" src="assets/brand/toe-3.svg" style="width:520px; left:-230px; bottom:-230px; transform:rotate(18deg)" alt="">
+  <img class="logo" src="assets/brand/r4p-logo-full-red.svg" alt="Right4Paws, Raw Made Right">
+  <div class="col">
+    <h2 class="hl">Kibble is cooked at high heat and pressure.</h2>
+    <p class="line">Nutrients get lost in the process, so they’re added back artificially.</p>
+  </div>
+  <img class="food" src="assets/images/kibble-cutout.png" alt="A pile of kibble">
+  <div class="cue">There’s a gentler way <svg><use href="#arrow"/></svg></div>
+</section>
+
+<!-- 3 · Our flakes: Yellow field, the food in its bowl (brand photo) -->
+<section class="slide field-yellow" id="s3">
+  <img class="toe" src="assets/brand/toe-2.svg" style="width:540px; right:-230px; top:-230px; transform:rotate(-24deg)" alt="">
+  <img class="toe" src="assets/brand/toe-4.svg" style="width:520px; left:-250px; bottom:-250px; transform:rotate(30deg)" alt="">
+  <img class="logo" src="assets/brand/r4p-logo-full-red.svg" alt="Right4Paws, Raw Made Right">
+  <div class="col">
+    <h2 class="hl">Our flakes are made with MFCD.</h2>
+    <p class="line">Our patented process slowly dries fresh chicken and organs, with no high heat or pressure, so the nutrients stay in.</p>
+    <div class="tag"><b>MFCD</b> = Multi Factor Controlled Dehydration</div>
+  </div>
+  <img class="food" src="assets/images/food-bowl-cutout.png" alt="Right4Paws flakes in a red bowl">
+  <div class="cue">What does that mean for your dog? <svg><use href="#arrow"/></svg></div>
+</section>
+
+<!-- 4 · Payoff: Pink field, type-led -->
+<section class="slide field-pink" id="s4">
+  <img class="toe" src="assets/brand/toe-3.svg" style="width:560px; left:-240px; top:-260px; transform:rotate(26deg)" alt="">
+  <img class="toe" src="assets/brand/toe-1.svg" style="width:620px; right:-250px; bottom:-330px; transform:rotate(-16deg)" alt="">
+  <img class="logo" src="assets/brand/r4p-logo-full-red.svg" alt="Right4Paws, Raw Made Right">
+  <div class="col">
+    <h2 class="hl">Smaller scoops.<br>Smaller poops.</h2>
+    <p class="line">There’s more nutrition in every gram, so your dog needs <span class="stat">25–30% less food</span> than with kibble, and digests it better.</p>
+  </div>
+  <div class="cue">See for yourself <svg><use href="#arrow"/></svg></div>
+</section>
+
+<!-- 5 · CTA: Green field, current Taster Pack, end line -->
+<section class="slide field-green" id="s5">
+  <img class="toe" src="assets/brand/toe-4.svg" style="width:540px; left:-250px; top:-220px; transform:rotate(34deg)" alt="">
+  <img class="toe" src="assets/brand/toe-2.svg" style="width:560px; right:-210px; bottom:-300px; transform:rotate(-28deg)" alt="">
+  <img class="logo" src="assets/brand/r4p-logo-full-red.svg" alt="Right4Paws, Raw Made Right">
+  <div class="col">
+    <h2 class="hl">You’re making the switch. Make it for your dog too.</h2>
+    <div class="btn">Try our Taster Pack.</div>
+    <div class="bio">Link in bio.</div>
+  </div>
+  <img class="pack" src="assets/images/taster-pack-adult.png" alt="Right4Paws Ultimate Diet Taster Pack">
+  <div class="end">Raw made right.</div>
+  <div class="handle">@right4pawsofficial</div>
+</section>
+
+</body>
+</html>

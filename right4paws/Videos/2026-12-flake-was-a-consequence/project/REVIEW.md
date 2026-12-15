@@ -45,7 +45,7 @@ A two-part Reel series, 1080×1920, 30 fps. Script v3 and storyboard v1, approve
   - The music bed sits at −26.9 / −27.7 LUFS. Dhanu's voice sits a median 14 dB above it, never less than 7 dB.
   - The effects each peak one frame after their picture: the MFCD card and the 36 count locking (Part 1); the pencil, the cut mark on the MFCD bar, the bowl landing (Part 2).
 - **Rendered files** (`../export/`), each checked with ffprobe, an EBU R128 pass and frames decoded from every act:
-  - Part 1: 1080×1920, 30 fps, 57.2 s, H.264 High, about 12.1 Mbps (84 MB), AAC 48 kHz stereo. −16.7 LUFS, LRA 3.1, true peak −1.6 dBTP.
+  - Part 1, build 2: 1080×1920, 30 fps, 57.2 s, H.264 High, about 13.5 Mbps (93 MB), AAC 48 kHz stereo. −16.7 LUFS, LRA 3.2, true peak −1.5 dBTP. (Build 1, in git history: 84 MB, true peak −1.6 dBTP.)
   - Part 2: 1080×1920, 30 fps, 54.7 s, H.264 High, about 11.6 Mbps (77 MB), AAC 48 kHz stereo. −16.4 LUFS, LRA 2.3, true peak −1.6 dBTP.
 - **Not checked:** the sound was measured, not heard. Nobody has listened to the music bed, the splices or the effects, or checked lip sync by eye at full speed.
 

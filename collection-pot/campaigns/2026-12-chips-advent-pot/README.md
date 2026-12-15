@@ -424,7 +424,9 @@ The finale: Chip at midnight. As a Reel, the grid opens door by door as a recap 
 
 ## 7. Stories
 
-The full Stories calendar is still to do. Planned so far:
+**From Thu 17 Dec, every day has a Story set: see [`stories.md`](stories.md)** (plan v1, waiting for the go). It covers door days and the days between, with a territory, frames and stickers for each, plus highlights, production and open questions.
+
+Planned before that:
 
 - **Every door day:** a Story with that day’s door, an interactive sticker and a link sticker (“Create a Pot”). Every door is saved to an **Advent** highlight.
 - **Launch day:** the launch Story (“Our advent calendar opens today”) with a link sticker to Door 01, plus a poll for Bonus 1, “Class rep this year? Yes / Thankfully not”.

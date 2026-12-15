@@ -1,6 +1,6 @@
 # Kibble vs our flakes: Instagram carousel, December 2026
 
-**Status:** copy v3 approved (15 Dec 2026). Design v1, waiting for a go.
+**Status:** copy v3 approved (15 Dec 2026). Design v2 (a real dog on the cover), waiting for a go.
 **Channel:** Instagram feed carousel, 5 slides at 1080×1350 (4:5).
 **Job:** educational. How kibble and Right4Paws flakes are made, what that means for the dog, then a CTA.
 **End line:** "Raw made right." This post is about the food and how it's made, so it doesn't close on "More time for love."
@@ -62,13 +62,20 @@ All product claims are the brand's own, on right4paws.com, read 15 Dec 2026.
 3. **Taster Pack price** (₹159). Left off the slide so the post doesn't date. It can go in the caption if they want it.
 4. **"Smaller poops."** It's playful for a premium brand. If they'd rather not, use "Less in the bowl. Less to pick up."
 
+## Design v2 (15 Dec 2026): a real dog on the cover
+
+- **Slide 1 now shows a real dog** lying across the bottom edge, head on a plush bunny, with the headline and swipe pill above it. The photo came from Purple Seed on 15 Dec 2026 (a real home photo, not AI). It was cut out with rembg (`isnet-general-use`) and a patch of carpet under the bunny's ear was removed by hand; nothing on the dog was added or extended. Both edges of the original photo run off the canvas, and the paws crop at the bottom edge. Cutout: `source/assets/images/dog-cover-cutout.png`.
+- **The swipe pill on the cover sits under the headline,** because the dog takes the bottom of the slide. Slides 2–4 keep it bottom-right.
+- **The breed:** the brief asked for the breed most common in well-off Bangalore and Chennai homes. Regional sources point to the Labrador Retriever, then the Golden Retriever. The brand has no high-res Labrador photo (the only one on its site is 501×335), and Purple Seed chose real dogs instead. This one looks like an Indian indie.
+- **To confirm:** that the dog's owner is happy for the photo to be used in a Right4Paws post.
+
 ## Design v1 (15 Dec 2026)
 
 Exports in `export/`: `kibble-vs-flakes-carousel_1080x1350_01.png` to `_05.png`, plus `kibble-vs-flakes-carousel_contact-sheet.png` for review.
 
 | # | Field | Picture |
 |---|---|---|
-| 1 | Cherry Red, white headline, the question in Pink, white logo | Type only, so it stops the scroll |
+| 1 | Cherry Red, white headline, the question in Pink, white logo | Type only (v2: a real dog, see above) |
 | 2 | Blue | Kibble, cut from the brand's comparison photo |
 | 3 | Yellow | The flakes in their red bowl (brand photo, the cutout from the reels) |
 | 4 | Pink | Type only, "25–30% less food" picked out in a white highlight |

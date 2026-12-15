@@ -48,10 +48,13 @@
      Shown whole, clear of the swipe pill. */
   .food { position: absolute; right: 88px; top: 744px; width: 416px; }
 
-  /* 1 · Hook */
-  #s1 .col { top: 320px; }
-  #s1 .hl { font-size: 132px; }
-  #s1 .hl .q { color: var(--pink); display: block; margin-top: 44px; }
+  /* 1 · Hook: headline and swipe pill up top, a real dog lying across the bottom edge */
+  #s1 .col { top: 228px; }
+  #s1 .hl { font-size: 100px; }
+  #s1 .hl .q { color: var(--pink); display: block; margin-top: 36px; }
+  #s1 .cue { position: static; margin-top: 44px; }
+  /* Both edges of the original photo fall off the canvas; the paws crop at the bottom edge. */
+  #s1 .dog { position: absolute; left: -12px; bottom: -30px; width: 1104px; }
 
   /* 2 · Kibble */
   #s2 .hl, #s3 .hl { font-size: 106px; }
@@ -91,10 +94,13 @@
 <!-- 1 · Hook: type-led on Cherry Red, white logo, pink question -->
 <section class="slide field-red" id="s1">
   <img class="toe" src="assets/brand/toe-2.svg" style="width:500px; left:-270px; top:-300px; transform:rotate(28deg)" alt="">
-  <img class="toe" src="assets/brand/toe-4.svg" style="width:600px; right:-260px; bottom:-300px; transform:rotate(-22deg)" alt="">
+  <img class="toe" src="assets/brand/toe-4.svg" style="width:560px; right:-300px; top:440px; transform:rotate(-22deg)" alt="">
   <img class="logo" src="assets/brand/r4p-logo-full-white.svg" alt="Right4Paws, Raw Made Right">
-  <div class="col"><h1 class="hl">You’re quitting ultra-processed food. <span class="q">But what about your dog?</span></h1></div>
-  <div class="cue">Swipe before their next meal <svg><use href="#arrow"/></svg></div>
+  <div class="col">
+    <h1 class="hl">You’re quitting<br>ultra-processed food. <span class="q">But what about<br>your dog?</span></h1>
+    <div class="cue">Swipe before their next meal <svg><use href="#arrow"/></svg></div>
+  </div>
+  <img class="dog" src="assets/images/dog-cover-cutout.png" alt="A cream-coloured dog lying down, resting its head on a plush bunny">
 </section>
 
 <!-- 2 · Kibble: Blue field, the kibble from the brand's comparison photo -->

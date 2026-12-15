@@ -24,12 +24,17 @@ os.makedirs(CACHE, exist_ok=True)
 def render(src_t, frames, crop, dst, crf=10):
     key = hashlib.sha1(repr((round(src_t, 4), frames, crop, crf, FPS)).encode()).hexdigest()[:16]
     hit = os.path.join(CACHE, key + '.mp4')
-    if os.path.exists(hit): shutil.copy(hit, dst); return
+    if os.path.exists(hit) and count(hit) == frames: shutil.copy(hit, dst); return
     _render(src_t, frames, crop, hit, crf); shutil.copy(hit, dst)
 
+def count(f):
+    return int(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries',
+                               'stream=nb_read_packets', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout)
+
 def _render(src_t, frames, crop, dst, crf):
+    # tpad holds the last frame when a piece runs past the end of the take (Part 2's end card: the talk ends on "raw")
     vf = (f'crop={crop[2]}:{crop[3]}:{crop[0]}:{crop[1]},' if crop else '') + \
-         f'scale=1080:1920:flags=lanczos,fps={FPS},format=yuv420p'
+         f'scale=1080:1920:flags=lanczos,fps={FPS},format=yuv420p,tpad=stop_mode=clone:stop=-1'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{src_t:.4f}', '-i', SRC, '-map', '0:v:0', '-vf', vf,
                     '-frames:v', str(frames)] + ENC + ['-crf', str(crf), dst], check=True)
 
@@ -73,4 +78,5 @@ dst = os.path.join(OUT, 'picture.mp4')
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst] + ENC +
                ['-crf', '16', '-g', str(FPS), '-movflags', '+faststart', dst], check=True)
 shutil.rmtree(tmp)
-print('wrote', dst, fr(cut.end), 'frames =', fr(cut.end) / FPS, 's')
+n = count(dst)
+print('wrote', dst, n, 'frames =', round(n / FPS, 3), 's', '' if n == fr(cut.end) else f'(expected {fr(cut.end)}!)')

@@ -1,5 +1,3 @@
 work-*/
 .*.hf-transaction-*/
 *.log
-# The render masters (~30 Mbps) are over GitHub's file limit; the committed files are the delivery encodes.
-*_master.mp4

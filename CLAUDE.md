@@ -7,6 +7,17 @@ For any brand video (AI clips + brand graphic frames: brief → brand study → 
 ## Right4Paws
 
 Read `right4paws/brand/BRAND.md` before making anything. Assets live in `right4paws/assets/<YYYY-MM-slug>/` (see `right4paws/README.md`). The Instagram look is set out in `right4paws/assets/2026-12-instagram-grid-samples/README.md`.
+Premium dog nutrition. Read `right4paws/brand/BRAND.md` (digest of `R4P_Brand_Book.pdf` and right4paws.com) before making anything. Videos live in `right4paws/Videos/<YYYY-MM-slug>/`, laid out like Collection Pot's. The Collection Pot rules below (no faces, Chip, the Pot shape) don't apply here: Right4Paws reels feature the founders on camera.
+- **Never call or show their food as kibble.** It is gently dehydrated raw food (MFCD), and the brand positions against kibble. The food is only ever shown in a bowl (brand book p.45), from the brand's own photos, never AI-made.
+- **Use the current packs from right4paws.com.** The brand book's red-box packs are the old 2024 design.
+- **Campaign line:** "More Time For Love · Keeping them younger for longer"; the logo tagline is "Raw Made Right". Logo top-right in its clear space; Cherry Red `#CF1E29` + white + one pastel per frame; toe pattern in white at 50%.
+- **The end line fits the story** (feedback, Dec 2026, flake reel): "More time for love." closes films about longevity and care (e.g. the Zeus reel). Films about the food, MFCD or how it's made close on "Raw made right."
+- **Type on social:** Degular Display for headlines and names, Sofia Pro for subtitles and sublines (the brand book allows Degular for social media only). Venice Blvd, the primary font, isn't licensed to us. Font files live in the git-ignored `right4paws/brand/fonts/` because the repo is public; copy them into each project's git-ignored `assets/fonts/`.
+- **Higgsfield plates must look real and make sense with the line** (feedback, Dec 2026, flake reel). AI mist or smoke pouring out of things looked very unnatural. A drying cabinet that opened onto empty racks "doesn't make sense", and AI may never show the food. So don't plan a plate whose meaning needs food inside it (an open cabinet, a tray, a bowl), and avoid smoke, mist and steam effects. Keep a plate to one phrase (about 2 s) and cut back to the founder fast.
+- Real dogs in client footage are never AI-generated or AI-extended. Higgsfield makes only objects and places around them, and never Right4Paws packs or product.
+- Source footage is large: keep it in the video's git-ignored `footage/` folder, and log Drive IDs in `source-brief.md`.
+- **Story before running time** (feedback, Dec 2026): when cutting a founder's talk, keep every point of their story, the proof as well as the advice (e.g. the dog's own routine before the tips). Cut filler, false starts and pauses, not content. "As short as possible" never means dropping a story beat; offer optional trims separately.
+- **Cut between sentences, not inside them** (feedback, Dec 2026, flake reel: v1 felt "unnatural and incomplete"). Keep the founder's sentences whole, including the connecting lines ("But the problem was…", "So that got us thinking", "when we took customer feedback"); drop only a whole sentence that restates one before it, or a clear false start. Never stitch a sentence from several places, never end a line on a rising comma, and keep their rhythm: shorten only long pauses (over ~0.5 s, to ~0.4 s). When the whole story won't fit the asked length, say so and offer a two-part series or a longer cut, rather than splicing words.
 
 ## Collection Pot
 

@@ -22,3 +22,13 @@ Conventions (same as the other brands in this repo):
 - Slugs are lowercase-kebab-case; export names carry their size, e.g. `r4p-ig_p01-cats-arent-small-dogs_1080x1350.png`.
 - Pull logos, toes, icons and colours from `brand/`. Never redraw or recolour them, and don't copy modified files back into `brand/`.
 - Higgsfield is for photos only (pets, rooms, hands). Never the logo, packs or icons.
+Workspace for Right4Paws (premium dog nutrition). Read `brand/BRAND.md` before making anything.
+
+```
+right4paws/
+├── brand/       BRAND.md digest, R4P_Brand_Book.pdf, logos/ (vector extracts + official paw),
+│               references/website/ (current packshots, product shots); fonts/ when supplied
+└── Videos/      one folder per video: YYYY-MM-<slug>/ (same layout as collection-pot/Videos)
+```
+
+Videos follow the `brand-reel` skill: script → storyboard → final video, with a go between each step.

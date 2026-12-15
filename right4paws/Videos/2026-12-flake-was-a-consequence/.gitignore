@@ -1,0 +1,9 @@
+footage/
+build-audio/
+previews/
+work-*/
+*.tmp
+*.tmp.mp4
+.*.hf-transaction-*/
+__pycache__/
+higgsfield/downloads/

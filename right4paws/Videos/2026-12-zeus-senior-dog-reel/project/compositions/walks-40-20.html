@@ -1,0 +1,43 @@
+<template id="walks-template">
+  <style>
+    @font-face { font-family: "Degular Display"; src: url("assets/fonts/DegularDisplay-Bold.otf") format("opentype"); font-weight: 700; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Medium.otf") format("opentype"); font-weight: 500; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-SemiBold.otf") format("opentype"); font-weight: 600; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Bold.otf") format("opentype"); font-weight: 700; }
+    #root { position: absolute; inset: 0; }
+    #wk { position: absolute; left: 488px; top: 318px; width: 400px; padding: 26px 30px 24px; background: #FFFFFF; border-radius: 30px; opacity: 0; }
+    #wk-label { font-family: "Sofia Pro", sans-serif; font-weight: 700; font-size: 28px; letter-spacing: .14em; color: #CF1E29; }
+    /* The number slot: 40 sits above 20 on one strip, and the strip rolls up one row. */
+    #wk-slot { position: relative; height: 176px; margin-top: 6px; overflow: hidden; }
+    #wk-strip { position: absolute; left: 0; top: 0; width: 100%; }
+    .wk-row { height: 176px; display: flex; align-items: center; }
+    .wk-num { position: relative; display: inline-block; font-family: "Degular Display", sans-serif; font-weight: 700; font-size: 196px; line-height: .88; color: #CF1E29; }
+    .wk-num small { font-size: .3em; font-weight: 700; margin-left: 12px; }
+    #wk-strike { position: absolute; left: -8px; top: 50%; width: calc(100% + 16px); height: 12px; margin-top: -6px; border-radius: 6px; background: #CF1E29; transform-origin: 0 50%; }
+  </style>
+  <div id="root" data-composition-id="walks" data-width="1080" data-height="1920">
+    <div id="wk">
+      <div id="wk-label">WALKS</div>
+      <div id="wk-slot">
+        <div id="wk-strip">
+          <div class="wk-row"><span id="wk-old" class="wk-num">40<small>min</small><i id="wk-strike"></i></span></div>
+          <div class="wk-row"><span id="wk-new" class="wk-num">20<small>min</small></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // Host starts at 41.10 s. "40" (41.37) -> card in; "earlier," (42.17) -> 40 struck through;
+      // "20" (43.05) -> the strip rolls up and 20 locks in (tick). One move at a time.
+      tl.fromTo("#wk", { opacity: 0, y: -24 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 0.18);
+      tl.fromTo("#wk-strike", { scaleX: 0 }, { scaleX: 1, duration: 0.28, ease: "power2.out" }, 1.1);
+      tl.to("#wk-old", { opacity: 0.38, duration: 0.2, ease: "power1.out" }, 1.3);
+      tl.fromTo("#wk-strip", { y: 0 }, { y: -176, duration: 0.42, ease: "expo.out" }, 1.95);
+      tl.to("#wk", { opacity: 0, y: -16, duration: 0.25, ease: "power2.in" }, 3.05);
+      window.__timelines["walks"] = tl;
+    })();
+  </script>
+</template>

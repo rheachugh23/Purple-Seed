@@ -1,0 +1,145 @@
+[
+ {
+  "id": "P01a",
+  "piece": 1,
+  "src_in": 0.25,
+  "src_out": 5.74,
+  "film_in": 0.0,
+  "film_out": 5.49,
+  "words": "So, when Samir and I started, we wanted to deliver the goodness of raw with the convenience of dry extruded food. But the problem was: raw food, even if it is made scientifically, is very difficult to store, to transport, and to handle. So, we developed MFCD. Now, in our beta versions, we actually put the product in and it came out as dry powder form. And we were very happy.",
+  "hard_in": true,
+  "hard_out": false
+ },
+ {
+  "id": "P01b",
+  "piece": 1,
+  "src_in": 6.0,
+  "src_out": 7.395,
+  "film_in": 5.49,
+  "film_out": 6.885,
+  "words": "\u2026",
+  "hard_in": false,
+  "hard_out": false
+ },
+ {
+  "id": "P01c",
+  "piece": 1,
+  "src_in": 7.6,
+  "src_out": 15.775,
+  "film_in": 6.885,
+  "film_out": 15.06,
+  "words": "\u2026",
+  "hard_in": false,
+  "hard_out": false
+ },
+ {
+  "id": "P01d",
+  "piece": 1,
+  "src_in": 16.72,
+  "src_out": 20.315,
+  "film_in": 15.06,
+  "film_out": 18.655,
+  "words": "\u2026",
+  "hard_in": false,
+  "hard_out": false
+ },
+ {
+  "id": "P01e",
+  "piece": 1,
+  "src_in": 20.515,
+  "src_out": 25.33,
+  "film_in": 18.655,
+  "film_out": 23.47,
+  "words": "\u2026",
+  "hard_in": false,
+  "hard_out": true
+ },
+ {
+  "id": "P02",
+  "piece": 2,
+  "src_in": 29.62,
+  "src_out": 31.895,
+  "film_in": 23.87,
+  "film_out": 26.145,
+  "words": "So when we turned industrial,",
+  "hard_in": true,
+  "hard_out": true
+ },
+ {
+  "id": "P03a",
+  "piece": 3,
+  "src_in": 35.08,
+  "src_out": 39.43,
+  "film_in": 26.445,
+  "film_out": 30.795,
+  "words": "We had I think close to about three hundred kilos, five hundred kilos to start with to experiment. And what went in, even after 36 hours, would come out pretty much exactly how it went in. Absolutely no drying at all.",
+  "hard_in": true,
+  "hard_out": false
+ },
+ {
+  "id": "P03b",
+  "piece": 3,
+  "src_in": 39.73,
+  "src_out": 46.11,
+  "film_in": 30.795,
+  "film_out": 37.175,
+  "words": "\u2026",
+  "hard_in": false,
+  "hard_out": true
+ },
+ {
+  "id": "P04a",
+  "piece": 4,
+  "src_in": 54.3,
+  "src_out": 59.755,
+  "film_in": 37.575,
+  "film_out": 43.03,
+  "words": "So that got us thinking. So we went back and every step of our process was redesigned. We even had to intervene during the drying process itself. And then as a consequence, we got irregular side flakes, irregular shaped.",
+  "hard_in": true,
+  "hard_out": false
+ },
+ {
+  "id": "P04b",
+  "piece": 4,
+  "src_in": 60.17,
+  "src_out": 62.63,
+  "film_in": 43.03,
+  "film_out": 45.49,
+  "words": "\u2026",
+  "hard_in": false,
+  "hard_out": false
+ },
+ {
+  "id": "P04c",
+  "piece": 4,
+  "src_in": 63.13,
+  "src_out": 65.35,
+  "film_in": 45.49,
+  "film_out": 47.71,
+  "words": "\u2026",
+  "hard_in": false,
+  "hard_out": false
+ },
+ {
+  "id": "P04d",
+  "piece": 4,
+  "src_in": 65.78,
+  "src_out": 68.79,
+  "film_in": 47.71,
+  "film_out": 50.72,
+  "words": "\u2026",
+  "hard_in": false,
+  "hard_out": false
+ },
+ {
+  "id": "P04e",
+  "piece": 4,
+  "src_in": 69.21,
+  "src_out": 72.365,
+  "film_in": 50.72,
+  "film_out": 53.875,
+  "words": "\u2026",
+  "hard_in": false,
+  "hard_out": true
+ }
+]

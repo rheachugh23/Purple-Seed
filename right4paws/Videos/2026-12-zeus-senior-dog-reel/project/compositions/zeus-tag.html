@@ -1,0 +1,31 @@
+<template id="zeustag-template">
+  <style>
+    @font-face { font-family: "Degular Display"; src: url("assets/fonts/DegularDisplay-Bold.otf") format("opentype"); font-weight: 700; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Medium.otf") format("opentype"); font-weight: 500; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-SemiBold.otf") format("opentype"); font-weight: 600; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Bold.otf") format("opentype"); font-weight: 700; }
+    #root { position: absolute; inset: 0; }
+    #zt-wrap { position: absolute; left: 0; top: 1122px; width: 1080px; height: 140px; opacity: 0; }
+    #zt { position: absolute; left: 0; top: 16px; width: 1080px; display: flex; justify-content: center; }
+    #zt-pill { display: flex; align-items: baseline; gap: 16px; background: #FFFFFF; border-radius: 999px; padding: 12px 40px 18px; }
+    #zt-name { font-family: "Degular Display", sans-serif; font-weight: 700; font-size: 76px; line-height: 1; color: #CF1E29; }
+    #zt-breed { font-family: "Sofia Pro", sans-serif; font-weight: 600; font-size: 36px; color: #CF1E29; }
+    #zt-tip { position: absolute; left: 524px; top: 0; width: 32px; height: 32px; background: #FFFFFF; transform: rotate(45deg); border-radius: 4px; }
+  </style>
+  <div id="root" data-composition-id="zeustag" data-width="1080" data-height="1920">
+    <div id="zt-wrap">
+      <div id="zt-tip"></div>
+      <div id="zt"><div id="zt-pill"><span id="zt-name" data-var-text="dog">Zeus</span><span id="zt-breed" data-var-text="breed">Dachshund</span></div></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // The tag rises under Zeus as he runs at the lens, holds, and leaves before the cut.
+      tl.fromTo("#zt-wrap", { opacity: 0, y: 40, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.55, ease: "expo.out" }, 0.05);
+      tl.to("#zt-wrap", { opacity: 0, y: 14, duration: 0.2, ease: "power2.in" }, 2.1);
+      window.__timelines["zeustag"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,37 @@
+<template id="mfcdbar-template">
+  <style>
+    @font-face { font-family: "Degular Display"; src: url("assets/fonts/DegularDisplay-Bold.otf") format("opentype"); font-weight: 700; }
+    @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-Bold.otf") format("opentype"); font-weight: 700; }
+    #root { position: absolute; inset: 0; }
+    /* T framing: a white panel across the top of the safe zone, above Dhanu's head (from y ~580).
+       The bar is the MFCD process; it fills, stops "at a particular time" where the cut mark drops in, then runs on. */
+    #panel { position: absolute; left: 120px; top: 300px; width: 768px; height: 236px; background: #FFFFFF; border-radius: 30px; opacity: 0; }
+    #label { position: absolute; left: 34px; top: 26px; font-family: "Sofia Pro", sans-serif; font-weight: 700; font-size: 34px; letter-spacing: .04em; color: #CF1E29; }
+    #track { position: absolute; left: 34px; top: 86px; width: 700px; height: 26px; border-radius: 13px; background: #F8B7C9; overflow: hidden; }
+    #fill { position: absolute; left: 0; top: 0; width: 700px; height: 26px; background: #CF1E29; transform-origin: 0 50%; }
+    /* the cut mark sits at 58% of the process */
+    #mark { position: absolute; left: 430px; top: 66px; width: 10px; height: 66px; border-radius: 5px; background: #CF1E29; opacity: 0; }
+    #cut { position: absolute; left: 404px; top: 140px; font-family: "Degular Display", sans-serif; font-weight: 700; font-size: 64px; line-height: 1; color: #CF1E29; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="mfcdbar" data-width="1080" data-height="1920">
+    <div id="panel">
+      <div id="label">MFCD</div>
+      <div id="track"><div id="fill"></div></div>
+      <div id="mark"></div>
+      <div id="cut">cut</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // Host starts on "We broke down that process further,". "at a particular time," ends at about +2.1 s.
+      tl.fromTo("#panel", { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out" }, 0.1);
+      tl.fromTo("#fill", { scaleX: 0 }, { scaleX: 0.6, duration: 1.6, ease: "none" }, 0.45);            // fills to the mark
+      tl.fromTo("#mark", { opacity: 0, y: -30 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 2.05);  // on "time"
+      tl.fromTo("#cut", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, 2.15);
+      tl.to("#fill", { scaleX: 1, duration: 1.4, ease: "power1.inOut" }, 2.9);                            // then runs on
+      window.__timelines["mfcdbar"] = tl;
+    })();
+  </script>
+</template>

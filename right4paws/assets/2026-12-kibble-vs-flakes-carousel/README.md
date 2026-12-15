@@ -27,17 +27,28 @@ Headlines are in Degular Display, body and sublines in Sofia Pro (see `../../bra
 | 4 · Payoff | Smaller scoops. Smaller poops. | There's more nutrition in every gram, so your dog needs 25–30% less food than with kibble, and digests it better. | See for yourself → |
 | 5 · CTA | You're making the switch. Make it for your dog too. | Try our Taster Pack. Link in bio. | Raw made right. · logo · @right4pawsofficial |
 
-## Caption (draft)
+## Caption (15 Dec 2026)
 
-> India's talking about warning labels on packaged food. Your dog can't read labels. Lucky they've got you 🐾
->
-> Switching? A 6 kg dog needs just 130 g of Right4Paws a day. Feed only Right4Paws while they switch, and pause treats and toppers.
->
-> Taster Pack, link in bio. Got a question about your dog's food? Ask us below 👇
->
-> #RawMadeRight #DogNutrition #PetParentsOfIndia
+```text
+India's talking about warning labels on packaged food. Your dog can't read labels. Lucky they've got you 🐾
 
-The caption adds what the slides leave out (the news, the 130 g example, how to switch) rather than repeating them.
+Thinking of switching? Here's how:
+• Feed only Right4Paws, and pause treats and toppers for now.
+• Build up slowly: ¼ of their daily portion on days 1–2, ½ on days 3–5, ¾ on days 6–8, and the full portion from day 9.
+• Not sure what a full portion is? A 6 kg dog needs just 130 g a day.
+
+Serve it dry, soaked soft or mashed, however your dog likes it best.
+
+Start with our Taster Pack. Link in bio.
+Got a question about your dog's food? Ask us in the comments 👇
+
+#RawMadeRight #DogNutrition #PetParentsOfIndia #DogsOfBangalore #DogsOfChennai
+```
+
+- The first line (what shows before "…more") carries the warning-labels news, which the slides leave out.
+- The body adds what the slides don't: how to switch (the brand's transition guide), how much to feed, and how to serve it. It doesn't repeat the slides.
+- "Raw made right" is a hashtag, not repeated in the body. The city tags reach the Bangalore and Chennai audience.
+- If the cover dog has a name, line 2 can introduce them ("Meet [name]…").
 
 ## Where each claim comes from
 
@@ -51,7 +62,7 @@ All product claims are the brand's own, on right4paws.com, read 15 Dec 2026.
 | MFCD (Multi Factor Controlled Dehydration) slowly dehydrates; the nutrition of the ingredients is not altered | FAQ. The site calls it "proprietary"; "patented" is from Purple Seed (15 Dec 2026), to confirm |
 | Fresh chicken and organs | Ultimate Diet Toy & Small Adult ingredients: 67.5% chicken (meat with bone, boneless meat, organs) |
 | More energy per gram than standard kibble; feed 25–30% less; digestible nutrition means smaller, firmer stools | Product page (the FAQ says 25–35%) |
-| 6 kg dog needs 130 g a day; feed only Right4Paws during the transition | Product page, transition guide |
+| 6 kg dog needs 130 g a day; feed only Right4Paws during the transition, building from 25% to 100% of the daily portion by day 9; serve dry, rehydrated (soft) or mashed | Product page (transition guide), and its "How to transition doggo to Right4Paws" image |
 | Taster Pack, Adult (All Breeds) | Shop (₹159 on 15 Dec 2026) |
 
 **The news behind the hook** (checked 15 Dec 2026): FSSAI has proposed red warning labels on packaged food high in sugar, salt or fat ([Telangana Today, 13 Dec](https://telanganatoday.com/fssai-to-introduce-red-warning-labels-for-foods-high-in-sugar-salt-and-fat)), after a Supreme Court case on HFSS and ultra-processed food ([Deccan Herald](https://www.deccanherald.com/health/supreme-court-directs-tightening-of-front-of-package-nutrition-labelling-4231903), [Drishti, 1 Dec](https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-mandates-front-of-pack-warning-labels-for-packaged-foods)). Reports disagree on dates and status, so check the latest before posting. Pet food isn't part of it, and the slides don't say it is.

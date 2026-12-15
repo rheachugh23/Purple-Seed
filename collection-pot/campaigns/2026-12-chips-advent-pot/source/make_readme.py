@@ -99,7 +99,7 @@ md = f"""# Chip’s Advent Pot · Instagram, December 2026
 
 **Client:** Collection Pot · **Channel:** Instagram feed and Stories · **Run:** Thu 3 Dec to Thu 31 Dec 2026
 **Status:** concept, content calendar and look approved by the client. Look: **Black + White tiles, Gold doors**. All statics, carousels, Reel covers and the launch Story are produced: see [`production/`](production/).
-**Reels:** Bonus 1, Doors 01, 05 and 07 are built (in [`../../Videos/`](../../Videos/)); Door 12 is still to do. **Still to do:** that Reel and the Stories calendar. Final captions are in [`captions.md`](captions.md).
+**Reels:** Bonus 1, Doors 01, 05 and 07 are built (in [`../../Videos/`](../../Videos/)); Door 12 is still to do. **Still to do:** that Reel. **Stories** from 17 Dec are made: [`stories.md`](stories.md) and `production/stories/`. Final captions are in [`captions.md`](captions.md).
 
 > **Behind every door: one December headache, sorted.**
 
@@ -229,7 +229,9 @@ The caption hooks below are from the original briefs. The final captions, rewrit
 {chr(10).join(briefs)}
 ## 7. Stories
 
-The full Stories calendar is still to do. Planned so far:
+**From Thu 17 Dec, every day has a Story set: see [`stories.md`](stories.md)** (statics and carousels only). The 51 frames are made, in `production/stories/` with one folder per day and a posting guide in each, which shows where every sticker goes and what it says. The Boxing Day gift-card frame waits for the client’s screen recording of a received Pot.
+
+Planned before that:
 
 - **Every door day:** a Story with that day’s door, an interactive sticker and a link sticker (“Create a Pot”). Every door is saved to an **Advent** highlight.
 - **Launch day:** the launch Story (“Our advent calendar opens today”) with a link sticker to Door 01, plus a poll for Bonus 1, “Class rep this year? Yes / Thankfully not”.
@@ -286,9 +288,11 @@ The receipt (Door 03) and the scrawled card (Door 06) are drawn in brand style, 
 | **Captions** for every post, with hashtags and alt text | [`captions.md`](captions.md) |
 | **Built Reels** (script, storyboard, final MP4, caption) | [`Bonus 1`](../../Videos/2026-12-advent-bonus-1-class-chat/) · [`Door 01`](../../Videos/2026-12-advent-door-01-reel/) · [`Door 05`](../../Videos/2026-12-advent-door-05-reel/) · [`Door 07`](../../Videos/2026-12-advent-door-07-reel/), each with its film in `export/` |
 | **Ready-to-post files** (carousels, statics, Reel covers, launch Story) | `production/`, with `production/_contact-sheet.png` for a quick look |
+| **Stories, 17 to 31 Dec** (51 frames and a posting guide per day) | [`stories.md`](stories.md) for the plan; `production/stories/`, with `production/stories/_stories-contact-sheet.png` for a quick look |
 | Approved visuals: grid, close-ups, build-up | `visuals/` |
 | Final tile references (1080×1440; W3 Story 1080×1920) | `visuals/tiles/`: `<door>_cover_…` is the grid tile, `<door>_inside-open_…` the opened door for Reels and carousels |
 | Production source: every post, re-rendered from one file | `source/posts.html` and `source/render-posts.js` (`node source/render-posts.js`) |
+| Production source: every Story | `source/stories.html` and `source/render-stories.js` (`node source/render-stories.js`). Both pages share `source/advent-shared.js` and `source/advent-shared.css` (colours, the Pot path, lights, snow, doors) |
 | Working files, explorations and render scripts | `../../assets/2026-12-advent-calendar-instagram/` |
 | Tile source (approved look) | `../../assets/2026-12-advent-calendar-instagram/source/grid/grid.html?theme=black-white` (views: `option`, `profile`, `closeup`, `buildup`, `tile`, `story`) |
 | Client concept deck (online) | https://claude.ai/artifact/9DxksrHC7XHoMW1iVnqWeX. It still shows the earlier Red + White look |
@@ -310,14 +314,14 @@ The receipt (Door 03) and the scrawled card (Door 06) are drawn in brand style, 
 
 **Done:**
 - [x] Production of every carousel (6), static (4), Reel cover (5) and the launch Story: `production/`.
+- [x] Stories for 17 to 31 Dec: 51 still frames and a posting guide per day, in `production/stories/` (plan: `stories.md`).
 - [x] Captions, hashtags and alt text for every post: `captions.md`, following the caption rules (never repeat the creative; hook first; campaign line only as a hashtag).
 - [x] Reels built: Bonus 1, Doors 01, 05 and 07, in `../../Videos/`. The client is fine with the free-plan ElevenLabs voiceovers on Doors 01 and 05 (9 Dec 2026); Door 07's (also free plan) still needs the same OK.
 
 **Next:**
 1. Reels for Doors 07 and 12, built the same way as the other three (the door sting, then the film).
-2. Stories calendar.
-3. Optional: a real photo to swap in for the illustrated Door 06 scrawled card.
-4. Update the client deck and the Canva PowerPoint to the approved look.
+2. Optional: a real photo to swap in for the illustrated Door 06 scrawled card.
+3. Update the client deck and the Canva PowerPoint to the approved look.
 """
 open(OUT, "w").write(md)
 print("wrote", OUT, len(md), "chars")

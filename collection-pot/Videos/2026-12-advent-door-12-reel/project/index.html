@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-GB" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Twixmas: open the Pot · Chip's Advent Pot · Door 12</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      :root {
+        --cp-gold: #f9b910;
+        --cp-black: #2f2f32;
+        --cp-white: #fffcf8;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--cp-white);
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+      }
+      #cam {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        overflow: hidden;
+      }
+      #cam img,
+      #cam video {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+  <body>
+    <!--
+      Door 12 · storyboard v1 (posed, not animated for delivery yet). Paint order: the plate (z 1) < the lines (z 5) <
+      door sting and end card (z 10).
+      The plate track holds five SKETCHES of the one planned Higgsfield plate (tools/sketch_plates.py), one per thumb
+      action, with the phone screens from tools/app-screen.html. After the go, they become one plate video with the app
+      keyed onto its green screen, trimmed so each action lands on its beat. The plate shows through the opening door from 0.3 s.
+      Pacing (Dec 2026 feedback): one thing moves at a time. The thumb acts, then the screen answers, then the line lands.
+      The camera never moves on the plate.
+    -->
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="10"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="cam">
+        <img id="plate-1a" class="clip" src="assets/plates/plate-1a-sketch.png" alt="" data-start="0.3" data-duration="2.6" data-track-index="1" />
+        <img id="plate-1b" class="clip" src="assets/plates/plate-1b-sketch.png" alt="" data-start="2.9" data-duration="1.2" data-track-index="1" />
+        <img id="plate-1c" class="clip" src="assets/plates/plate-1c-sketch.png" alt="" data-start="4.1" data-duration="1.0" data-track-index="1" />
+        <img id="plate-1d" class="clip" src="assets/plates/plate-1d-sketch.png" alt="" data-start="5.1" data-duration="0.5" data-track-index="1" />
+        <img id="plate-1e" class="clip" src="assets/plates/plate-1e-sketch.png" alt="" data-start="5.6" data-duration="2.2" data-track-index="1" />
+      </div>
+      <div id="s2" data-composition-id="s2" data-composition-src="compositions/s2-lines.html" data-start="1.2" data-duration="6.6" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 5"></div>
+      <div id="s1" data-composition-id="s1" data-composition-src="compositions/s1-door.html" data-start="0" data-duration="1.2" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10"></div>
+      <div id="s3" data-composition-id="s3" data-composition-src="compositions/s3-end.html" data-start="7.8" data-duration="2.2" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10"></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

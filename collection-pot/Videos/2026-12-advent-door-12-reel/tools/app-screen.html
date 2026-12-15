@@ -1,0 +1,154 @@
+<!doctype html>
+<!--
+  The phone screen for Door 12's one plate: the receiving side of "Mum and Dad's Christmas Pot." (the Pot Sam set up
+  in Door 07). Storyboard v1 renders it at 404 x 864 css (the sketch phone); the build renders it at the plate phone's
+  own shape (?h=<css height>) on the plate's clock and keys it onto the green screen, as Door 07 did.
+
+  What is real and what is a stand-in (storyboard v1):
+  Pot page   REAL. The app's Pot page (the screenshot embedded in the website's phone graphic, `both phones.svg`,
+             extracted unchanged to project/assets/screen/app-pot-page-from-site.png), with Door 07's made-up parts:
+             the festive photo panel, the title and note, "Created by Sam". New for Door 12: the amount, £280.00.
+  Messages   The app's message-card layout (white card, the "..." button, the message, the name in bold), copied from
+             the demo Pots' message wall (brand/references/demo-pots/*/mobile.png), with made-up family messages.
+             Photos on cards show pets and food, never faces. To be replaced by the client's own screen recording of a
+             received Pot, if they send one.
+  SPEND POT  STAND-IN. The app's own SPEND POT button (sliced from the My Pots screenshot) in the bottom bar, where
+             the giver's view has ADD TO THIS POT. The receiver's real button and its place come from the recording.
+  Gift cards STAND-IN. A grey placeholder for the real "swap for gift cards" screen. Not drawn as UI on purpose:
+             the app's real screen has to come from the client.
+
+  Clock (film seconds, storyboard v1; the build moves these onto the plate's own clock):
+    1.2-2.9  the Pot page, still, at the top      3.0-3.7  scrolls down through the messages (after the swipe)
+    4.1-4.5  flicks back up to the first message  5.15     SPEND POT pressed
+    5.25-5.6 the gift-card screen pushes in from the right
+
+  ?t=<seconds>&h=<css height> renders one moment; window.setT(t) is used by the renderer.
+-->
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<style>
+  @font-face { font-family: "Faro Display Lucky"; src: url("../project/assets/fonts/Faro-DisplayLucky.otf") format("opentype"); }
+  @font-face { font-family: "Inter"; src: url("../project/assets/fonts/Inter-VariableFont_opszwght.ttf") format("truetype"); font-weight: 100 900; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 404px; overflow: hidden; background: #fffbf8; }
+  body { position: relative; font-family: "Inter", "Noto Color Emoji", sans-serif; color: #2f2f32; }
+  .sl { position: absolute; left: 0; width: 404px; background-repeat: no-repeat; background-size: 404px auto;
+    background-image: url("../project/assets/screen/app-pot-page-from-site.png"); }
+  #pot, #swap { position: absolute; left: 0; top: 0; width: 404px; overflow: hidden; }
+  #pot { background: #fffbf8; }
+  #head { position: absolute; left: 0; top: 0; width: 404px; height: 150px; z-index: 3; background: #fffbf8; overflow: hidden; }
+  #scroll { position: absolute; left: 0; top: 0; width: 404px; z-index: 1; }
+  #status { position: absolute; left: 30px; top: 16px; z-index: 9; font-weight: 600; font-size: 15px; letter-spacing: -0.01em; color: #000; }
+  #bat { position: absolute; right: 26px; top: 18px; z-index: 9; width: 25px; height: 12px; border: 1.5px solid #000; border-radius: 3.5px; }
+  #bat::after { content: ""; position: absolute; left: 1.5px; top: 1.5px; width: 15px; height: 6px; background: #000; border-radius: 1.5px; }
+  /* Door 07's made-up parts of the same Pot, in the screenshot's own coordinates (scaled to 404 wide) */
+  #photo { position: absolute; left: 14.7px; top: 233.6px; width: 372.9px; height: 167.7px;
+    background: radial-gradient(circle at 78% 40%, #f6d9a0 0 6%, transparent 7%), radial-gradient(circle at 64% 62%, #f6d9a0 0 4%, transparent 5%),
+      radial-gradient(circle at 86% 70%, #f3c97e 0 5%, transparent 6%), linear-gradient(160deg, #3d5a48, #24372c 60%, #5b3b2c); }
+  #panel { position: absolute; left: 14.7px; top: 401.3px; width: 372.9px; height: 156px; background: #fffaf7; }
+  #title { position: absolute; left: 31.9px; top: 410px; width: 330px; font-family: "Faro Display Lucky", sans-serif; font-size: 30.5px; line-height: 32.7px; letter-spacing: -0.01em; color: #2a2a2e; }
+  #note { position: absolute; left: 31.9px; top: 490px; width: 320px; font-size: 14.7px; line-height: 20px; color: #2f2f32; }
+  #amount-cover { position: absolute; left: 60px; top: 598px; width: 284px; height: 90px; background: #fff; }
+  #amount { position: absolute; left: 0; right: 0; top: 602px; text-align: center; font-family: "Faro Display Lucky", sans-serif; font-size: 49px; line-height: 1; color: #2a2a2e; }
+  #creator { position: absolute; left: 0; right: 0; top: 664px; text-align: center; font-size: 15.5px; line-height: 20px; color: #2a2a2e; }
+  #creator b { font-weight: 700; }
+  /* the message wall: the demo Pots' card layout */
+  #wall { position: absolute; left: 0; width: 404px; padding: 0 14.7px; }
+  .card { position: relative; background: #fff; border-radius: 14px; box-shadow: 0 2px 10px rgba(10, 10, 10, .07); padding: 50px 18px 20px; margin-bottom: 16px; }
+  .card .dots { position: absolute; left: 14px; top: 12px; width: 30px; height: 30px; border-radius: 50%; background: #f0f0f0; }
+  .card .dots::after { content: "\2022\2022\2022"; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    font-size: 9px; letter-spacing: 1px; color: #777; }
+  .card p { font-size: 14.5px; line-height: 21px; color: #2f2f32; }
+  .card p.faro { font-family: "Faro Display Lucky", sans-serif; font-size: 18px; line-height: 22px; }
+  .card .who { margin-top: 12px; font-size: 13.5px; font-weight: 700; color: #2f2f32; }
+  .card .pic { margin: -4px -4px 12px; height: 168px; border-radius: 8px; position: relative; overflow: hidden; }
+  .pic.dog { background: radial-gradient(ellipse 34% 30% at 50% 62%, #b9824e 0 98%, transparent 100%),
+      radial-gradient(ellipse 12% 16% at 33% 45%, #8a5a32 0 98%, transparent 100%), radial-gradient(ellipse 12% 16% at 67% 45%, #8a5a32 0 98%, transparent 100%),
+      radial-gradient(ellipse 22% 26% at 50% 46%, #c99462 0 98%, transparent 100%),
+      linear-gradient(180deg, #e9d9c3 0 70%, #c94a40 70% 100%); }
+  .pic.pud { background: radial-gradient(ellipse 30% 9% at 50% 34%, #fffaf0 0 98%, transparent 100%),
+      radial-gradient(ellipse 30% 30% at 50% 52%, #5a3420 0 98%, transparent 100%), linear-gradient(180deg, #3e5546, #2b3c31); }
+  .pic span { position: absolute; left: 8px; bottom: 8px; padding: 3px 7px; border-radius: 99px; background: rgba(0,0,0,.55); color: #fff; font-size: 9px; font-weight: 600; letter-spacing: .06em; }
+  /* the bottom bar: SPEND POT (stand-in) */
+  #bar { position: absolute; left: 0; width: 404px; height: 96px; z-index: 4; background: #fffbf8; box-shadow: 0 -2px 12px rgba(10,10,10,.06); }
+  #spend { position: absolute; left: 50%; top: 20px; width: 214px; height: 57.8px; transform: translateX(-50%); border-radius: 30px;
+    background: url("../project/assets/screen/app-my-pots-from-site.png") no-repeat; background-size: 687.6px auto; background-position: -423.7px -955.9px; }
+  #spend-press { position: absolute; inset: 0; border-radius: 30px; background: #000; opacity: 0; }
+  #dim { position: absolute; left: 0; top: 0; width: 404px; z-index: 5; background: #000; opacity: 0; }
+  /* the gift-card screen: a placeholder, not UI */
+  #swap { z-index: 6; background: #ececec; }
+  #swap .hd { position: absolute; left: 22px; right: 22px; top: 62px; height: 40px; border-radius: 10px; background: #d9d9d9; }
+  #swap .grid { position: absolute; left: 22px; right: 22px; top: 222px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  #swap .grid i { display: block; height: 74px; border-radius: 10px; background: #d6d6d6; }
+  #swap .amt { position: absolute; left: 0; right: 0; top: 128px; text-align: center; font-family: "Faro Display Lucky", sans-serif; font-size: 40px; color: #8a8a8e; }
+  #swap .tag { position: absolute; left: 22px; right: 22px; bottom: 120px; border: 2px dashed #9a9a9e; border-radius: 12px; padding: 14px 16px;
+    font-size: 13px; line-height: 18px; font-weight: 600; color: #6a6a6e; text-align: center; }
+</style>
+</head>
+<body>
+  <div id="pot">
+    <div id="scroll">
+      <div class="sl" id="page"></div>
+      <div id="over">
+        <div id="photo"></div><div id="panel"></div>
+        <div id="title">Mum and Dad’s Christmas Pot.</div>
+        <div id="note">They said “nothing this year”. We all know that means a really nice weekend away.</div>
+        <div id="amount-cover"></div><div id="amount">£280.00</div>
+        <div id="creator">Created by <b>Sam</b></div>
+      </div>
+      <div id="wall">
+        <div class="card"><div class="dots"></div><p>Happy Christmas, Mum and Dad! You said “nothing this year”. We didn’t listen. 🎄</p><div class="who">Sam</div></div>
+        <div class="card"><div class="dots"></div><div class="pic dog"><span>PHOTO · BISCUIT IN HIS JUMPER</span></div><p>Biscuit chipped in too. (It was my money.) 🐶</p><div class="who">Ellie</div></div>
+        <div class="card"><div class="dots"></div><p class="faro">Book the weekend away. You’ve earned it after hosting us all. 💛</p><div class="who">Aunt Su</div></div>
+        <div class="card"><div class="dots"></div><div class="pic pud"><span>PHOTO · THE PUDDING THAT SURVIVED</span></div><p>Thanks for the roast, the sofa and the Wi-Fi password.</p><div class="who">Josh</div></div>
+        <div class="card"><div class="dots"></div><p>Love you both. Now go and treat yourselves. x</p><div class="who">Nana</div></div>
+      </div>
+    </div>
+    <div id="head"><div class="sl" id="head-sl"></div></div>
+    <div id="bar"><div id="spend"><div id="spend-press"></div></div></div>
+  </div>
+  <div id="dim"></div>
+  <div id="swap">
+    <div class="hd"></div>
+    <div class="amt">£280.00</div>
+    <div class="grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="tag">STAND-IN · the app’s real gift-card screen<br>(60+ retailers) goes here, from the client</div>
+  </div>
+  <div id="status">16:12</div><div id="bat"></div>
+  <script>
+    // Pot page screenshot scaled to 404 wide (x 0.40891): the header (back, "Pot 1946478") 0-120, the page 120-740
+    // (toolbar, photo, title, note, the amount card). TOP is the status-bar band the phone adds above the page.
+    const q = new URLSearchParams(location.search);
+    const H = parseFloat(q.get("h") || "864"), TOP = 30, BAR = 96;
+    document.documentElement.style.height = document.body.style.height = H + "px";
+    for (const id of ["pot", "swap", "dim"]) document.getElementById(id).style.height = H + "px";
+    const page = document.getElementById("page"), headSl = document.getElementById("head-sl");
+    page.style.top = TOP + "px"; page.style.height = "740px"; page.style.backgroundPosition = "0 0";
+    headSl.style.top = TOP + "px"; headSl.style.height = "120px"; headSl.style.backgroundPosition = "0 0";
+    document.getElementById("over").style.cssText = "position:absolute;left:0;top:0;width:404px";
+    const wall = document.getElementById("wall");
+    wall.style.top = TOP + 752 + "px";
+    document.getElementById("bar").style.top = H - BAR + "px";
+    // scroll stops: 0 = the Pot at the top; MSG1 = the first message just under the header; MSG2 = deep in the wall
+    const MSG1 = 752 + TOP - 150 + 8, MSG2 = Math.min(MSG1 + 520, wall.offsetTop + wall.offsetHeight - (H - BAR) + 10);
+    const scroll = document.getElementById("scroll"), press = document.getElementById("spend-press");
+    const swap = document.getElementById("swap"), pot = document.getElementById("pot"), dim = document.getElementById("dim");
+    const clamp = (v) => Math.max(0, Math.min(1, v));
+    const io = (p) => (p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2);
+    const out = (p) => 1 - Math.pow(1 - p, 3);
+    window.setT = function (t) {
+      let y = 0;
+      y += MSG2 * io(clamp((t - 3.0) / 0.7));                 // the swipe up: down through the messages
+      y += (MSG1 - MSG2) * out(clamp((t - 4.1) / 0.4));       // the flick: back up to the first message
+      scroll.style.transform = `translateY(${(-y).toFixed(2)}px)`;
+      press.style.opacity = (0.12 * clamp((t - 5.12) / 0.05) * (1 - clamp((t - 5.26) / 0.06))).toFixed(3);
+      const p = out(clamp((t - 5.25) / 0.35));                // the gift-card screen pushes in from the right
+      swap.style.transform = `translateX(${(404 * (1 - p)).toFixed(2)}px)`;
+      pot.style.transform = `translateX(${(-120 * p).toFixed(2)}px)`;
+      dim.style.opacity = (0.12 * p).toFixed(3);
+    };
+    window.setT(parseFloat(q.get("t") || "0"));
+  </script>
+</body>
+</html>

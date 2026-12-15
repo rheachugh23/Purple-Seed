@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Chip's Advent Pot: Instagram Stories, 17 to 31 Dec</title>
+<link rel="stylesheet" href="../../../brand/tokens.css">
+<link rel="stylesheet" href="advent-shared.css">
+<!--
+  Stories renderer (plan: ../stories.md, statics and carousels only). Units: 360×640; render at zoom 3 → 1080×1920.
+    ?day=12-17&f=2           one frame, clean: the stickers are added in the Instagram app
+    ?day=12-17&f=2&mock=1    the same frame with mock stickers, to check the layout
+    ?guide=12-17             posting guide for one day: every frame in order, with times and sticker text
+    ?sheet=1                 contact sheet of every designed frame
+  Words and stickers stay between y 86 and 548; Chip's feet at about 556.
+-->
+<style>
+  .col { position: absolute; left: 24px; width: 312px; display: flex; flex-direction: column; align-items: flex-start; }
+  .kick { font-weight: 600; font-size: 11px; letter-spacing: .16em; margin-bottom: 10px; }
+  .hd { font-family: 'Faro Display Lucky'; font-weight: 400; line-height: 1.02; letter-spacing: -0.01em; }
+  .hd.XL { font-size: 46px; } .hd.L { font-size: 39px; } .hd.M { font-size: 33px; } .hd.S { font-size: 27px; } .hd.XS { font-size: 24px; }
+  .bd { font-size: 15.5px; line-height: 1.36; margin-top: 12px; }
+  .zone { position: relative; flex: none; margin-top: 22px; }
+  .zone.c { align-self: center; }
+  /* mock stickers (guide only): an approximation of Instagram's own */
+  .stk { position: absolute; inset: 0; border-radius: 14px; background: #fff; box-shadow: 0 3px 12px rgba(10,10,10,.22); font-family: Inter, sans-serif; color: #111; overflow: hidden; }
+  .stk .q { font-weight: 700; font-size: 11.5px; line-height: 1.25; text-align: center; padding: 10px 12px 6px; }
+  .stk .opt { margin: 0 10px 6px; height: 24px; border-radius: 12px; background: #EFEFEF; display: flex; align-items: center; padding: 0 10px; font-size: 10.5px; font-weight: 600; gap: 7px; }
+  .stk .opt i { font-style: normal; width: 15px; height: 15px; border-radius: 50%; background: #fff; display: grid; place-items: center; font-size: 8px; font-weight: 700; flex: none; }
+  .stk .opt.ok i { background: #37B051; color: #fff; }
+  .stk.link { border-radius: 10px; display: flex; align-items: center; justify-content: center; gap: 7px; font-weight: 700; font-size: 12px; letter-spacing: .02em; color: #2A6FDB; }
+  .stk .track { margin: 6px 16px 0; height: 6px; border-radius: 3px; background: linear-gradient(90deg, #E9E9EB, #C9C9CE); position: relative; }
+  .stk .track b { position: absolute; left: 42%; top: -12px; font-size: 24px; line-height: 1; }
+  .stk .digits { display: flex; justify-content: center; gap: 6px; margin-top: 2px; }
+  .stk .digits span { width: 28px; height: 32px; border-radius: 6px; background: #EFEFEF; display: grid; place-items: center; font-weight: 700; font-size: 16px; }
+  .stk .units { display: flex; justify-content: center; gap: 34px; font-size: 7.5px; font-weight: 700; letter-spacing: .1em; color: #8E8E93; margin-top: 5px; }
+  .stk .field { margin: 6px 14px; height: 30px; border-radius: 8px; background: #EFEFEF; font-size: 10px; color: #8E8E93; display: flex; align-items: center; justify-content: center; }
+  .stk .hdr { background: #2F2F32; color: #fff; font-weight: 700; font-size: 11px; padding: 10px 12px; text-align: center; line-height: 1.25; }
+  .stk-tag { position: absolute; left: 0; right: 0; top: -15px; text-align: center; font: 700 7.5px/1 Inter, sans-serif; letter-spacing: .12em; color: #E566AB; }
+  .phone { border-radius: 34px; background: #1C1C1E; padding: 8px; box-shadow: 0 12px 28px rgba(10,10,10,.24); }
+  .phone .scr { width: 204px; height: 470px; border-radius: 27px; overflow: hidden; background: #F2F2F2; position: relative; }
+  .phone .scr img { width: 204px; display: block; }
+  /* guide + sheet pages */
+  .page { background: #E9E6E1; padding: 28px; font-family: Inter, sans-serif; color: #2F2F32; display: inline-block; }
+  .page h1 { font: 400 30px/1.05 'Faro Display Lucky'; margin-bottom: 6px; }
+  .page .meta { font-size: 13px; margin-bottom: 20px; }
+  .row { display: flex; gap: 18px; align-items: flex-start; }
+  .cell { width: 216px; }
+  .cell .cap { font-size: 11px; line-height: 1.38; margin-top: 8px; overflow-wrap: anywhere; }
+  .cell .cap b { display: block; font-size: 12px; margin-bottom: 2px; }
+  .native { width: 360px; height: 640px; background: linear-gradient(160deg, #F4EFE8, #DCD4C8); position: relative; overflow: hidden; }
+  .native img { position: absolute; left: 50px; top: 150px; width: 260px; border-radius: 6px; box-shadow: 0 8px 24px rgba(10,10,10,.25); }
+  .native .lbl { position: absolute; left: 0; right: 0; top: 520px; text-align: center; font: 600 13px/1.3 Inter, sans-serif; color: #55555A; padding: 0 30px; }
+  .sheet { display: grid; grid-template-columns: repeat(8, 162px); gap: 14px 12px; }
+  .sheet .cap { font: 600 10px/1.3 Inter, sans-serif; margin-top: 4px; }
+</style>
+</head>
+<body>
+<div id="out"></div>
+<script src="advent-shared.js"></script>
+<script>
+const zoomOf = el => el.getBoundingClientRect().width / 360;
+const URL_BASE = "https://www.collectionpot.com/";
+const utm = d => `?utm_source=instagram&utm_medium=story&utm_campaign=chips-advent-pot&utm_content=${d}`;
+const CREATE = d => ({ type: "link", text: "CREATE A POT", url: URL_BASE + utm(d) });
+const COUNT = (text, ends) => ({ type: "countdown", text, ends });
+const potUse = (fill, x, y, w, extra = "") => `<use class="nosnow" href="#pot" fill="${fill}" transform="translate(${x} ${y}) scale(${(w / 33.88).toFixed(4)})" ${extra}/>`;
+const TILE = (id, open) => `../visuals/tiles/${id}_${open ? "inside-open" : "cover"}_1080x1440.jpg`;
+const chipSrc = n => `chip/chip-${n}.webp`;
+const rrect = (x, y, w, h, r) => `M${x + r} ${y}H${x + w - r}A${r} ${r} 0 0 1 ${x + w} ${y + r}V${y + h - r}A${r} ${r} 0 0 1 ${x + w - r} ${y + h}H${x + r}A${r} ${r} 0 0 1 ${x} ${y + h - r}V${y + r}A${r} ${r} 0 0 1 ${x + r} ${y}Z`;
+
+// ---------- sticker zones: empty in the clean frame, a mock in the guide ----------
+const SIZE = { link: [196, 40], poll: [262, 0], quiz: [262, 0], slider: [250, 0], question: [244, 108], countdown: [254, 98], addyours: [246, 112], mention: [168, 38] };
+function stickerH(s) {
+  if (s.type === "poll" || s.type === "quiz") return (s.q ? 36 : 12) + s.opts.length * 30 + 4;
+  if (s.type === "slider") return (s.q ? 36 : 14) + 36;
+  return SIZE[s.type][1];
+}
+function stickerMock(s) {
+  const tag = `<div class="stk-tag">ADDED IN INSTAGRAM</div>`;
+  if (s.type === "link") return `${tag}<div class="stk link">🔗 ${s.text}</div>`;
+  if (s.type === "mention") return `${tag}<div class="stk link" style="color:#111">${s.text}</div>`;
+  if (s.type === "poll" || s.type === "quiz")
+    return `${tag}<div class="stk">${s.q ? `<div class="q">${s.q}</div>` : `<div style="height:8px"></div>`}${s.opts.map((o, k) =>
+      `<div class="opt ${s.type === "quiz" && k === s.correct ? "ok" : ""}">${s.type === "quiz" ? `<i>${"ABCD"[k]}</i>` : ""}${o}</div>`).join("")}</div>`;
+  if (s.type === "slider") return `${tag}<div class="stk">${s.q ? `<div class="q">${s.q}</div>` : `<div style="height:16px"></div>`}<div class="track"><b>${s.emoji}</b></div></div>`;
+  if (s.type === "question") return `${tag}<div class="stk"><div class="hdr">${s.q}</div><div class="field">Type something…</div></div>`;
+  if (s.type === "countdown") return `${tag}<div class="stk"><div class="q">${s.text}</div><div class="digits"><span>0</span><span>0</span><span style="background:none;width:6px">:</span><span>0</span><span>0</span><span style="background:none;width:6px">:</span><span>0</span><span>0</span></div><div class="units"><span>DAYS</span><span>HOURS</span><span>MINUTES</span></div></div>`;
+  if (s.type === "addyours") return `${tag}<div class="stk"><div class="hdr">Add Yours</div><div class="q" style="padding-top:12px">${s.q}</div></div>`;
+  return "";
+}
+function zone(s, mock, align = "c", extra = "") {
+  if (!s) return "";
+  const [w] = SIZE[s.type];
+  return `<div class="zone nosnow ${align}" style="width:${w}px;height:${stickerH(s)}px;${extra}">${mock ? stickerMock(s) : ""}</div>`;
+}
+function stickerText(s) {
+  if (!s) return "";
+  const L = { link: "Link sticker", poll: "Poll", quiz: "Quiz", slider: "Emoji slider", question: "Question sticker", countdown: "Countdown", addyours: "Add Yours", mention: "Mention" }[s.type];
+  if (s.type === "link") return `${L}: “${s.text}” → ${s.url}`;
+  if (s.type === "poll") return `${L}: ${s.q ? `“${s.q}” ` : "(no question) "}${s.opts.map(o => `“${o}”`).join(" / ")}`;
+  if (s.type === "quiz") return `${L}: “${s.q}” ${s.opts.map((o, k) => `“${o}”${k === s.correct ? " ✓" : ""}`).join(" / ")}`;
+  if (s.type === "slider") return `${L}: ${s.q ? `“${s.q}” ` : "(no question) "}${s.emoji}`;
+  if (s.type === "countdown") return `${L}: “${s.text}”, ends ${s.ends}. Turn on reminders.`;
+  if (s.type === "mention") return `${L}: ${s.text}`;
+  return `${L}: “${s.q}”`;
+}
+
+// ---------- text column ----------
+function sizeOf(f) { if (f.size) return f.size; const n = f.head.length; return n <= 24 ? "L" : n <= 46 ? "M" : n <= 70 ? "S" : "XS"; }
+function col(f, K, top, mock, opts = {}) {
+  return `<div class="col nosnow" style="top:${top}px;${opts.w ? `width:${opts.w}px;` : ""}">
+    ${f.kicker ? `<div class="kick" style="color:${K.tag}">${f.kicker}</div>` : ""}
+    <div class="hd ${sizeOf(f)}" style="color:${K.head}">${f.head}</div>
+    ${f.body ? `<div class="bd" style="color:${K.text === WHITE ? "rgba(255,252,248,.9)" : BLACK}">${f.body}</div>` : ""}
+    ${opts.noZone ? "" : zone(f.sticker, mock, f.sticker && f.sticker.type === "link" ? "" : "c")}
+  </div>`;
+}
+const canvas = (K, seed, inner, flakes = 14, under = "", over = "") => `<div class="canvas story" data-seed="${seed}" data-kind="${K === KIND.white ? "white" : "black"}" data-flakes="${flakes}" style="height:640px;background:${K.bg}">
+    <svg class="layer" style="height:640px" viewBox="0 0 360 640">${under}</svg>
+    <svg class="layer snowlayer" style="height:640px" viewBox="0 0 360 640"></svg>
+    <svg class="layer" style="height:640px" viewBox="0 0 360 640">${lights(K, seed)}</svg>
+    ${inner}
+    <svg class="layer" style="height:640px;pointer-events:none" viewBox="0 0 360 640">${over}</svg>
+  </div>`;
+
+// ---------- templates ----------
+const T = {
+  // Words and a sticker. A big Pot crop rises from a bottom corner behind the snow: White on Black, Gold on White.
+  type(f, mock, seed) {
+    const K = KIND[f.kind], right = (f.side ?? (seed % 2 ? "r" : "l")) === "r";
+    const pw = f.pw ?? 330, py = f.potY ?? (f.sticker ? 372 : 330), px = right ? 360 - pw * 0.62 : -pw * 0.38;
+    const top = f.top ?? (f.sticker ? 100 : 130);
+    return canvas(K, seed, `${col(f, K, top, mock)}
+      <svg class="layer" style="height:640px" viewBox="0 0 360 640">${ledge(K, 556, 640)}</svg>`, 16, potUse(f.kind === "black" ? WHITE : GOLD, px, py, pw));
+  },
+  // Chip on White with a link (or nothing), in front of a big Gold Pot crop, sitting on the snow.
+  chip(f, mock, seed) {
+    const K = KIND.white, right = f.side !== "l";
+    const pw = 300, px = right ? 150 : -90, py = f.potY ?? 318;
+    const ch = f.ch || 210, cw = f.cw || 230;
+    const chipCss = `${right ? "right" : "left"}:${f.cx ?? 16}px;bottom:${640 - (f.feet ?? 558)}px;max-height:${ch}px;max-width:${cw}px`;
+    return canvas(K, seed, `${col(f, K, f.top ?? 100, mock, { w: f.w })}
+      <svg class="layer" style="height:640px" viewBox="0 0 360 640">${ledge(K, 552, 640)}</svg>
+      <img class="nosnow" src="${chipSrc(f.chip)}" alt="" style="${chipCss}">`, f.flakes ?? 12, potUse(GOLD, px, py, pw));
+  },
+  // A door, closed ("opens tomorrow" + countdown) or open (a Reel door + link), on the snowy ledge.
+  door(f, mock, seed) {
+    const p = Object.assign({}, byId(f.door), { title: "" }), K = KIND[p.kind], fy = 206;
+    return canvas(K, seed, `${col(f, K, 100, mock, { noZone: true })}
+      <div class="nosnow" style="left:62px;top:${fy - 14}px;width:236px;height:248px"></div>
+      ${door(p, K, 70, fy, f.open)}
+      <svg class="layer" style="height:640px" viewBox="0 0 360 640">${snowcap(70, fy)}${ledge(K, 576, 640)}</svg>
+      <div class="col" style="top:${fy + 246}px;align-items:center">${zone(f.sticker, mock, "c", "margin-top:0")}</div>`, 16);
+  },
+  // Door 06's scrawled card (the carousel's drawing) above the quiz.
+  scrawl(f, mock, seed) {
+    const K = KIND.black;
+    return canvas(K, seed, `${col(f, K, 100, mock, { noZone: true })}
+      <div class="nosnow" style="left:72px;top:190px;width:216px;height:161px;transform:rotate(4deg);background:${WHITE};box-shadow:0 6px 16px rgba(0,0,0,.4);overflow:hidden">
+        <svg viewBox="0 0 236 176" style="width:216px;height:161px;display:block">${scrawlLines()}</svg></div>
+      <div class="col" style="top:374px;align-items:center">${zone(f.sticker, mock, "c", "margin-top:0")}</div>`, 12, potUse(WHITE, 360 - 300 * 0.62, 420, 300));
+  },
+  // The real My Pots screen in a phone, dimmed except for Spend Pot.
+  app(f, mock, seed) {
+    const K = KIND.white, px = 70, py = 186, s = 204 / 964;
+    const bx = px + 8 + 226 * s, by = py + 8 + 638 * s, bw = 304 * s, bh = 86 * s;
+    return canvas(K, seed, `${col(f, K, 100, mock, { noZone: true })}
+      <div class="phone nosnow" style="left:${px}px;top:${py}px"><div class="scr"><img src="app/app-my-pots.png" alt=""></div></div>`, 12,
+      potUse(GOLD, -30, 318, 420),
+      `<path fill-rule="evenodd" fill="${BLACK}" fill-opacity=".5" d="${rrect(px + 8, py + 8, 204, 470, 27)} ${rrect(bx - 3, by - 3, bw + 6, bh + 6, (bh + 6) / 2)}"/>`);
+  },
+  // The finished profile grid (15 posts, newest first) and a mention sticker.
+  grid(f, mock, seed) {
+    const K = KIND.black, order = ["13", "12", "11", "10", "09", "08", "07", "06", "05", "04", "03", "02", "01", "W2", "W1"];
+    const tw = 61, th = tw * 4 / 3, g = 2;
+    const tiles = order.map((id, k) => `<img src="${TILE(id, false)}" alt="" style="position:absolute;left:${(k % 3) * (tw + g)}px;top:${Math.floor(k / 3) * (th + g)}px;width:${tw}px;height:${th}px">`).join("");
+    const gw = 3 * tw + 2 * g, gh = 5 * th + 4 * g;
+    return canvas(K, seed, `${col(f, K, 100, mock, { noZone: true })}
+      <div class="nosnow" style="left:24px;top:190px;width:${gw + 8}px;height:${gh + 8}px;background:${WHITE};border-radius:8px;padding:4px;box-shadow:0 8px 20px rgba(0,0,0,.35)"><div style="position:relative;width:${gw}px;height:${gh}px;border-radius:5px;overflow:hidden">${tiles}</div></div>
+      <div class="col nosnow" style="left:${gw + 48}px;top:206px;width:${312 - gw - 24}px">
+        <div class="bd" style="color:rgba(255,252,248,.9);margin-top:0">${f.side}</div>
+        ${zone(f.sticker, mock, "", "margin-top:16px;width:118px")}</div>`, 12);
+  },
+  // Four doors to vote on, above a four-option poll.
+  doors4(f, mock, seed) {
+    const K = KIND.white, w = 72, gap = (312 - 4 * w) / 3;
+    const minis = f.doors.map((id, k) => `<img class="nosnow" src="${TILE(id, true)}" alt="" style="left:${24 + k * (w + gap)}px;top:${f.minisY}px;width:${w}px;height:${w * 4 / 3}px;border-radius:5px;box-shadow:0 3px 10px rgba(10,10,10,.2)">`).join("");
+    return canvas(K, seed, `${col(f, K, 100, mock, { noZone: true })}${minis}
+      <div class="col" style="top:${f.minisY + w * 4 / 3 + 18}px;align-items:center">${zone(f.sticker, mock, "c", "margin-top:0")}</div>`, 10, potUse(GOLD, -300 * 0.38, 440, 300));
+  },
+};
+
+// ---------- the Stories, 17 to 31 Dec (copy: ../stories.md) ----------
+const DAYS = [
+  { key: "12-17", slug: "door-06-dave", label: "Thu 17 Dec", title: "Door 06 · What did Dave from Sales write?", terr: "Territory 2: Gifting is better when done together", frames: [
+    { n: 1, time: "7:30", t: "native", src: "../production/carousels/door-06_carousel/door-06_slide-1-of-6_1080x1350.png", note: "Share the Door 06 carousel to your Story (paper plane → Add to story)." },
+    { n: 2, time: "7:30", t: "scrawl", head: "Dave from Sales signed the team card.", size: "S",
+      sticker: { type: "quiz", q: "What did he write?", opts: ["Merry Xmas all", "Mince pies are due", "Marry me, Rex", "Nobody knows"], correct: 3 } },
+    { n: 3, time: "18:30", t: "native", note: "Share the quiz results: open the F2 viewer list and tap Share results. Add text: “Correct answer: nobody knows. Not even Dave.”" },
+    { n: 4, time: "18:30", t: "chip", head: "Last week of work?", body: "Start the team card in a Pot. Everyone types their own message, so nobody has to decode Dave.", chip: "141", ch: 200, cw: 200, sticker: CREATE("dec17") },
+  ] },
+  { key: "12-18", slug: "last-day-before-the-break", label: "Fri 18 Dec", title: "Last day before the break", terr: "Territory 4: Post brown envelope era", frames: [
+    { n: 1, time: "12:30", t: "type", kind: "black", head: "Last day before the break.", size: "XL", body: "Somewhere, a brown envelope is still doing the rounds." },
+    { n: 2, time: "12:30", t: "type", kind: "white", head: "Is there an envelope going round yours?", sticker: { type: "poll", opts: ["Yes, it’s on my desk", "No, we’re post-envelope"] } },
+    { n: 3, time: "12:30", t: "chip", head: "In our post-envelope era:", body: "One link or QR code. Everyone chips in and signs. Nobody hunts for change.", chip: "99", side: "l", ch: 190, cw: 190, sticker: CREATE("dec18") },
+    { n: 4, time: "12:30", t: "door", door: "07", open: false, head: "Door 07 opens tomorrow, 7:30.", sticker: COUNT("DOOR 07", "Sat 19 Dec, 7:30") },
+  ] },
+  { key: "12-19", slug: "door-07-panic", label: "Sat 19 Dec", title: "Door 07 · Peak December panic", terr: "Territory 1: Awkwardness of a gift organiser", frames: [
+    { n: 1, time: "7:30", t: "door", door: "07", open: true, head: "Door 07 is open.", body: "New Reel, sound on.", sticker: { type: "link", text: "WATCH DOOR 07", url: "the Door 07 Reel’s link (Share → Copy link)" } },
+    { n: 2, time: "7:30", t: "type", kind: "white", head: "Last Saturday before Christmas.", sticker: { type: "slider", q: "Panic level?", emoji: "😱" } },
+    { n: 3, time: "16:00", t: "chip", head: "Group gift still on the list?", body: "Start a Pot, drop the link in the chat, and get a heads-up every time someone chips in.", chip: "114", ch: 220, sticker: CREATE("dec19") },
+  ] },
+  { key: "12-20", slug: "opening-weekend", label: "Sun 20 Dec", title: "Opening weekend", terr: "Territory 5: Cultural moments", frames: [
+    { n: 1, time: "12:30", t: "type", kind: "black", kicker: "OPENING WEEKEND", head: "Two huge films. One group chat that can’t agree.", sticker: { type: "poll", opts: ["The desert one 🏜️", "The superhero one 🦸"] } },
+    { n: 2, time: "12:30", t: "chip", head: "Whoever booked the tickets is still waiting for six people to pay them back.", body: "Next time, start a Pot: everyone chips in, then cash it out free.", chip: "66", side: "l", ch: 200, cw: 200, sticker: CREATE("dec20") },
+    { n: 3, time: "12:30", t: "door", door: "08", open: false, head: "Door 08 opens tomorrow, 7:30.", sticker: COUNT("DOOR 08", "Mon 21 Dec, 7:30") },
+  ] },
+  { key: "12-21", slug: "door-08-this-or-that", label: "Mon 21 Dec", title: "Door 08 · The real Christmas schedule", terr: "Territory 1: Awkwardness of a gift organiser", frames: [
+    { n: 1, time: "7:30", t: "native", src: "../production/carousels/door-08_carousel/door-08_slide-1-of-3_1080x1350.png", note: "Share the Door 08 carousel to your Story." },
+    { n: 2, time: "18:30", t: "type", kind: "white", kicker: "THIS OR THAT", head: "Pigs in blankets.", size: "XL", sticker: { type: "poll", opts: ["As a starter", "With dinner"] } },
+    { n: 3, time: "18:30", t: "type", kind: "black", kicker: "THIS OR THAT", head: "The Christmas film.", size: "XL", sticker: { type: "poll", opts: ["Seen it 14 times", "Never seen it"] } },
+    { n: 4, time: "18:30", t: "type", kind: "white", kicker: "THIS OR THAT", head: "The leftovers sandwich.", size: "XL", sticker: { type: "poll", opts: ["Stuffing in", "Stuffing out"] } },
+    { n: 5, time: "18:30", t: "chip", head: "Also on someone’s list this week: the host’s thank-you from everyone.", body: "Put it in a Pot. Everyone chips in, then spend it on flowers or a hamper.", chip: "101", ch: 170, cw: 230, sticker: CREATE("dec21") },
+  ] },
+  { key: "12-22", slug: "secret-santa-aftermath", label: "Tue 22 Dec", title: "Secret Santa: the aftermath", terr: "Territory 3: Poor gift giving", frames: [
+    { n: 1, time: "12:30", t: "type", kind: "white", head: "Secret Santa: the aftermath.", size: "L", body: "Rate this year’s haul." },
+    { n: 2, time: "12:30", t: "type", kind: "black", kicker: "RATE THE HAUL · 1 OF 3", head: "A tie that plays a tune.", size: "XL", sticker: { type: "slider", emoji: "🫠" } },
+    { n: 3, time: "12:30", t: "type", kind: "white", kicker: "RATE THE HAUL · 2 OF 3", head: "A 2026 calendar. Given in December.", size: "L", sticker: { type: "slider", emoji: "🫠" } },
+    { n: 4, time: "12:30", t: "type", kind: "black", kicker: "RATE THE HAUL · 3 OF 3", head: "A bath set from the petrol station.", size: "L", sticker: { type: "slider", emoji: "🫠" } },
+    { n: 5, time: "12:30", t: "chip", head: "Next time it’s for one person, put everyone’s tenner in one Pot.", body: "They pick the gift: gift cards from 60+ big-name retailers. You all get the credit.", chip: "121", side: "l", ch: 200, cw: 170, sticker: CREATE("dec22") },
+    { n: 6, time: "12:30", t: "door", door: "09", open: false, head: "Door 09 opens tomorrow, 7:30.", sticker: COUNT("DOOR 09", "Wed 23 Dec, 7:30") },
+  ] },
+  { key: "12-23", slug: "door-09-family-gift", label: "Wed 23 Dec", title: "Door 09 · Missed the last post?", terr: "Territory 1: Awkwardness of a gift organiser", frames: [
+    { n: 1, time: "7:30", t: "native", src: "../production/statics/door-09_static_1080x1350.png", note: "Share the Door 09 post to your Story." },
+    { n: 2, time: "7:30", t: "type", kind: "white", head: "Christmas is on Friday.", size: "XL", sticker: { type: "poll", q: "Who’s sorting the family gift?", opts: ["Me 🙋", "Someone else (phew)"] } },
+    { n: 3, time: "18:30", t: "chip", head: "Grandad not in the family chat?", body: "Print the Pot’s QR code and stick it on the fridge. He can chip in from there.", chip: "131", ch: 210, cw: 170, sticker: CREATE("dec23") },
+  ] },
+  { key: "12-24", slug: "christmas-eve", label: "Thu 24 Dec", title: "Christmas Eve", terr: "Territory 2: Gifting is better when done together", frames: [
+    { n: 1, time: "12:30", t: "chip", head: "Christmas Eve.", size: "XL", body: "Spare a thought for everyone working tomorrow.", chip: "71", side: "l", ch: 230, cw: 190, flakes: 18 },
+    { n: 2, time: "12:30", t: "type", kind: "black", head: "The nurses on the ward. The carers. The bus drivers. The kitchen at the pub.", size: "M", body: "Send them a group e-card from all of you. It’s free, with or without a gift.",
+      sticker: { type: "link", text: "SEND A FREE E-CARD", url: "the free group e-card page (to confirm)" + utm("dec24") } },
+    { n: 3, time: "21:00", t: "door", door: "10", open: false, head: "Door 10 opens on Christmas morning.", sticker: COUNT("DOOR 10", "Fri 25 Dec, 7:30") },
+  ] },
+  { key: "12-25", slug: "door-10-merry-christmas", label: "Fri 25 Dec", title: "Door 10 · Merry Christmas (no selling, no links)", terr: "Territory 2: Gifting is better when done together", frames: [
+    { n: 1, time: "7:30", t: "native", src: "../production/statics/door-10_static_1080x1350.png", note: "Share the Door 10 post to your Story." },
+    { n: 2, time: "7:30", t: "chip", head: "Crackers pulled. Paper everywhere.", size: "L", body: "Have a lovely one.", chip: "43-tree", ch: 250, cw: 250, flakes: 30 },
+    { n: 3, time: "17:00", t: "type", kind: "white", kicker: "CHRISTMAS DINNER: DONE", head: "Honest answer:", size: "XL", sticker: { type: "slider", q: "How full are you?", emoji: "🥔" } },
+  ] },
+  { key: "12-26", slug: "boxing-day", label: "Sat 26 Dec", title: "Boxing Day", terr: "Territory 3: Poor gift giving, then 2: Gifting is better when done together", frames: [
+    { n: 1, time: "11:00", t: "type", kind: "black", kicker: "BOXING DAY", head: "The returns queue is already round the block.", sticker: { type: "poll", q: "Any gifts going back?", opts: ["Just the one 🙃", "Keeping the lot"] } },
+    { n: 2, time: "11:00", t: "chip", head: "Got a Pot this Christmas?", body: "No queue. Here’s how to spend it.", chip: "70", ch: 190, cw: 240, flakes: 16 },
+    { n: 3, time: "11:00", t: "app", head: "Open My Pots and tap Spend Pot.", size: "M" },
+    { n: 4, time: "11:00", t: "pending", note: "The gift-card screen (“Swap it for gift cards from 60+ big-name retailers.”) waits for the client’s screen recording of a received Pot. Skip it until then." },
+    { n: 5, time: "11:00", t: "type", kind: "white", head: "Over to you.", size: "XL", sticker: { type: "question", q: "What are you putting yours towards?" } },
+  ] },
+  { key: "12-27", slug: "door-11-honeymoon", label: "Sun 27 Dec", title: "Door 11 · Engaged over Christmas?", terr: "Territory 2: Gifting is better when done together", frames: [
+    { n: 1, time: "7:30", t: "native", src: "../production/carousels/door-11_carousel/door-11_slide-1-of-6_1080x1350.png", note: "Share the Door 11 carousel to your Story." },
+    { n: 2, time: "11:00", t: "type", kind: "white", kicker: "FOR THE NEWLY ENGAGED", head: "Dream honeymoon?", size: "XL", sticker: { type: "poll", opts: ["Amalfi", "Kyoto", "Santorini", "Beach week"] } },
+    { n: 3, time: "11:00", t: "chip", head: "Said yes over Christmas?", body: "Build your honeymoon Wishlist together tonight: the flights, the dinner, that one boat trip.", chip: "29", side: "l", ch: 190, cw: 230,
+      sticker: { type: "link", text: "START A HONEYMOON POT", url: "the Honeymoon Pot page (to confirm)" + utm("dec27") } },
+  ] },
+  { key: "12-28", slug: "games-night", label: "Mon 28 Dec", title: "Bank holiday games night", terr: "Territory 5: Cultural moments", frames: [
+    { n: 1, time: "18:00", t: "type", kind: "black", kicker: "BANK HOLIDAY GAMES NIGHT", head: "Every group chat has a traitor.", size: "XL" },
+    { n: 2, time: "18:00", t: "type", kind: "white", head: "The friend who’ll “sort you out after Christmas” is…", sticker: { type: "poll", opts: ["Faithful 🤝", "A traitor 🫣"] } },
+    { n: 3, time: "18:00", t: "chip", head: "No round table needed.", body: "Put the next gift in a Pot: everyone chips in from one link, before the day.", chip: "13", ch: 220, cw: 160, sticker: CREATE("dec28") },
+    { n: 4, time: "18:00", t: "door", door: "12", open: false, head: "Door 12 opens tomorrow, 7:30.", sticker: COUNT("DOOR 12", "Tue 29 Dec, 7:30") },
+  ] },
+  { key: "12-29", slug: "door-12-twixmas", label: "Tue 29 Dec", title: "Door 12 · Twixmas: open the Pot", terr: "Territory 2: Gifting is better when done together", frames: [
+    { n: 1, time: "7:30", t: "door", door: "12", open: true, head: "Door 12 is open.", body: "New Reel, sound on.", sticker: { type: "link", text: "WATCH DOOR 12", url: "the Door 12 Reel’s link (Share → Copy link)" } },
+    { n: 2, time: "7:30", t: "type", kind: "black", kicker: "TWIXMAS CHECK-IN", head: "Days since you last wore real trousers?", sticker: { type: "slider", emoji: "👖" } },
+    { n: 3, time: "15:00", t: "chip", head: "The message that got you.", body: "Share the line that made you well up. Cover the names first.", chip: "140", ch: 150, cw: 250, sticker: { type: "addyours", q: "The message that made me well up 💛" } },
+  ] },
+  { key: "12-30", slug: "leaving-it-in-2026", label: "Wed 30 Dec", title: "Leaving it in 2026", terr: "Territory 4: Post brown envelope era", frames: [
+    { n: 1, time: "12:30", t: "type", kind: "white", head: "Leaving in 2026.", size: "XL", body: "Leave it or keep it?" },
+    { n: 2, time: "12:30", t: "type", kind: "black", kicker: "LEAVE IT OR KEEP IT? · 1 OF 3", head: "The brown envelope.", size: "XL", sticker: { type: "poll", opts: ["Leave it 👋", "Keep it"] } },
+    { n: 3, time: "12:30", t: "type", kind: "white", kicker: "LEAVE IT OR KEEP IT? · 2 OF 3", head: "“I’ve got no cash on me.”", size: "XL", sticker: { type: "poll", opts: ["Leave it 👋", "Keep it"] } },
+    { n: 4, time: "12:30", t: "type", kind: "black", kicker: "LEAVE IT OR KEEP IT? · 3 OF 3", head: "The card nobody could read.", size: "XL", sticker: { type: "poll", opts: ["Leave it 👋", "Keep it"] } },
+    { n: 5, time: "12:30", t: "chip", head: "Taking into 2027:", body: "One link, every message, and gifts they actually choose.", chip: "103", side: "l", ch: 180, cw: 240, sticker: CREATE("dec30") },
+    { n: 6, time: "12:30", t: "door", door: "13", open: false, head: "The last door opens tomorrow, 7:30.", sticker: COUNT("DOOR 13", "Thu 31 Dec, 7:30") },
+  ] },
+  { key: "12-31", slug: "door-13-last-door", label: "Thu 31 Dec", title: "Door 13 · Last door of the year", terr: "Territory 2: Gifting is better when done together", frames: [
+    { n: 1, time: "7:30", t: "native", src: "../production/statics/door-13_static_1080x1350.png", note: "Share the Door 13 post to your Story (if it runs as the Reel recap, use a still of its tile with a link instead)." },
+    { n: 2, time: "7:30", t: "grid", head: "13 doors. One finished calendar.", size: "M", side: "Tap to see the whole grid.", sticker: { type: "mention", text: "@collectionpot" } },
+    { n: 3, time: "7:30", t: "doors4", head: "Your favourite door?", size: "L", doors: ["03", "06", "07", "12"], minisY: 196,
+      sticker: { type: "poll", opts: ["The envelope (03)", "Dave’s card (06)", "Peak panic (07)", "Twixmas (12)"] } },
+    { n: 4, time: "18:00", t: "chip", head: "Thanks for coming back every other day.", body: "See you in 2027.", chip: "73", ch: 200, cw: 230, flakes: 16, sticker: COUNT("2027", "Fri 1 Jan, 00:00") },
+  ] },
+];
+const dayOf = k => DAYS.find(d => d.key === k);
+const designed = f => T[f.t];
+function renderFrame(d, f, mock) { return T[f.t](f, mock, 100 + DAYS.indexOf(d) * 7 + f.n); }
+const fileOf = (d, f) => `2026-${d.key}_${d.slug}_f${f.n}_1080x1920.png`;
+
+// ---------- guide and sheet ----------
+function nativeCell(f) {
+  if (f.t === "pending") return `<div class="native" style="background:repeating-linear-gradient(45deg,#EFE9E1 0 14px,#E6DFD5 14px 28px)"><div class="lbl" style="top:280px">To come: the gift-card screen</div></div>`;
+  return `<div class="native">${f.src ? `<img src="${f.src}" alt="">` : `<div class="lbl" style="top:280px">Quiz results, shared from Instagram</div>`}<div class="lbl">${f.src ? "Shared from the feed" : ""}</div></div>`;
+}
+function guide(d) {
+  const cells = d.frames.map(f => {
+    const art = designed(f) ? renderFrame(d, f, true) : nativeCell(f);
+    const what = designed(f) ? `<div>${fileOf(d, f)}</div>${f.sticker ? `<div style="margin-top:4px"><b style="display:inline;font-size:11px">Sticker</b> ${stickerText(f.sticker)}</div>` : `<div style="margin-top:4px">No sticker.</div>`}` : `<div>${f.note}</div>`;
+    return `<div class="cell"><div style="zoom:${216 / 360}">${art}</div><div class="cap"><b>F${f.n} · ${f.time}</b>${what}</div></div>`;
+  }).join("");
+  return `<div class="page"><h1>${d.label} · ${d.title}</h1><div class="meta">${d.terr} · Post the frames in order. Stickers are added in the Instagram app; the pink “Added in Instagram” mocks show where.</div><div class="row">${cells}</div></div>`;
+}
+function sheet() {
+  const cells = [];
+  DAYS.forEach(d => d.frames.filter(designed).forEach(f => cells.push(`<div><div style="zoom:${162 / 360}">${renderFrame(d, f, false)}</div><div class="cap">${d.label} · F${f.n}</div></div>`)));
+  return `<div class="page"><h1>Chip’s Advent Pot · Stories, 17 to 31 Dec</h1><div class="meta">Every designed frame, clean (stickers are added in Instagram).</div><div class="sheet">${cells.join("")}</div></div>`;
+}
+
+// ---------- snow goes in last, round whatever is on the frame ----------
+async function placeSnow() {
+  await document.fonts.ready;
+  await Promise.all([...document.images].map(i => i.decode().catch(() => {})));
+  document.querySelectorAll(".canvas.story").forEach(cv => {
+    const z = zoomOf(cv), o = cv.getBoundingClientRect();
+    const rects = [...cv.querySelectorAll(".nosnow")].map(e => { const r = e.getBoundingClientRect();
+      return [(r.left - o.left) / z - 22, (r.top - o.top) / z - 22, (r.right - o.left) / z + 6, (r.bottom - o.top) / z + 6]; });
+    const K = KIND[cv.dataset.kind], seed = +cv.dataset.seed;
+    const accept = (x, y) => y > 76 && y < 560 && !rects.some(([a, b, c, e]) => x > a && x < c && y > b && y < e);
+    cv.querySelector(".snowlayer").innerHTML = snow(K, seed, 640, accept, +cv.dataset.flakes);
+  });
+  window.READY = true;
+}
+
+const q = new URLSearchParams(location.search), out = document.getElementById("out");
+const wrap = html => `<div id="shot" style="display:inline-block;zoom:${q.get("zoom") || 3}">${html}</div>`;
+if (q.get("day")) { const d = dayOf(q.get("day")); out.innerHTML = wrap(renderFrame(d, d.frames.find(f => f.n === +q.get("f")), q.get("mock") === "1")); }
+else if (q.get("guide")) out.innerHTML = `<div id="shot" style="display:inline-block">${guide(dayOf(q.get("guide")))}</div>`;
+else out.innerHTML = `<div id="shot" style="display:inline-block">${sheet()}</div>`;
+window.MANIFEST = DAYS.map(d => ({ key: d.key, slug: d.slug, frames: d.frames.filter(designed).map(f => ({ n: f.n, file: fileOf(d, f) })) }));
+placeSnow();
+</script>
+</body>
+</html>

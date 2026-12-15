@@ -1,6 +1,6 @@
 # Chip’s Advent Pot · Instagram Stories, Thu 17 to Thu 31 Dec 2026
 
-**Status:** plan v2 (15 Dec 2026): statics and carousels only. For the go. Nothing designed yet. After the go, the storyboard (every frame mocked up on one page), then the final files.
+**Status:** made (15 Dec 2026). Statics and carousels only. The 51 designed frames are in `production/stories/`, one folder per day, each with a **posting guide** (`…_posting-guide.png`) that shows every frame in order, its time, where the sticker goes and exactly what it says. The tables below match the files. Still to come: the Boxing Day gift-card frame (26 Dec F4), which needs the client’s screen recording.
 
 Stories run **every day**, not only on door days, so the profile ring stays lit between doors:
 
@@ -50,7 +50,7 @@ Timing is the posting slot and the frame number. Every frame is a still image an
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
 | 7:30 · F1 | The Door 06 carousel shared to Stories, on White with a Pot crop behind it. Tapping it opens the post | | Door 06 is open. |
-| 7:30 · F2 | Dave’s scrawled card (the carousel’s own photo) fills the top half; a quiz sticker sits below | | Dave from Sales signed the team card. · Quiz: “What did he write?” Merry Xmas all / Mince pies are due / Marry me, Rex / **Nobody knows** (correct) |
+| 7:30 · F2 | Black. Dave’s scrawled card (the carousel’s own drawing) in the middle, a quiz sticker below | | Dave from Sales signed the team card. · Quiz: “What did he write?” Merry Xmas all / Mince pies are due / Marry me, Rex / **Nobody knows** (correct) |
 | 18:30 · F3 | The quiz results, shared from Instagram (no design needed) | | Correct answer: nobody knows. Not even Dave. |
 | 18:30 · F4 | White, Chip reading a card at the bottom, link sticker above him | | Last week of work? · Start the team card in a Pot. Everyone types their own message, so nobody has to decode Dave. · CREATE A POT |
 
@@ -70,7 +70,7 @@ Timing is the posting slot and the frame number. Every frame is a still image an
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
 | 7:30 · F1 | Black, Door 07’s opened-door tile (the still from the Reel), link sticker to the Reel | | Door 07 is open. · New Reel, sound on. · WATCH DOOR 07 |
-| 7:30 · F2 | White, an emoji slider (😱) in the middle | | Last Saturday before Christmas. · Slider: Panic level? |
+| 7:30 · F2 | White, an emoji slider (😱) under the headline | | Last Saturday before Christmas. · Slider: Panic level? |
 | 16:00 · F3 | White, Chip making a Pot on his phone, link sticker | | Group gift still on the list? · Start a Pot, drop the link in the chat, and get a heads-up every time someone chips in. · CREATE A POT |
 
 ### Sun 20 Dec · Opening weekend
@@ -78,7 +78,7 @@ Timing is the posting slot and the frame number. Every frame is a still image an
 
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
-| 12:30 · F1 | Black, a Gold headline, a poll sticker | | Opening weekend. · Two huge films. One group chat that can’t agree. · Poll: The desert one 🏜️ / The superhero one 🦸 |
+| 12:30 · F1 | Black, a Gold headline, a poll sticker | | OPENING WEEKEND · Two huge films. One group chat that can’t agree. · Poll: The desert one 🏜️ / The superhero one 🦸 |
 | 12:30 · F2 | White, Chip with popcorn, link sticker | | Whoever booked the tickets is still waiting for six people to pay them back. · Next time, start a Pot: everyone chips in, then cash it out free. · CREATE A POT |
 | 12:30 · F3 | White, Door 08’s closed tile, a countdown sticker | | Door 08 opens tomorrow, 7:30. · Countdown: DOOR 08 |
 
@@ -99,22 +99,22 @@ Timing is the posting slot and the frame number. Every frame is a still image an
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
 | 12:30 · F1 | White, a big Faro headline over a Pot crop | | Secret Santa: the aftermath. · Rate this year’s haul. |
-| 12:30 · F2 | Black, type only, an emoji slider (🫠) | | A tie that plays a tune. |
-| 12:30 · F3 | White, type only, an emoji slider (🫠) | | A 2026 calendar. Given in December. |
-| 12:30 · F4 | Black, type only, an emoji slider (🫠) | | A bath set from the petrol station. |
+| 12:30 · F2 | Black, type only, an emoji slider (🫠) | | RATE THE HAUL · 1 OF 3 · A tie that plays a tune. |
+| 12:30 · F3 | White, type only, an emoji slider (🫠) | | RATE THE HAUL · 2 OF 3 · A 2026 calendar. Given in December. |
+| 12:30 · F4 | Black, type only, an emoji slider (🫠) | | RATE THE HAUL · 3 OF 3 · A bath set from the petrol station. |
 | 12:30 · F5 | White, Chip with a gift, link sticker | | Next time it’s for one person, put everyone’s tenner in one Pot. · They pick the gift: gift cards from 60+ big-name retailers. You all get the credit. · CREATE A POT |
-| 12:30 · F6 | Black, Door 09’s open tile, a countdown sticker | | Door 09 opens tomorrow, 7:30. · Countdown: DOOR 09 |
+| 12:30 · F6 | Black, Door 09 closed, a countdown sticker | | Door 09 opens tomorrow, 7:30. · Countdown: DOOR 09 |
 
 Type only, no product photos. Mugs and candles are left out on purpose: the campaign only shows them as the pile-up of gifts one Pot replaces.
 
 ### Wed 23 Dec · Door 09 · Missed the last post?
-**Territory 1: Awkwardness of a gift organiser** · Chip reading a QR card (the client’s Christmas emailer version, `brand/mascot-3d/christmas-emailer/chip-christmas-reading-qr-card.png`)
+**Territory 1: Awkwardness of a gift organiser** · Chip 131 (holding a card with a QR code; the emailer’s QR render has a pink background, which the campaign keeps to the fairy lights)
 
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
 | 7:30 · F1 | The Door 09 static shared to Stories | | Door 09 is open. |
-| 7:30 · F2 | White, a poll sticker (the poll already planned in the README) | | Christmas is on Friday. · Poll: Who’s sorting the family gift? Me 🙋 / Someone else (phew) |
-| 18:30 · F3 | White, Chip reading a QR card, link sticker | | Grandad not in the family chat? · Print the Pot’s QR code and stick it on the fridge. He can chip in from there. · CREATE A POT |
+| 7:30 · F2 | White, a poll sticker (the poll already planned in the README) | | Christmas is on Friday. · Poll: “Who’s sorting the family gift?” Me 🙋 / Someone else (phew) |
+| 18:30 · F3 | White, Chip holding a QR card, link sticker | | Grandad not in the family chat? · Print the Pot’s QR code and stick it on the fridge. He can chip in from there. · CREATE A POT |
 
 ### Thu 24 Dec · Christmas Eve
 **Territory 2: Gifting is better when done together** · Chip 71 (happy with a card)
@@ -123,27 +123,27 @@ Type only, no product photos. Mugs and candles are left out on purpose: the camp
 |---|---|---|---|
 | 12:30 · F1 | White, Chip happy with a card, fairy-light bulbs across the top | | Christmas Eve. · Spare a thought for everyone working tomorrow. |
 | 12:30 · F2 | Black, White type, link sticker | | The nurses on the ward. The carers. The bus drivers. The kitchen at the pub. · Send them a group e-card from all of you. It’s free, with or without a gift. · SEND A FREE E-CARD |
-| 21:00 · F3 | White, Door 10’s open tile, a countdown sticker to 7:30 tomorrow | | Door 10 opens on Christmas morning. · Countdown: DOOR 10 |
+| 21:00 · F3 | White, Door 10 closed, a countdown sticker to 7:30 tomorrow | | Door 10 opens on Christmas morning. · Countdown: DOOR 10 |
 
 ### Fri 25 Dec · Door 10 · Merry Christmas
-**Territory 2: Gifting is better when done together** · Chip with his tree and presents (the client’s Christmas emailer version, `chip-christmas-tree-presents.webp`) · **No sell and no link today**
+**Territory 2: Gifting is better when done together** · Chip 43 (decorating his Christmas tree; the emailer’s tree render sits on a darker Gold panel) · **No sell and no link today**
 
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
 | 7:30 · F1 | The Door 10 static shared to Stories | | Door 10 is open. |
-| 7:30 · F2 | White, still Pot-shaped snow across the top, Chip by his tree | | Crackers pulled. Paper everywhere. Have a lovely one. |
-| 17:00 · F3 | White, an emoji slider (🥔) | | Honest answer: · Slider: How full are you? |
+| 7:30 · F2 | White, extra Pot-shaped snow, Chip by his tree in front of a Gold Pot crop | | Crackers pulled. Paper everywhere. · Have a lovely one. |
+| 17:00 · F3 | White, an emoji slider (🥔) | | CHRISTMAS DINNER: DONE · Honest answer: · Slider: How full are you? |
 
 ### Sat 26 Dec · Boxing Day
 **Territory 3: Poor gift giving, then 2: Gifting is better when done together** · Chip 70 (with a gift and a cuppa)
 
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
-| 11:00 · F1 | Black, a Gold headline, a poll sticker | | Boxing Day. · The returns queue is already round the block. · Poll: Any gifts going back? Just the one 🙃 / Keeping the lot |
+| 11:00 · F1 | Black, a Gold headline, a poll sticker | | BOXING DAY · The returns queue is already round the block. · Poll: “Any gifts going back?” Just the one 🙃 / Keeping the lot |
 | 11:00 · F2 | White, Chip with a gift and a cuppa | | Got a Pot this Christmas? · No queue. Here’s how to spend it. |
-| 11:00 · F3 | White, the real My Pots screen (“Congrats! You’ve received a Collection Pot!”) on a phone, a Gold ring round SPEND POT | | Open My Pots and tap Spend Pot. |
-| 11:00 · F4 | White, the real gift-card screen on a phone (from the client’s screen recording) | | Swap it for gift cards from 60+ big-name retailers. |
-| 11:00 · F5 | White, a question sticker | | Question: What are you putting yours towards? |
+| 11:00 · F3 | White, the real My Pots screen (“Congrats! You’ve received a Collection Pot!”) on a phone in front of a Gold Pot crop, dimmed except for the SPEND POT button | | Open My Pots and tap Spend Pot. |
+| 11:00 · F4 | **To come.** White, the real gift-card screen on a phone (from the client’s screen recording) | | Swap it for gift cards from 60+ big-name retailers. |
+| 11:00 · F5 | White, a question sticker | | Over to you. · Question: What are you putting yours towards? |
 
 F2 to F4 are saved to a new **Got a Pot?** highlight. F4 needs the client’s recording of a received Pot; without it, the set ends on F3 and F5.
 
@@ -153,7 +153,7 @@ F2 to F4 are saved to a new **Got a Pot?** highlight. F4 needs the client’s re
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
 | 7:30 · F1 | The Door 11 carousel shared to Stories | | Door 11 is open. |
-| 11:00 · F2 | White, a four-option poll (the README’s planned question; a poll, because there’s no right answer) | | Poll: Dream honeymoon? Amalfi / Kyoto / Santorini / Beach week |
+| 11:00 · F2 | White, a four-option poll (the README’s planned question; a poll, because there’s no right answer) | | FOR THE NEWLY ENGAGED · Dream honeymoon? · Poll: Amalfi / Kyoto / Santorini / Beach week |
 | 11:00 · F3 | White, the couple with champagne, link sticker | | Said yes over Christmas? · Build your honeymoon Wishlist together tonight: the flights, the dinner, that one boat trip. · START A HONEYMOON POT |
 
 ### Mon 28 Dec · Bank holiday games night
@@ -161,10 +161,10 @@ F2 to F4 are saved to a new **Got a Pot?** highlight. F4 needs the client’s re
 
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
-| 18:00 · F1 | Black, a Gold headline | | Bank holiday games night. · Every group chat has a traitor. |
+| 18:00 · F1 | Black, a Gold headline | | BANK HOLIDAY GAMES NIGHT · Every group chat has a traitor. |
 | 18:00 · F2 | White, a poll sticker | | The friend who’ll “sort you out after Christmas” is… · Poll: Faithful 🤝 / A traitor 🫣 |
 | 18:00 · F3 | White, Chip with a magnifying glass, link sticker | | No round table needed. · Put the next gift in a Pot: everyone chips in from one link, before the day. · CREATE A POT |
-| 18:00 · F4 | White, Door 12’s closed tile, a countdown sticker | | Door 12 opens tomorrow, 7:30. · Countdown: DOOR 12 |
+| 18:00 · F4 | White, Door 12 closed, a countdown sticker | | Door 12 opens tomorrow, 7:30. · Countdown: DOOR 12 |
 
 ### Tue 29 Dec · Door 12 · Twixmas: open the Pot
 **Territory 2: Gifting is better when done together** · Chip 140 (reading a card)
@@ -172,8 +172,8 @@ F2 to F4 are saved to a new **Got a Pot?** highlight. F4 needs the client’s re
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
 | 7:30 · F1 | White, Door 12’s opened-door tile (the still from the Reel), link sticker to the Reel | | Door 12 is open. · New Reel, sound on. · WATCH DOOR 12 |
-| 7:30 · F2 | White, an emoji slider (👖) | | Twixmas check-in. · Slider: Days since you last wore real trousers? |
-| 15:00 · F3 | White, Chip reading a card, an Add Yours sticker | | The message that got you. · Add Yours: Share the line that made you well up 💛 (cover the names) |
+| 7:30 · F2 | Black (to break up three White frames), an emoji slider (👖) | | TWIXMAS CHECK-IN · Days since you last wore real trousers? |
+| 15:00 · F3 | White, Chip reading a card, an Add Yours sticker | | The message that got you. · Share the line that made you well up. Cover the names first. · Add Yours: The message that made me well up 💛 |
 
 Reshare a few of the replies the next day, text only and with permission.
 
@@ -183,11 +183,11 @@ Reshare a few of the replies the next day, text only and with permission.
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
 | 12:30 · F1 | White, a big Faro headline | | Leaving in 2026. · Leave it or keep it? |
-| 12:30 · F2 | Black, type only, a poll sticker | | The brown envelope. · Poll: Leave it 👋 / Keep it |
-| 12:30 · F3 | White, type only, a poll sticker | | “I’ve got no cash on me.” · Poll: Leave it 👋 / Keep it |
-| 12:30 · F4 | Black, type only, a poll sticker | | The card nobody could read. · Poll: Leave it 👋 / Keep it |
+| 12:30 · F2 | Black, type only, a poll sticker | | LEAVE IT OR KEEP IT? · 1 OF 3 · The brown envelope. · Poll: Leave it 👋 / Keep it |
+| 12:30 · F3 | White, type only, a poll sticker | | LEAVE IT OR KEEP IT? · 2 OF 3 · “I’ve got no cash on me.” · Poll: Leave it 👋 / Keep it |
+| 12:30 · F4 | Black, type only, a poll sticker | | LEAVE IT OR KEEP IT? · 3 OF 3 · The card nobody could read. · Poll: Leave it 👋 / Keep it |
 | 12:30 · F5 | White, Chip sorted, link sticker | | Taking into 2027: · one link, every message, and gifts they actually choose. · CREATE A POT |
-| 12:30 · F6 | Black, Door 13’s open tile, a countdown sticker | | The last door opens tomorrow, 7:30. · Countdown: DOOR 13 |
+| 12:30 · F6 | Black, Door 13 closed, a countdown sticker | | The last door opens tomorrow, 7:30. · Countdown: DOOR 13 |
 
 ### Thu 31 Dec · Door 13 · Last door of the year
 **Territory 2: Gifting is better when done together** · Chip 73 (champagne and confetti)
@@ -195,9 +195,9 @@ Reshare a few of the replies the next day, text only and with permission.
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
 | 7:30 · F1 | The Door 13 static shared to Stories. If Door 13 runs as the Reel recap instead, a still of its opened-door tile with a link sticker, as for Doors 07 and 12 | | Door 13 is open. |
-| 7:30 · F2 | Black, a screenshot of the finished profile grid (five full rows), a mention sticker for the account, which opens the profile | | 13 doors. One finished calendar. · Tap to see the whole grid. |
-| 7:30 · F3 | White, a four-option poll | | Poll: Your favourite door? The envelope (03) / Dave’s card (06) / Peak panic (07) / Twixmas (12) |
-| 18:00 · F4 | White, Chip with champagne and confetti, a countdown sticker to midnight | | Thanks for coming back every other day. · Countdown: 2027 |
+| 7:30 · F2 | Black, the finished profile grid (all 15 tiles, newest first) on a White card, a mention sticker for the account, which opens the profile | | 13 doors. One finished calendar. · Tap to see the whole grid. |
+| 7:30 · F3 | White, the four opened doors as small tiles, a four-option poll | | Your favourite door? · Poll: The envelope (03) / Dave’s card (06) / Peak panic (07) / Twixmas (12) |
+| 18:00 · F4 | White, Chip with champagne and confetti, a countdown sticker to midnight | | Thanks for coming back every other day. · See you in 2027. · Countdown: 2027 |
 
 ## Highlights
 
@@ -208,11 +208,12 @@ Reshare a few of the replies the next day, text only and with permission.
 ## Production
 
 - **Native, no design needed (7 frames):** the shared static and carousel doors (06, 08, 09, 10, 11, 13) and the Door 06 quiz results.
-- **Designed (52 frames, all still PNGs)** from four templates, built in `source/posts.html` alongside the launch Story and rendered to `production/stories/`, named `<date>_<slug>_f<n>_1080x1920.png`:
-  1. Question frame: Faro headline on White or Black, room for the sticker
-  2. Chip and link frame: headline, one line, Chip on White, room for the link sticker
-  3. Door tile frame: the next door’s tile with “opens tomorrow” and a countdown, or a Reel door’s opened tile with “is open” and a link
-  4. App frame (Boxing Day): the real app screen on a phone, with a Gold tap ring
+- **Designed: 51 still PNGs made, 1 to come** (the Boxing Day gift-card screen). They're in `production/stories/<date>_<slug>/`, named `<date>_<slug>_f<n>_1080x1920.png`, with a posting guide per day and `production/stories/_stories-contact-sheet.png` for a quick look. Source: `source/stories.html`, rendered by `node source/render-stories.js`. It shares its colours, Pot path, lights, snow and doors with `source/posts.html` through `source/advent-shared.js` and `.css`. The templates:
+  1. Type frame: Faro headline on White or Black, room for the sticker, and a big Pot crop rising from a bottom corner (White on Black, Gold on White) behind the snowy ledge
+  2. Chip frame: headline, one line and room for a link sticker, with Chip on the snow in front of a big Gold Pot crop
+  3. Door frame: the next door closed, with “opens tomorrow” and a countdown, or a Reel door open (Chip inside) with “is open” and a link to the Reel
+  4. One-offs: Dave’s scrawled card above the quiz (17 Dec), the real My Pots screen on a phone with Spend Pot picked out (26 Dec), the finished grid (31 Dec) and the four favourite doors (31 Dec)
+- **Mock stickers are in the guides only.** The frames themselves are clean; the pink “Added in Instagram” mocks in the guides show where each sticker goes.
 - **No Higgsfield credits and no video work.** Everything is type, tiles, Chip renders and real app screens.
 - **Stickers are added in the Instagram app.** Polls, quizzes, sliders, questions, countdowns and Add Yours are added when posting, so someone needs to post those days live, including Christmas Day and New Year’s Eve. Meta Business Suite can schedule plain frames and may not take interactive stickers; check before relying on it.
 - **Link stickers:** use tracked links so Stories show up in the numbers, e.g. `?utm_source=instagram&utm_medium=story&utm_campaign=chips-advent-pot&utm_content=dec17`.

@@ -49,12 +49,12 @@ GROUPS = {
     (159, 163, "We even had to intervene"),
     (164, 168, "during the drying process itself."),
     (169, 173, "And then, as a consequence,"),
-    (174, 178, "we got irregular-sized flakes,"),
+    (174, 178, "we got <em>irregular-sized</em> flakes,"),
     (179, 180, "irregular shaped."),
   ],
   2: [
     (171, 173, "As a consequence,"),
-    (174, 178, "we got irregular-sized flakes,"),
+    (174, 178, "we got <em>irregular-sized</em> flakes,"),
     (179, 180, "irregular shaped."),
     (181, 184, "But the first year,"),
     (185, 190, "we actually went to the market"),
@@ -107,6 +107,7 @@ HEAD = '''<template id="captions-template">
     .cap p { max-width: 800px; text-align: center; text-wrap: balance; line-height: 1.32; }
     .cap span { font-family: "Sofia Pro", sans-serif; font-weight: 700; font-size: 58px; line-height: 1.32; color: #FFFFFF;
       background: #CF1E29; padding: 2px 22px 6px; border-radius: 14px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+    .cap em { font-style: normal; white-space: nowrap; } /* keeps a hyphenated word on one line */
   </style>
   <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
 '''

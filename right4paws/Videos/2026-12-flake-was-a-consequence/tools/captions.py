@@ -53,10 +53,7 @@ GROUPS = {
     (179, 180, "irregular shaped."),
   ],
   2: [
-    (171, 173, "As a consequence,"),
-    (174, 178, "we got <em>irregular-sized</em> flakes,"),
-    (179, 180, "irregular shaped."),
-    (181, 184, "But the first year,"),
+    (182, 184, "The first year,"),        # build 2: opens here (the recap line and "But" are cut)
     (185, 190, "we actually went to the market"),
     (191, 193, "with irregular shapes."),
     (194, 198, "But then, when we took"),

@@ -40,9 +40,9 @@ SHOTS = {
     (END_CARD, 'End card|Part 2: how the flake got its shape'),
   ],
   2: [
-    (171, 'T'),                                 # As a consequence... (title + Part 2 pill, then name card)
-    (181, 'W'),                                 # But the first year...
-    (194, 'M'),                                 # But then when we took customer feedback, the customers always felt
+    (182, 'T'),                                 # The first year... But then when we took customer feedback, the
+                                                #   customers always felt (title + Part 2 pill, then name card). Build 2:
+                                                #   the recap line is gone, so T holds both sentences (W and M went).
     (205, 'C'),                                 # that the product was not sophisticated or advanced enough...
     (226, 'Higgsfield 3|drawing board'),        # So we went back to drawing board.
     (254, 'T'),                                 # ...by which we were able to, at a particular time, cut the meat... (MFCD bar)

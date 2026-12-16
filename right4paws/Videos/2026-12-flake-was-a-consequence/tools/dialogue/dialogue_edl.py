@@ -66,12 +66,14 @@ PARTS = {
     (142, 180, 'end'),
   ],
   2: [  # "The flake" -- from irregular flakes to the shape customers trusted
-    # (recap, from the end of Part 1) As a consequence, we got irregular sized flakes, irregular shaped.
-    (171, 180, 'stop'),
-    # But the first year, we actually went to the market with irregular shapes. But then when we took customer
+    # Build 2 (client, 16 Dec 2026): Part 2 no longer opens on the recap "As a consequence, we got irregular sized
+    # flakes, irregular shaped." He stumbles there ("got…" stretches to 0.9 s and "sized" comes out as "side"), and
+    # re-splicing those words would stitch a sentence. It opens on his next sentence, minus its leading "But" (as the
+    # recap dropped its leading "And then,"), which still recaps the irregular flakes:
+    # The first year, we actually went to the market with irregular shapes. But then when we took customer
     # feedback, the customers always felt that the product was not sophisticated or advanced enough for them to believe
     # that you can't come up with a shape. So we went back to drawing board.
-    (181, 232, 'stop'),
+    (182, 232, 'stop'),
     #   cut: "And then we made some interventions again. And then we actually did the MFCD itself." (filler; the next
     #   sentence says what they did)
     # We broke down that process further, by which we were able to, at a particular time, cut the meat, because cutting
@@ -83,7 +85,7 @@ PARTS = {
   ],
 }
 # in-points set by hand from the 10 ms levels, where the automatic one clips a word
-IN_AT = {}
+IN_AT = {182: 73.28}   # "the": "But" fades out by 73.27 (only 60 ms apart; no pause for the automatic in-point)
 
 PART = int(sys.argv[1]) if len(sys.argv) > 1 else 1
 PIECES = PARTS[PART]

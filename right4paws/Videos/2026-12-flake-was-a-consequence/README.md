@@ -2,9 +2,9 @@
 
 **Brand:** Right4Paws (premium dog nutrition)
 **Channel:** Instagram Reels, 1080×1920, 30 fps, at his natural speed
-**Length:** two Reels, each under a minute: Part 1 "Why MFCD" 57.2 s, Part 2 "The flake" 54.7 s (decision, 14 Dec 2026). The whole story, cut only between sentences, runs 108 s; the brief asked for "within 1 minute", and v1 squeezed it into 62 s but felt unnatural and incomplete.
+**Length:** two Reels, each under a minute: Part 1 "Why MFCD" 57.2 s, Part 2 "The flake" 48.9 s (decision, 14 Dec 2026; Part 2 was 54.7 s until build 2). The whole story, cut only between sentences, runs 108 s; the brief asked for "within 1 minute", and v1 squeezed it into 62 s but felt unnatural and incomplete.
 **Story:** Dhanu, co-founder, on how MFCD came about and how the flake came out of the problems they hit along the way.
-**Status:** final, 15 Dec 2026. Part 1 is build 2, after the client's notes (the freezer plate and the door shot came out; the drying-room plate is down to 2.1 s). Part 2 is build 1, approved with no notes. Both are in `export/`, reviewed in `project/REVIEW.md`, with their Instagram captions in `CAPTIONS.md`.
+**Status:** client feedback of 16 Dec 2026 applied. Part 1 is build 3: build 2 took out the freezer plate and the door shot and cut the drying-room plate to 2.1 s (15 Dec); build 3 removes the paw from the name card. Part 2 is build 2: no paw on the name card, and it opens on "The first year, …" instead of the stumbled recap line. Both are in `export/`, reviewed in `project/REVIEW.md`, with their Instagram captions in `CAPTIONS.md`.
 
 ## Files
 
@@ -28,7 +28,7 @@
 | `tools/captions.py` | Each part's subtitle groups, timed from the word timings through the cut (`python3 -I tools/captions.py <part>`) |
 | `CAPTIONS.md` | The Instagram captions for both Reels |
 | `project/REVIEW.md` | The build review of both parts: creative calls, measurements, notes ranked, the weakest shot |
-| `export/` | The two Reels: `2026-12-flake-was-a-consequence_part1_1080x1920.mp4` (57.2 s), `…_part2_1080x1920.mp4` (54.7 s) |
+| `export/` | The two Reels: `2026-12-flake-was-a-consequence_part1_1080x1920.mp4` (57.2 s), `…_part2_1080x1920.mp4` (48.9 s) |
 | `higgsfield/PROMPTS.md` | The three plates and the music bed: prompts, quotes and the generation log. The plates live in `project/part<N>/assets/plates/`, the bed in each part's `assets/audio/` (with `CREDITS.md`; the Epidemic Sound effects are git-ignored) |
 
 ## Have (from the brand book and right4paws.com)

@@ -18,7 +18,7 @@ From the first idea to the first, irregular flakes: raw's goodness with dry conv
 
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
-| 0.0–5.5s | **T**: Dhanu at the marble table (the Reel cover). The title lands top-left with a small "Part 1" pill above it (0–2.7 s), then gives way to the name card. | Dhanu: "So, when Sameer and I started, we wanted to deliver the goodness of raw with the convenience of dry extruded food." | **The flake was a consequence.** · *Part 1* → **Dhanu** · *Co-founder, Right4Paws* |
+| 0.0–5.5s | **T**: Dhanu at the marble table (the Reel cover). The title lands top-left with a small "Part 1" pill above it (0–2.7 s), then gives way to the name card (no paw, build 2). | Dhanu: "So, when Sameer and I started, we wanted to deliver the goodness of raw with the convenience of dry extruded food." | **The flake was a consequence.** · *Part 1* → **Dhanu** · *Co-founder, Right4Paws* |
 | 5.5–10.0s | **C** | "But the problem was: raw food, even if it is made scientifically," | |
 | 10.0–15.1s | **M** (build 2; the freezer plate came out, feedback 15 Dec 2026) | "is very difficult to store, to transport, and to handle." | |
 | 15.1–16.9s | **C**: a card slides in beside him. | "So, we developed MFCD." | **MFCD** · *Multi Factor Controlled Dehydration* |
@@ -39,28 +39,28 @@ From the first idea to the first, irregular flakes: raw's goodness with dry conv
 - "Absolutely no dehydration that could really be shelf-stable." It restates "Absolutely no drying at all", and dropping it keeps Part 1 under a minute. With it back, Part 1 runs about 63 s.
 - Pauses: 9 of his pauses were over 0.55 s, and each is now 0.4 s (3.7 s saved). Every other pause is his own.
 
-## Part 2: "The flake", 54.7 s
+## Part 2: "The flake", 48.9 s (build 2)
 
 From irregular flakes to the shape customers trusted: they sell irregular shapes, and customers find them unsophisticated; back to the drawing board; cut the meat at the right moment; a regular shape, the flakes; a story born of challenges.
 
+**Build 2 (client, 16 Dec 2026):** Part 2 no longer opens on the recap "As a consequence, we got irregular-sized flakes, irregular shaped.", where he stumbles ("got…" hangs and "sized" sounds like "side"). It opens on his next sentence, which still recaps the irregular flakes. Everything after moves 5.9 s earlier.
+
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
-| 0.0–5.5s | **T**: Dhanu at the marble table (the Reel cover). The title lands top-left with a small "Part 2" pill above it (0–2.7 s), then gives way to the name card. | Dhanu: "As a consequence, we got irregular-sized flakes, irregular shaped." | **The flake was a consequence.** · *Part 2* → **Dhanu** · *Co-founder, Right4Paws* |
-| 5.5–9.2s | **W**: the two-shot. | "But the first year, we actually went to the market with irregular shapes." | |
-| 9.2–12.5s | **M** | "But then when we took customer feedback, the customers always felt" | |
-| 12.5–18.3s | **C** | "that the product was not sophisticated or advanced enough for them to believe that you can't come up with a shape." | |
-| 18.3–22.3s | **[Higgsfield 3]** Top-down on a wooden desk: a hand sketches clean, rounded outlines in pencil on grid paper, next to a crumpled sheet. | "So we went back to drawing board. We broke down that process further," | |
-| 22.3–27.1s | **T**: a thin bar fills across the frame, labelled MFCD; on "at a particular time" it stops and a cut mark drops in, then it runs on. | "by which we were able to, at a particular time, cut the meat, because cutting meat is damn difficult." | **MFCD** (bar) · **cut** (marker) |
-| 27.1–30.9s | **C** | "The dried meat, especially, because it's very fibrous, it doesn't really cut clean." | |
-| 30.9–34.9s | **M** | "So, when we then went back to the stage, and we actually made it in such a way" | |
-| 34.9–40.3s | **C** | "that we could make this into a kind of regularised shape and form," | |
-| 40.3–43.4s | **Brand frame** on a Blue `#90D7EC` field, one big white toe (50%) cropping in, logo top-right. The headline lands, then the real flakes in their red bowl (the brand's photo) come down on "the flakes". | "and that is how we actually came up with the flakes." | **Made with the science of MFCD.** |
-| 43.4–49.5s | **M** | "This story is actually quite unique, because it came out of the challenges that we had to face," | |
-| 49.5–54.7s | **End card** on a Pink `#F8B7C9` field, white toes (50%) cropping in from the corners. The line lands in Cherry Red on his word "raw", then the full logo top-right in its clear space, then the handle. | "during our mission to deliver the goodness of raw." | **Raw made right.** · logo · @right4pawsofficial |
+| 0.0–6.6s | **T**: Dhanu at the marble table (the Reel cover). The title lands top-left with a small "Part 2" pill above it (0–2.7 s), then gives way to the name card (no paw, build 2). | Dhanu: "The first year, we actually went to the market with irregular shapes. But then when we took customer feedback, the customers always felt" | **The flake was a consequence.** · *Part 2* → **Dhanu** · *Co-founder, Right4Paws* |
+| 6.6–12.4s | **C** | "that the product was not sophisticated or advanced enough for them to believe that you can't come up with a shape." | |
+| 12.4–16.4s | **[Higgsfield 3]** Top-down on a wooden desk: a hand sketches clean, rounded outlines in pencil on grid paper, next to a crumpled sheet. | "So we went back to drawing board. We broke down that process further," | |
+| 16.4–21.2s | **T**: a thin bar fills across the frame, labelled MFCD; on "at a particular time" it stops and a cut mark drops in, then it runs on. | "by which we were able to, at a particular time, cut the meat, because cutting meat is damn difficult." | **MFCD** (bar) · **cut** (marker) |
+| 21.2–25.0s | **C** | "The dried meat, especially, because it's very fibrous, it doesn't really cut clean." | |
+| 25.0–29.0s | **M** | "So, when we then went back to the stage, and we actually made it in such a way" | |
+| 29.0–34.4s | **C** | "that we could make this into a kind of regularised shape and form," | |
+| 34.4–37.6s | **Brand frame** on a Blue `#90D7EC` field, one big white toe (50%) cropping in, logo top-right. The headline lands, then the real flakes in their red bowl (the brand's photo) come down on "the flakes". | "and that is how we actually came up with the flakes." | **Made with the science of MFCD.** |
+| 37.6–43.6s | **M** | "This story is actually quite unique, because it came out of the challenges that we had to face," | |
+| 43.6–48.9s | **End card** on a Pink `#F8B7C9` field, white toes (50%) cropping in from the corners. The line lands in Cherry Red on his word "raw", then the full logo top-right in its clear space, then the handle. | "during our mission to deliver the goodness of raw." | **Raw made right.** · logo · @right4pawsofficial |
 
 **Cut from Part 2:**
 - "And then we made some interventions again. And then we actually did the MFCD itself." Filler: the next sentence says what they did.
-- "And then," before the opening line, so Part 2 starts clean on "As a consequence". The sentence is otherwise whole, the same take Part 1 ends on.
+- Build 2: the recap "As a consequence, we got irregular-sized flakes, irregular shaped." (he stumbles on it; it's still Part 1's last line), and "But" at the start of the next sentence, so Part 2 starts clean on "The first year". The sentence is otherwise whole.
 - Pauses: 2 over 0.55 s, each now 0.4 s (0.8 s saved).
 
 ## Both parts
@@ -77,16 +77,14 @@ From irregular flakes to the shape customers trusted: they sell irregular shapes
 **Picture cuts:** framing changes at sentence starts, or at a breath inside a long sentence. Where a long pause is shortened inside a shot, a 3-frame dissolve (a morph cut) hides the jump.
 
 **Sound:** Dhanu's sync sound, de-noised as on the Zeus reel (`tools/dialogue/build.sh`), with room tone from the same room under every gap. The same soft, curious bed in both parts (felt piano and light plucks, ~95 BPM), ducked under his voice. It hangs unresolved on Part 1's end card and resolves on the logo in Part 2. SFX:
-- a freezer-lid creak and a cold hiss on plate 1 (Part 1);
-- a cabinet-door latch on plate 2 (Part 1);
 - light ticks on the 36-hour count (Part 1);
 - a pencil scratch on plate 3 (Part 2);
 - a soft set-down as the bowl lands (Part 2; never a kibble rattle).
 
 **Higgsfield plates (build 2: two in the series; Part 1 keeps only the drying-room push, Part 2 the drawing board).** No product, no packs, no dogs, no faces, no text. Prompts and quotes: `higgsfield/PROMPTS.md`.
-1. *Frosted freezer* (Part 1, 10.0 s): ~5 s used.
-2. *Industrial drying room* (Part 1, 24.3 s and 43.1 s): ~11 s used across two rows, the push-in and then the door opening.
-3. *Drawing board* (Part 2, 18.3 s): ~4 s used.
+1. *Frosted freezer*: generated, not used since build 2 of Part 1.
+2. *Industrial drying room* (Part 1, 24.3 s): 2.1 s of the push-in. The door opening isn't used since build 2.
+3. *Drawing board* (Part 2, 12.4 s): ~4 s used.
 
 **Confirmed by the client (15 Dec 2026):** "irregular **sized** flakes" (both speech models hear "side").
 

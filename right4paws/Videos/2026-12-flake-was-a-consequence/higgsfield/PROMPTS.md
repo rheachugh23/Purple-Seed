@@ -12,9 +12,9 @@ History checked (`show_generations`, 15 Dec 2026): no earlier clip fits (the acc
 |---|---|---|---|---|
 | 1 | Frosted chest freezer, a gloved hand lifts the lid, cold mist | Part 1, 10.0–15.1 s: "is very difficult to store, to transport, and to handle." | 6 s, 5.1 s used (about 0.4–5.5) | 78 |
 | 2 | Industrial drying room: push along the cabinets, then a gloved hand swings one door open | Part 1, 24.3–30.8 s (the push-in: "So when we turned industrial…") and 43.1–47.8 s (the door: "We even had to intervene during the drying process itself.") | 12 s, one take for both shots: 0–6.5 s the push-in, about 6.6–11.4 s the door | 156 |
-| 3 | Drawing board: a hand pencils rounded-square outlines on grid paper | Part 2, 18.3–22.2 s: "So we went back to drawing board. We broke down that process further," | 5 s, 4.0 s used | 65 |
+| 3 | Drawing board: a hand pencils rounded-square outlines on grid paper | Part 2, 12.4–16.4 s (build 2; 18.3–22.2 s in build 1): "So we went back to drawing board. We broke down that process further," | 5 s, 4.0 s used | 65 |
 | | **Plates** | | **23 s** | **299** |
-| M | Music bed, shared by both parts | Part 1 from 0 s (ends on the hanging chord); Part 2 from 9.6 s in (resolves on the logo) | 66 s | 9.6 |
+| M | Music bed, shared by both parts | Part 1 from 0 s (ends on the hanging chord); Part 2 from 9.075 s in (resolves on the logo) | 66 s | 9.6 |
 | | **Total** | | | **308.6** |
 
 **Quotes** (`estimate_video_cost` / `estimate_audio_cost`, 15 Dec 2026). Cinema Studio Video 3.0 costs 13 credits a second at 1080p and 5 a second at 720p. The prompt doesn't change the price. Balance at quoting: **2,177.07 credits**.
@@ -54,7 +54,7 @@ The shot needs 3.97 s, and 4 s is the model's minimum, so 5 s leaves room to ski
 
 One track serves the whole series, so both parts sound like one story:
 - **Part 1** plays it from 0 s. Its end card (54.2–57.2 s) lands on the hanging chord, and the film ends there, unresolved.
-- **Part 2** starts 9.6 s into the track. Its logo (52.4 s) lands on the resolving chord (track 62 s).
+- **Part 2** (build 2) starts 9.075 s into the track. Its logo (46.5 s) lands on the resolving chord.
 - Its timings get measured (`hyperframes audio`, `beats`) at the build and the offsets set from what the track actually does.
 
 ## Generation log
@@ -63,11 +63,11 @@ One track serves the whole series, so both parts sound like one story:
 |---|---|---|---|---|
 | `project/part1/assets/plates/plate-1.mp4` (job b0ee2490-b15e-47a7-8d85-d88878689283) | Cinema Studio Video 3.0 | 9:16, 1080p, 6 s, drama, no audio, count 1 | 78 | **Build 1 only.** Build 2 dropped it: the mist pouring off the tubs felt very unnatural (client, 15 Dec 2026). In build 1 it ran 0.6–5.7 s (Part 1, 9.97–15.06). The gloved hand comes in at 1.4 s and the lid is up by 3.0 s; mist rolls over the tubs to the end. Plain closed tubs, no food, no face. **Flaw:** the inside of the lid carries an unreadable appliance sticker, in view for about 0.7 s (2.5–3.2 s) as it rises, half in the mist (see REVIEW.md). |
 | `project/part1/assets/plates/plate-2.mp4` (job a9349056-6323-4d4c-9ab3-80815f3f6419) | Cinema Studio Video 3.0 | 9:16, 1080p, 12 s, drama, no audio, count 1 | 156 | **Build 2: the push only, 0.5–2.6 s** (Part 1, 24.32–26.45), so the film cuts back to Dhanu fast. The door shot came out: it opens onto empty racks, which "doesn't make sense" (client, 15 Dec 2026). In build 1 it ran twice: 0–6.48 s, the push (Part 1, 24.32–30.80), and 7.36–12.04 s, the door (Part 1, 43.03–47.71). The cabinets are on the left wall, not the right. The hand takes the handle at 8.3 s; at 10.2–11.0 s the door swings open with a quick camera swing (the prompt asked for a still camera), then the shot holds on the open cabinet's empty racks. Small controller displays on the cabinets carry unreadable marks. No food, no face. |
-| `project/part2/assets/plates/plate-3.mp4` (job a45207f6-8351-4fc9-a560-d937de38e7c2) | Cinema Studio Video 3.0 | 9:16, 1080p, 5 s, drama, no audio, count 1 | 65 | Yes, 0.5–4.47 s (Part 2, 18.28–22.25). The hand pencils a row of rounded squares on grid paper; crumpled sheet and sharpener top-left. The hand is lighter than the prompt's "warm brown". No text. |
+| `project/part2/assets/plates/plate-3.mp4` (job a45207f6-8351-4fc9-a560-d937de38e7c2) | Cinema Studio Video 3.0 | 9:16, 1080p, 5 s, drama, no audio, count 1 | 65 | Yes, 0.5–4.47 s (Part 2 build 2, 12.4–16.37; build 1, 18.28–22.25). The hand pencils a row of rounded squares on grid paper; crumpled sheet and sharpener top-left. The hand is lighter than the prompt's "warm brown". No text. |
 | `project/part<N>/assets/audio/music-bed.mp3` (job 2a6ef858-4ffe-4d5a-8e51-c89e159c729c) | ElevenLabs Music v2.5 | 66 s, count 1 | 9.6 | Yes, both parts (offsets below) |
 
 ### The music bed as delivered
 
 Measured, not heard: −17.8 LUFS, LRA 3.3, 95 BPM (`hyperframes beats`). It didn't follow the prompt's ending: there's no held chord at 54 s and no resolution at 62 s. It plays steady two-bar phrases (an accent every ~5 s, the strongest at 49.3 s), lands its final chord at **55.6 s**, and decays to silence by 63 s. So:
-- **Part 2** starts the track at 3.2 s, so the final chord lands on the logo (film 52.4 s), and the film ends in its decay.
+- **Part 2** starts the track at 9.075 s (build 2; it was 3.2 s before the recap line was cut), so the final chord lands on the logo (film 46.5 s), and the film ends in its decay.
 - **Part 1** starts the track at film 5.49 s (the first cut), so its end card (track 48.7–51.7 s) gets the 49.3 s accent as the logo lands, and the film ends mid-phrase, fading out, before the final chord: it stays open for Part 2.

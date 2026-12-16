@@ -4,14 +4,13 @@
     @font-face { font-family: "Sofia Pro"; src: url("assets/fonts/SofiaPro-SemiBold.otf") format("opentype"); font-weight: 600; }
     #root { position: absolute; inset: 0; }
     /* Where the title was: top-left of the T framing, clear of his face. */
-    #nc { position: absolute; left: 120px; top: 300px; width: 440px; padding: 26px 30px 28px; background: #FFFFFF; border-radius: 30px; opacity: 0; }
+    /* Build 2 (client, 16 Dec 2026): no paw on the card; it sat too far off in the corner. The card fits its text. */
+    #nc { position: absolute; left: 120px; top: 300px; padding: 26px 34px 28px 30px; background: #FFFFFF; border-radius: 30px; opacity: 0; }
     #nc-name { font-family: "Degular Display", sans-serif; font-weight: 700; font-size: 104px; line-height: .86; color: #CF1E29; }
     #nc-role { font-family: "Sofia Pro", sans-serif; font-weight: 600; font-size: 30px; line-height: 1.2; color: #CF1E29; margin-top: 14px; white-space: nowrap; }
-    #nc-paw { position: absolute; right: 26px; top: 26px; width: 54px; }
   </style>
   <div id="root" data-composition-id="namecard" data-width="1080" data-height="1920">
     <div id="nc">
-      <img id="nc-paw" src="assets/brand/r4p-logo-micro-paw-red.svg" alt="Right4Paws paw">
       <div id="nc-name" data-var-text="name">Dhanu</div>
       <div id="nc-role" data-var-text="role">Co-founder, Right4Paws</div>
     </div>
@@ -23,7 +22,6 @@
       // As on the Zeus reel: the card slides in, then its lines blur in one after another.
       tl.fromTo("#nc", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.6, ease: "expo.out" }, 0.1);
       tl.fromTo("#nc-name", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, 0.25);
-      tl.fromTo("#nc-paw", { opacity: 0, rotation: -25 }, { opacity: 1, rotation: 0, duration: 0.5, ease: "expo.out" }, 0.32);
       tl.fromTo("#nc-role", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, 0.4);
       window.__timelines["namecard"] = tl;
     })();

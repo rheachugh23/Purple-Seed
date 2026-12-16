@@ -36,3 +36,16 @@
 - **The hook (0–2.5 s):** the rally sits mostly off frame. The shot reads as "a court at night" with a foot and a racket at the edge, more than as a rally.
 
 **Render:** `../export/nsb-padel-challenge-reel_1080x1920.mp4`. 1080×1920, 30 fps, 33.0 s, H.264 + AAC, 12.2 MB. Cover frame: `../export/nsb-padel-challenge-reel_cover_1080x1920.png` (the title card, 8.5 s).
+
+## Cut 2 · 16 Dec 2026
+
+The client approved cut 1 with one addition: Collection Pot or Chip saying "whatever you're collecting for, we're here for you".
+
+- **The change:** a 4 s beat at 30.0–34.0s. "They play all night. You chip in." changes to "Whatever you're collecting for, we're here for you." while Chip holds his megaphone; the logo and LINK IN BIO follow 4 s later than before.
+- **Check:** passes. `dead_stretch` on the new line is a deliberate hold, read with the VO (marked `data-hold`). The other warnings are TikTok and YouTube Shorts safe zones, the same as cut 1; the Reel is for Instagram.
+- **Before 30.0s:** audio bit-identical to cut 1; picture PSNR 53 dB against cut 1 (re-encode only).
+- **Music splice at 30.0s:** on a beat; the largest sample jump there is 0.012, far under the music's own (0.32), so no click.
+- **Loudness:** −14.8 LUFS, −5.0 dBTP, the same as cut 1. The new VO line sits at −14.5 LUFS, with vo-10 (−14.3) and vo-11 (−14.8).
+- **Not checked by ear:** nobody has listened to the new line in the mix yet.
+
+**Render:** `../export/nsb-padel-challenge-reel_cut-2_1080x1920.mp4`. 1080×1920, 30 fps, 37.0 s, H.264 + AAC, 10.8 MB. The cover frame is unchanged.

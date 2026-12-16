@@ -28,4 +28,19 @@ Flow: `ud50CPii5LcJBzZgBfAl`.
 | vo-08 | 8:30. Racket down… straight to school. | 20.60–23.15 |
 | vo-09 | 12 hours. 18 players. 14 charities. | 23.60–27.18 |
 | vo-10 | They play all night. You chip in. | 27.60–29.53 |
-| vo-11 | Any amount helps. Link in bio. | 30.10–32.05 |
+| vo-12 | Whatever you're collecting for, we're here for you. (cut 2) | 30.10–32.99 |
+| vo-11 | Any amount helps. Link in bio. | 34.10–36.05 |
+
+## Pick-up line (cut 2, 16 Dec 2026)
+
+The client approved the original film with one addition. **Line:** "Whatever you're collecting for, we're here for you."
+**Voice and model:** the same, "Lynarya" (`v7uYkDmNwcM5BMLxmhqF`) on `eleven_v4`, free plan (the same licence caveat as above). One request, two takes.
+**Prompt (as sent):** `[warmly] Whatever you're collecting for... we're here for you.`
+**Cost:** 62 credits per take, 124 in all (5,281 → 5,157 left this month).
+
+| Take | Generation | Used? |
+|---|---|---|
+| A | `42Mmh4LP31tpRg1ELLwy` (`elevenlabs/vo-pickup-take-a.mp3`, 3.63 s) | Yes: one continuous phrase, a natural pause after "for" |
+| B | `mw1iGODE18c5igUoN9Wa` (`elevenlabs/vo-pickup-take-b.mp3`, 3.63 s) | No: a small break between "collecting" and "for" |
+
+Flow: `BPKYOQ5Q3fF453cULnaZ`. `tools/cut_vo.py` levels it with the same chain (1.1× tempo), lowers it 0.7 dB to sit with vo-10 and vo-11, and cuts `vo-12.wav`.

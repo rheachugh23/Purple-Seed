@@ -16,11 +16,11 @@
   </head>
   <body>
     <!--
-      Cut 2 as built: 37.0 s, timed to the voiceover (tools/gen_scenes.py writes this file and compositions/). v2 (33.0 s) plus the "here for you" beat.
+      Cut 3 as built: 33.0 s, timed to the voiceover (tools/gen_scenes.py writes this file and compositions/). The approved v2 with a new close.
       Paint order: plates (z 1) < clock and hook graphics (z 5) < title card, Chip frame and end card (z 10).
       Pacing (Dec 2026 feedback): one thing moves at a time; the camera is still on every plate.
     -->
-    <div id="root" data-composition-id="main" data-start="0" data-duration="37.0" data-width="1080" data-height="1920">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="33.0" data-width="1080" data-height="1920">
       <div id="cam">
         <video id="plate-1" class="clip" src="assets/plates/plate-1.mp4" muted playsinline data-start="0.0" data-duration="5.5" data-media-start="0.45" data-track-index="1"></video>
         <video id="plate-2" class="clip" src="assets/plates/plate-2.mp4" muted playsinline data-start="10.0" data-duration="3.0" data-media-start="0.0" data-track-index="1" data-layout-allow-overflow style="top:250px; bottom:auto; height:1920px"></video>
@@ -32,11 +32,10 @@
       <div id="s3" data-composition-id="s3" data-composition-src="compositions/s3-clock.html" data-start="10" data-duration="13.5" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 5"></div>
       <div id="s2" data-composition-id="s2" data-composition-src="compositions/s2-title.html" data-start="5.5" data-duration="4.5" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10"></div>
       <div id="s4" data-composition-id="s4" data-composition-src="compositions/s4-chip.html" data-start="15" data-duration="3" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10"></div>
-      <div id="s5" data-composition-id="s5" data-composition-src="compositions/s5-end.html" data-start="23.5" data-duration="13.5" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10"></div>
+      <div id="s5" data-composition-id="s5" data-composition-src="compositions/s5-end.html" data-start="23.5" data-duration="9.5" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10"></div>
 
       <audio id="music-a" class="clip" src="assets/audio/music-bed.mp3" data-start="0" data-duration="21.5" data-media-start="0.02" data-volume="1" data-fade-out="0.03" data-track-index="10" data-timeline-role="music" data-automation="{&quot;version&quot;:1,&quot;lanes&quot;:[{&quot;target&quot;:&quot;volume&quot;,&quot;points&quot;:[{&quot;t&quot;:0,&quot;v&quot;:0.7},{&quot;t&quot;:0.22,&quot;v&quot;:0.19},{&quot;t&quot;:2.1,&quot;v&quot;:0.19},{&quot;t&quot;:2.4,&quot;v&quot;:0.23},{&quot;t&quot;:15.0,&quot;v&quot;:0.23},{&quot;t&quot;:15.4,&quot;v&quot;:0.18},{&quot;t&quot;:21.5,&quot;v&quot;:0.18}]}]}"></audio>
-      <audio id="music-b" class="clip" src="assets/audio/music-bed.mp3" data-start="23.5" data-duration="6.5" data-media-start="20.02" data-volume="1" data-fade-out="0.02" data-track-index="10" data-timeline-role="music" data-automation="{&quot;version&quot;:1,&quot;lanes&quot;:[{&quot;target&quot;:&quot;volume&quot;,&quot;points&quot;:[{&quot;t&quot;:0,&quot;v&quot;:0.22},{&quot;t&quot;:6.5,&quot;v&quot;:0.22}]}]}"></audio>
-      <audio id="music-c" class="clip" src="assets/audio/music-bed.mp3" data-start="30.0" data-duration="7.0" data-media-start="22.52" data-volume="1" data-fade-in="0.02" data-fade-out="0.8" data-track-index="10" data-timeline-role="music" data-automation="{&quot;version&quot;:1,&quot;lanes&quot;:[{&quot;target&quot;:&quot;volume&quot;,&quot;points&quot;:[{&quot;t&quot;:0,&quot;v&quot;:0.22},{&quot;t&quot;:6.05,&quot;v&quot;:0.22},{&quot;t&quot;:6.25,&quot;v&quot;:0.36},{&quot;t&quot;:7.0,&quot;v&quot;:0.36}]}]}"></audio>
+      <audio id="music-b" class="clip" src="assets/audio/music-bed.mp3" data-start="23.5" data-duration="9.5" data-media-start="20.02" data-volume="1" data-fade-out="0.8" data-track-index="10" data-timeline-role="music" data-automation="{&quot;version&quot;:1,&quot;lanes&quot;:[{&quot;target&quot;:&quot;volume&quot;,&quot;points&quot;:[{&quot;t&quot;:0,&quot;v&quot;:0.22},{&quot;t&quot;:7.05,&quot;v&quot;:0.22},{&quot;t&quot;:7.25,&quot;v&quot;:0.36},{&quot;t&quot;:9.5,&quot;v&quot;:0.36}]}]}"></audio>
 
       <audio id="vo-01" class="clip" src="assets/audio/vo/vo-01.wav" data-start="0.24" data-duration="1.983" data-volume="1" data-track-index="11" data-audio-group="voiceover"></audio>
       <audio id="vo-02" class="clip" src="assets/audio/vo/vo-02.wav" data-start="2.56" data-duration="2.622" data-volume="1" data-track-index="11" data-audio-group="voiceover"></audio>
@@ -47,9 +46,7 @@
       <audio id="vo-07" class="clip" src="assets/audio/vo/vo-07.wav" data-start="18.02" data-duration="2.151" data-volume="1" data-track-index="11" data-audio-group="voiceover"></audio>
       <audio id="vo-08" class="clip" src="assets/audio/vo/vo-08.wav" data-start="20.54" data-duration="2.735" data-volume="1" data-track-index="11" data-audio-group="voiceover"></audio>
       <audio id="vo-09" class="clip" src="assets/audio/vo/vo-09.wav" data-start="23.54" data-duration="3.761" data-volume="1" data-track-index="11" data-audio-group="voiceover"></audio>
-      <audio id="vo-10" class="clip" src="assets/audio/vo/vo-10.wav" data-start="27.54" data-duration="2.112" data-volume="1" data-track-index="11" data-audio-group="voiceover"></audio>
-      <audio id="vo-12" class="clip" src="assets/audio/vo/vo-12.wav" data-start="30.04" data-duration="3.069" data-volume="1" data-track-index="11" data-audio-group="voiceover"></audio>
-      <audio id="vo-11" class="clip" src="assets/audio/vo/vo-11.wav" data-start="34.04" data-duration="2.125" data-volume="1" data-track-index="11" data-audio-group="voiceover"></audio>
+      <audio id="vo-12" class="clip" src="assets/audio/vo/vo-12.wav" data-start="27.54" data-duration="3.069" data-volume="1" data-track-index="11" data-audio-group="voiceover"></audio>
 
       <audio id="sfx-hit-hook" class="clip" src="assets/sfx/es-racket-hit-1.mp3" data-start="2.094" data-duration="0.35" data-volume="0.6" data-track-index="12"></audio>
       <audio id="sfx-bounce" class="clip" src="assets/sfx/es-racket-hit-2.mp3" data-start="10.742" data-duration="0.35" data-volume="0.25" data-track-index="13"></audio>
@@ -60,8 +57,8 @@
       <audio id="sfx-fact-1" class="clip" src="assets/sfx/es-racket-hit-1.mp3" data-start="23.544" data-duration="0.35" data-volume="0.5" data-track-index="12"></audio>
       <audio id="sfx-fact-2" class="clip" src="assets/sfx/es-racket-hit-3.mp3" data-start="24.772" data-duration="0.35" data-volume="0.5" data-track-index="13"></audio>
       <audio id="sfx-fact-3" class="clip" src="assets/sfx/es-racket-hit-4.mp3" data-start="25.981" data-duration="0.35" data-volume="0.5" data-track-index="14"></audio>
-      <audio id="sfx-pop-chip" class="clip" src="assets/sfx/pop-high.mp3" data-start="28.786" data-duration="0.7" data-volume="0.25" data-track-index="12"></audio>
-      <audio id="sfx-sparkle" class="clip" src="assets/sfx/sparkle.mp3" data-start="33.975" data-duration="1.8" data-volume="0.22" data-track-index="13" data-fade-out="0.4"></audio>
+      <audio id="sfx-pop-chip" class="clip" src="assets/sfx/pop-high.mp3" data-start="29.546" data-duration="0.7" data-volume="0.25" data-track-index="12"></audio>
+      <audio id="sfx-sparkle" class="clip" src="assets/sfx/sparkle.mp3" data-start="30.975" data-duration="1.8" data-volume="0.22" data-track-index="13" data-fade-out="0.4"></audio>
     </div>
     <script>
       window.__timelines = window.__timelines || {};

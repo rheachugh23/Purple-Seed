@@ -49,3 +49,15 @@ The client approved cut 1 with one addition: Collection Pot or Chip saying "what
 - **Not checked by ear:** nobody has listened to the new line in the mix yet.
 
 **Render:** `../export/nsb-padel-challenge-reel_cut-2_1080x1920.mp4`. 1080×1920, 30 fps, 37.0 s, H.264 + AAC, 10.8 MB. The cover frame is unchanged.
+
+## Cut 3 · 16 Dec 2026
+
+Cut 2 sounded unnatural ("You chip in", then the new line, then "Any amount helps"). Rhea asked to drop the old call to action and end on the new line.
+
+- **The change:** at 27.5s, "Whatever you're collecting for, we're here for you." replaces the facts, with the VO. Chip pops in with his megaphone on "we're here for you" (29.66s). The line leaves, and the logo lands above Chip at 31.0s and holds to 33.0s. No button. The logo sits 90 px lower than in cut 1 so it groups with Chip.
+- **Check:** passes; only the TikTok and YouTube Shorts safe-zone warnings remain, the same as cut 1.
+- **Before 27.4s:** audio bit-identical to cut 1; picture PSNR 53.7 dB against cut 1 (re-encode only).
+- **Loudness:** −15.0 LUFS, −5.0 dBTP.
+- **Not checked by ear:** nobody has listened to the new close yet.
+
+**Render:** `../export/nsb-padel-challenge-reel_cut-3_1080x1920.mp4`. 1080×1920, 30 fps, 33.0 s, H.264 + AAC, 10.5 MB. The cover frame is unchanged. Cut 2's file was removed from `export/` (it stays in the git history).

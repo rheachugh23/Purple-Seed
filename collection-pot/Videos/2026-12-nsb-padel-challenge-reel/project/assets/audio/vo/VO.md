@@ -27,11 +27,11 @@ Flow: `ud50CPii5LcJBzZgBfAl`.
 | vo-07 | 7am. Still serving. | 18.08–20.05 |
 | vo-08 | 8:30. Racket down… straight to school. | 20.60–23.15 |
 | vo-09 | 12 hours. 18 players. 14 charities. | 23.60–27.18 |
-| vo-10 | They play all night. You chip in. | 27.60–29.53 |
-| vo-12 | Whatever you're collecting for, we're here for you. (cut 2) | 30.10–32.99 |
-| vo-11 | Any amount helps. Link in bio. | 34.10–36.05 |
+| vo-12 | Whatever you're collecting for, we're here for you. (cut 3: closes the film) | 27.60–30.49 |
 
-## Pick-up line (cut 2, 16 Dec 2026)
+Not used since cut 3 (the call to action was dropped): vo-10 "They play all night. You chip in." and vo-11 "Any amount helps. Link in bio.".
+
+## Pick-up line (recorded for cut 2, used in cut 3, 16 Dec 2026)
 
 The client approved the original film with one addition. **Line:** "Whatever you're collecting for, we're here for you."
 **Voice and model:** the same, "Lynarya" (`v7uYkDmNwcM5BMLxmhqF`) on `eleven_v4`, free plan (the same licence caveat as above). One request, two takes.

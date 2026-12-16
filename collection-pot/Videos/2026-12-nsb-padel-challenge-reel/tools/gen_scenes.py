@@ -3,14 +3,15 @@
 
     python3 tools/gen_scenes.py project
 
-Cut 2 (as built, 16 Dec 2026): v2 (33.0 s, approved by the client) plus one 4 s beat on the end card, 37.0 s.
+Cut 3 (as built, 16 Dec 2026): v2 (33.0 s, approved by the client) with a new close, 33.0 s. The end card drops
+"They play all night. You chip in." and "Any amount helps. Link in bio." and ends on "Whatever you're collecting for, we're here for you."
 Film times; every cue is set on a VO word (word times in SCRIPT.md).
   s1 hook    0.0-5.5   over plate 1: "Everyone's playing padel.", the racket hits (2.15), then a White Pot crop rises with "These 18 are playing all night."
   s2 title   5.5-10.0  the event's name on White, over a Gold and a Black Pot crop: "NSB Year 13's" on "N.S.B.", the name on "twelve-hour"
   s3 clock   10.0-23.5 a White Pot crop hangs from the top and holds the clock over plates 2-5; "Then straight to school." just after the racket lands
   s4 chip    15.0-18.0 4:00am on White: Chip asleep (render 95), then "Chip's in bed.", then "They're not."
-  s5 end     23.5-37.0 the facts on their words, the line, Chip with his megaphone (render 124) on "You chip in",
-                       cut 2: "Whatever you're collecting for, we're here for you." while Chip holds the megaphone, then the logo and LINK IN BIO
+  s5 end     23.5-33.0 the facts on their words, then "Whatever you're collecting for, we're here for you.", Chip with his megaphone
+                       (render 124) on "we're here for you", then the logo above Chip
 """
 import os, sys
 
@@ -128,9 +129,9 @@ s4 = scene("s4", 3.0, f"""    <div style="position:absolute; inset:0; background
       tl.fromTo("#s4-l1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 1.09);
       tl.fromTo("#s4-l2", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 2.14);""")
 
-# ---------------------------------------------------------------- s5: the end card (23.5-37.0)
-S5_CSS = """    #s5-f1, #s5-f2, #s5-f3, #s5-line, #s5-here, #s5-chip, #s5-logo, #s5-btn { opacity: 0; }"""
-s5 = scene("s5", 13.5, f"""    <div style="position:absolute; inset:0; background:{BLACK}"></div>
+# ---------------------------------------------------------------- s5: the end card (23.5-33.0)
+S5_CSS = """    #s5-f1, #s5-f2, #s5-f3, #s5-here, #s5-chip, #s5-logo { opacity: 0; }"""
+s5 = scene("s5", 9.5, f"""    <div style="position:absolute; inset:0; background:{BLACK}"></div>
     {pot("s5-gold", 2300, 540, 1470, GOLD, rot=0, hang=True)}
     {pot("s5-white", 2300, 540, 1400, WHITE, rot=0, hang=True)}
     <div id="s5-facts">
@@ -138,27 +139,22 @@ s5 = scene("s5", 13.5, f"""    <div style="position:absolute; inset:0; backgroun
       <h2 class="h ink" id="s5-f2" style="left:110px; top:460px; font-size:120px" data-var-text="fact2">18 players.</h2>
       <h2 class="h ink" id="s5-f3" style="left:110px; top:590px; font-size:120px" data-var-text="fact3">14 charities.</h2>
     </div>
-    <h2 class="h ink" id="s5-line" style="left:110px; top:330px; width:880px; font-size:92px" data-var-text="campaignLine">They play all night.<br>You chip in.</h2>
     <h2 class="h ink" id="s5-here" style="left:110px; top:330px; width:880px; font-size:92px" data-var-text="hereForYou" data-hold>Whatever you're<br>collecting for,<br>we're here for you.</h2>
     <img id="s5-chip" src="assets/chip/124-megaphone-trim.png" alt="Chip with his megaphone (official render 124)" style="position:absolute; left:290px; top:640px; width:520px">
-    <img id="s5-logo" src="assets/logo/collection-pot-logo-linear-black.svg" alt="Collection Pot" style="position:absolute; left:230px; top:360px; width:620px">
-    <div id="s5-btn" style="position:absolute; left:340px; top:470px; width:400px; height:84px; border-radius:42px; background:{BLACK}; color:{WHITE};
-      display:flex; align-items:center; justify-content:center; font-family:'Inter', sans-serif; font-weight:600; font-size:34px; letter-spacing:0.025em; text-transform:uppercase" data-var-text="button">Link in bio</div>""",
+    <img id="s5-logo" src="assets/logo/collection-pot-logo-linear-black.svg" alt="Collection Pot" style="position:absolute; left:230px; top:450px; width:620px">
+""",
 S5_CSS,
-"""      // film = local + 23.5. The beat comes back on the cut. The facts land on their words (23.6, 24.83, 26.04); the line replaces them (27.6);
-      // Chip pops on "You chip in" (28.9). Cut 2: the line changes (30.0) to "Whatever you're collecting for, we're here for you." (speech 30.10-32.99)
-      // while Chip holds the megaphone; it holds, then leaves; the logo lands on "Any amount helps" (34.0); the button (34.95, ahead of "Link in bio") holds 2 s.
+"""      // film = local + 23.5. The beat comes back on the cut. The facts land on their words (23.6, 24.83, 26.04).
+      // Cut 3: "Whatever you're collecting for, we're here for you." replaces them with the VO (27.6; speech 27.60-30.49);
+      // Chip pops in with his megaphone on "we're here for you" (29.66); the line leaves; the logo lands (31.0) and holds 2 s.
       tl.fromTo("#s5-f1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 0.1);
       tl.fromTo("#s5-f2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 1.33);
       tl.fromTo("#s5-f3", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 2.54);
       tl.to("#s5-facts", { opacity: 0, duration: 0.2 }, 3.9);
-      tl.fromTo("#s5-line", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 4.1);
-      tl.fromTo("#s5-chip", { opacity: 0, scale: 0.85, transformOrigin: "50% 100%" }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)" }, 5.4);
-      tl.to("#s5-line", { opacity: 0, duration: 0.2 }, 6.25);
-      tl.fromTo("#s5-here", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 6.5);
-      tl.to("#s5-here", { opacity: 0, duration: 0.2 }, 10.25);
-      tl.fromTo("#s5-logo", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 10.5);
-      tl.fromTo("#s5-btn", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 11.45);""")
+      tl.fromTo("#s5-here", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 4.1);
+      tl.fromTo("#s5-chip", { opacity: 0, scale: 0.85, transformOrigin: "50% 100%" }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)" }, 6.16);
+      tl.to("#s5-here", { opacity: 0, duration: 0.2 }, 7.3);
+      tl.fromTo("#s5-logo", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 7.5);""")
 
 os.makedirs(os.path.join(OUT, "compositions"), exist_ok=True)
 for name, html in (("s1-hook", s1), ("s2-title", s2), ("s3-clock", s3), ("s4-chip", s4), ("s5-end", s5)):
@@ -167,7 +163,7 @@ for name, html in (("s1-hook", s1), ("s2-title", s2), ("s3-clock", s3), ("s4-chi
 
 import json
 
-DUR = 37.0
+DUR = 33.0
 # (id, src, film start, duration, media start, extra style)  — see tools/prep_plates.sh for what was done to each take
 PLATES = [
     ("plate-1", "plate-1.mp4", 0.0, 5.5, 0.45, ""),                                    # the racket hits at 2.15
@@ -177,9 +173,10 @@ PLATES = [
     ("plate-5", "plate-5.mp4", 20.5, 3.0, 1.45, ""),                                   # the racket lands at 21.5
 ]
 # VO: (clip number, film start of the clip, its length). Each clip's speech starts 60 ms in (tools/cut_vo.py).
-# Cut 2: vo-12 is the pick-up line at 30.04; vo-11 moves 4 s later.
+# Cut 3: vo-12, the pick-up line, closes the film at 27.54. vo-10 ("They play all night. You chip in.") and vo-11
+# ("Any amount helps. Link in bio.") are no longer used.
 VO = [(1, 0.24, 1.983), (2, 2.56, 2.622), (3, 5.56, 4.396), (4, 10.04, 2.62), (5, 13.04, 1.992), (6, 15.04, 2.802),
-      (7, 18.02, 2.151), (8, 20.54, 2.735), (9, 23.54, 3.761), (10, 27.54, 2.112), (12, 30.04, 3.069), (11, 34.04, 2.125)]
+      (7, 18.02, 2.151), (8, 20.54, 2.735), (9, 23.54, 3.761), (12, 27.54, 3.069)]
 # SFX: (id, file, transient time in the film, volume). Start = transient - the file's onset.
 ONSET = {"es-racket-hit-1": 0.056, "es-racket-hit-2": 0.058, "es-racket-hit-3": 0.058, "es-racket-hit-4": 0.059,
          "es-shoe-squeak": 0.046, "es-racket-drop": 0.189, "pop-high": 0.114, "sparkle": 0.025}
@@ -195,8 +192,8 @@ SFX = [
     ("sfx-fact-1", "es-racket-hit-1", 23.6, 0.5),      # 12 hours.
     ("sfx-fact-2", "es-racket-hit-3", 24.83, 0.5),     # 18 players.
     ("sfx-fact-3", "es-racket-hit-4", 26.04, 0.5),     # 14 charities.
-    ("sfx-pop-chip", "pop-high", 28.9, 0.25),          # Chip with his megaphone
-    ("sfx-sparkle", "sparkle", 34.0, 0.22),            # the logo lands
+    ("sfx-pop-chip", "pop-high", 29.66, 0.25),         # Chip with his megaphone, on "we're here for you"
+    ("sfx-sparkle", "sparkle", 31.0, 0.22),            # the logo lands
 ]
 
 
@@ -210,15 +207,11 @@ plates = "\n".join(
     + (f' data-layout-allow-overflow style="{sty}"' if sty else "") + "></video>"
     for i, f, st, d, ms, sty in PLATES)
 # Music part A: 0-21.5, stops dead as the racket lands. Part B: the beat comes back on the end card, from a downbeat (20.02 s in its file).
-# Cut 2: part B is split at 30.0 (26.52 s in the file, on a beat). Part C repeats two bars (4 s at 120 bpm, from 22.52 s) and runs on to the
-# bed's end, so the film still ends on the same last bar. The two bars match closely (waveform correlation 0.84).
 music = (
     f'      <audio id="music-a" class="clip" src="assets/audio/music-bed.mp3" data-start="0" data-duration="21.5" data-media-start="0.02" data-volume="1" data-fade-out="0.03" data-track-index="10" data-timeline-role="music" '
     f'data-automation="{automation([(0, 0.7), (0.22, 0.19), (2.1, 0.19), (2.4, 0.23), (15.0, 0.23), (15.4, 0.18), (21.5, 0.18)])}"></audio>\n'
-    f'      <audio id="music-b" class="clip" src="assets/audio/music-bed.mp3" data-start="23.5" data-duration="6.5" data-media-start="20.02" data-volume="1" data-fade-out="0.02" data-track-index="10" data-timeline-role="music" '
-    f'data-automation="{automation([(0, 0.22), (6.5, 0.22)])}"></audio>\n'
-    f'      <audio id="music-c" class="clip" src="assets/audio/music-bed.mp3" data-start="30.0" data-duration="{DUR - 30.0:.1f}" data-media-start="22.52" data-volume="1" data-fade-in="0.02" data-fade-out="0.8" data-track-index="10" data-timeline-role="music" '
-    f'data-automation="{automation([(0, 0.22), (6.05, 0.22), (6.25, 0.36), (7.0, 0.36)])}"></audio>')
+    f'      <audio id="music-b" class="clip" src="assets/audio/music-bed.mp3" data-start="23.5" data-duration="{DUR - 23.5:.1f}" data-media-start="20.02" data-volume="1" data-fade-out="0.8" data-track-index="10" data-timeline-role="music" '
+    f'data-automation="{automation([(0, 0.22), (7.05, 0.22), (7.25, 0.36), (9.5, 0.36)])}"></audio>')
 vo = "\n".join(
     f'      <audio id="vo-{n:02d}" class="clip" src="assets/audio/vo/vo-{n:02d}.wav" data-start="{st}" data-duration="{d}" data-volume="1" data-track-index="11" data-audio-group="voiceover"></audio>'
     for n, st, d in VO)
@@ -245,7 +238,7 @@ INDEX = f"""<!doctype html>
   </head>
   <body>
     <!--
-      Cut 2 as built: 37.0 s, timed to the voiceover (tools/gen_scenes.py writes this file and compositions/). v2 (33.0 s) plus the "here for you" beat.
+      Cut 3 as built: 33.0 s, timed to the voiceover (tools/gen_scenes.py writes this file and compositions/). The approved v2 with a new close.
       Paint order: plates (z 1) < clock and hook graphics (z 5) < title card, Chip frame and end card (z 10).
       Pacing (Dec 2026 feedback): one thing moves at a time; the camera is still on every plate.
     -->
@@ -257,7 +250,7 @@ INDEX = f"""<!doctype html>
       <div id="s3" data-composition-id="s3" data-composition-src="compositions/s3-clock.html" data-start="10" data-duration="13.5" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 5"></div>
       <div id="s2" data-composition-id="s2" data-composition-src="compositions/s2-title.html" data-start="5.5" data-duration="4.5" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10"></div>
       <div id="s4" data-composition-id="s4" data-composition-src="compositions/s4-chip.html" data-start="15" data-duration="3" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10"></div>
-      <div id="s5" data-composition-id="s5" data-composition-src="compositions/s5-end.html" data-start="23.5" data-duration="13.5" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10"></div>
+      <div id="s5" data-composition-id="s5" data-composition-src="compositions/s5-end.html" data-start="23.5" data-duration="9.5" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10"></div>
 
 {music}
 

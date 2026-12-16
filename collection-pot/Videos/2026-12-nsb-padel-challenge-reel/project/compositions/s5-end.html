@@ -8,7 +8,7 @@
     .ink { color: #2F2F32; }
     .crop { position: absolute; overflow: visible; }
     #root { position: absolute; inset: 0; overflow: hidden; }
-    #s5-f1, #s5-f2, #s5-f3, #s5-line, #s5-here, #s5-chip, #s5-logo, #s5-btn { opacity: 0; }
+    #s5-f1, #s5-f2, #s5-f3, #s5-here, #s5-chip, #s5-logo { opacity: 0; }
   </style>
   <div id="root" data-composition-id="s5" data-width="1080" data-height="1920" data-layout-allow-overlap>
     <div style="position:absolute; inset:0; background:#2F2F32"></div>
@@ -19,31 +19,26 @@
       <h2 class="h ink" id="s5-f2" style="left:110px; top:460px; font-size:120px" data-var-text="fact2">18 players.</h2>
       <h2 class="h ink" id="s5-f3" style="left:110px; top:590px; font-size:120px" data-var-text="fact3">14 charities.</h2>
     </div>
-    <h2 class="h ink" id="s5-line" style="left:110px; top:330px; width:880px; font-size:92px" data-var-text="campaignLine">They play all night.<br>You chip in.</h2>
     <h2 class="h ink" id="s5-here" style="left:110px; top:330px; width:880px; font-size:92px" data-var-text="hereForYou" data-hold>Whatever you're<br>collecting for,<br>we're here for you.</h2>
     <img id="s5-chip" src="assets/chip/124-megaphone-trim.png" alt="Chip with his megaphone (official render 124)" style="position:absolute; left:290px; top:640px; width:520px">
-    <img id="s5-logo" src="assets/logo/collection-pot-logo-linear-black.svg" alt="Collection Pot" style="position:absolute; left:230px; top:360px; width:620px">
-    <div id="s5-btn" style="position:absolute; left:340px; top:470px; width:400px; height:84px; border-radius:42px; background:#2F2F32; color:#FFFCF8;
-      display:flex; align-items:center; justify-content:center; font-family:'Inter', sans-serif; font-weight:600; font-size:34px; letter-spacing:0.025em; text-transform:uppercase" data-var-text="button">Link in bio</div>
+    <img id="s5-logo" src="assets/logo/collection-pot-logo-linear-black.svg" alt="Collection Pot" style="position:absolute; left:230px; top:450px; width:620px">
+
   </div>
   <script>
     (function () {
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      // film = local + 23.5. The beat comes back on the cut. The facts land on their words (23.6, 24.83, 26.04); the line replaces them (27.6);
-      // Chip pops on "You chip in" (28.9). Cut 2: the line changes (30.0) to "Whatever you're collecting for, we're here for you." (speech 30.10-32.99)
-      // while Chip holds the megaphone; it holds, then leaves; the logo lands on "Any amount helps" (34.0); the button (34.95, ahead of "Link in bio") holds 2 s.
+      // film = local + 23.5. The beat comes back on the cut. The facts land on their words (23.6, 24.83, 26.04).
+      // Cut 3: "Whatever you're collecting for, we're here for you." replaces them with the VO (27.6; speech 27.60-30.49);
+      // Chip pops in with his megaphone on "we're here for you" (29.66); the line leaves; the logo lands (31.0) and holds 2 s.
       tl.fromTo("#s5-f1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 0.1);
       tl.fromTo("#s5-f2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 1.33);
       tl.fromTo("#s5-f3", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 2.54);
       tl.to("#s5-facts", { opacity: 0, duration: 0.2 }, 3.9);
-      tl.fromTo("#s5-line", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 4.1);
-      tl.fromTo("#s5-chip", { opacity: 0, scale: 0.85, transformOrigin: "50% 100%" }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)" }, 5.4);
-      tl.to("#s5-line", { opacity: 0, duration: 0.2 }, 6.25);
-      tl.fromTo("#s5-here", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 6.5);
-      tl.to("#s5-here", { opacity: 0, duration: 0.2 }, 10.25);
-      tl.fromTo("#s5-logo", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 10.5);
-      tl.fromTo("#s5-btn", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 11.45);
+      tl.fromTo("#s5-here", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 4.1);
+      tl.fromTo("#s5-chip", { opacity: 0, scale: 0.85, transformOrigin: "50% 100%" }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)" }, 6.16);
+      tl.to("#s5-here", { opacity: 0, duration: 0.2 }, 7.3);
+      tl.fromTo("#s5-logo", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 7.5);
       window.__timelines["s5"] = tl;
     })();
   </script>

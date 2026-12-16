@@ -31,7 +31,7 @@ with tempfile.TemporaryDirectory() as tmp:
                         "-af", f"afade=t=in:d=0.01,afade=t=out:st={d - 0.04:.3f}:d=0.04", "-c:a", "pcm_s16le", out], check=True)
         print(f"vo-{i:02d}.wav  take {s:.3f}-{e:.3f}  ({d:.3f} s, speech starts {a - s:.3f} s in)")
 
-# Pick-up line for cut 2 of the film (16 Dec 2026): "Whatever you're collecting for... we're here for you."
+# Pick-up line, recorded for cut 2 (16 Dec 2026); in cut 3 it closes the film: "Whatever you're collecting for... we're here for you."
 # Same voice and model, its own request (take A of two). Same levelling, then a gain so it sits at the level of vo-10 and vo-11.
 PICKUP = os.path.join(ROOT, "elevenlabs", "vo-pickup-take-a.mp3")
 PICKUP_SPEECH = (0.193, 3.082)   # in the levelled pick-up (0.212-3.390 s in the take, / 1.1)

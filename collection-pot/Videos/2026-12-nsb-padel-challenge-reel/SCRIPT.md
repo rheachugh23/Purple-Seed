@@ -1,10 +1,10 @@
-# Script, cut 2 (as built) · NSB Year 13 overnight Padel Challenge · "Then straight to school"
+# Script, cut 3 (as built) · NSB Year 13 overnight Padel Challenge · "Then straight to school"
 
-**Status:** cut 2, as built on 16 Dec 2026 (`export/nsb-padel-challenge-reel_cut-2_1080x1920.mp4`). The client approved the original film (cut 1, 33.0 s) on 16 Dec with one addition: Collection Pot or Chip saying "whatever you're collecting for, we're here for you". Cut 2 adds that beat at 30.0–34.0s and is otherwise unchanged. Script v1 was approved on 14 Dec; the changes since are listed under the table. v1 was built on storyline A (picked on 14 Dec), with two changes asked for: the event's name gets its own beat, and there's a voiceover.
+**Status:** cut 3, as built on 16 Dec 2026 (`export/nsb-padel-challenge-reel_cut-3_1080x1920.mp4`). The client approved the original film (cut 1) on 16 Dec with one addition: Collection Pot or Chip saying "whatever you're collecting for, we're here for you". Cut 2 added it after the old call to action and sounded unnatural, so Rhea asked to drop that call to action and end on the new line. Cut 3 does that; everything before 27.5s is unchanged. Script v1 was approved on 14 Dec; the changes since are listed under the table. v1 was built on storyline A (picked on 14 Dec), with two changes asked for: the event's name gets its own beat, and there's a voiceover.
 **Territory:** 5. Cultural moments. Padel is everywhere right now, and these 18 are playing it all night, then going straight to school.
-**Campaign line:** *They play all night. You chip in.* It's on screen and in the VO at the end card; the caption can carry it as a hashtag.
+**Closing line:** *Whatever you're collecting for, we're here for you.* It's on screen and in the VO at the end card. (Cuts 1 and 2 used "They play all night. You chip in.", now dropped.)
 **Event name:** *NSB Year 13's 12 Hour overnight Padel Challenge*, the title of the team's Pot, used as they write it.
-**Format:** Instagram Reel · 1080×1920 · 30 fps · 37.0 s · VO, music and sound effects
+**Format:** Instagram Reel · 1080×1920 · 30 fps · 33.0 s · VO, music and sound effects
 **Source:** `source-pot-page.md` (the team's Pot page)
 
 | Timing | What happens on the screen | VO | On screen text |
@@ -18,15 +18,16 @@
 | 18.0–20.5s | **[Higgsfield 4]** Dawn in the empty hall: grey-blue light through tall windows across the court, empty ball tubes piled by the net post. | 7am. Still serving. | **7:00am** |
 | 20.5–23.5s | **[Higgsfield 5]** A racket drops onto a school blazer and bag on the courtside bench. It lands on "Racket down" (21.5s) and the music stops dead. Then the line. | 8:30. Racket down… straight to school. | **FRI** · **8:30am** · **Then straight to school.** |
 | 23.5–27.5s | **End card** in White and Black, divided by hanging White and Gold Pot crops. The beat comes back. The facts build one at a time, each on its word. | 12 hours. 18 players. 14 charities. | **12 hours.** · **18 players.** · **14 charities.** |
-| 27.5–30.0s | The line replaces the facts. Then Chip with his megaphone (`124 - Megaphone`) pops in on "You chip in". | They play all night. You chip in. | **They play all night. You chip in.** |
-| 30.0–34.0s | **New in cut 2.** The line changes while Chip holds his megaphone, so he's the one announcing it. It holds while it's read. | Whatever you're collecting for, we're here for you. | **Whatever you're collecting for, we're here for you.** |
-| 34.0–37.0s | The line leaves; the logo lands, then the button. Hold to the end. | Any amount helps. Link in bio. | logo · button: **LINK IN BIO** |
+| 27.5–31.0s | The line replaces the facts. Chip pops in with his megaphone (`124 - Megaphone`) on "we're here for you", so he's the one announcing it. | Whatever you're collecting for, we're here for you. | **Whatever you're collecting for, we're here for you.** |
+| 31.0–33.0s | The line leaves and the logo lands above Chip. Hold to the end. | | logo |
 
-**Cut 2 (16 Dec 2026): the one change the client asked for**
-- **"Whatever you're collecting for, we're here for you."** A 4 s beat after "They play all night. You chip in.", before the logo. Collection Pot says it in the VO and on screen, while Chip holds his megaphone. Chip doesn't speak (BRAND.md), so there's no speech bubble; the megaphone makes the announcement his.
-- **VO:** a pick-up line in the same voice and model ("Lynarya", `eleven_v4`), levelled like the rest and matched to the end-card lines (−14.5 LUFS). Details in `project/assets/audio/vo/VO.md`.
-- **Music:** two bars (4 s) of the end-card beat are repeated at 30.0s, on a beat, so the film still ends on the music's last bar.
-- **Everything before 30.0s is unchanged.** The audio is bit-identical to cut 1 and the picture matches it.
+**Cut 3 (16 Dec 2026): the new close**
+- **The call to action is gone.** "They play all night. You chip in." and "Any amount helps. Link in bio." (with the LINK IN BIO button) are cut. The film now ends on Collection Pot: "…14 charities. Whatever you're collecting for, we're here for you.", then the logo above Chip.
+- **Chip doesn't speak** (BRAND.md), so there's no speech bubble. He pops in with his megaphone on "we're here for you", which makes the announcement his.
+- **VO:** the pick-up line recorded for cut 2, in the same voice and model ("Lynarya", `eleven_v4`), levelled like the rest. Details in `project/assets/audio/vo/VO.md`.
+- **Length and music:** back to 33.0 s, so the end-card music runs as in cut 1, lifting after the last word.
+- **The link to the team's Pot** is now only in the caption ("Donate through the Pot in our bio") and the Story link sticker.
+- **Everything before 27.5s is unchanged.** The audio is bit-identical to cut 1 and the picture matches it.
 
 **Changes from v1 (approved), and why**
 - **33.0 s, not 29 s.** The VO read ran 33.6 s; it is sped up 1.1× (still natural) and the film is retimed to it, so every cue lands on its word. Each beat is a little longer; the order and the words are unchanged.
@@ -51,7 +52,7 @@
 - 15.15s: a soft pop as Chip appears asleep.
 - 21.5s: the racket lands on the blazer; the music stops.
 - 23.6s, 24.83s, 26.04s: a "pok" for each fact.
-- 28.9s: a pop as Chip appears with his megaphone; 34.0s: a sparkle as the logo lands.
+- 29.66s: a pop as Chip appears with his megaphone; 31.0s: a sparkle as the logo lands.
 
 **Higgsfield plates (5, one take each, 290.36 credits with the music; prompts and log in `higgsfield/PROMPTS.md`):**
 1. The court at night at turf level by the back glass: feet, a hand and a racket. 6 s, used 0.45–5.95 s. Cropped to its left 90% to keep the edge of a cap and cheek out.

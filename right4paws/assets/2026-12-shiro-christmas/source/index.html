@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Right4Paws · Shiro's Christmas · Instagram post 1080x1350</title>
+<style>
+  /* Licensed fonts go in assets/fonts/ (git-ignored). If a file is missing, the browser falls back to
+     the open stand-ins in assets/fonts-standin/, and render.js names the export _DRAFT. */
+  @font-face { font-family: "Degular Display"; font-weight: 700;
+    src: url("assets/fonts/DegularDisplay-Bold.otf") format("opentype"), url("assets/fonts-standin/HankenGrotesk.ttf") format("truetype"); }
+  @font-face { font-family: "Sofia Pro"; font-weight: 600;
+    src: url("assets/fonts/SofiaPro-SemiBold.otf") format("opentype"), url("assets/fonts-standin/Figtree.ttf") format("truetype"); }
+
+  :root { --red: #CF1E29; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #222; display: flex; gap: 40px; padding: 40px; align-items: flex-start; }
+
+  .frame { position: relative; width: 1080px; height: 1350px; overflow: hidden; flex: none; }
+  /* The composite is 1500x2000; at 0.72 it is 1080x1440. The 4:5 frame keeps the top (the tree's star)
+     and drops 90 px of floor at the bottom. */
+  .photo { position: absolute; left: 0; top: 0; width: 1080px; height: 1440px; }
+
+  /* Special logo (brand book p.11): the white full logo on a Cherry Red tab with rounded bottom corners,
+     hanging from the top edge in the top-right corner (p.17). Logo 176 px wide = 134 px tall (min. 100). */
+  .tab { position: absolute; top: 0; right: 72px; width: 224px; padding: 34px 24px 26px;
+         background: var(--red); border-radius: 0 0 22px 22px; }
+  .tab img { display: block; width: 176px; height: auto; }
+
+  .copy { position: absolute; left: 72px; bottom: 56px; color: var(--red); }
+  .copy h1 { font-family: "Degular Display", sans-serif; font-weight: 700; font-size: 64px;
+             line-height: 0.98; letter-spacing: 0; }
+  .copy p { font-family: "Sofia Pro", sans-serif; font-weight: 600; font-size: 32px; line-height: 1.1;
+            margin-top: 14px; }
+
+  .clean .tab, .clean .copy { display: none; }
+</style>
+</head>
+<body>
+  <div class="frame" id="post">
+    <img class="photo" src="assets/images/shiro-tree-with-pack.jpg" alt="">
+    <div class="tab"><img src="assets/brand/r4p-logo-full-white.svg" alt="Right4Paws, Raw Made Right"></div>
+    <div class="copy">
+      <h1>All Shiro wanted<br>for Christmas.</h1>
+      <p>More time for love.</p>
+    </div>
+  </div>
+</body>
+</html>

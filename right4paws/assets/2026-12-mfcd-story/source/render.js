@@ -1,5 +1,5 @@
-// Renders the two Story frames of index.html to export/ at 1080x1920, for colour set A (and B with --both),
-// plus a review sheet with the Story UI zones marked.
+// Renders the two Story frames of index.html to export/ at 1080x1920, plus a review sheet with the Story UI
+// zones marked. Set B (Pink, then Blue) is the one picked on 18 Dec 2026; --both adds set A (Yellow, then Green).
 // Usage: node render.js [--both]
 // If the licensed fonts aren't in assets/fonts/, the page falls back to stand-ins and every file is named _DRAFT.
 const path = require('path');
@@ -15,10 +15,13 @@ const REAL = ['DegularDisplay-Bold.otf', 'SofiaPro-Regular.otf', 'SofiaPro-SemiB
   const missing = REAL.filter(f => !fs.existsSync(path.join(__dirname, 'assets/fonts', f)));
   const draft = missing.length ? '_DRAFT' : '';
   if (draft) console.warn('Licensed fonts missing, rendering with stand-ins:', missing.join(', '));
-  const sets = process.argv.includes('--both') ? ['a', 'b'] : ['a'];
+  const sets = process.argv.includes('--both') ? ['a', 'b'] : ['b'];
 
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 2300, height: 2000 }, deviceScaleFactor: 1 });
+  // With the licensed fonts in place, a stand-in must never load: stop if one does.
+  const standins = [];
+  page.on('requestfinished', r => { if (r.url().includes('/fonts-standin/')) standins.push(r.url()); });
   const files = [];
   for (const set of sets) {
     for (const guides of [false, true]) {
@@ -28,6 +31,7 @@ const REAL = ['DegularDisplay-Bold.otf', 'SofiaPro-Regular.otf', 'SofiaPro-SemiB
         await document.fonts.ready;
         await Promise.all([...document.images].map(i => i.decode()));
       });
+      if (!draft && standins.length) { console.error('A stand-in font loaded:', standins.join(', ')); process.exit(1); }
       const frames = await page.$$('.frame');
       for (let i = 0; i < frames.length; i++) {
         const name = guides ? `${SLUG}_${set}_0${i + 1}_guides${draft}.png` : `${SLUG}_${set}_1080x1920_0${i + 1}${draft}.png`;

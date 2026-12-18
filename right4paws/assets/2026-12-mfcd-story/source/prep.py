@@ -10,7 +10,7 @@ IMG = os.path.join(HERE, 'assets', 'images')
 # name: (source, display width in px). Keep the widths in step with index.html.
 JOBS = {
     'dhanu-display.png': ('dhanu-cutout.png', 1156),          # 797 px wide source, 1.45x
-    'food-bowl-display.png': ('food-bowl-cutout-475.png', 560),  # 475 px brand photo, 1.18x
+    'food-bowl-display.png': ('food-bowl-cutout-475.png', 540),  # 475 px brand photo, 1.14x
 }
 
 for out, (src, w) in JOBS.items():

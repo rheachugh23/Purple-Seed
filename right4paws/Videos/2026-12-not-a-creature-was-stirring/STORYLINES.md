@@ -22,7 +22,7 @@ The dogs are **real footage**. Higgsfield makes only Santa (boots, sleeve, glove
 - **Beats:** Santa tiptoes in → sets down a gift → a collar tag jingles → a dog's head lifts → Santa's sheepish wave → dogs in other homes, all awake → "no matter how quietly he comes, they're always there to greet him" → a dog greets its person at the door: "Santa gets this once a year. You get it every day." → asleep by the tree: "Here's to many more Christmases together." → **More time for love.**
 - **Look:** warm night interiors; white Degular Display titles; a Green end card.
 - **Sound:** music-box tiptoe theme into soft piano; four SFX.
-- **Higgsfield:** 4 plates (room, boots, gift and freeze, wave), about 9 s used. Six real dog shots.
+- **Higgsfield:** 3 Santa plates (boots, gift and freeze, wave), about 6 s used, each starting from a still of the real room. The room and six dog shots are real. Or film Santa in a real suit, and use no AI at all (see `SCRIPT.md` → Treatment).
 
 ## B. "Santa's round": 30 s, the cheapest
 

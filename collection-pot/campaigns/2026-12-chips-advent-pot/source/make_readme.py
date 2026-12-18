@@ -17,7 +17,7 @@ def fix(t):
     return t
 
 CHIP = {"w1": "102 → 106", "w2": "143, 121", "w3": "2", "door-01": "108 → 107", "door-02": "85, 123", "door-03": "98, 99",
-        "door-04": "11", "door-05": "23", "door-06": "141", "door-07": "67", "door-08": "64", "door-09": "81",
+        "door-04": "111", "door-05": "23", "door-06": "141", "door-07": "67", "door-08": "64", "door-09": "81",
         "door-10": "57", "door-11": "33, 28", "door-12": "96", "door-13": "44"}
 LABEL = {"ON SCREEN": "On screen", "SLIDES": "Slides", "BEHIND THE DOOR": "Behind the door"}
 FEED = ["w1", "w2", "door-01", "door-02", "door-03", "door-04", "door-05", "door-06", "door-07", "door-08",
@@ -99,7 +99,7 @@ md = f"""# Chip’s Advent Pot · Instagram, December 2026
 
 **Client:** Collection Pot · **Channel:** Instagram feed and Stories · **Run:** Thu 3 Dec to Thu 31 Dec 2026
 **Status:** concept, content calendar and look approved by the client. Look: **Black + White tiles, Gold doors**. All statics, carousels, Reel covers and the launch Story are produced: see [`production/`](production/).
-**Reels:** Bonus 1, Doors 01, 05 and 07 are built (in [`../../Videos/`](../../Videos/)); Door 12 is still to do. **Still to do:** that Reel. **Stories** from 17 Dec are made: [`stories.md`](stories.md) and `production/stories/`. Final captions are in [`captions.md`](captions.md).
+**Reels:** Bonus 1 and Doors 01, 05, 07 and 12 are built (in [`../../Videos/`](../../Videos/)). **Stories** from 17 Dec are made: [`stories.md`](stories.md) and `production/stories/`. Final captions are in [`captions.md`](captions.md).
 
 > **Behind every door: one December headache, sorted.**
 

@@ -105,18 +105,19 @@ Tag the person your team should be thanking 👇 Create a Pot, link in bio.
 ```
 *Alt text:* An advent door marked 03 asks “Who’s got the office envelope?” Inside, Chip the penguin sits at a desk buried in paperwork. A receipt shows an office whip-round that raised £3.47, with 37 people still to chase. Chip ends relaxed with his feet up.
 
-### Door 04 · “It was 30% off” · Static · Sun 13 Dec
+### Door 04 · “Just what I wanted” · Static · Sun 13 Dec
+*Reworked 18 Dec after client feedback: the first line (“‘It was 30% off’ isn’t a gift strategy, mate.”) read as negative and off brand.*
 
 ```text
-Be honest: what’s the worst “it was on offer” present you’ve ever unwrapped? 👇
+Hands up if you’ve ever bought a gift mostly because it was on offer 🙋 No judgement, we’ve all been there.
 
-We’ll start. A 3-for-2 candle set in a scent called “Festive Forest”.
+This year, try a Pot. Everyone chips in, and they swap it for gift cards from 60+ big-name retailers, so they get the thing they’ve had their eye on.
 
-When the whole family or team chips in, they pick the gift and you all get the credit. Create a Pot, link in bio.
+What’s top of your list this year? 👇 Create a Pot, link in bio.
 
 #ChipsAdventPot #ChristmasGifts #GroupGift
 ```
-*Alt text:* An open advent door marked 04 with Chip the penguin shrugging inside. The text reads: “It was 30% off” isn’t a gift strategy, mate.
+*Alt text:* An open advent door marked 04 with Chip the penguin cheering and throwing confetti inside. The text reads: Less ‘it was on offer’. More ‘just what I wanted’.
 
 ### Door 05 · Out of office, not out of the loop · Reel · Tue 15 Dec
 *Source: `Videos/2026-12-advent-door-05-reel/CAPTION.md`*

@@ -282,12 +282,12 @@
    "sid": "door-04",
    "img": "04",
    "eyebrow": "DOOR 04 · SUN 13 DEC · STATIC",
-   "title": "“It was 30% off”",
-   "idea": "A shareable one-liner for shopping day, built to get comments.",
+   "title": "“Just what I wanted”",
+   "idea": "A shareable one-liner for shopping day that ends on the happy bit: they get the thing they actually wanted.",
    "label": "ON SCREEN",
    "items": [
-    "“‘It was 30% off’ isn’t a gift strategy, mate.”",
-    "Caption opens: “They pick the gift. You all get the credit.”"
+    "“Less ‘it was on offer’. More ‘just what I wanted’.”",
+    "Caption opens: “Hands up if you’ve ever bought a gift mostly because it was on offer 🙋 No judgement, we’ve all been there.”"
    ],
    "meta": [
     [
@@ -296,21 +296,21 @@
     ],
     [
      "POT FEATURE",
-     "They pick, you all get the credit"
+     "They pick: gift cards from 60+ big-name retailers"
     ],
     [
      "COMMENT PROMPT",
-     "“Drop the worst ‘it was on offer’ gift you’ve ever had.”"
+     "“What’s top of your list this year?”"
     ]
    ],
    "vlabel": "Static (open door)",
-   "notes": "Chip shrugging in the open door: the shrug does the ‘…mate’ without breaking character. Story poll: “Ever bought a gift just because it was on offer? Guilty / Never (sure)”.",
+   "notes": "Reworked after client feedback (18 Dec): the first line, “‘It was 30% off’ isn’t a gift strategy, mate.”, read as negative and off brand. The new line pokes fun at the bargain gift, not at the person, and ends on the receiver’s joy. Chip 111 cheers with confetti in the open door. Story poll: “Ever bought a gift just because it was on offer? Guilty / Never (sure)”.",
    "L": {
     "title": 1,
-    "idea": 1,
+    "idea": 2,
     "items": [
      1,
-     1
+     2
     ],
     "vo": 0,
     "meta": [
@@ -764,7 +764,7 @@
   [
    "04",
    "Sun 13 Dec",
-   "“It was 30% off”",
+   "“Just what I wanted”",
    "Static"
   ],
   [

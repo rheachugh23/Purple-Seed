@@ -2,7 +2,7 @@
 
 **Client:** Collection Pot · **Channel:** Instagram feed and Stories · **Run:** Thu 3 Dec to Thu 31 Dec 2026
 **Status:** concept, content calendar and look approved by the client. Look: **Black + White tiles, Gold doors**. All statics, carousels, Reel covers and the launch Story are produced: see [`production/`](production/).
-**Reels:** Bonus 1, Doors 01, 05 and 07 are built (in [`../../Videos/`](../../Videos/)); Door 12 has script and storyboard v1 for review ([`Door 12`](../../Videos/2026-12-advent-door-12-reel/)). **Still to do:** that Reel. **Stories** from 17 Dec are made: [`stories.md`](stories.md) and `production/stories/`. Final captions are in [`captions.md`](captions.md).
+**Reels:** Bonus 1 and Doors 01, 05, 07 and 12 are built (in [`../../Videos/`](../../Videos/)). **Stories** from 17 Dec are made: [`stories.md`](stories.md) and `production/stories/`. Final captions are in [`captions.md`](captions.md).
 
 > **Behind every door: one December headache, sorted.**
 
@@ -131,7 +131,7 @@ The run follows the brand promise:
 | 01 | Launch day (Tue 8 or Wed 9 Dec) | December has entered the chat | Reel | Black · closed | Everyone | The series itself | 108 → 107 |
 | 02 | Wed 9 Dec | Teacher gifts: “Do NOT swipe.” | Carousel, 6 slides | White · closed | Parents | Class Pot with everyone’s messages | 85, 123 |
 | 03 | Fri 11 Dec | Who’s got the office envelope? | Carousel, 5 slides | Black · closed | Office teams | One link or QR code: no cash, no envelope | 98, 99 |
-| 04 | Sun 13 Dec | “It was 30% off” | Static | White · open | Everyone | They pick, you all get the credit | 11 |
+| 04 | Sun 13 Dec | “Just what I wanted” | Static | White · open | Everyone | They pick: gift cards from 60+ big-name retailers | 111 |
 | 05 | Tue 15 Dec | Out of office, not out of the loop | Reel | Black · closed | Hybrid teams | No limit on contributors | 23 |
 | 06 | Thu 17 Dec | What did Dave from Sales write? | Carousel, 6 slides | White · closed | Office teams | Message wall, AI writing tool, printed cards | 141 |
 | 07 | Sat 19 Dec | Peak December panic | Reel | Black · closed | Everyone | Set up in a few clicks | 67 |
@@ -254,20 +254,20 @@ The office whip-round envelope does the rounds and comes back with almost nothin
 
 **Production notes:** A group gift at work: the end-of-year thank-you for the office manager (or whoever kept the place running), collected the old way with a brown envelope, then sorted with one team Pot. Chip 98 (gifting admin) opens the door; Chip 99 (gifting sorted) closes the carousel. The receipt is a brand-style graphic, so no photo is needed. Dave from Sales shows up again as the IOU.
 
-### Door 04 · Sun 13 Dec · “It was 30% off”
+### Door 04 · Sun 13 Dec · “Just what I wanted”
 
-**Format:** Static · **Cover:** White · open · **Chip:** 11 · **For:** Everyone
+**Format:** Static · **Cover:** White · open · **Chip:** 111 · **For:** Everyone
 
-A shareable one-liner for shopping day, built to get comments.
+A shareable one-liner for shopping day that ends on the happy bit: they get the thing they actually wanted.
 
 **On screen**
 
-1. “‘It was 30% off’ isn’t a gift strategy, mate.”
-2. Caption opens: “They pick the gift. You all get the credit.”
+1. “Less ‘it was on offer’. More ‘just what I wanted’.”
+2. Caption opens: “Hands up if you’ve ever bought a gift mostly because it was on offer 🙋 No judgement, we’ve all been there.”
 
-**Pot feature:** They pick, you all get the credit · **Comment prompt:** “Drop the worst ‘it was on offer’ gift you’ve ever had.”
+**Pot feature:** They pick: gift cards from 60+ big-name retailers · **Comment prompt:** “What’s top of your list this year?”
 
-**Production notes:** Chip shrugging in the open door: the shrug does the ‘…mate’ without breaking character. Story poll: “Ever bought a gift just because it was on offer? Guilty / Never (sure)”.
+**Production notes:** Reworked after client feedback (18 Dec): the first line, “‘It was 30% off’ isn’t a gift strategy, mate.”, read as negative and off brand. The new line pokes fun at the bargain gift, not at the person, and ends on the receiver’s joy. Chip 111 cheers with confetti in the open door. Story poll: “Ever bought a gift just because it was on offer? Guilty / Never (sure)”.
 
 ### Door 05 · Tue 15 Dec · Out of office, not out of the loop
 

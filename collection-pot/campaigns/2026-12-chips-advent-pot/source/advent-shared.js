@@ -35,7 +35,7 @@ const POSTS = [
   { id: "01", fmt: "Reel", chip: "107", title: "December has entered the chat" },
   { id: "02", fmt: "Carousel", chip: "85", title: "Do NOT swipe." },
   { id: "03", fmt: "Carousel", chip: "98", title: "Who’s got the office envelope?" },
-  { id: "04", fmt: "Static", chip: "11", title: "“It was 30% off” isn’t a gift strategy, mate." },
+  { id: "04", fmt: "Static", chip: "111", title: "Less ‘it was on offer’.<br>More ‘just what I wanted’." },
   { id: "05", fmt: "Reel", chip: "23", title: "Out of office, not out of the loop" },
   { id: "06", fmt: "Carousel", chip: "141", title: "What did Dave from Sales write?" },
   { id: "07", fmt: "Reel", chip: "67", title: "Peak December panic" },

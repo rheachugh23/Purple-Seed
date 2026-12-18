@@ -1,18 +1,21 @@
 # Shiro's Christmas: Instagram post, December 2026
 
-**Status:** design v2 (a nicer photo edit), 18 Dec 2026, waiting for a go. Rendered in stand-in fonts (`export/shiro-christmas_1080x1350_DRAFT.png`) because the licensed fonts aren't in this checkout. Re-render once Degular Display Bold and Sofia Pro SemiBold are back in `source/assets/fonts/`.
+**Status:** design v3, 18 Dec 2026, waiting for a go. The photo is back in its original colours. Rendered in stand-in fonts (`export/shiro-christmas_1080x1350_DRAFT.png`) because the licensed fonts aren't in this checkout. Re-render once Degular Display Bold and Sofia Pro SemiBold are back in `source/assets/fonts/`.
 **Channel:** Instagram feed, one image at 1080×1350 (4:5).
 **Job:** a warm Christmas post: Shiro by the tree with the Right4Paws food for adult small dogs, in a natural home photo.
 **End line:** "More time for love." It's a post about the dog and the family at Christmas, not about how the food is made, so it closes on the campaign line rather than "Raw made right." (the logo tagline still carries that).
 
-### What changed in v2 (feedback, 18 Dec 2026: "can you edit the image in a way that it looks nicer?")
-- **A photo edit** (`source/grade.py`): brighter and cleaner (whites less yellow, still warm), highlights roll off so the bulbs don't clip, a soft glow on the bulbs and their reflections in the floor, a little local contrast and vibrance, and a gentle vignette that darkens the door and the cabinet so the eye lands on Shiro, the tree and the pack. Nothing is added to or taken out of the picture by the grade.
+### v3 (feedback, 18 Dec 2026: "colour grading in og is better")
+- **No colour grade.** The photo keeps the colours it was shot in; `source/crop.py` only crops it to 4:5. Outside the pack, every pixel matches the original.
+- The rest of v2 stays: the chair cropped out, the pack under the tree, the smaller logo tab.
+
+### v2 (feedback, 18 Dec 2026: "can you edit the image in a way that it looks nicer?")
+- **A photo edit** (dropped in v3): brighter and cleaner (whites less yellow, still warm), highlights roll off so the bulbs don't clip, a soft glow on the bulbs and their reflections in the floor, a little local contrast and vibrance, and a gentle vignette that darkens the door and the cabinet so the eye lands on Shiro, the tree and the pack. Nothing is added to or taken out of the picture by the grade.
 - **Tighter crop:** 70 px off the left edge takes out the sliver of dining chair.
 - **The pack sits under the tree** now, just below its lower branches, like a present (it was out on the floor to the left). That suits the headline. Its top catches the tree lights' warm glow.
 - **Smaller logo tab** (logo 160 px wide, 122 px tall), so it sits more quietly in the corner.
-- The brighter floor also makes the red headline easier to read.
 
-v1 is in the git history (commit "design v1").
+v1 and v2 are in the git history.
 
 ## Brief (verbatim, 18 Dec 2026)
 
@@ -24,7 +27,7 @@ Eight phone photos of Shiro (a Shih Tzu) by the Christmas tree came with it.
 
 | | |
 |---|---|
-| Photo | Photo 5 of the 8: Shiro sitting on the right, looking at the camera, the lit tree behind, open marble floor on the left for the pack (`source/assets/images/shiro-tree-original.jpg`, as shot). `grade.py` crops it to 4:5 (x 70–1500, y 0–1788: the chair goes, the tree's star stays) and grades it |
+| Photo | Photo 5 of the 8: Shiro sitting on the right, looking at the camera, the lit tree behind, open marble floor on the left for the pack (`source/assets/images/shiro-tree-original.jpg`, as shot). `crop.py` crops it to 4:5 (x 70–1500, y 0–1788: the chair goes, the tree's star stays), in its own colours |
 | Pack | **Ultimate Diet, Toy & Small Adult, 2 kg** (adult dogs 10+ months, Toy & Small breeds, 5–15 kg), the current pack from right4paws.com. A Shih Tzu is a Toy & Small dog |
 | Headline | **All Shiro wanted for Christmas.** (Degular Display Bold, Cherry Red, on the floor, bottom-left) |
 | Line | **More time for love.** (Sofia Pro SemiBold, Cherry Red) |
@@ -70,7 +73,7 @@ Tag a dog who's been good this year 👇
 ```bash
 cd right4paws/assets/2026-12-shiro-christmas/source
 python3 -I composite.py
-python3 -I grade.py
+python3 -I crop.py
 NODE_PATH=$(npm root -g) node render.js
 ```
 `source/assets/fonts/` is git-ignored (licensed fonts, public repo). Copy `Degular/Degular Display (14)/DegularDisplay-Bold.otf` (same name) and `Sofia Pro/Sofia Pro Semi Bold Az.otf` (as `SofiaPro-SemiBold.otf`) from `../../brand/fonts/`. Without them the page falls back to the stand-ins in the git-ignored `source/assets/fonts-standin/` (`HankenGrotesk.ttf` and `Figtree.ttf`, the variable fonts from github.com/google/fonts) and the export is named `_DRAFT`. With the real fonts in place, the render stops if a stand-in loads.

@@ -1,9 +1,18 @@
 # Shiro's Christmas: Instagram post, December 2026
 
-**Status:** design v4, 18 Dec 2026, waiting for a go. The line now reads "Merry Christmas."; the photo is in its original colours. Rendered in stand-in fonts (`export/shiro-christmas_1080x1350_DRAFT.png`) because the licensed fonts aren't in this checkout. Re-render once Degular Display Bold and Sofia Pro SemiBold are back in `source/assets/fonts/`.
+**Status:** design v4 plus option B, 18 Dec 2026, waiting for a pick. v4 is Shiro's own photo by the tree (`export/shiro-christmas_1080x1350_DRAFT.png`); option B puts the same Shiro and pack in a new Christmas living room (`export/shiro-christmas-b_1080x1350_DRAFT.png`). Both are rendered in stand-in fonts because the licensed fonts aren't in this checkout. Re-render once Degular Display Bold and Sofia Pro SemiBold are back in `source/assets/fonts/`.
 **Channel:** Instagram feed, one image at 1080×1350 (4:5).
 **Job:** a warm Christmas post: Shiro by the tree with the Right4Paws food for adult small dogs, in a natural home photo.
 **End line:** "Merry Christmas." (Purple Seed, 18 Dec 2026, in place of the campaign line "More time for love."). The logo tagline still carries "Raw Made Right".
+
+### Option B (ask, 18 Dec 2026: "Can you also give me an option with a picture created using shiro and r4p product in a nicer encironemt?")
+A second option, next to v4. Same copy, logo tab and caption.
+- **Only the room is AI-made.** One Higgsfield plate (`higgsfield/plate-1-living-room.png`; prompt and log in `higgsfield/PROMPTS.md`): a warm Christmas living room in an Indian city apartment, with a tree, wrapped presents, a brass floor lamp, a window with sheer curtains, and an empty ivory rug in front. It was asked for with no dogs, no pet food, no packaging and no text.
+- **Shiro is the real Shiro,** cut out of photo 5 (`source/cutout_shiro.py`, rembg `isnet-general-use`, then a tightened, decontaminated edge). Nothing of Shiro is generated, redrawn or extended; Shiro is only scaled, warmed and dimmed to the room's light.
+- **The pack is the brand's packshot,** the same file as in v4, never AI-made.
+- **Placed in the room's perspective** (`source/composite_b.py`). The camera is about 50 cm up with the horizon at row 630, judged from the lamp and the presents. Shiro sits on the rug in front of the white present, 400 px tall (about 37 cm sitting). The pack, 30 cm and 289 px tall, stands at Shiro's side, a little further back, near the frame's centre line, so it faces the camera square-on as the flat packshot does.
+- **Grounded** with soft contact shadows under Shiro's paws and rump and under the box, a faint occlusion around them, and Shiro's shadow laid softly back, as the room's soft front light would cast it. One grain over the whole picture.
+- **White copy.** The rug under the copy is a mid warm beige, so Cherry Red would read at only 1.7:1. White reads at 3.2:1, with a soft shadow off the weave. The logo stays on its red tab.
 
 ### v4 (feedback, 18 Dec 2026: "remove 'more time for love' and make it Merry Christmas")
 - The line under the headline is now **Merry Christmas.** Same type and place.
@@ -68,7 +77,7 @@ Tag a dog who's been good this year 👇
 
 1. **Shiro's owner** is happy for the photo to be used, and whether to tag them (or Shiro's account).
 2. **Shiro eats Right4Paws.** The post implies it. If Shiro isn't on it, the headline should change (e.g. "Merry Christmas from Shiro.", with no line under it).
-3. **The pack is added in.** A real photo of Shiro with the pack would be the most honest version and drops straight into the same layout.
+3. **The pack is added in.** A real photo of Shiro with the pack would be the most honest version and drops straight into the same layout. In option B the room is AI-made too, with Shiro and the pack added in; Shiro was photographed by the tree at home, not in this room.
 4. **Fonts.** The draft uses open stand-ins (Hanken Grotesk, Figtree). Final needs Degular Display Bold and Sofia Pro SemiBold.
 
 ## Rebuild
@@ -78,5 +87,10 @@ cd right4paws/assets/2026-12-shiro-christmas/source
 python3 -I composite.py
 python3 -I crop.py
 NODE_PATH=$(npm root -g) node render.js
+# Option B (the new room). cutout_shiro.py needs rembg (pip install "rembg[cpu]"); its output,
+# assets/images/shiro-cutout.png, is committed, so it only needs running again to change the cut-out.
+python3 -I cutout_shiro.py
+python3 -I composite_b.py
+NODE_PATH=$(npm root -g) node render.js b
 ```
 `source/assets/fonts/` is git-ignored (licensed fonts, public repo). Copy `Degular/Degular Display (14)/DegularDisplay-Bold.otf` (same name) and `Sofia Pro/Sofia Pro Semi Bold Az.otf` (as `SofiaPro-SemiBold.otf`) from `../../brand/fonts/`. Without them the page falls back to the stand-ins in the git-ignored `source/assets/fonts-standin/` (`HankenGrotesk.ttf` and `Figtree.ttf`, the variable fonts from github.com/google/fonts) and the export is named `_DRAFT`. With the real fonts in place, the render stops if a stand-in loads.

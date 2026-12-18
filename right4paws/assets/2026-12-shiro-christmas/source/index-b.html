@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Right4Paws · Shiro's Christmas · option B (new room) · Instagram post 1080x1350</title>
+<style>
+  /* Licensed fonts go in assets/fonts/ (git-ignored). If a file is missing, the browser falls back to
+     the open stand-ins in assets/fonts-standin/, and render.js names the export _DRAFT. */
+  @font-face { font-family: "Degular Display"; font-weight: 700;
+    src: url("assets/fonts/DegularDisplay-Bold.otf") format("opentype"), url("assets/fonts-standin/HankenGrotesk.ttf") format("truetype"); }
+  @font-face { font-family: "Sofia Pro"; font-weight: 600;
+    src: url("assets/fonts/SofiaPro-SemiBold.otf") format("opentype"), url("assets/fonts-standin/Figtree.ttf") format("truetype"); }
+
+  :root { --red: #CF1E29; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #222; display: flex; gap: 40px; padding: 40px; align-items: flex-start; }
+
+  .frame { position: relative; width: 1080px; height: 1350px; overflow: hidden; flex: none; }
+  /* composite_b.py writes the photo at exactly 1080x1350: shown 1:1. */
+  .photo { position: absolute; left: 0; top: 0; width: 1080px; height: 1350px; }
+
+  /* Special logo (brand book p.11): the white full logo on a Cherry Red tab with rounded bottom corners,
+     hanging from the top edge in the top-right corner (p.17). Logo 160 px wide = 122 px tall (min. 100). */
+  .tab { position: absolute; top: 0; right: 72px; width: 204px; padding: 32px 22px 24px;
+         background: var(--red); border-radius: 0 0 20px 20px; }
+  .tab img { display: block; width: 160px; height: auto; }
+
+  /* The rug under the copy is a mid warm beige: Cherry Red would read at only 1.7:1, white at 3.2:1.
+     So the copy is white, with a soft shadow that lifts it off the rug's weave. */
+  .copy { position: absolute; left: 72px; bottom: 56px; color: #fff;
+          text-shadow: 0 2px 6px rgba(40, 22, 10, 0.35), 0 6px 28px rgba(40, 22, 10, 0.45); }
+  .copy h1 { font-family: "Degular Display", sans-serif; font-weight: 700; font-size: 64px;
+             line-height: 0.98; letter-spacing: 0; }
+  .copy p { font-family: "Sofia Pro", sans-serif; font-weight: 600; font-size: 32px; line-height: 1.1;
+            margin-top: 14px; }
+
+  .clean .tab, .clean .copy { display: none; }
+</style>
+</head>
+<body>
+  <div class="frame" id="post">
+    <img class="photo" src="assets/images/option-b-photo-1080x1350.jpg" alt="">
+    <div class="tab"><img src="assets/brand/r4p-logo-full-white.svg" alt="Right4Paws, Raw Made Right"></div>
+    <div class="copy">
+      <h1>All Shiro wanted<br>for Christmas.</h1>
+      <p>Merry Christmas.</p>
+    </div>
+  </div>
+</body>
+</html>

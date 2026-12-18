@@ -1,11 +1,12 @@
-// Renders the post in index.html to export/ at 1080x1350.
-// Usage: NODE_PATH=$(npm root -g) node render.js
+// Renders the post in index.html to export/ at 1080x1350; with "b", option B (index-b.html, the new room).
+// Usage: NODE_PATH=$(npm root -g) node render.js [b]
 // If the licensed fonts aren't in assets/fonts/, the page falls back to stand-ins and the file is named _DRAFT.
 const path = require('path');
 const fs = require('fs');
 const { chromium } = require('playwright');
 
-const SLUG = 'shiro-christmas';
+const OPTION = process.argv[2] === 'b' ? '-b' : '';
+const SLUG = 'shiro-christmas' + OPTION;
 const REAL = ['DegularDisplay-Bold.otf', 'SofiaPro-SemiBold.otf'];
 
 (async () => {
@@ -19,7 +20,7 @@ const REAL = ['DegularDisplay-Bold.otf', 'SofiaPro-SemiBold.otf'];
   const page = await browser.newPage({ viewport: { width: 1200, height: 1450 }, deviceScaleFactor: 1 });
   const standins = [];
   page.on('requestfinished', r => { if (r.url().includes('/fonts-standin/')) standins.push(r.url()); });
-  await page.goto('file://' + path.join(__dirname, 'index.html'));
+  await page.goto('file://' + path.join(__dirname, `index${OPTION}.html`));
   await page.evaluate(async () => {
     await Promise.all(['700 40px "Degular Display"', '600 40px "Sofia Pro"'].map(f => document.fonts.load(f)));
     await document.fonts.ready;

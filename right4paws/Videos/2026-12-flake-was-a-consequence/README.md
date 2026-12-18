@@ -4,7 +4,7 @@
 **Channel:** Instagram Reels, 1080×1920, 30 fps, at his natural speed
 **Length:** two Reels, each under a minute: Part 1 "Why MFCD" 57.2 s, Part 2 "The flake" 48.9 s (decision, 14 Dec 2026; Part 2 was 54.7 s until build 2). The whole story, cut only between sentences, runs 108 s; the brief asked for "within 1 minute", and v1 squeezed it into 62 s but felt unnatural and incomplete.
 **Story:** Dhanu, founder, on how MFCD came about and how the flake came out of the problems they hit along the way.
-**Status:** client feedback of 16 Dec 2026 applied. Part 1 is build 3: build 2 took out the freezer plate and the door shot and cut the drying-room plate to 2.1 s (15 Dec); build 3 removes the paw from the name card. Part 2 is build 2: no paw on the name card, and it opens on "The first year, …" instead of the stumbled recap line. Both are in `export/`, reviewed in `project/REVIEW.md`, with their Instagram captions in `CAPTIONS.md`.
+**Status:** client feedback of 18 Dec 2026 applied: Dhanu's name card reads "Founder, Right4Paws" (Part 1 build 4, Part 2 build 3). Before that, the feedback of 16 Dec 2026: Part 1 is build 3: build 2 took out the freezer plate and the door shot and cut the drying-room plate to 2.1 s (15 Dec); build 3 removes the paw from the name card. Part 2 is build 2: no paw on the name card, and it opens on "The first year, …" instead of the stumbled recap line. Both are in `export/`, reviewed in `project/REVIEW.md`, with their Instagram captions in `CAPTIONS.md`.
 
 ## Files
 

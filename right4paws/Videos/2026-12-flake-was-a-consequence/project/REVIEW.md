@@ -1,10 +1,14 @@
-# Review: "The flake was a consequence" (Right4Paws): Part 1 build 3, Part 2 build 2
+# Review: "The flake was a consequence" (Right4Paws): Part 1 build 4, Part 2 build 3
 
 A two-part Reel series, 1080×1920, 30 fps. Script v3 and storyboard v1, approved 15 Dec 2026. The client gave feedback one video at a time on 15 Dec (Part 1 build 2; Part 2 had no notes), then on both on 16 Dec.
 
+## Feedback of 18 Dec 2026: Part 1 build 4, Part 2 build 3
+
+- **"Dhanu is founder, not co-founder."** Both name cards now read "Dhanu / Founder, Right4Paws". The card fits its text, so it is a little narrower. Nothing else changed. The title is recorded in `../../../brand/BRAND.md` and the repo's `CLAUDE.md`.
+
 ## Feedback of 16 Dec 2026: Part 1 build 3, Part 2 build 2
 
-- **"In both parts, Dhanu's name tag has a paw at the corner. Remove it: it's too far and looks weird."** The paw is gone from the name card in both parts (`compositions/name-card.html`). The card now fits its two lines, "Dhanu" and "Co-founder, Right4Paws", with no empty corner where the paw was. Nothing else in Part 1 changed.
+- **"In both parts, Dhanu's name tag has a paw at the corner. Remove it: it's too far and looks weird."** The paw is gone from the name card in both parts (`compositions/name-card.html`). The card now fits its two lines, "Dhanu" and "Co-founder, Right4Paws" (now "Founder", 18 Dec), with no empty corner where the paw was. Nothing else in Part 1 changed.
 - **"In Part 2, Dhanu starts with a mispronunciation of the words 'irregular flakes'. Don't start with that, or find a way to make it sound better."** Part 2 no longer opens on "As a consequence, we got irregular-sized flakes, irregular shaped." There "got…" hangs for 0.9 s and "sized" comes out as "side". Re-splicing those words would stitch a sentence, so it opens on his next sentence instead: "The first year, we actually went to the market with irregular shapes." That line still recaps the irregular flakes. Only its leading "But" is cut, as the old opening's "And then," was.
   - The in-point is set by hand at 73.28 s in the take, after "But" fades and before "the" (`IN_AT` in `../tools/dialogue/dialogue_edl.py`). A speech-recognition read-back starts "the first year…", with no trace of "But".
   - The opening T shot now holds both of his first sentences (0–6.6 s), under the title and then the name card; the W and M shots there went with the recap. Everything after moves 5.875 s earlier, and Part 2 runs **48.9 s** (was 54.7 s).
@@ -55,8 +59,8 @@ A two-part Reel series, 1080×1920, 30 fps. Script v3 and storyboard v1, approve
   - The music bed sits at −26.9 / −27.7 LUFS. Dhanu's voice sits a median 14 dB above it, never less than 7 dB.
   - The effects each peak one frame after their picture: the MFCD card and the 36 count locking (Part 1); the pencil, the cut mark on the MFCD bar, the bowl landing (Part 2).
 - **Rendered files** (`../export/`), each checked with ffprobe, an EBU R128 pass and frames decoded from every act:
-  - Part 1, build 3: 1080×1920, 30 fps, 57.2 s, H.264 High, 93 MB, AAC stereo. −16.7 LUFS, peak −1.5 dBFS, as build 2. (Builds 1 and 2 are in git history.)
-  - Part 2, build 2: 1080×1920, 30 fps, 48.9 s (1,466 frames), H.264 High, 67.5 MB, AAC stereo. −16.4 LUFS, peak −1.5 dBFS. Both speech models read its first 14 s back as "The first year we actually went to the market with irregular shapes. But then when we took customer feedback…": nothing before "The", no clipped word. (Build 1, 54.7 s, is in git history.)
+  - Part 1, build 4: 1080×1920, 30 fps, 57.2 s, H.264 High, 93 MB, AAC stereo. −16.7 LUFS, peak −1.5 dBFS, as build 2. (Earlier builds are in git history.)
+  - Part 2, build 3: 1080×1920, 30 fps, 48.9 s (1,466 frames), H.264 High, 67.5 MB, AAC stereo. −16.4 LUFS, peak −1.5 dBFS. Both speech models read its first 14 s back as "The first year we actually went to the market with irregular shapes. But then when we took customer feedback…": nothing before "The", no clipped word. (Earlier builds, including build 1 at 54.7 s, are in git history.)
 - **Not checked:** the sound was measured, not heard. Nobody has listened to the music bed, the splices or the effects, or checked lip sync by eye at full speed.
 
 ## Notes, ranked

@@ -1,6 +1,6 @@
 # What does MFCD stand for? Instagram Story, December 2026
 
-**Status:** final, 18 Dec 2026. **Set B (Pink, then Blue)** was picked and is rendered in the licensed fonts: `export/mfcd-story_b_1080x1920_01.png` and `_02.png`, with `export/mfcd-story_review-sheet.png` showing the Story UI zones. The `_DRAFT` files in `export/` are the v1 stand-in-font renders of both sets. They're out of date and can be deleted.
+**Status:** final, 18 Dec 2026. **Set B (Pink, then Blue)** was picked and is rendered in the licensed fonts: `export/mfcd-story_b_1080x1920_01.png` and `_02.png`, with `export/mfcd-story_review-sheet.png` showing the Story UI zones. The v1 stand-in-font drafts of both sets are in the git history (commit 564b5d3).
 **Channel:** Instagram Stories, 2 frames at 1080×1920.
 **Job:** a quick question and answer on MFCD that sends people to Dhanu's video on the process.
 **End:** the logo tagline "Raw Made Right" is on both frames, and the copy plays on it ("It's how we make raw, right."). This piece is about the food and how it's made, so it doesn't close on "More time for love."

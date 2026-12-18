@@ -27,11 +27,11 @@ audience: Indian dog parents on Instagram who want to know what's in the bowl an
 
 ## Frame 2 — Who's talking
 
-- scene: T, the same shot. The title gives way to the name card: Dhanu · Co-founder, Right4Paws, with the micro paw.
+- scene: T, the same shot. The title gives way to the name card: Dhanu · Founder, Right4Paws, with the micro paw.
 - duration: 2.7s
 - start: 0:02.8
 - voiceover: "with the convenience of dry extruded food."
-- reads: Dhanu · Co-founder, Right4Paws (2.8–5.5s)
+- reads: Dhanu · Founder, Right4Paws (2.8–5.5s)
 - sound: sync
 - still: boards/stills/frame-01-at-3.6s.png
 - src: compositions/name-card.html

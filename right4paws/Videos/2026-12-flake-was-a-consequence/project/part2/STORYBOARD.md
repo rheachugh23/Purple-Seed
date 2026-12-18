@@ -27,11 +27,11 @@ audience: Indian dog parents on Instagram who want to know what's in the bowl an
 
 ## Frame 2 — Who's talking
 
-- scene: T, the same shot. The name card: Dhanu · Co-founder, Right4Paws.
+- scene: T, the same shot. The name card: Dhanu · Founder, Right4Paws.
 - duration: 2.7s
 - start: 0:02.8
 - voiceover: "irregular shaped."
-- reads: Dhanu · Co-founder, Right4Paws (2.8–5.5s)
+- reads: Dhanu · Founder, Right4Paws (2.8–5.5s)
 - sound: sync
 - still: boards/stills/frame-01-at-3.8s.png
 - src: compositions/name-card.html

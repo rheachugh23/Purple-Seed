@@ -18,7 +18,7 @@ From the first idea to the first, irregular flakes: raw's goodness with dry conv
 
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
-| 0.0–5.5s | **T**: Dhanu at the marble table (the Reel cover). The title lands top-left with a small "Part 1" pill above it (0–2.7 s), then gives way to the name card (no paw, build 2). | Dhanu: "So, when Sameer and I started, we wanted to deliver the goodness of raw with the convenience of dry extruded food." | **The flake was a consequence.** · *Part 1* → **Dhanu** · *Co-founder, Right4Paws* |
+| 0.0–5.5s | **T**: Dhanu at the marble table (the Reel cover). The title lands top-left with a small "Part 1" pill above it (0–2.7 s), then gives way to the name card (no paw, build 2). | Dhanu: "So, when Sameer and I started, we wanted to deliver the goodness of raw with the convenience of dry extruded food." | **The flake was a consequence.** · *Part 1* → **Dhanu** · *Founder, Right4Paws* |
 | 5.5–10.0s | **C** | "But the problem was: raw food, even if it is made scientifically," | |
 | 10.0–15.1s | **M** (build 2; the freezer plate came out, feedback 15 Dec 2026) | "is very difficult to store, to transport, and to handle." | |
 | 15.1–16.9s | **C**: a card slides in beside him. | "So, we developed MFCD." | **MFCD** · *Multi Factor Controlled Dehydration* |
@@ -47,7 +47,7 @@ From irregular flakes to the shape customers trusted: they sell irregular shapes
 
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
-| 0.0–6.6s | **T**: Dhanu at the marble table (the Reel cover). The title lands top-left with a small "Part 2" pill above it (0–2.7 s), then gives way to the name card (no paw, build 2). | Dhanu: "The first year, we actually went to the market with irregular shapes. But then when we took customer feedback, the customers always felt" | **The flake was a consequence.** · *Part 2* → **Dhanu** · *Co-founder, Right4Paws* |
+| 0.0–6.6s | **T**: Dhanu at the marble table (the Reel cover). The title lands top-left with a small "Part 2" pill above it (0–2.7 s), then gives way to the name card (no paw, build 2). | Dhanu: "The first year, we actually went to the market with irregular shapes. But then when we took customer feedback, the customers always felt" | **The flake was a consequence.** · *Part 2* → **Dhanu** · *Founder, Right4Paws* |
 | 6.6–12.4s | **C** | "that the product was not sophisticated or advanced enough for them to believe that you can't come up with a shape." | |
 | 12.4–16.4s | **[Higgsfield 3]** Top-down on a wooden desk: a hand sketches clean, rounded outlines in pencil on grid paper, next to a crumpled sheet. | "So we went back to drawing board. We broke down that process further," | |
 | 16.4–21.2s | **T**: a thin bar fills across the frame, labelled MFCD; on "at a particular time" it stops and a cut mark drops in, then it runs on. | "by which we were able to, at a particular time, cut the meat, because cutting meat is damn difficult." | **MFCD** (bar) · **cut** (marker) |

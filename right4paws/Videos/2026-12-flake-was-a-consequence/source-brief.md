@@ -18,7 +18,7 @@ One clip. The file lives in `footage/` (git-ignored, 1.0 GB). To fetch it again,
 |---|---|---|---|---|
 | `dji_0297.mp4` (Drive name `dji_mimo_20260710_120808_0297_…_video.mp4`) | `1NF-P_v0iGg4WABWFlkTXtXkWCOevWapm` | 129.3 s | **The talk.** DJI Mimo, vertical 1728×3072 HEVC, 59.94 fps, stereo AAC 48 kHz. One locked-off wide shot in a bright white room: Dhanu (grey beard, glasses, light-blue polo) sits at the right edge of frame behind a round marble table, gesturing as he talks. The interviewer (long hair in a bun, beige shirt) sits in the left foreground, seen from behind and in profile. A glass cabinet and a framed picture are on the back wall. | Dhanu's talk, clean (noise floor about −44 dB between words) |
 
-**Speaker:** Dhanu. He opens with "when Sameer and I started"; Sameer is the other co-founder (right4paws.com, About).
+**Speaker:** Dhanu. He opens with "when Sameer and I started"; Sameer is his business partner (right4paws.com, About). Dhanu's title on screen is **Founder** (client, 18 Dec 2026), never "Co-founder".
 
 **Framing for the edit:** Dhanu sits at x ≈ 1030–1740 px of the 1728 px frame, so punch-ins are right-anchored crops of the 4K-class source:
 - **W** (wide two-shot): the full frame.

@@ -11,7 +11,7 @@ Page numbers below are the PDF's.
 - **Business:** Indian premium pet nutrition, dogs first and now cats. The product is "real fresh food, just gently dehydrated to lock in all the raw nutrients" using their proprietary **MFCD** (Multi Factor Controlled Dehydration) process. It's vet-formulated and complete & balanced per FEDIAF, with human-grade ingredients. They also make probiotic grooming and hygiene products.
 - **They position against kibble.** The site compares "Kibble vs Right4Paws", and Dhanu "walked away from kibble". **Never call or show their food as kibble.**
 - **Founders:**
-  - **Dhanu**: a 20-year career in finance, and three decades as a preservation breeder, "raising, training, and competing with them in championships". He started with raw food after seeing what kibble did to dogs.
+  - **Dhanu**: the founder. On screen his title is **Founder, Right4Paws**, never "Co-founder" (client, 18 Dec 2026). A 20-year career in finance, and three decades as a preservation breeder, "raising, training, and competing with them in championships". He started with raw food after seeing what kibble did to dogs.
   - **Sameer**: an old classmate; investment banking and business scaling.
 - **Story (p.3):** "At heart, we're pet parents. Like you… Food that does right by their overall health, happiness, and will keep them a part of our families for way, way longer than we've come to accept. That's why we called it Right 4 Paws."
 - **Name casing:** **Right4Paws** in running copy (site, book); the wordmark reads RIGHT / 4PAWS. "Right 4 Paws" appears once in the book's prose. Short form on the site: **R4P**.

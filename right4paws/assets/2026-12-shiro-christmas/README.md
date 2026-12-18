@@ -1,18 +1,24 @@
 # Shiro's Christmas: Instagram post, December 2026
 
-**Status:** design v4 plus option B, 18 Dec 2026, waiting for a pick. v4 is Shiro's own photo by the tree (`export/shiro-christmas_1080x1350_DRAFT.png`); option B puts the same Shiro and pack in a new Christmas living room (`export/shiro-christmas-b_1080x1350_DRAFT.png`). Both are rendered in stand-in fonts because the licensed fonts aren't in this checkout. Re-render once Degular Display Bold and Sofia Pro SemiBold are back in `source/assets/fonts/`.
+**Status:** design v4 plus option B v2, 18 Dec 2026, waiting for a pick. v4 is Shiro's own photo by the tree (`export/shiro-christmas_1080x1350_DRAFT.png`); option B puts the same Shiro and pack in a new Christmas living room (`export/shiro-christmas-b_1080x1350_DRAFT.png`). Both are rendered in stand-in fonts because the licensed fonts aren't in this checkout. Re-render once Degular Display Bold and Sofia Pro SemiBold are back in `source/assets/fonts/`.
 **Channel:** Instagram feed, one image at 1080×1350 (4:5).
 **Job:** a warm Christmas post: Shiro by the tree with the Right4Paws food for adult small dogs, in a natural home photo.
 **End line:** "Merry Christmas." (Purple Seed, 18 Dec 2026, in place of the campaign line "More time for love."). The logo tagline still carries "Raw Made Right".
 
+### Option B v2 (feedback, 18 Dec 2026: "shiro and the box are placed unnaturally. Add shadows and make it look natural")
+- **The room is mirrored,** so its light comes from the front right, as on Shiro in the photo. Before, the room was lit from the left and Shiro from the right, which is much of why Shiro looked stuck on. The tree and presents are now on the left. Shiro is never mirrored, so the markings stay true.
+- **Shiro is toned to the room.** In this room, anything upright faces away from the high light and is darker than the rug (the white present's front reads 0.26 linear luminance, the rug 0.41). Shiro was at 0.43, brighter than the rug. Shiro's brightest fur is now 0.33, warmed to the presents' colour, with the photo's hard light softened a little by a gentle tone curve. Shiro's pixels are only toned, never generated.
+- **Real cast shadows.** Shiro (as a solid, about 22 cm deep) and the box (30 × 9 cm) are projected onto the floor from a soft light at the front right, 45 degrees up, layer by layer by height, each layer softer the higher it is. The shadows fall to the left and back, like the presents' shadows, and are about as dark near the base (up to 80%).
+- **Contact:** a narrow dark line and a short occlusion where the paws, rump and box meet the rug, like those under the presents. The rug's pile covers their bottom edges a little.
+- **New layout:** Shiro sits just right of centre in front of the presents, with the pack at Shiro's right, a little further back, in the light.
+
 ### Option B (ask, 18 Dec 2026: "Can you also give me an option with a picture created using shiro and r4p product in a nicer encironemt?")
 A second option, next to v4. Same copy, logo tab and caption.
 - **Only the room is AI-made.** One Higgsfield plate (`higgsfield/plate-1-living-room.png`; prompt and log in `higgsfield/PROMPTS.md`): a warm Christmas living room in an Indian city apartment, with a tree, wrapped presents, a brass floor lamp, a window with sheer curtains, and an empty ivory rug in front. It was asked for with no dogs, no pet food, no packaging and no text.
-- **Shiro is the real Shiro,** cut out of photo 5 (`source/cutout_shiro.py`, rembg `isnet-general-use`, then a tightened, decontaminated edge). Nothing of Shiro is generated, redrawn or extended; Shiro is only scaled, warmed and dimmed to the room's light.
-- **The pack is the brand's packshot,** the same file as in v4, never AI-made.
-- **Placed in the room's perspective** (`source/composite_b.py`). The camera is about 50 cm up with the horizon at row 630, judged from the lamp and the presents. Shiro sits on the rug in front of the white present, 400 px tall (about 37 cm sitting). The pack, 30 cm and 289 px tall, stands at Shiro's side, a little further back, near the frame's centre line, so it faces the camera square-on as the flat packshot does.
-- **Grounded** with soft contact shadows under Shiro's paws and rump and under the box, a faint occlusion around them, and Shiro's shadow laid softly back, as the room's soft front light would cast it. One grain over the whole picture.
-- **White copy.** The rug under the copy is a mid warm beige, so Cherry Red would read at only 1.7:1. White reads at 3.2:1, with a soft shadow off the weave. The logo stays on its red tab.
+- **Shiro is the real Shiro,** cut out of photo 5 (`source/cutout_shiro.py`, rembg `isnet-general-use`, then a tightened, decontaminated edge). Nothing of Shiro is generated, redrawn or extended.
+- **The pack is the brand's packshot,** the same file as in v4, never AI-made. It faces the camera square-on, as the flat packshot does.
+- **Placed in the room's perspective** (`source/composite_b.py`): the camera is about 50 cm up with the horizon at row 630, judged from the lamp and the presents. Shiro is about 37 cm sitting and the box 30 cm.
+- **White copy.** The rug under the copy is a mid warm beige, so Cherry Red would read at only 1.6:1. White reads at 3.3:1, with a soft shadow off the weave. The logo stays on its red tab.
 
 ### v4 (feedback, 18 Dec 2026: "remove 'more time for love' and make it Merry Christmas")
 - The line under the headline is now **Merry Christmas.** Same type and place.

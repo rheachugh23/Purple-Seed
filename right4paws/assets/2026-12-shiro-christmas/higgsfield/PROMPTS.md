@@ -16,4 +16,4 @@ Photorealistic photo of a cosy, elegant living room in an Indian city apartment 
 
 | File | Model | Settings | Credits | Used? |
 |---|---|---|---|---|
-| `plate-1-living-room.png` | nano_banana_3 (auto, places) | 4:5, 2k (1817×2272), 1 take | 0.75 | Yes: option B's room. Shiro and the pack are composited in by `source/composite_b.py` |
+| `plate-1-living-room.png` | nano_banana_3 (auto, places) | 4:5, 2k (1817×2272), 1 take | 0.75 | Yes: option B's room, mirrored (from v2) so its light matches Shiro's photo. Shiro and the pack are composited in by `source/composite_b.py` |

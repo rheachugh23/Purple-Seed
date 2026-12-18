@@ -1,9 +1,12 @@
 # Shiro's Christmas: Instagram post, December 2026
 
-**Status:** design v3, 18 Dec 2026, waiting for a go. The photo is back in its original colours. Rendered in stand-in fonts (`export/shiro-christmas_1080x1350_DRAFT.png`) because the licensed fonts aren't in this checkout. Re-render once Degular Display Bold and Sofia Pro SemiBold are back in `source/assets/fonts/`.
+**Status:** design v4, 18 Dec 2026, waiting for a go. The line now reads "Merry Christmas."; the photo is in its original colours. Rendered in stand-in fonts (`export/shiro-christmas_1080x1350_DRAFT.png`) because the licensed fonts aren't in this checkout. Re-render once Degular Display Bold and Sofia Pro SemiBold are back in `source/assets/fonts/`.
 **Channel:** Instagram feed, one image at 1080×1350 (4:5).
 **Job:** a warm Christmas post: Shiro by the tree with the Right4Paws food for adult small dogs, in a natural home photo.
-**End line:** "More time for love." It's a post about the dog and the family at Christmas, not about how the food is made, so it closes on the campaign line rather than "Raw made right." (the logo tagline still carries that).
+**End line:** "Merry Christmas." (Purple Seed, 18 Dec 2026, in place of the campaign line "More time for love."). The logo tagline still carries "Raw Made Right".
+
+### v4 (feedback, 18 Dec 2026: "remove 'more time for love' and make it Merry Christmas")
+- The line under the headline is now **Merry Christmas.** Same type and place.
 
 ### v3 (feedback, 18 Dec 2026: "colour grading in og is better")
 - **No colour grade.** The photo keeps the colours it was shot in; `source/crop.py` only crops it to 4:5. Outside the pack, every pixel matches the original.
@@ -30,14 +33,14 @@ Eight phone photos of Shiro (a Shih Tzu) by the Christmas tree came with it.
 | Photo | Photo 5 of the 8: Shiro sitting on the right, looking at the camera, the lit tree behind, open marble floor on the left for the pack (`source/assets/images/shiro-tree-original.jpg`, as shot). `crop.py` crops it to 4:5 (x 70–1500, y 0–1788: the chair goes, the tree's star stays), in its own colours |
 | Pack | **Ultimate Diet, Toy & Small Adult, 2 kg** (adult dogs 10+ months, Toy & Small breeds, 5–15 kg), the current pack from right4paws.com. A Shih Tzu is a Toy & Small dog |
 | Headline | **All Shiro wanted for Christmas.** (Degular Display Bold, Cherry Red, on the floor, bottom-left) |
-| Line | **More time for love.** (Sofia Pro SemiBold, Cherry Red) |
+| Line | **Merry Christmas.** (Sofia Pro SemiBold, Cherry Red) |
 | Logo | The special logo (brand book p.11): the white full logo on a Cherry Red tab with rounded bottom corners, hanging from the top edge, top-right (p.17). The photo is too busy up there for a plain logo; the tab keeps it readable and echoes the tab on the pack. Logo 160 px wide (122 px tall, above the 100 px minimum) |
 
 Also exported: `export/shiro-christmas_1080x1350_photo-only.jpg`, the same picture with no type or logo, if the post should be the photo alone with the copy in the caption.
 
 ### Copy options (if the headline should change)
-- "Shiro's been good this year." / "More time for love."
-- "Merry Christmas from Shiro." / "More time for love."
+- "All Shiro wanted this year." / "Merry Christmas." (says "Christmas" once)
+- "Shiro's been good this year." / "Merry Christmas."
 
 ## Caption
 
@@ -48,7 +51,7 @@ Tag a dog who's been good this year 👇
 ```
 
 - Short, per the Right4Paws caption rule in `CLAUDE.md`: a hook that names the dog, one line that sends people on, three hashtags.
-- Nothing repeats the image ("All Shiro wanted for Christmas", "More time for love").
+- Nothing repeats the image ("All Shiro wanted for Christmas", "Merry Christmas").
 - If the post should sell: swap line 2 for "Ultimate Diet for small breeds, link in bio."
 
 ## How the pack got into the photo (nothing is AI-made)
@@ -64,7 +67,7 @@ Tag a dog who's been good this year 👇
 ## To check before posting
 
 1. **Shiro's owner** is happy for the photo to be used, and whether to tag them (or Shiro's account).
-2. **Shiro eats Right4Paws.** The post implies it. If Shiro isn't on it, the copy should change (e.g. "Merry Christmas from Shiro.").
+2. **Shiro eats Right4Paws.** The post implies it. If Shiro isn't on it, the headline should change (e.g. "Merry Christmas from Shiro.", with no line under it).
 3. **The pack is added in.** A real photo of Shiro with the pack would be the most honest version and drops straight into the same layout.
 4. **Fonts.** The draft uses open stand-ins (Hanken Grotesk, Figtree). Final needs Degular Display Bold and Sofia Pro SemiBold.
 

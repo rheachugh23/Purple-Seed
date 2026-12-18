@@ -16,15 +16,14 @@
   body { background: #222; display: flex; gap: 40px; padding: 40px; align-items: flex-start; }
 
   .frame { position: relative; width: 1080px; height: 1350px; overflow: hidden; flex: none; }
-  /* The composite is 1500x2000; at 0.72 it is 1080x1440. The 4:5 frame keeps the top (the tree's star)
-     and drops 90 px of floor at the bottom. */
-  .photo { position: absolute; left: 0; top: 0; width: 1080px; height: 1440px; }
+  /* grade.py crops the composite to 4:5 and grades it at exactly 1080x1350: shown 1:1. */
+  .photo { position: absolute; left: 0; top: 0; width: 1080px; height: 1350px; }
 
   /* Special logo (brand book p.11): the white full logo on a Cherry Red tab with rounded bottom corners,
-     hanging from the top edge in the top-right corner (p.17). Logo 176 px wide = 134 px tall (min. 100). */
-  .tab { position: absolute; top: 0; right: 72px; width: 224px; padding: 34px 24px 26px;
-         background: var(--red); border-radius: 0 0 22px 22px; }
-  .tab img { display: block; width: 176px; height: auto; }
+     hanging from the top edge in the top-right corner (p.17). Logo 160 px wide = 122 px tall (min. 100). */
+  .tab { position: absolute; top: 0; right: 72px; width: 204px; padding: 32px 22px 24px;
+         background: var(--red); border-radius: 0 0 20px 20px; }
+  .tab img { display: block; width: 160px; height: auto; }
 
   .copy { position: absolute; left: 72px; bottom: 56px; color: var(--red); }
   .copy h1 { font-family: "Degular Display", sans-serif; font-weight: 700; font-size: 64px;
@@ -37,7 +36,7 @@
 </head>
 <body>
   <div class="frame" id="post">
-    <img class="photo" src="assets/images/shiro-tree-with-pack.jpg" alt="">
+    <img class="photo" src="assets/images/post-photo-1080x1350.jpg" alt="">
     <div class="tab"><img src="assets/brand/r4p-logo-full-white.svg" alt="Right4Paws, Raw Made Right"></div>
     <div class="copy">
       <h1>All Shiro wanted<br>for Christmas.</h1>

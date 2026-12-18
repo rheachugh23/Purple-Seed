@@ -27,7 +27,7 @@ SHADOW_DIR = np.array([-0.70, -0.26])
 
 # --- The pack -----------------------------------------------------------------------------------
 BOX_H_CM, BOX_D_CM = 30.0, 9.0       # 2 kg Ultimate Diet box, about 30 cm tall
-BASE_Y, LEFT_X = 1450, 340            # front bottom edge on the floor; left of Shiro's shadow
+BASE_Y, LEFT_X = 1400, 390            # front bottom edge; under the tree's lower branches, left of Shiro's shadow
 PACK_SOLID = (217, 96, 907, 1112)     # the box front inside the 1200 px packshot (alpha 255)
 # Warm, dimmer room light on the pack's cream (243,233,230): it lands just above Shiro's lit
 # white chest (177,152,135), with the photo's slightly muted colour.
@@ -142,7 +142,8 @@ def main():
     top_pts = [(L, T), (R, T), (to_back(R), y_back_top), (to_back(L), y_back_top)]
     tm = polygon_mask((W, H), top_pts)
     tm[T:, :] = 0
-    top_col = lin(np.array([243, 233, 230]) / 255) * GAIN_LIN * 1.0
+    # The tree's lights are just above and behind: the top catches their warm glow.
+    top_col = lin(np.array([243, 233, 230]) / 255) * GAIN_LIN * np.array([1.25, 1.08, 0.82])
     out = out * (1 - tm[..., None]) + top_col * tm[..., None]
 
     Image.fromarray(np.uint8(np.clip(srgb(out), 0, 1) * 255 + 0.5)).save(OUT, quality=95, subsampling=0)

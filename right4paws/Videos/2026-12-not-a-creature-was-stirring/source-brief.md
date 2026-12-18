@@ -7,7 +7,7 @@
 
 ## Footage
 
-None yet. The dog shots must be real footage (see `SCRIPT.md` → "Dog shots to film"); Higgsfield makes only Santa and the rooms. Log each clip here with its Drive ID when it arrives.
+None yet. Everything in the picture is filmed: the room, Santa in a real suit (chest-down) and the dogs. The shot list is `SHOOT.md`. Log each clip here with its Drive ID when it arrives.
 
 | File | Drive ID | Length | What's in it |
 |---|---|---|---|

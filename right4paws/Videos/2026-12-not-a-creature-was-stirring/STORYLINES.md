@@ -10,7 +10,7 @@
 
 ## The rule that shapes every option
 
-The dogs are **real footage**. Higgsfield makes only Santa (boots, sleeve, gloved hand; never his face) and the rooms. The film is cut shot/reverse-shot: Santa's shots from the dog's eye level, then each real dog looking up into the lens, so the dog is looking at Santa. The brand book wants dogs looking at the camera anyway (p.43).
+The dogs are **real footage**, never AI. Santa is only ever seen in pieces (boots, sleeve, gloved hand, coat; never his face). For A, he's filmed for real in a suit (decision, 18 Dec 2026). The film is cut shot/reverse-shot: Santa's shots from the dog's eye level, then each real dog looking up into the lens, so the dog is looking at Santa. The brand book wants dogs looking at the camera anyway (p.43).
 
 ## A. "Not a creature was stirring": 30 s, recommended
 
@@ -22,7 +22,7 @@ The dogs are **real footage**. Higgsfield makes only Santa (boots, sleeve, glove
 - **Beats:** Santa tiptoes in → sets down a gift → a collar tag jingles → a dog's head lifts → Santa's sheepish wave → dogs in other homes, all awake → "no matter how quietly he comes, they're always there to greet him" → a dog greets its person at the door: "Santa gets this once a year. You get it every day." → asleep by the tree: "Here's to many more Christmases together." → **More time for love.**
 - **Look:** warm night interiors; white Degular Display titles; a Green end card.
 - **Sound:** music-box tiptoe theme into soft piano; four SFX.
-- **Higgsfield:** 3 Santa plates (boots, gift and freeze, wave), about 6 s used, each starting from a still of the real room. The room and six dog shots are real. Or film Santa in a real suit, and use no AI at all (see `SCRIPT.md` → Treatment).
+- **Real footage throughout:** Santa is filmed in a real suit, chest-down (decision, 18 Dec 2026), along with the room and six dog shots. Higgsfield makes only the music. The shoot is in `SHOOT.md`.
 
 ## B. "Santa's round": 30 s, the cheapest
 

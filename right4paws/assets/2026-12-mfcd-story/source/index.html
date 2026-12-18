@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Right4Paws: What does MFCD stand for? (Instagram Story)</title>
+<style>
+  /* Licensed fonts: assets/fonts/ is git-ignored (the repo is public). Copy them from ../../../brand/fonts/.
+     If a file is missing, the browser falls back to the stand-in (assets/fonts-standin/), and render.js
+     marks every export DRAFT. */
+  @font-face { font-family: "Degular Display"; font-weight: 700;
+    src: url("assets/fonts/DegularDisplay-Bold.otf") format("opentype"), url("assets/fonts-standin/HankenGrotesk-800.ttf") format("truetype"); }
+  @font-face { font-family: "Sofia Pro"; font-weight: 400;
+    src: url("assets/fonts/SofiaPro-Regular.otf") format("opentype"), url("assets/fonts-standin/Figtree-400.ttf") format("truetype"); }
+  @font-face { font-family: "Sofia Pro"; font-weight: 600;
+    src: url("assets/fonts/SofiaPro-SemiBold.otf") format("opentype"), url("assets/fonts-standin/Figtree-600.ttf") format("truetype"); }
+  @font-face { font-family: "Sofia Pro"; font-weight: 700;
+    src: url("assets/fonts/SofiaPro-Bold.otf") format("opentype"), url("assets/fonts-standin/Figtree-700.ttf") format("truetype"); }
+
+  :root {
+    --red: #CF1E29; --white: #FFFFFF;
+    --pink: #F8B7C9; --yellow: #FFCD67; --blue: #90D7EC; --green: #AFD46C;
+    --m: 80px;      /* side margin */
+    --top: 250px;   /* Story header (progress bar, name, close): keep text and logo below this */
+    --foot: 340px;  /* reply bar and link-sticker zone: keep text above this */
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #333; display: flex; gap: 40px; padding: 40px; align-items: flex-start; }
+
+  .frame { position: relative; width: 1080px; height: 1920px; overflow: hidden; color: var(--red); flex: none; }
+  .yellow { background: var(--yellow); } .green { background: var(--green); }
+  .pink { background: var(--pink); }     .blue { background: var(--blue); }
+
+  /* Toe pattern: single toes of the paw, white at 50%, cropping in from the edges (brand book pp.39–42). */
+  .toe { position: absolute; opacity: .5; pointer-events: none; }
+
+  /* Full logo top-right, below the Story header, well outside its clear space (cap height of the R). */
+  .logo { position: absolute; top: 236px; right: 72px; width: 210px; }
+
+  .col { position: absolute; left: var(--m); top: 300px; display: flex; flex-direction: column; align-items: flex-start; }
+  .hl { font-family: "Degular Display", sans-serif; font-weight: 700; line-height: .94; letter-spacing: -.5px; }
+
+  /* ── 1 · The question ─────────────────────────────────────────── */
+  /* The question starts under the logo, so the logo keeps a row of its own. */
+  #f1 .col { top: 418px; }
+  #f1 .hl span { display: block; }
+  #f1 .k1, #f1 .k3 { font-size: 116px; }
+  #f1 .k2 { font-size: 324px; line-height: .8; letter-spacing: -6px; margin: 30px 0 26px -10px; }
+  /* Tap cue: a reason to keep going, as on every Right4Paws slide before the payoff. */
+  .cue { margin-top: 40px; background: var(--white); color: var(--red);
+         font-family: "Sofia Pro", sans-serif; font-weight: 600; font-size: 40px; line-height: 1;
+         padding: 26px 38px 24px; border-radius: 999px; display: flex; gap: 16px; align-items: center; }
+  .cue svg { width: 34px; height: 34px; flex: none; }
+  /* Dhanu, from the MFCD talk (the flake reel's footage), sitting on the bottom edge. His head sits
+     right of centre, looking back towards the question; the elbows crop off the sides. */
+  #f1 .dhanu { position: absolute; bottom: 0; left: 36px; width: 1156px; }
+
+  /* ── 2 · The answer ───────────────────────────────────────────── */
+  /* One word a line, so M F C D runs down the left edge. */
+  #f2 .hl { font-size: 136px; }
+  #f2 .hl span { display: block; }
+  #f2 .bowl { position: absolute; left: 260px; top: 870px; width: 560px; }
+  #f2 .copy { position: absolute; left: var(--m); top: 1462px; width: 900px; }
+  #f2 .sub { font-family: "Sofia Pro", sans-serif; font-weight: 700; font-size: 50px; line-height: 1.1; }
+  #f2 .line { font-family: "Sofia Pro", sans-serif; font-weight: 400; font-size: 40px; line-height: 1.3; margin-top: 16px; }
+  #f2 .line b { font-weight: 700; }
+
+  /* Review guides (?guides=1): the Story UI zones and where the link sticker goes. Never in a delivered file. */
+  .guide { display: none; position: absolute; left: 0; right: 0; background: rgba(0,0,0,.28); color: #fff;
+           font: 600 28px/1 sans-serif; padding: 18px 24px; }
+  .guides .guide { display: block; }
+  .guide.top { top: 0; height: var(--top); }
+  .guide.foot { bottom: 0; height: 180px; display: none; }
+  .guides .guide.foot { display: flex; align-items: flex-end; }
+  .guide.sticker { display: none; left: 300px; right: 300px; top: 1648px; height: 96px; border-radius: 22px;
+                   background: rgba(255,255,255,.55); color: #333; border: 3px dashed #333; text-align: center; line-height: 56px; }
+  .guides #f2 .guide.sticker { display: block; }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h16M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<!-- 1 · The question: Dhanu on a pastel field -->
+<section class="frame" id="f1" data-a="yellow" data-b="pink">
+  <img class="toe" src="assets/brand/toe-2.svg" style="width:520px; left:-300px; top:-120px; transform:rotate(28deg)" alt="">
+  <img class="toe" src="assets/brand/toe-4.svg" style="width:600px; right:-330px; top:720px; transform:rotate(-22deg)" alt="">
+  <img class="logo" src="assets/brand/r4p-logo-full-red.svg" alt="Right4Paws, Raw Made Right">
+  <div class="col">
+    <h1 class="hl"><span class="k1">What does</span><span class="k2">MFCD</span><span class="k3">stand for?</span></h1>
+    <div class="cue">Tap to find out <svg><use href="#arrow"/></svg></div>
+  </div>
+  <img class="dhanu" src="assets/images/dhanu-display.png" alt="Dhanu Roy, co-founder of Right4Paws, explaining with both hands">
+  <div class="guide top">Story header</div>
+  <div class="guide foot">Reply bar</div>
+</section>
+
+<!-- 2 · The answer: the full name, the food in its bowl, and where to see more -->
+<section class="frame" id="f2" data-a="green" data-b="blue">
+  <img class="toe" src="assets/brand/toe-3.svg" style="width:540px; left:-300px; top:800px; transform:rotate(24deg)" alt="">
+  <img class="toe" src="assets/brand/toe-1.svg" style="width:600px; right:-320px; top:1630px; transform:rotate(-18deg)" alt="">
+  <img class="logo" src="assets/brand/r4p-logo-full-red.svg" alt="Right4Paws, Raw Made Right">
+  <div class="col">
+    <h2 class="hl"><span>Multi-</span><span>Factor</span><span>Controlled</span><span>Dehydration.</span></h2>
+  </div>
+  <img class="bowl" src="assets/images/food-bowl-display.png" alt="Right4Paws food in a red bowl">
+  <div class="copy">
+    <p class="sub">It’s how we make raw, right.</p>
+    <p class="line">Watch our founder <b>Dhanu Roy</b> explain the process in our latest video.</p>
+  </div>
+  <div class="guide top">Story header</div>
+  <div class="guide sticker">Link sticker to the video</div>
+  <div class="guide foot">Reply bar</div>
+</section>
+
+<script>
+  // ?set=a (Yellow, Green) or ?set=b (Pink, Blue); ?guides=1 shows the Story UI zones.
+  const q = new URLSearchParams(location.search);
+  const set = (q.get('set') || 'a').toLowerCase();
+  document.querySelectorAll('.frame').forEach(f => f.classList.add(f.dataset[set]));
+  if (q.get('guides')) document.body.classList.add('guides');
+</script>
+</body>
+</html>

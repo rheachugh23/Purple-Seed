@@ -81,7 +81,7 @@ A two-part Reel series, 1080×1920, 30 fps. Script v3 and storyboard v1, approve
   - The music bed sits at −26.9 / −27.7 LUFS. Dhanu's voice sits a median 14 dB above it, never less than 7 dB.
   - The effects each peak one frame after their picture: the MFCD card and the 36 count locking (Part 1); the pencil, the cut mark on the MFCD bar, the bowl landing (Part 2).
 - **Rendered files** (`../export/`), each checked with ffprobe, an EBU R128 pass and frames decoded from every act:
-  - Part 1, build 4: 1080×1920, 30 fps, 57.2 s, H.264 High, 93 MB, AAC stereo. −16.7 LUFS, peak −1.5 dBFS, as build 2. (Earlier builds are in git history.)
+  - Part 1, build 5: 1080×1920, 30 fps, 50.9 s (1,528 frames), H.264 High, 83 MB, AAC stereo. −16.6 LUFS, peak −1.6 dBFS. The dialogue sits at 0.0 ms offset in the render (cross-correlated at five points). `tools/sync_check.py` finds every footage frame on its sound's moment of the take, apart from one mid-dissolve frame at 23.5 s. (Earlier builds are in git history.)
   - Part 2, build 3: 1080×1920, 30 fps, 48.9 s (1,466 frames), H.264 High, 67.5 MB, AAC stereo. −16.4 LUFS, peak −1.5 dBFS. Both speech models read its first 14 s back as "The first year we actually went to the market with irregular shapes. But then when we took customer feedback…": nothing before "The", no clipped word. (Earlier builds, including build 1 at 54.7 s, are in git history.)
 - **Not checked:** the sound was measured, not heard. Nobody has listened to the music bed, the splices or the effects, or checked lip sync by eye at full speed.
 

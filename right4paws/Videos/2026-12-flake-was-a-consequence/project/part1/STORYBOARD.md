@@ -1,3 +1,6 @@
+<!-- The approved storyboard (v1, 15 Dec 2026). Later builds changed Part 1: no freezer or door plate (build 2), no paw
+     and "Founder" on the name card (builds 3-4), and it ends on "…during the drying process itself." at 50.9 s (build 5).
+     SCRIPT.md has the current cut. -->
 ---
 format: 1080x1920
 duration: 57.2s

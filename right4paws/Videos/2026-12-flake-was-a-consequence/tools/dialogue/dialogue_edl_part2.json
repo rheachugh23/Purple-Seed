@@ -8,7 +8,8 @@
   "film_out": 13.94,
   "words": "the first year, we actually went to the market with irregular shapes. But then when we took customer feedback, the customers Always felt that the product was not sophisticated or advanced enough for them to believe that you can't come up with a shape. So we went back to drawing board.",
   "hard_in": false,
-  "hard_out": true
+  "hard_out": true,
+  "gap_picture": "run-on"
  },
  {
   "id": "P02a",

@@ -62,8 +62,11 @@ PARTS = {
     #   cut: "Absolutely no dehydration that could really be shelf-stable." (says "no drying at all" again; keeps
     #   Part 1 under a minute)
     # So that got us thinking. So we went back, and every step of our process was redesigned. We even had to intervene
-    # during the drying process itself. And then, as a consequence, we got irregular sized flakes, irregular shaped.
-    (142, 180, 'end'),
+    # during the drying process itself.
+    (142, 168, 'end'),
+    #   cut (build 5, client, 19 Dec 2026): "And then, as a consequence, we got irregular sized flakes, irregular shaped."
+    #   He stumbles on it ("got…" stretches to 0.9 s, "sized" comes out as "side"), as at Part 2's old opening, so
+    #   Part 1 now ends on the sentence before it, and the title "The flake was a consequence." comes back over it.
   ],
   2: [  # "The flake" -- from irregular flakes to the shape customers trusted
     # Build 2 (client, 16 Dec 2026): Part 2 no longer opens on the recap "As a consequence, we got irregular sized
@@ -107,8 +110,18 @@ for n, (i, j, gap) in enumerate(PIECES):
         t += sb - sa
     t += GAP[gap]
 
+# What the picture shows in the silence after a piece (tools/shots.py): the take running on past the out-point, or
+# the take's lead-in to the next piece. Run-on keeps his motion, so it wins unless he is already speaking there
+# (he would be mouthing a cut line); then the lead-in, if that is quieter.
+def speech(a, b): r = R[fr(a):fr(b)]; return float((r > THR).mean()) if len(r) else 0.0
+for e, n in zip(out, out[1:]):
+    g = n['film_in'] - e['film_out']
+    if g > 0.01:
+        on, pre = speech(e['src_out'], e['src_out'] + g), speech(n['src_in'] - g, n['src_in'])
+        e['gap_picture'] = 'run-on' if on == 0 or on <= pre else 'lead-in'
+
 for s in out:
-    print(f"{s['id']:>5} src {s['src_in']:7.2f}-{s['src_out']:7.2f}  film {s['film_in']:6.2f}-{s['film_out']:6.2f}  {s['words'][:70]}")
+    print(f"{s['id']:>5} src {s['src_in']:7.2f}-{s['src_out']:7.2f}  film {s['film_in']:6.2f}-{s['film_out']:6.2f}  {s['words'][:62]}" + (f"  [gap: {s['gap_picture']}]" if 'gap_picture' in s else ''))
 json.dump(out, open(os.path.join(HERE, f'dialogue_edl_part{PART}.json'), 'w'), indent=1)
 kept = sum(len(W[i:j + 1]) for i, j, _ in PIECES)
 print(f'part {PART}: speech ends at film {out[-1]["film_out"]:.2f} s; {kept} of {len(W)} words kept; room floor {FLOOR:.1f} dB')

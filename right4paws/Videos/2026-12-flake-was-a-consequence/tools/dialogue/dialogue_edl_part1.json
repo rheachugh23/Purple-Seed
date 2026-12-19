@@ -52,7 +52,8 @@
   "film_out": 23.47,
   "words": "\u2026",
   "hard_in": false,
-  "hard_out": true
+  "hard_out": true,
+  "gap_picture": "lead-in"
  },
  {
   "id": "P02",
@@ -63,7 +64,8 @@
   "film_out": 26.145,
   "words": "So when we turned industrial,",
   "hard_in": true,
-  "hard_out": true
+  "hard_out": true,
+  "gap_picture": "run-on"
  },
  {
   "id": "P03a",
@@ -85,7 +87,8 @@
   "film_out": 37.175,
   "words": "\u2026",
   "hard_in": false,
-  "hard_out": true
+  "hard_out": true,
+  "gap_picture": "run-on"
  },
  {
   "id": "P04a",
@@ -94,7 +97,7 @@
   "src_out": 59.755,
   "film_in": 37.575,
   "film_out": 43.03,
-  "words": "So that got us thinking. So we went back and every step of our process was redesigned. We even had to intervene during the drying process itself. And then as a consequence, we got irregular side flakes, irregular shaped.",
+  "words": "So that got us thinking. So we went back and every step of our process was redesigned. We even had to intervene during the drying process itself.",
   "hard_in": true,
   "hard_out": false
  },
@@ -113,31 +116,9 @@
   "id": "P04c",
   "piece": 4,
   "src_in": 63.13,
-  "src_out": 65.35,
+  "src_out": 65.27,
   "film_in": 45.49,
-  "film_out": 47.71,
-  "words": "\u2026",
-  "hard_in": false,
-  "hard_out": false
- },
- {
-  "id": "P04d",
-  "piece": 4,
-  "src_in": 65.78,
-  "src_out": 68.79,
-  "film_in": 47.71,
-  "film_out": 50.72,
-  "words": "\u2026",
-  "hard_in": false,
-  "hard_out": false
- },
- {
-  "id": "P04e",
-  "piece": 4,
-  "src_in": 69.21,
-  "src_out": 72.365,
-  "film_in": 50.72,
-  "film_out": 53.875,
+  "film_out": 47.63,
   "words": "\u2026",
   "hard_in": false,
   "hard_out": true

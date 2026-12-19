@@ -2,7 +2,7 @@
 
 **Status:** v3, approved 15 Dec 2026 ("Scripts work."). Storyboard v1 poses it: `project/part1/STORYBOARD.md`, `project/part2/STORYBOARD.md`.
 **Why v3:** v2 told the whole story in one 108 s film, keeping his sentences whole (v1, at 62 s, spliced inside sentences and felt unnatural and incomplete). We're splitting it into two Reels, each under a minute (decision, 14 Dec 2026).
-**The split:** the story breaks at its own title line. Part 1 ends on it as a cliffhanger: "…as a consequence, we got irregular-sized flakes." Part 2 opens on the same line as its hook and recap.
+**The split:** the story breaks at its own title line, "…as a consequence, we got irregular-sized flakes, irregular shaped." He stumbles on it, so neither part keeps it any more (client, 16 and 19 Dec 2026): Part 1 ends on the sentence before it, with the title coming back as the cliffhanger, and Part 2 opens on the sentence after it.
 **Territory:** founder's story, the science of MFCD (product origin). Right4Paws has no territories on file yet.
 **End line:** Part 2 closes on **Raw made right.**, the logo's own tagline, which answers his last words, "the goodness of raw". Part 1 closes on the hook for Part 2. (*More Time For Love* is about longevity and doesn't fit a story about how the food is made; feedback, 14 Dec 2026.)
 **Format:** two Instagram Reels, 1080×1920, 30 fps. Dhanu's sync sound is the voice (no recorded VO), with burned-in subtitles, a soft music bed and a few SFX.
@@ -12,9 +12,13 @@
 - **C:** close on Dhanu, ~2.7× crop.
 - **T:** the medium crop with Dhanu lower and to the right, so the clean wall top-left holds a card (added at the storyboard: the title beats, the 36-hour count and the MFCD bar).
 
-## Part 1: "Why MFCD", 57.2 s
+## Part 1: "Why MFCD", 50.9 s (build 5)
 
-From the first idea to the first, irregular flakes: raw's goodness with dry convenience; raw is hard to keep, so MFCD; the beta gives a powder; at scale nothing dries; they redesign and intervene; the consequence is irregular flakes.
+From the first idea to the redesign: raw's goodness with dry convenience; raw is hard to keep, so MFCD; the beta gives a powder; at scale nothing dries; they redesign and intervene in the drying; the title promises the consequence, and Part 2 shows it.
+
+**Build 5 (client, 19 Dec 2026):** two fixes.
+- **Lip sync.** In two places his lips didn't match his words. From 26.4 to 30.8 s ("we had, I think, close to about 300 kilos…") and from 37.6 to 43.0 s ("So that got us thinking…") the picture ran on past a cut, showing him say the line that was cut ("we actually put all of these products", "Absolutely no dehydration…"). It was a rounding bug in the picture tool (`tools/shots.py`): a shot that starts a fraction of a frame before its sentence ran on from the sentence before. Two shorter slips had the same cause: 0.45 s before the drying-room plate, and 3 s of the old ending, 0.44 s late. The picture now follows the sound frame for frame in both parts. A frame-matching check (each frame of the picture against the take) finds no frame out of sync. In a pause between two kept sentences, the picture now shows a silent stretch of the take, never the start of a cut line.
+- **The ending.** Part 1 no longer ends on the stumbled "And then, as a consequence, we got irregular-sized flakes, irregular shaped." It ends on "…during the drying process itself.", and the title comes back on that line. The film is 6.3 s shorter.
 
 | Timing | What happens on the screen | VO | On screen text |
 |---|---|---|---|
@@ -30,14 +34,15 @@ From the first idea to the first, irregular flakes: raw's goodness with dry conv
 | 35.5–37.6s | **C** | "Absolutely no drying at all." | |
 | 37.6–43.1s | **W**: the two-shot. | "So that got us thinking. So we went back, and every step of our process was redesigned." | |
 | 43.0–45.5s | **C** (build 2; the door shot came out: the cabinet opened onto empty racks) | "We even had to intervene" | |
-| 45.5–54.2s | **T**: the title beat. As he says "as a consequence", the title comes back, top-left. | "during the drying process itself. And then, as a consequence, we got irregular-sized flakes, irregular shaped." | **The flake was a consequence.** |
-| 54.2–57.2s | **End card** on a Yellow `#FFCD67` field, white toes (50%) cropping in from the corners. The line lands in Cherry Red, then the full logo top-right in its clear space, then the handle. The music hangs on an open chord. | | **Part 2: how the flake got its shape.** · logo · @right4pawsofficial |
+| 45.5–47.9s | **T**: the title beat. On the cut, the title comes back, top-left (build 5: his last line is "during the drying process itself."). | "during the drying process itself." | **The flake was a consequence.** |
+| 47.9–50.9s | **End card** on a Yellow `#FFCD67` field, white toes (50%) cropping in from the corners. The line lands in Cherry Red, then the full logo top-right in its clear space, then the handle. The music hangs on an open chord. | | **Part 2: how the flake got its shape.** · logo · @right4pawsofficial |
 
 **Cut from Part 1** (each a whole sentence or a false start):
 - "Even this was good for us at that stage, right?" It says "we were very happy" again.
 - "we actually put all of these products." A false start: he restarts with "We had…".
 - "Absolutely no dehydration that could really be shelf-stable." It restates "Absolutely no drying at all", and dropping it keeps Part 1 under a minute. With it back, Part 1 runs about 63 s.
-- Pauses: 9 of his pauses were over 0.55 s, and each is now 0.4 s (3.7 s saved). Every other pause is his own.
+- "And then, as a consequence, we got irregular-sized flakes, irregular shaped." He stumbles on it (build 5, client, 19 Dec 2026).
+- Pauses: his pauses over 0.55 s are now 0.4 s each. Every other pause is his own.
 
 ## Part 2: "The flake", 48.9 s (build 2)
 
@@ -60,7 +65,7 @@ From irregular flakes to the shape customers trusted: they sell irregular shapes
 
 **Cut from Part 2:**
 - "And then we made some interventions again. And then we actually did the MFCD itself." Filler: the next sentence says what they did.
-- Build 2: the recap "As a consequence, we got irregular-sized flakes, irregular shaped." (he stumbles on it; it's still Part 1's last line), and "But" at the start of the next sentence, so Part 2 starts clean on "The first year". The sentence is otherwise whole.
+- Build 2: the recap "As a consequence, we got irregular-sized flakes, irregular shaped." (he stumbles on it; Part 1 cut it too in build 5), and "But" at the start of the next sentence, so Part 2 starts clean on "The first year". The sentence is otherwise whole.
 - Pauses: 2 over 0.55 s, each now 0.4 s (0.8 s saved).
 
 ## Both parts
@@ -92,19 +97,18 @@ From irregular flakes to the shape customers trusted: they sell irregular shapes
 
 `tools/dialogue/dialogue_edl_part1.json` and `_part2.json`, made by `tools/dialogue/dialogue_edl.py <part>`. Times are in seconds. Both were read back by Whisper after the cut: every kept word present, nothing clipped.
 
-**Part 1** (156 of 355 words):
+**Part 1** (build 5, 144 of 355 words):
 
 | # | Source in–out | Film in–out | Words |
 |---|---|---|---|
 | 1 | 0.25–25.33 | 0.00–23.47 | So, when Sameer and I started… And we were very happy. |
 | 2 | 29.62–31.89 | 23.87–26.14 | So when we turned industrial, |
 | 3 | 35.08–46.11 | 26.45–37.17 | We had, I think, close to about 300 kilos… Absolutely no drying at all. |
-| 4 | 54.30–72.36 | 37.58–53.88 | So that got us thinking… irregular-sized flakes, irregular shaped. |
+| 4 | 54.30–65.27 | 37.58–47.63 | So that got us thinking… during the drying process itself. |
 
-**Part 2** (169 words; its first line repeats Part 1's last):
+**Part 2** (build 2, 158 words):
 
 | # | Source in–out | Film in–out | Words |
 |---|---|---|---|
-| 1 | 66.82–72.36 | 0.00–5.12 | As a consequence, we got irregular-sized flakes, irregular shaped. |
-| 2 | 72.93–87.22 | 5.53–19.82 | But the first year… So we went back to drawing board. |
-| 3 | 94.85–127.23 | 20.21–52.23 | We broke down that process further… the goodness of raw. |
+| 1 | 73.28–87.22 | 0.00–13.94 | The first year… So we went back to drawing board. |
+| 2 | 94.85–127.23 | 14.34–46.35 | We broke down that process further… the goodness of raw. |

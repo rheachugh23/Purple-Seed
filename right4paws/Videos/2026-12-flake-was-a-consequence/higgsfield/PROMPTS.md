@@ -53,7 +53,7 @@ The shot needs 3.97 s, and 4 s is the model's minimum, so 5 s leaves room to ski
 > Soft, curious instrumental for a short documentary about how a food was invented through trial and error. Felt piano and light pizzicato plucks, a soft brushed shaker, about 95 bpm, warm and inquisitive, unhurried. It stays sparse, quiet and low in the mid-range from the start to 54 seconds so a man's speaking voice sits clearly on top. At 54 seconds a gentle lift that hangs on an open, unresolved suspended chord, held until 59 seconds. At 59 seconds the melody returns warmly and resolves on a soft final chord at 62 seconds that rings out to 66 seconds. No vocals, no drum kit, no build-ups or drops.
 
 One track serves the whole series, so both parts sound like one story:
-- **Part 1** plays it from 0 s. Its end card (54.2–57.2 s) lands on the hanging chord, and the film ends there, unresolved.
+- **Part 1** plays it from 6.245 s in (build 5). Its end card (47.9–50.9 s) lands on the hanging chord, and the film ends there, unresolved.
 - **Part 2** (build 2) starts 9.075 s into the track. Its logo (46.5 s) lands on the resolving chord.
 - Its timings get measured (`hyperframes audio`, `beats`) at the build and the offsets set from what the track actually does.
 
@@ -70,4 +70,4 @@ One track serves the whole series, so both parts sound like one story:
 
 Measured, not heard: −17.8 LUFS, LRA 3.3, 95 BPM (`hyperframes beats`). It didn't follow the prompt's ending: there's no held chord at 54 s and no resolution at 62 s. It plays steady two-bar phrases (an accent every ~5 s, the strongest at 49.3 s), lands its final chord at **55.6 s**, and decays to silence by 63 s. So:
 - **Part 2** starts the track at 9.075 s (build 2; it was 3.2 s before the recap line was cut), so the final chord lands on the logo (film 46.5 s), and the film ends in its decay.
-- **Part 1** starts the track at film 5.49 s (the first cut), so its end card (track 48.7–51.7 s) gets the 49.3 s accent as the logo lands, and the film ends mid-phrase, fading out, before the final chord: it stays open for Part 2.
+- **Part 1** brings the track in at film 5.49 s (the first cut), 6.245 s into it (build 5; 0 s before its ending was cut), so its end card (track 48.7–51.7 s) still gets the 49.3 s accent as the logo lands, and the film ends mid-phrase, fading out, before the final chord: it stays open for Part 2.

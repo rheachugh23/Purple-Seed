@@ -1,6 +1,28 @@
-# Review: "The flake was a consequence" (Right4Paws): Part 1 build 4, Part 2 build 3
+# Review: "The flake was a consequence" (Right4Paws): Part 1 build 5, Part 2 build 3
 
 A two-part Reel series, 1080×1920, 30 fps. Script v3 and storyboard v1, approved 15 Dec 2026. The client gave feedback one video at a time on 15 Dec (Part 1 build 2; Part 2 had no notes), then on both on 16 Dec.
+
+## Feedback of 19 Dec 2026: Part 1 build 5 (Part 2 unchanged)
+
+- **"There are 2 places where the lip sync is not there."** Found and fixed: a bug in how the picture track maps film time to the take (`../tools/shots.py`).
+  - **The two places:**
+    - 26.4–30.8 s: the sound is "we had, I think, close to about 300 kilos…", but the picture showed the cut false start, "we actually put all of these products".
+    - 37.6–43.0 s, the wide two-shot: the sound is "So that got us thinking…", but the picture showed the cut "Absolutely no dehydration that could really be shelf-stable".
+  - **The cause:** each shot's first frame time is rounded to the frame. When that rounding fell 3–12 ms before the sentence's in-point, the tool read it as the pause before. So the whole shot ran on from the sentence before, through the cut line.
+  - **Two smaller slips with the same cause:**
+    - 0.45 s before the drying-room plate, which showed "Even this was good…".
+    - 3 s of the old ending, which ran 0.44 s late.
+  - **The fix:** the picture now takes every frame's source time from one map, with half a frame of slack at each in-point. In a pause between two kept sentences, it shows a silent stretch of the take: the run-on past the last word, or the next sentence's lead-in when he is already speaking in the run-on (before "So when we turned industrial").
+  - **Checked by frame matching:** each picture frame was compared with the take, every 0.2 s of footage.
+    - Part 1 build 5: no frame out of sync, apart from one frame mid-dissolve.
+    - The same check flags both stretches in build 4.
+    - Part 2, as delivered (build 3): no frame out of sync, so it isn't re-rendered.
+- **"Can we also fix the irregular sized shapes here too?"** Part 1 no longer ends on "And then, as a consequence, we got irregular-sized flakes, irregular shaped." It ends on his sentence before, "We even had to intervene during the drying process itself."
+  - The title "The flake was a consequence." comes back on the cut into that line (45.5 s) and holds until the Yellow end card (47.9 s).
+  - Part 1 now runs **50.9 s** (was 57.2 s). The words before it, the cards and the plates are unchanged.
+  - The music comes in 6.245 s into the bed, so its 49.3 s accent still meets the logo.
+  - Both speech models read the new ending back word for word: "…We even had to intervene during the drying process itself."
+- **The rule** in the repo's `CLAUDE.md` now covers endings too: a film or part never opens or closes on a stumble.
 
 ## Feedback of 18 Dec 2026: Part 1 build 4, Part 2 build 3
 
@@ -26,7 +48,7 @@ A two-part Reel series, 1080×1920, 30 fps. Script v3 and storyboard v1, approve
 
 | | Part 1 "Why MFCD" | Part 2 "The flake" |
 |---|---|---|
-| Length | 57.2 s | 48.9 s |
+| Length | 50.9 s | 48.9 s |
 | Project | `part1/` | `part2/` |
 | File | `../export/2026-12-flake-was-a-consequence_part1_1080x1920.mp4` | `../export/2026-12-flake-was-a-consequence_part2_1080x1920.mp4` |
 | Ends on | Yellow card: **Part 2: how the flake got its shape.** | Pink card: **Raw made right.** |

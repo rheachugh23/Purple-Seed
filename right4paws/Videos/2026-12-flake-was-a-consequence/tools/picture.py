@@ -1,7 +1,7 @@
 # The picture track of one part: Dhanu's footage cut by tools/dialogue/dialogue_edl_part<N>.json, in the framings of
 # tools/shots.py, as one 1080x1920 30 fps video that lines up frame for frame with project/part<N>/assets/audio/dialogue.wav.
-# Plate spans are black (the plates cut in hard over them). Under a brand frame or an end card the shot before runs on,
-# because those flood in over the footage. A jump in the cut inside a shot (a shortened pause) gets a 3-frame dissolve,
+# Every frame takes its source time from cut.src_time (the picture's map in shots.py). Plate spans are black (the plates
+# cut in hard over them). Under a brand frame or an end card the shot before runs on, because those flood in over the footage. A jump in the cut inside a shot (a shortened pause) gets a 3-frame dissolve,
 # so it reads as a breath, not a jump. Rendered pieces are cached in the scratchpad, so a re-run only renders changes.
 # usage: python3 -I tools/picture.py <part 1|2>   -> project/part<N>/assets/footage/picture.mp4
 import hashlib, os, shutil, subprocess, sys, tempfile
@@ -42,15 +42,14 @@ files, prev = [], None
 for i, sp in enumerate(cut.spans):
     a, b, kind = sp
     n = fr(b) - fr(a); dst = os.path.join(tmp, f's{i:02d}.mp4')
-    if kind.startswith(('End card', 'Brand frame')) and prev is not None:   # the shot before runs on underneath
-        render(cut.src_time(a), n, cut.crop(prev), dst); files.append(dst)
-        print(f'{a:7.3f}-{b:7.3f} {kind[:11]:11s} {n:4d} frames, the shot before runs on', flush=True); continue
-    if kind not in FRAMING and kind != 'W':
+    under = kind.startswith(('End card', 'Brand frame')) and prev is not None   # the shot before runs on underneath
+    if not under and kind not in FRAMING and kind != 'W':
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', f'color=c=black:s=1080x1920:r={FPS}',
                         '-frames:v', str(n)] + ENC + ['-crf', '10', dst], check=True)
         files.append(dst); continue
-    crop, prev = cut.crop(sp), sp
-    jumps = [e['film_in'] for e in cut.E if fr(a) < fr(e['film_in']) < fr(b)]
+    if under: crop = cut.crop(prev)
+    else: crop, prev = cut.crop(sp), sp
+    jumps = [s0 for s0, _, _ in cut.segs if fr(a) < fr(s0) < fr(b)]   # where the picture's map jumps in the take
     edges = [fr(a)] + [fr(j) for j in jumps] + [fr(b)]
     subs = []
     for k, (fa, fb) in enumerate(zip(edges[:-1], edges[1:])):

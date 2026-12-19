@@ -47,10 +47,7 @@ GROUPS = {
     (151, 156, "and every step of our process"),
     (157, 158, "was redesigned."),
     (159, 163, "We even had to intervene"),
-    (164, 168, "during the drying process itself."),
-    (169, 173, "And then, as a consequence,"),
-    (174, 178, "we got <em>irregular-sized</em> flakes,"),
-    (179, 180, "irregular shaped."),
+    (164, 168, "during the drying process itself."),   # build 5: Part 1 ends here (the stumbled line after it is cut)
   ],
   2: [
     (182, 184, "The first year,"),        # build 2: opens here (the recap line and "But" are cut)
